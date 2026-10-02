@@ -189,7 +189,8 @@ def main(argv=None) -> int:
 
     usd = round(sum(r["usd"] for r in apify.LAST_RUN.values()), 3)
     runlog_actors = {a: round(r["usd"], 4) for a, r in apify.LAST_RUN.items()}
-    runlog = {"date": today, "ran_at": now.isoformat(), "stats": dict(stats), "sources": srclog, "apify_usd": usd, "apify_by_actor": runlog_actors}
+    runlog = {"date": today, "ran_at": now.isoformat(), "stats": dict(stats), "sources": srclog, "apify_usd": usd, "apify_by_actor": runlog_actors,
+              "ai_tokens": dict(llm.USAGE)}
     print(json.dumps(runlog, indent=1))
 
     OUT.mkdir(exist_ok=True)

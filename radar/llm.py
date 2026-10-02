@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import json
 import os
+import threading
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -43,6 +44,10 @@ SCHEMA = {
 }
 
 
+USAGE = {"in": 0, "out": 0, "calls": 0}
+_LOCK = threading.Lock()
+
+
 def enabled() -> bool:
     return bool(os.environ.get("ANTHROPIC_API_KEY"))
 
@@ -52,6 +57,9 @@ def review(jobs: list[Job], model: str, effort: str = "low", workers: int = 6) -
     import anthropic
 
     client = anthropic.Anthropic()
+    out_cfg = {"format": {"type": "json_schema", "schema": SCHEMA}}
+    if "haiku" not in model:  # Haiku 4.5 rejects the effort parameter
+        out_cfg["effort"] = effort
 
     def one(job: Job):
         user = (f"TITLE: {job.title}\nCOMPANY: {job.company}\nLOCATION: {job.location} (remote={job.remote})\n"
@@ -63,8 +71,12 @@ def review(jobs: list[Job], model: str, effort: str = "low", workers: int = 6) -
                 max_tokens=2000,
                 system=[{"type": "text", "text": SYSTEM, "cache_control": {"type": "ephemeral"}}],
                 messages=[{"role": "user", "content": user}],
-                output_config={"effort": effort, "format": {"type": "json_schema", "schema": SCHEMA}},
+                output_config=out_cfg,
             )
+            with _LOCK:
+                USAGE["in"] += resp.usage.input_tokens + (resp.usage.cache_read_input_tokens or 0)
+                USAGE["out"] += resp.usage.output_tokens
+                USAGE["calls"] += 1
             if resp.stop_reason == "refusal":
                 return job.key, None
             text = next(b.text for b in resp.content if b.type == "text")
