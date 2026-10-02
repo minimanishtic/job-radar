@@ -33,4 +33,4 @@ def test_experience_floor():
 def test_build_input():
     i = instahyre.build_input({"queries": [], "lookback_days": 1, "max_items": 150})
     assert i["monitorMode"] == "changes_only" and i["stateName"]
-    assert len(i["keywords"]) <= 10 and i["maxItems"] >= 1000
+    assert len(i["keywords"]) <= 10 and i["maxItems"] == 500  # actor hard limit
