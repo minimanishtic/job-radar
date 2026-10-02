@@ -178,12 +178,15 @@ def main(argv=None) -> int:
 
     # 6. Cap with diversity: max 2 roles per company in Today.
     today_rows, backlog, per_co = [], [], Counter()
+    abroad_cap, abroad_n = cfg.get("max_abroad_unclear_today", 10), 0
     for j in new:
         co = norm(j.company)[:12]  # prefix catches name variants of one employer
         weak_fit = getattr(j, "ai_fit", 10) <= cfg.get("ai", {}).get("min_fit_for_today", 3)
-        if len(today_rows) < cfg["daily_cap"] and j.score >= cfg["min_score"] and per_co[co] < 2 and not weak_fit:
+        abroad_full = j.loc_tag == "Abroad-unclear" and abroad_n >= abroad_cap
+        if len(today_rows) < cfg["daily_cap"] and j.score >= cfg["min_score"] and per_co[co] < 2 and not weak_fit and not abroad_full:
             today_rows.append(j)
             per_co[co] += 1
+            abroad_n += j.loc_tag == "Abroad-unclear"
         else:
             backlog.append(j)
     backlog = backlog[: cfg.get("backlog_cap", 150)]

@@ -33,7 +33,7 @@ KEYWORDS = ["Head", "Chief", "General Manager", "Founder", "Strategy", "Growth",
             "Country Manager", "Director", "Vice President", "Business"]
 MIN_EXP_CEILING = 8   # drop rows whose experience range tops out below this
 STATE_NAME = "job-radar-instahyre"
-MAX_ITEMS_FLOOR = 1000
+MAX_ITEMS_FLOOR = 500  # actor rejects maxItems > 500
 
 
 def build_input(cfg: dict) -> dict:
