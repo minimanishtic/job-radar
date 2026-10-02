@@ -1,0 +1,81 @@
+"""Optional AI review of shortlisted jobs. Runs only if ANTHROPIC_API_KEY is set.
+
+For each job it answers two questions from the full JD:
+  1. Can an India-based candidate realistically be hired? (catches visa/domicile clauses the regex missed)
+  2. How well does the role fit this candidate's profile (0-10), in one line?
+"""
+from __future__ import annotations
+
+import json
+import os
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+from .models import Job
+
+PROFILE = (Path(__file__).resolve().parent.parent / "profile.md").read_text()
+
+SYSTEM = f"""You screen job postings for one candidate. Be strict: a job only deserves a high fit score if this candidate would plausibly get an interview.
+
+CANDIDATE PROFILE
+{PROFILE}
+
+ELIGIBILITY RULES
+- "eligible" = an India-based Indian citizen could be hired: the role is in India, or remote and open to India/APAC/worldwide, or abroad with visa sponsorship/relocation offered or not ruled out.
+- "ineligible" = the JD requires existing work authorization, citizenship, residency, security clearance, or presence in a region that excludes India, or says no visa sponsorship for a role abroad.
+- "unclear" = abroad and the JD is silent on visas.
+
+FIT SCORE (0-10)
+10 = the candidate's wedge exactly (P&L/business/category ownership, turnaround, 0-to-1 launches, ops leadership, AI-enabled efficiency) at Head/Director/GM level.
+5 = adjacent (pure ops coordination, sales leadership, narrow growth-marketing).
+0-2 = wrong function (engineering, paid-media specialist, finance/accounting, HR), wrong level, or needs domain credentials he lacks."""
+
+SCHEMA = {
+    "type": "object",
+    "properties": {
+        "eligibility": {"type": "string", "enum": ["eligible", "ineligible", "unclear"]},
+        "eligibility_reason": {"type": "string"},
+        "fit": {"type": "integer"},
+        "fit_reason": {"type": "string"},
+    },
+    "required": ["eligibility", "eligibility_reason", "fit", "fit_reason"],
+    "additionalProperties": False,
+}
+
+
+def enabled() -> bool:
+    return bool(os.environ.get("ANTHROPIC_API_KEY"))
+
+
+def review(jobs: list[Job], model: str, effort: str = "low", workers: int = 6) -> dict[str, dict]:
+    """Return {job.key: verdict}. Failures are skipped (job keeps its rule score)."""
+    import anthropic
+
+    client = anthropic.Anthropic()
+
+    def one(job: Job):
+        user = (f"TITLE: {job.title}\nCOMPANY: {job.company}\nLOCATION: {job.location} (remote={job.remote})\n"
+                f"SALARY: {job.salary or 'not stated'}\nCOMPANY INFO: {json.dumps(job.company_meta)[:600]}\n\n"
+                f"JOB DESCRIPTION:\n{job.description or '(no description available)'}")
+        try:
+            resp = client.messages.create(
+                model=model,
+                max_tokens=2000,
+                system=[{"type": "text", "text": SYSTEM, "cache_control": {"type": "ephemeral"}}],
+                messages=[{"role": "user", "content": user}],
+                output_config={"effort": effort, "format": {"type": "json_schema", "schema": SCHEMA}},
+            )
+            if resp.stop_reason == "refusal":
+                return job.key, None
+            text = next(b.text for b in resp.content if b.type == "text")
+            v = json.loads(text)
+            v["fit"] = max(0, min(10, int(v["fit"])))
+            return job.key, v
+        except anthropic.RateLimitError:
+            return job.key, None
+        except (anthropic.APIStatusError, anthropic.APIConnectionError, StopIteration, ValueError, KeyError) as e:
+            print(f"  llm: {job.company} / {job.title}: {type(e).__name__}: {str(e)[:120]}")
+            return job.key, None
+
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        return {k: v for k, v in pool.map(one, jobs) if v}

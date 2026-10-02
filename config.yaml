@@ -1,0 +1,46 @@
+# Job Radar config. Edit freely; the daily run reads this file.
+
+lookback_days: 1          # portals are asked for jobs posted in the last N days
+daily_cap: 40             # rows that land in "Today" on the sheet; the rest go to Backlog
+min_score: 45             # below this a job never reaches Today, even if the cap is not filled
+
+# Search phrases sent to portals that take a keyword. Keep short: each phrase = one query.
+queries:
+  - Business Head
+  - Category Head
+  - General Manager
+  - Head of Business Operations
+  - Head of Strategy
+  - Strategy and Operations
+  - Chief of Staff
+  - Founder's Office
+  - Head of Operations
+  - Head of Growth
+  - Country Manager
+  - AI Transformation
+
+# Per-portal switches. Set enabled: false to stop paying for a portal.
+sources:
+  hiring_cafe:  {enabled: true,  max_items: 400}
+  naukri:       {enabled: true,  max_items: 200}
+  iimjobs:      {enabled: true,  max_items: 200}
+  instahyre:    {enabled: true,  max_items: 150}
+  wellfound:    {enabled: true,  max_items: 150}
+  builtin:      {enabled: true,  max_items: 150}
+  wttj:         {enabled: true,  max_items: 150}
+  yc:           {enabled: true,  max_items: 150}
+  a16z:         {enabled: true,  max_items: 200}
+  remotive:     {enabled: true,  max_items: 200}
+  startup_jobs: {enabled: true,  max_items: 150}
+  ventureloop:  {enabled: true,  max_items: 100}
+  crunchboard:  {enabled: true,  max_items: 100}
+
+backlog_cap: 150          # jobs that passed every gate but missed the cut; kept in the Backlog tab
+
+# AI review (needs ANTHROPIC_API_KEY secret). Reads each shortlisted JD: drops jobs an
+# India-based candidate can't be hired for, and blends a 0-10 fit score into the ranking.
+ai:
+  enabled: true
+  model: claude-opus-5
+  effort: low
+  review_top: 120         # how many of the best rule-scored jobs get an AI read each day
