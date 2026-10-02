@@ -32,13 +32,15 @@ _TITLE_BLOCK = re.compile(
     r"assistant|coordinator|recruiter|talent acquisition|accountant|nurse|physician|teacher|tutor|"
     r"driver|technician|cashier|clerk|receptionist|executive assistant|sales executive|account executive|"
     r"store|restaurant|hotel|resort|property|plant|warehouse|branch|site|factory|construction|hospital|clinic|"
-    r"pharmacy|retail store|dealership|franchise owner|campus|school|walk-?in|garage|workshop)\b", re.I)
+    r"pharmacy|retail store|dealership|franchise owner|campus|school|walk-?in|garage|workshop|"
+    r"inn|hilton|marriott|radisson|hyatt|accor|ihg|sheraton|novotel|taj|oberoi|hospitality|f&b|food and beverage|"
+    r"rooms division|casino|cruise)\b", re.I)
 # Functional heads (HR, finance, plant, legal...) share words like "GM"/"Head" but are not business roles.
 _FUNCTIONAL = re.compile(
     r"\b(human resources?|hr|hrbp|people|industrial relations|corporate affairs|policy|legal|finance|financial|accounts|accounting|"
     r"tax|taxation|audit|compliance|procurement|purchase|sourcing|quality|production|manufacturing|maintenance|admin|"
     r"administration|facilities|treasury|payroll|it|cyber|security|engineering|r&d|regulatory|medical|clinical|credit|"
-    r"underwriting|collections|risk|machining|tooling|fabrication|mechanical|electrical|civil|investor relations|design|product design|content|editorial|legal)\b", re.I)
+    r"underwriting|collections|risk|information technology|software|data|revops|revenue operations|marketing operations|customer success|technical|network|devops|security operations|clinical operations|machining|tooling|fabrication|mechanical|electrical|civil|investor relations|design|product design|content|editorial|legal)\b", re.I)
 # "associate"/"analyst" alone are junior; "associate director"/"associate vice president" are fine.
 _JUNIOR = re.compile(r"\b(associate|analyst|junior|jr\.?|entry level|executive)\b(?!\s+(director|vice president|vp|general manager))", re.I)
 _SENIOR_HINT = re.compile(r"\b(head|director|vp|vice president|chief|general manager|gm|lead|principal|senior manager|avp)\b", re.I)
@@ -125,7 +127,7 @@ _POS = [
     r"\brelocation (support|assistance|package|bonus|allowance)\b(?![^.\n]{0,15}\b(not|unavailable)\b)",
     r"\b(relocate you|help you relocate|support (your )?relocation|relocation (is |will be )?(provided|covered|available|offered))\b",
     r"\b(open to|welcome|hiring) (candidates|applicants|talent|people) (from )?(anywhere|worldwide|globally|all over the world|any country)\b",
-    r"\b(work from anywhere|hire anywhere|fully distributed|remote[- ]first, (globally|worldwide))\b",
+    r"\b(hire anywhere|fully distributed team across|remote[- ]first, (globally|worldwide))\b",
 ]
 _POS_RX = [re.compile(p, re.I) for p in _POS]
 
@@ -178,9 +180,15 @@ def location_tag(job: Job) -> tuple[str | None, str]:
         return "India", "India location"
     if neg:
         return None, f"JD blocks: {neg[0]}"
+    # "Remote" plus a named foreign place (e.g. "Remote; San Francisco", "Denmark") usually means remote within
+    # that country. Only call it global remote if the place is empty or explicitly worldwide/APAC.
+    if remote and REMOTE_FENCED.search(blob) and not (INDIA.search(desc) or ANYWHERE.search(loc)):
+        return None, "remote fenced to a non-India region"
+    place = REMOTE.sub("", loc)
+    place = re.sub(r"[^A-Za-z]+", " ", place).strip()
+    if remote and place and not ANYWHERE.search(f"{loc} {desc[:3000]}"):
+        remote = False
     if remote:
-        if REMOTE_FENCED.search(blob) and not (INDIA.search(desc) or ANYWHERE.search(loc)):
-            return None, "remote fenced to a non-India region"
         if pos:
             return "Visa/Relocation" if any("sponsor" in p.lower() or "reloc" in p.lower() for p in pos) else "Remote", pos[0]
         return "Remote", "remote, no region fence found"

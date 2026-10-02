@@ -68,7 +68,7 @@ def normalize(item: dict) -> Job | None:
     if desc:
         parts.append(strip_html(desc) if "<" in desc else desc.strip())
     if item.get("skills"):
-        parts.append("Skills: " + ", ".join(item["skills"]))
+        parts.append("Skills: " + ", ".join(str(x) for x in item["skills"] if x))
 
     meta = {}
     if company.get("ambitionBoxRating"):
@@ -88,7 +88,7 @@ def normalize(item: dict) -> Job | None:
         title=title,
         company=(company.get("name") or "").strip(),
         url=url,
-        location=", ".join(locs),
+        location=", ".join(str(x) for x in locs if x),
         remote=bool(item["remote"]) if item.get("remote") is not None else None,
         posted_at=parse_posted(item.get("postedAt") or item.get("createdAt") or item.get("postedOn")),
         description="\n".join(parts),

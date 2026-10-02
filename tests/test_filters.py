@@ -125,3 +125,22 @@ def test_india_portal_defaults_to_india_and_blocks_overseas_spam():
 def test_more_junk_titles_blocked():
     for t in ["Deputy General Manager Human Resource", "Machining - General Manager", "Walk-in || General Manager"]:
         assert not filters.role_family(J(title=t)), t
+
+
+def test_country_remote_is_not_global_remote():
+    assert filters.location_tag(J(location="San Francisco, CA", remote=True, desc="Lead ops."))[0] == "Abroad-unclear"
+    assert filters.location_tag(J(location="Denmark", remote=True))[0] == "Abroad-unclear"
+    assert filters.location_tag(J(location="Remote", remote=True))[0] == "Remote"
+    assert filters.location_tag(J(location="Remote - Worldwide", remote=True))[0] == "Remote"
+
+
+def test_hotel_and_technical_ops_blocked():
+    for t in ["General Manager - Park Inn By Radisson", "Cluster General Manager - Hilton", "Head Information Technology Operations",
+              "Head of Data Operations", "Head of Revenue Operations (RevOps)", "Global Head of Customer Success Operations",
+              "Head of Software Operations"]:
+        assert not filters.role_family(J(title=t)), t
+
+
+def test_perk_wfa_is_not_visa_signal():
+    tag, _ = filters.location_tag(J(location="Copenhagen", desc="Enjoy 4 weeks of work from anywhere per year."))
+    assert tag == "Abroad-unclear"

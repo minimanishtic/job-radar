@@ -88,5 +88,9 @@ def score(job: Job, family_weight: int, now: datetime | None = None) -> float:
     if warm:
         reasons.insert(0, "warm path company")
 
+    total = role + urg + comp + elig + q + warm
+    if job.loc_tag == "Abroad-unclear":
+        total *= 0.75  # abroad with no visa signal: keep, but it must be exceptional to make Today
+        reasons.append("abroad, visa unknown")
     job.reasons = reasons + job.reasons
-    return round(min(100.0, role + urg + comp + elig + q + warm), 1)
+    return round(min(100.0, total), 1)
