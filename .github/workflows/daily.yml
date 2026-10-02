@@ -47,4 +47,4 @@ jobs:
           git config user.email "job-radar-bot@users.noreply.github.com"
           for p in state output; do [ -e "$p" ] && git add "$p"; done
           git diff --cached --quiet || git commit -m "radar: $(TZ=Asia/Kolkata date +%F)"
-          git push
+          for i in 1 2 3; do git pull --rebase -X theirs origin main && git push && break; sleep 5; done
