@@ -94,3 +94,9 @@ function esc_(s) { return String(s || '').replace(/"/g, '""'); }
 function json_(o) {
   return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON);
 }
+
+/** Run this once from the editor (select "authorize" > Run) to grant permissions before deploying. */
+function authorize() {
+  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  Logger.log('Authorized for: ' + ss.getName());
+}
