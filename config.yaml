@@ -33,6 +33,8 @@ sources:
   remotive:     {enabled: true,  max_items: 200}
   startup_jobs: {enabled: true,  max_items: 150}
   ventureloop:  {enabled: true,  max_items: 100}
+  startups_gallery: {enabled: true, max_items: 120}   # free; full JD via company ATS; mostly US
+  thehub:       {enabled: true,  max_items: 80}    # free; Nordic/EU, mostly on-site
   crunchboard:  {enabled: false, max_items: 100}   # site appears shut down (redirects to jobboard.io)
 
 backlog_cap: 150          # jobs that passed every gate but missed the cut; kept in the Backlog tab
