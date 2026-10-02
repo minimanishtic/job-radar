@@ -36,7 +36,7 @@ function doPost(e) {
 
     const L = body.runlog;
     log.insertRowAfter(1);
-    log.getRange(2, 1, 1, LOG_HEADERS.length).setValues([[L.date, L.fetched, L.today, L.backlog, L.apify_usd,
+    log.getRange(2, 1, 1, LOG_HEADERS.length).setFontWeight('normal').setFontColor('#000000').setBackground(null).setValues([[L.date, L.fetched, L.today, L.backlog, L.apify_usd,
                                                           L.per_source, L.funnel, L.errors]]);
     return json_({ok: true, today: t, backlog: b});
   } catch (err) {
@@ -57,7 +57,8 @@ function insertRows_(sh, rows) {
   ]);
   const range = sh.getRange(2, 1, rows.length, HEADERS.length);
   range.setValues(values);
-  range.setFontWeight('normal').setBackground(null);
+  // New rows inherit the header's white-on-navy style; reset it so data is visible.
+  range.setFontWeight('normal').setFontColor('#000000').setBackground(null);
   const rule = SpreadsheetApp.newDataValidation().requireValueInList(STATUSES, true).build();
   sh.getRange(2, HEADERS.indexOf('Status') + 1, rows.length, 1).setDataValidation(rule);
   // Colour the location tag so India / Remote / Visa scan at a glance.
@@ -93,6 +94,17 @@ function esc_(s) { return String(s || '').replace(/"/g, '""'); }
 
 function json_(o) {
   return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON);
+}
+
+/** One-off repair: makes rows written before the colour fix visible again. Run once from the editor. */
+function fixColours() {
+  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  ['Daily Jobs', 'Jobs Backlog', 'Radar Log'].forEach(name => {
+    const sh = ss.getSheetByName(name);
+    if (!sh || sh.getLastRow() < 2) return;
+    sh.getRange(2, 1, sh.getLastRow() - 1, sh.getLastColumn())
+      .setFontWeight('normal').setFontColor('#000000');
+  });
 }
 
 /** Run this once from the editor (select "authorize" > Run) to grant permissions before deploying. */
