@@ -20,6 +20,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import yaml
+from concurrent.futures import ThreadPoolExecutor
 
 from . import apify, filters, llm, sheet
 from .models import Job, norm
@@ -42,30 +43,32 @@ def save_seen(seen: dict[str, str], today: str, keep_days: int = 60) -> None:
     STATE.write_text(json.dumps(seen, sort_keys=True, indent=0))
 
 
+def fetch_one(slug: str, scfg: dict, cfg: dict) -> tuple[list[Job], dict]:
+    t0 = time.time()
+    entry = {"source": slug, "fetched": 0, "error": ""}
+    got: list[Job] = []
+    try:
+        mod = importlib.import_module(f"radar.sources.{slug}")
+        got = mod.fetch({**scfg, "queries": cfg["queries"], "lookback_days": cfg["lookback_days"],
+                         "max_items": scfg.get("max_items", 200)})
+        for j in got:
+            j.sources = [j.source]
+        entry["fetched"] = len(got)
+    except Exception as e:  # one broken portal must never kill the run
+        entry["error"] = f"{type(e).__name__}: {str(e)[:200]}"
+        traceback.print_exc()
+    entry["secs"] = round(time.time() - t0)
+    print(f"[{slug}] {entry}", flush=True)
+    return got, entry
+
+
 def fetch_all(cfg: dict, only: set[str] | None) -> tuple[list[Job], list[dict]]:
+    todo = [(s, c) for s, c in cfg["sources"].items() if c.get("enabled") and (not only or s in only)]
     jobs, log = [], []
-    for slug, scfg in cfg["sources"].items():
-        if not scfg.get("enabled") or (only and slug not in only):
-            continue
-        t0 = time.time()
-        entry = {"source": slug, "fetched": 0, "error": "", "usd": 0.0}
-        try:
-            mod = importlib.import_module(f"radar.sources.{slug}")
-            got = mod.fetch({**scfg, "queries": cfg["queries"], "lookback_days": cfg["lookback_days"],
-                             "max_items": scfg.get("max_items", 200)})
-            for j in got:
-                j.sources = [j.source]
+    with ThreadPoolExecutor(max_workers=len(todo) or 1) as pool:
+        for got, entry in pool.map(lambda sc: fetch_one(sc[0], sc[1], cfg), todo):
             jobs.extend(got)
-            entry["fetched"] = len(got)
-            actor = getattr(mod, "ACTOR", None)
-            if actor and actor in apify.LAST_RUN:
-                entry["usd"] = round(apify.LAST_RUN[actor]["usd"], 4)
-        except Exception as e:  # one broken portal must never kill the run
-            entry["error"] = f"{type(e).__name__}: {str(e)[:200]}"
-            traceback.print_exc()
-        entry["secs"] = round(time.time() - t0)
-        print(f"[{slug}] {entry}")
-        log.append(entry)
+            log.append(entry)
     return jobs, log
 
 
@@ -184,8 +187,9 @@ def main(argv=None) -> int:
     backlog = backlog[: cfg.get("backlog_cap", 150)]
     stats["today"], stats["backlog"] = len(today_rows), len(backlog)
 
-    usd = round(sum(e.get("usd", 0) for e in srclog), 3)
-    runlog = {"date": today, "ran_at": now.isoformat(), "stats": dict(stats), "sources": srclog, "apify_usd": usd}
+    usd = round(sum(r["usd"] for r in apify.LAST_RUN.values()), 3)
+    runlog_actors = {a: round(r["usd"], 4) for a, r in apify.LAST_RUN.items()}
+    runlog = {"date": today, "ran_at": now.isoformat(), "stats": dict(stats), "sources": srclog, "apify_usd": usd, "apify_by_actor": runlog_actors}
     print(json.dumps(runlog, indent=1))
 
     OUT.mkdir(exist_ok=True)

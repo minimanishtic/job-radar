@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import os
+import threading
 import time
 
 import requests
@@ -33,8 +34,9 @@ def run_actor(actor: str, run_input: dict, *, timeout_s: int = 600, max_items: i
             raise ApifyError(f"{actor}: timed out")
         time.sleep(10)
         run = requests.get(f"{API}/actor-runs/{run['id']}", params={"token": token}, timeout=60).json()["data"]
-    prev = LAST_RUN.get(actor, {}).get("usd", 0.0)  # accumulate: some adapters run one actor per query
-    LAST_RUN[actor] = {"status": run["status"], "usd": prev + (run.get("usageTotalUsd") or 0.0), "run_id": run["id"]}
+    with _LOCK:  # accumulate: some adapters run one actor per query, possibly in threads
+        prev = LAST_RUN.get(actor, {}).get("usd", 0.0)
+        LAST_RUN[actor] = {"status": run["status"], "usd": prev + (run.get("usageTotalUsd") or 0.0), "run_id": run["id"]}
     if run["status"] != "SUCCEEDED":
         raise ApifyError(f"{actor}: run {run['id']} ended {run['status']}")
     items = requests.get(f"{API}/datasets/{run['defaultDatasetId']}/items",
@@ -44,3 +46,4 @@ def run_actor(actor: str, run_input: dict, *, timeout_s: int = 600, max_items: i
 
 
 LAST_RUN: dict[str, dict] = {}
+_LOCK = threading.Lock()

@@ -43,6 +43,8 @@ ROLE_PAGES = [
     "/jobs/role/marketing", "/jobs/role/marketing/remote",
     "/jobs/location/india", "/jobs/location/remote",
 ]
+# Work-at-a-Startup role listings (30 jobs each, undated) used as extra search hits.
+WAAS_ROLE_PAGES = ["/jobs/l/operations", "/jobs/l/sales-manager", "/jobs/l/marketing", "/jobs/l/finance"]
 SKIP_ROLES = {"eng", "design", "science"}
 TIME_BUDGET_S = 160
 PAUSE_S = 0.35
@@ -188,6 +190,14 @@ def fetch(cfg: dict) -> list[Job]:
             continue
         searches_ok += 1
         for h in hits:
+            rec = cands.setdefault(h["id"], {})
+            for k, v in h.items():
+                rec.setdefault(k, v)
+    for p in WAAS_ROLE_PAGES:
+        r = get(WAAS + p)
+        if not r:
+            continue
+        for h in _page_props(r.text).get("jobs") or []:
             rec = cands.setdefault(h["id"], {})
             for k, v in h.items():
                 rec.setdefault(k, v)
