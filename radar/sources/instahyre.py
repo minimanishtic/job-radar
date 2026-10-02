@@ -105,5 +105,5 @@ def _senior_enough(item: dict) -> bool:
 
 def fetch(cfg: dict) -> list[Job]:
     run_input = build_input(cfg)
-    items = run_actor(ACTOR, run_input, max_items=run_input["maxItems"])
+    items = run_actor(ACTOR, run_input, max_items=run_input["maxItems"], timeout_s=1500)  # baseline scan is slow
     return [j for j in map(normalize, filter(_senior_enough, items)) if j]
