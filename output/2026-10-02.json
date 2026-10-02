@@ -1,0 +1,820 @@
+{
+ "runlog": {
+  "date": "2026-10-02",
+  "ran_at": "2026-10-02T08:53:30.200084+00:00",
+  "stats": {
+   "fetched": 278,
+   "wrong_role": 177,
+   "comp_below_floor": 10,
+   "cross_portal_dupes": 70,
+   "already_sent": 0,
+   "today": 21,
+   "backlog": 0
+  },
+  "sources": [
+   {
+    "source": "naukri",
+    "fetched": 268,
+    "error": "",
+    "usd": 0.0533,
+    "secs": 129
+   },
+   {
+    "source": "iimjobs",
+    "fetched": 10,
+    "error": "",
+    "usd": 0.0,
+    "secs": 11
+   }
+  ],
+  "apify_usd": 0.053
+ },
+ "today": [
+  {
+   "source": "Naukri",
+   "title": "General Manager \u2013 Fulfilment",
+   "company": "Ship Global",
+   "url": "https://www.naukri.com/job-listings-general-manager-fulfilment-ship-global-new-delhi-10-to-12-years-011026035423",
+   "location": "New Delhi",
+   "remote": false,
+   "posted_at": "2026-10-01T12:56:23.156000+00:00",
+   "description": "Experience: 10-12 Yrs\nGeneral Manager \u2013 Fulfilment\nShipGlobal | India | Reporting to Founder | Full-time Leadership Role\nAbout ShipGlobal\nShipGlobal helps Indian e-commerce sellers ship products directly to customers across international markets.\nWe are now building the next leg of our growth: a global fulfilment network that enables Indian brands to stock\ninventory in the US and Europe and fulfil orders locally.\nThis will allow sellers to offer faster delivery, reduce per-order shipping costs, manage returns locally and create\na better customer experience. In addition to serving ShipGlobal\u2019s existing seller base, the fulfilment business\nwill offer services to other Indian and international businesses requiring warehousing and order fulfilment in the\nUS and Europe.\nThe Opportunity\nWe are looking for an entrepreneurial leader to build ShipGlobal Fulfilment from zero to one.\nThis is not a conventional warehouse-operations role. It is a business-building position with end-to-end\nresponsibility for validating the proposition, acquiring customers, establishing fulfilment capabilities, designing\nthe operating model and building the division into a scalable, profitable business.\nThe person will initially be expected to spend significant time on business development\u2014converting suitable\nsellers from ShipGlobal\u2019s existing customer base and winning external customers. Day-to-day warehouse\ncoordination can be supported by a junior operations team, but the Business Head will remain accountable for\nthe overall customer experience, operating model and commercial success of the division.\nWe are looking for someone who is comfortable operating with ambiguity, speaking directly with customers,\nnegotiating with overseas partners and doing whatever is necessary to get the first set of customers live.\nYour Mandate\nTake an established fulfilment capability and build it into a scalable, revenue-generating and profitable\nbusiness within ShipGlobal.\n\u2022 Build a meaningful customer base across ShipGlobal\u2019s existing seller ecosystem and external Indian and\ninternational businesses.\n\u2022 Create a predictable revenue engine through direct sales, partnerships, referrals and repeatable go-to-\nmarket channels.\n\u2022 Establish strong customer-level and service-level economics and build a clear path to profitability.\n\u2022 Create the operating structures, processes, team and management cadence required to scale.\n\u2022 Build the business from early hands-on execution into a professionally managed, repeatable growth engine.\nWhat You Will Own\n1. Own the Business Strategy & P&L\n\u2022 Develop and execute the business plan, market proposition and go-to-market strategy for ShipGlobal\nFulfilment.\n\u2022 Own revenue, gross margin, contribution margin, customer experience and, progressively, the full P&L of\nthe business.\n\u2022 Identify the most attractive customer segments, product categories, fulfilment locations and service\nofferings.\n\u2022 Build business cases and financial models for new services, locations, partnerships and investments.\n\u2022 Balance growth, customer value, working capital and profitability as the business scales.\n2. Build Revenue & Customer Acquisition\n\u2022 Analyse ShipGlobal\u2019s existing seller base and identify customers suitable for inventory-based fulfilment.\n\u2022 Personally engage, pitch, negotiate and convert the first set of fulfilment customers.\n\u2022 Build external business across Indian D2C brands, marketplace sellers, exporters, aggregators and other\nbusinesses requiring fulfilment in the US or Europe.\n\u2022 Build a strong sales pipeline through founder networks, partnerships, referrals, industry associations and\ndirect outreach.\n\u2022 Establish sales targets, pipeline discipline, conversion metrics and a repeatable customer acquisition\nengine.\n\u2022 Understand each prospect\u2019s order volumes, SKU profile, inventory requirements, destination mix and unit\neconomics.\n\u2022 Create tailored fulfilment proposals and business cases that clearly demonstrate improvements in delivery\nspeed, shipping costs, customer experience and overall unit economics.\n\u2022 Own the complete commercial cycle\u2014from lead generation and solution design to negotiation, contracting\nand customer launch.\n\u2022 Turn early customer wins into case studies, referrals and repeatable sales playbooks.\n3. Build the Commercial Model & Unit Economics\n\u2022 Define pricing, minimum commitments, storage and handling charges, onboarding fees, returns charges\nand commercial terms.\n\u2022 Establish customer-level profitability and contribution-margin visibility.\n\u2022 Evaluate fulfilment economics by customer, geography, service and order profile.\n\u2022 Identify and address loss-making customers, services or operating models.\n\u2022 Continuously improve pricing, cost-to-serve and contribution economics as volumes scale.\n\u2022 Create a clear roadmap from the current partner-led model towards a larger, scalable fulfilment network.\n4. Build the Operating Engine\n\u2022 Personally oversee onboarding and launch of the first set of fulfilment customers.\n\u2022 Create and institutionalise processes for inbound receiving, inventory accuracy, order processing,\ndispatch, returns and claims.\n\u2022 Establish clear service levels with customers and overseas warehouse/3PL partners.\n\u2022 Hold internal teams and overseas fulfilment partners accountable for agreed SLAs, operational\nperformance and customer commitments.\n\u2022 Build dashboards covering inventory accuracy, order turnaround, fulfilment cost, delivery performance,\nreturns and customer satisfaction.\n\u2022 Ensure operational performance consistently supports the commercial promises made to customers.\n\u2022 Use technology, automation and data to improve scalability, visibility and cost efficiency.\n5. Build the Organisation & Management System\n\u2022 Define the organisation structure required to scale the business across commercial, operations and\ncustomer success.\n\u2022 Recruit, develop and manage a lean, high-performing team as the business grows.\n\u2022 Establish clear roles, responsibilities, decision rights and accountability.\n\u2022 Create business rhythms including pipeline reviews, operational reviews, customer reviews and monthly\nP&L reviews.\n\u2022 Build SOPs, governance mechanisms and escalation frameworks that allow the business to scale without\nexcessive founder dependence.\n\u2022 Create a culture of ownership, speed, commercial accountability and customer focus.\n6. Lead Customer Success & Partnerships\n\u2022 Own the overall customer experience and retention of fulfilment customers.\n\u2022 Build strong relationships with overseas warehouses, 3PLs and last-mile partners.\n\u2022 Evaluate, negotiate and manage international fulfilment and logistics partnerships.\n\u2022 Resolve critical customer and operational issues quickly while protecting service quality and economics.\n\u2022 Use customer feedback and performance data to continuously improve the proposition.\nHow You Will Be Measured\nGrowth\n\u2022 Fulfilment revenue and revenue growth\n\u2022 New customers acquired\n\u2022 Conversion of existing ShipGlobal sellers\n\u2022 External customer acquisition\n\u2022 Qualified pipeline and conversion rate\n\u2022 Active customers and orders fulfilled\n\u2022 Customer retention\nEconomics\n\u2022 Gross margin\n\u2022 Contribution margin\n\u2022 Revenue and contribution per customer\n\u2022 Fulfilment cost per order\n\u2022 Customer and service-level profitability\n\u2022 Progress towards P&L profitability\nOperations & Customer Experience\n\u2022 Customer onboarding turnaround time\n\u2022 Inventory accuracy\n\u2022 Same-day/next-day warehouse dispatch rate\n\u2022 Returns and claims performance\n\u2022 Operational errors\n\u2022 Customer satisfaction\nOrganisation & Scale\n\u2022 Team productivity and capability\n\u2022 Process adherence and SLA performance\n\u2022 Management reporting and review cadence\n\u2022 Process improvement and automation\nWho We Are Looking For\nWe are looking for a business builder\u2014not simply a fulfilment operator. The strongest candidate will have\ndemonstrated the ability to take an early-stage business, business unit, geography or product line, find\ncustomers, build revenue, create operating structure and improve the economics as it scales.\n\u2022 Typically 10+ years of experience with a demonstrated track record of building and scaling a business,\nbusiness unit or P&L.\n\u2022 Meaningful experience in e-commerce fulfilment, cross-border logistics, 3PL, warehousing, supply-chain\nservices or a closely related business.\n\u2022 Proven ownership of revenue and commercial outcomes.\n\u2022 Strong experience in B2B/enterprise or founder-led sales, with the ability to personally win early customers.\n\u2022 Strong understanding of pricing, contribution-margin analysis, cost-to-serve and business planning.\n\u2022 Experience building teams, processes, operating structures and management systems in a growing\nbusiness.\n\u2022 Working knowledge of inbound receiving, warehouse management, pick-pack-dispatch, inventory\nreconciliation and reverse logistics.\n\u2022 Experience with D2C brands, marketplace sellers, exporters or cross-border e-commerce businesses.\n\u2022 Ability to evaluate and negotiate with international warehouses, 3PLs and last-mile partners.\n\u2022 Comfort working across technology, product, finance, customs and operations.\n\u2022 Strong analytical, commercial and problem-solving skills.\n\u2022 Willingness to travel internationally when required.\nThe Kind of Person Who Will Thrive Here\n\u2022 A builder who is energised by creating something meaningful from an existing foundation.\n\u2022 A commercially sharp leader who enjoys finding customers, closing deals and owning outcomes.\n\u2022 A hands-on operator who can move from business strategy to resolving a delayed warehouse inbound when\nrequired.\n\u2022 Someone who creates structure where there is ambiguity and turns early wins into repeatable systems.\n\u2022 Highly accountable and willing to own business outcomes rather than individual activities.\n\u2022 Resourceful, decisive and comfortable solving problems across functions.\n\u2022 Able to build teams and systems without losing the speed and entrepreneurial mindset of a startup.\n\u2022 Ambitious about building a substantial global fulfilment business within ShipGlobal.\n10+ years in e-commerce fulfilment or cross-border logistics with P&L ownership and B2B sales expertise\nBuild and scale a global fulfilment business including customer acquisition, operating model design, commercial strategy, and team building\nSkills: Business Development, B2B, Client Onboarding, D2C, Revenue Growth, Client Acquisition, Cross border",
+   "salary": "\u20b930-35 LPA",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Courier / Logistics",
+    "rating": "4.0",
+    "reviews": "147"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 97,
+   "reasons": [
+    "pay \u20b930-35 LPA"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "721d73ad6bb9c867"
+  },
+  {
+   "source": "Naukri",
+   "title": "Deputy General Manager Human Resource || PE Funded Startup",
+   "company": "Confidential Startup",
+   "url": "https://www.naukri.com/job-listings-deputy-general-manager-human-resource-pe-funded-startup-confidential-startup-navi-mumbai-8-to-12-years-220526918207",
+   "location": "Navi Mumbai",
+   "remote": false,
+   "posted_at": "2026-10-01T12:25:27.750000+00:00",
+   "description": "Experience: 8-12 Yrs\nHe should also lead efforts to shape Organizational Culture and manage Employee Relations \nA Masters degree in HR,Business,or related field \n Post Qualification Experience : 10 -12 years as the Head HR / Deputy Head HR in a Startup / Mid-size organisation \nCANDIDATE PROFILE. 10-15 years of experience as the Head HR / Deputy Head HR in a startup,or mid size organisation\n10-15 years as Head/Deputy Head HR in startup or mid-size firm with expertise in HR compliance and performance management\nLead end-to-end HR operations including recruitment, compensation, compliance, employee relations, culture building, and administration\nSkills: HR Operations, Recruitment, Talent Acquisition, HR Generalist Activities, Performance Appraisal, Talent Management, Employee Grievances, Talent Engagement, HR Administration, Employee Relations, HR Strategy, Performance Management, Employee Retention, HR Policies",
+   "salary": "\u20b920-30 LPA",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Clinical Research / Contract Research"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 95,
+   "reasons": [
+    "pay \u20b920-30 LPA"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "b00f0a6a8abb2b3f"
+  },
+  {
+   "source": "Naukri",
+   "title": "Walk-in || General Manager",
+   "company": "Madras Garage Private Limited - Ashok Leyland",
+   "url": "https://www.naukri.com/job-listings-general-manager-madras-garage-private-limited-ashok-leyland-chennai-10-to-15-years-011026021484",
+   "location": "Chennai",
+   "remote": false,
+   "posted_at": "2026-10-01T09:27:23.073000+00:00",
+   "description": "Experience: 10-15 Yrs\nDrive recruitment,training,certification,and technician productivity \n Education: Diploma or BE / BTech in Mechanical / Automobile Engineering (MBA preferred) \n commercial vehicle or heavy-duty background is strongly preferred \nQualifications and Experience\nExperience: 12-18+ years in automotive service,with at least 5 years in a leadership role\nDiploma or B.E./B.Tech in Mechanical/Automobile Engineering with 12-18+ years in automotive service and expertise in diesel engines, BS-VI systems, telematics, and warranty systems\nLead after-sales operations including workshop management, service P&L, fleet customer relationships, spare parts inventory, warranty processing, and team leadership\nSkills: Warranty Handling, Technical Services, Service Management, Complaint Management, Customer Service, Warranty, Service Delivery, Complaints, Operations",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Automobile (Automobile Dealers)"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 88,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "b4b1fbf462c239de"
+  },
+  {
+   "source": "Naukri",
+   "title": "GM - Sales growth and business development",
+   "company": "Bonito Designs",
+   "url": "https://www.naukri.com/job-listings-gm-sales-growth-and-business-development-bonito-designs-mumbai-suburban-8-to-12-years-011026933553",
+   "location": "Mumbai Suburban",
+   "remote": false,
+   "posted_at": "2026-10-01T12:35:48.691000+00:00",
+   "description": "Experience: 8-12 Yrs\nBachelors Degree in Business,Engineering,Economics,Operations,or a related field\nMBA from a reputed institution preferred\nPrior experience in high-growth consumer-facing industries such as Interior Design,D2C,Retail,Real Estate,Consumer Services,EdTech,or BFSI is preferred\nSQL (preferred)\nExperience\n8\u201312 years in sales strategy and business development with expertise in sales forecasting, market expansion, and advanced analytics tools like Power BI and SQL\nDevelop and execute growth strategies, drive sales planning and forecasting, lead business analytics, optimize sales processes, and collaborate cross-functionally to expand markets and improve revenue\nSkills: customer acquisition cost, Cross Selling, Customer Acquisition, Upsell, Sales Strategy, Strategic Sales Planning, Business Development Management, Revenue Generation, Sales Planning",
+   "salary": "\u20b945-50 LPA",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Architecture / Interior Design",
+    "rating": "4.3",
+    "reviews": "5"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 88.0,
+   "reasons": [
+    "sales/BD-led role",
+    "pay \u20b945-50 LPA"
+   ],
+   "family": "Business Head",
+   "extra_links": {
+    "Naukri": "https://www.naukri.com/job-listings-gm-sales-growth-and-business-development-bonito-designs-delhi-ncr-8-to-12-years-011026933530"
+   },
+   "key": "3a018f29c5cf62ce"
+  },
+  {
+   "source": "Naukri",
+   "title": "Business Head - Marketing",
+   "company": "THE HOUSE OF ABHINANDAN LODHA (HOABL)",
+   "url": "https://www.naukri.com/job-listings-business-head-marketing-the-house-of-abhinandan-lodha-hoabl-new-delhi-10-to-15-years-011026935960",
+   "location": "New Delhi",
+   "remote": false,
+   "posted_at": "2026-10-01T13:02:00.327000+00:00",
+   "description": "Experience: 10-15 Yrs\nthrough various mediums to create enhanced target audience awareness of target brand attributes in a cost-effective fashion and to deliver required footfalls in quality and quantity\nHoABL specialises in branded plots,offering a completely hassle-free virtual experience (i.e\nExperience in brand strategy and new product development in real estate marketing\nDrive ATL and BTL campaigns, create product portfolios, manage brand positioning, coordinate with sales and creative agencies, deliver target NPV and maximize brand valuation\nSkills: Marketing, Marketing Strategy, Marketing Management, Marketing Budget, Product Marketing, Marketing Campaigns, Marketing Planning",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Real Estate",
+    "rating": "4.3",
+    "reviews": "5"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 86,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {
+    "Naukri": "https://www.naukri.com/job-listings-business-head-marketing-the-house-of-abhinandan-lodha-hoabl-delhi-ncr-10-to-15-years-011026935946"
+   },
+   "key": "2b58f1ec8e5f51ae"
+  },
+  {
+   "source": "Naukri",
+   "title": "Machining - General Manager",
+   "company": "Hyvision System",
+   "url": "https://www.naukri.com/job-listings-machining-general-manager-hyvision-system-devanahalli-bengaluru-10-to-15-years-090626027782",
+   "location": "Devanahalli, Bengaluru",
+   "remote": false,
+   "posted_at": "2026-10-01T09:58:24.789000+00:00",
+   "description": "Experience: 10-15 Yrs\nEstablish standard operating procedures,work instructions,inspection checkpoints,escalation matrices,shift handover practices,and shop-floor control systems\nDefine roles,responsibilities,shift plans,performance expectations,skill matrices,training needs,and succession plans for the team\nREQUIRED QUALIFICATIONS \nREQUIRED EXPERIENCE \nREQUIRED SKILLS AND COMPETENCIES\nBachelor's or Diploma in Mechanical/Production/Manufacturing Engineering with 15+ years in machining and CNC operations, plus 5+ years in senior leadership; expertise in CNC programming, fabrication methods, tooling, GD&T, and lean manufacturing\nLead machining and fabrication operations including CNC and VMC/HMC management, production and capacity planning, budgeting, cost control, quality assurance, team leadership, and continuous improvement initiatives\nSkills: CNC Programming, Mechanical, CNC Machining, Capacity Planning, Production Planning, Tool Life Management, GD&T, Fabrication Managemen, Shop Floor Management, VMC / HMC Operations",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Industrial Automation",
+    "rating": "3.0",
+    "reviews": "12"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 86,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "9e7fe0de7c381b2f"
+  },
+  {
+   "source": "Naukri",
+   "title": "Head Operations",
+   "company": "Dhani Loans and Services (DLSL)",
+   "url": "https://www.naukri.com/job-listings-head-operations-dhani-loans-and-services-dlsl-gurugram-10-to-20-years-021026010167",
+   "location": "Gurugram",
+   "remote": false,
+   "posted_at": "2026-10-02T06:46:30.436000+00:00",
+   "description": "Experience: 10-20 Yrs\nJob Title: VP / Head Operations\n Location: New Delhi / Gurgaon\n Experience: 10+ Years\n Role Summary:\n Operations professional with 10+ years of experience in Banking, NBFC, and Fintech,\n currently handling end-to-end lending operations with a strong focus on compliance, audit,\n process automation, and team management. Extensive experience across pre-disbursement,\n disbursement, and post-disbursement activities along with regulatory reporting and system\n implementation.\n Key Responsibilities:\n 1. End-to-End Lending Operations\n \u2022 Managing complete loan lifecycle including sourcing, login, underwriting condition\n validation, approval, disbursement, and post-disbursement.\n \u2022 Handling multiple products including Consumer Loans, TW, Auto, Gold Loans, Solar\n Loans, LAP, LAMF, Fleet Financing, and Cross-sell products.\n \u2022 Monitoring TAT across all operational stages and ensuring process adherence.\n 2. Compliance & Regulatory Management\n \u2022 Ensuring adherence to RBI guidelines, AML/KYC norms, Digital Lending\n Guidelines, and Fair Practices Code (FPC).\n \u2022 Managing AML/KYC reporting, Re-KYC implementation, VKYC processes, PEP\n checks, and Bureau reporting.\n \u2022 Handling regulatory compliance for RBI, CERSAI, MCA, and CKYC reporting.\n \u2022 Acting as nodal officer for RBI CMS and managing regulatory complaints and\n grievance redressal.\n 3. Audit, Risk & Control\n \u2022 Acting as SPOC for internal and external audits and due diligence.\n \u2022 Managing IFC testing, RCM controls, RCSA processes.\n \u2022 Ensuring strong control over reconciliation of bank accounts and operational quality\n assurance.\n \u2022 Monitoring discrepancies and ensuring closure within defined timelines.\n 4. Process Improvement & Automation\n \u2022 Leading LMS migration (Neo FinnOne to Finanza) within tight timelines.\n \u2022 Driving automation of:\n Collection receipting via mobile application\n Vendor payout processes (digital invoicing)\n Manual operational activities into system workflows\n \u2022 Working closely with Tech/Product teams for LOS/LMS enhancements, e-KYC, e-\n Sign, and system integrations.\n \u2022 Performing UAT testing for new and modified processes.\n 5. Operations Management & Team Leadership\n \u2022 Leading operations teams across Front-end, Backend, Central Ops, Audit,\n Compliance, Vendor Management, and IT support.\n \u2022 Managing regional and PAN India operations including branch, hub, and central\n teams.\n \u2022 Driving accountability, performance metrics, and team productivity.\n 6. Customer Service & Grievance Handling\n \u2022 Setting up and managing customer service frameworks including contact center and\n grievance mechanisms.\n \u2022 Handling regulatory and internal customer complaints within defined TAT.\n \u2022 Ensuring high-quality customer onboarding and servicing experience.\n 7. MIS, Reporting & Analytics\n \u2022 Designing and maintaining MIS dashboards and operational trackers.\n \u2022 Preparing reports for management, audits, and regulatory requirements.\n \u2022 Using tools like QlikView and SQL for operational risk analysis and reporting.\n 8. Stakeholder & Partner Management\n \u2022 Coordinating with Credit, Legal, Compliance, Collections, Tech, BD, and Product\n teams.\n \u2022 Managing partner integrations and ensuring smooth disbursement flows.\n \u2022 Handling vendor management and partner relationships.\n 9. Loan Servicing & Post-Disbursement Operations\n \u2022 Managing NACH mandates, repayments, foreclosures, part-payments, restructuring,\n and rescheduling.\n \u2022 Handling EMI billing, POS reconciliation, loan closures, and title deed release.\n \u2022 Ensuring accurate system maintenance and loan servicing operations.\n Tools & Systems Exposure:\n \u2022 FinnOne (LMS), Finanza, MySQL, QlikView\n \u2022 Flexcube, Laser Soft, SAP (FI), Oracle\n \u2022 Bloomberg, SunGard, Lotus Notes, MS Office\n10+ years in Banking/NBFC/Fintech operations with expertise in lending lifecycle, compliance, audit, and process automation\nManage end-to-end lending operations, ensure regulatory compliance, lead audits, drive process automation, oversee teams and customer service, and handle MIS reporting\nSkills: Lending Operations, Digital Lending, audit., Loan Life Cycle, Regulatory Compliance, Compliance, Branch Operations",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "NBFC (Micro Finance)",
+    "rating": "3.8",
+    "reviews": "1775"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 86.0,
+   "reasons": [],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "fb77d9b7d47d947d"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "Head - Operations - Packaged Drinking Water",
+   "company": "Abreast Global Consulting Private Limited",
+   "url": "https://www.iimjobs.com/j/head-operations-packaged-drinking-water-15-20-yrs-1737459",
+   "location": "Mumbai",
+   "remote": false,
+   "posted_at": "2026-10-02T07:03:48.631000+00:00",
+   "description": "Experience: 15-20 Yrs\nRole Overview:\n\nWe are seeking a seasoned and strategic Head of Operations to lead our packaged drinking water business. In this pivotal role, you will oversee the entire value chain, from raw water processing and production to large-scale distribution and franchise network expansion. You will work closely with the executive leadership team, plant managers, and external stakeholders to ensure operational excellence, regulatory compliance, and consistent product quality. Your leadership will directly impact the companys P&L, driving efficiency in supply chain logistics and scaling our market presence while maintaining the highest standards of safety and hygiene in a competitive FMCG landscape.\n\nKey Responsibilities:\n\n- Work closely with Franchisee to improve process yield & productivity against the set objectives\n\n- Implementation of new projects from concept to commercialization.\n\n- To assess supplier capability and support techno commercial discussion\n\n- Identification of franchisee, manufacturing plant design and project execution\n\n- Ensure the commercial production start up in set Time line\n\n- Introduce systems and procedures to minimize wastages for cost reduction\n\n- Monitoring the operations of all franchisee units in detail\n\n- Ensure appropriate inventory levels at all franchisees.\n\n- Ensure capacity growth as per plan and timely delivery to customers\n\n- Imparting training to all the technical people at the head office and franchises\n\n- Conduct system and engineering audits on a regular basis\n\n- To focus on continuous improvement, benchmarking and to follow best practices\n\n- To assure the manufacturing of Quality Product at Franchisee location.\n\n- To ensure the Franchisee is conforming to companys and FSSAI norms & Quality Audit requirements.\n\n- Track production /sales data and ensure that all units meet market requirements.\n\n- To ensure closure of consumer complains.\n\n- Support units on any other technical, QA, Sales and Distribution, commercial issues.\n\nKey Skills:\n\n- Sound knowledge and experience of manufacturing and Quality systems for PWD and RGB business\n\n- Sound knowledge of Government regulations and Statutory laws\n\n- Negotiation with Material & Machine suppliers\n\n- Consumer co-ordination & communication skill\n\nQualification:\n\n- B.Sc., M.Sc.: Food Technologist/Mechanical or Electrical Engineer\nSkills: Mfg Operations, Mfg Head",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "rating": 3.8,
+    "domain": "abreastglobal.com",
+    "recruiter": "Abreast Global Consulting (Recruitment Consultant)",
+    "applicants": 329
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 86.0,
+   "reasons": [],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "8fe81a4c4fc31de4"
+  },
+  {
+   "source": "Naukri",
+   "title": "GM Sales and Business Development, Air and Sea Freight",
+   "company": "Career Genii Consulting",
+   "url": "https://www.naukri.com/job-listings-gm-sales-and-business-development-air-and-sea-freight-career-genii-consulting-new-delhi-10-to-20-years-180826045515",
+   "location": "New Delhi",
+   "remote": false,
+   "posted_at": "2026-10-01T06:24:47.961000+00:00",
+   "description": "Experience: 10-20 Yrs\nStrong leadership capability with experience managing and mentoring BD teams\nMinimum 45 years of experience in a senior / leadership business development position,handling a team and P&L or revenue accountability\nPreferred candidate profile : . Strong understanding of international freight forwarding (air & sea) and logistics operations\nDont call only whatsapp message\n10+ years in freight forwarding with expertise in air & sea freight, proven new business acquisition, leadership in BD teams, and P&L management\nDevelop and execute BD strategy, lead sales pipeline, manage key accounts, mentor BD team, track market trends, and represent company at industry events\nSkills: Air Freight, Freight Forwarding, SEA Freight, International Freight Forwarding, Business Development, Sales",
+   "salary": "\u20b920-32.5 LPA",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Recruitment / Staffing",
+    "posted_by": "consultant",
+    "hiring_for": "Career Genii Consulting Private Limited"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 83.0,
+   "reasons": [
+    "sales/BD-led role",
+    "pay \u20b920-32.5 LPA"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "2ea9b44e03826c27"
+  },
+  {
+   "source": "Naukri",
+   "title": "VP Head - Operations",
+   "company": "Dhani Loans and Services (DLSL)",
+   "url": "https://www.naukri.com/job-listings-vp-head-operations-dhani-loans-and-services-dlsl-gurugram-10-to-16-years-011026015298",
+   "location": "Gurugram",
+   "remote": false,
+   "posted_at": "2026-10-01T06:35:30.016000+00:00",
+   "description": "Experience: 10-16 Yrs\nEducation: Graduate / Postgraduate in Business,Finance,or related fields. . Domain Expertise: 10+ years in Banking,NBFC,or Fintech handling multi-product loan servicing and operations. \nExperience: 10+ Years\n10+ years in Banking/NBFC/Fintech with expertise in RBI compliance, LMS/LOS migration, and process automation\nLead end-to-end lending operations, ensure regulatory compliance, manage audits, drive process automation, and oversee PAN-India teams\nSkills: Lending Operations, Process Automation, Audit Management, Loan Servicing, Data Analytics, SQL Querying, Regulatory Compliance",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Financial Services (Broking)",
+    "rating": "3.8",
+    "reviews": "1775"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 81.0,
+   "reasons": [],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "4c46fc3ec7f707b3"
+  },
+  {
+   "source": "Naukri",
+   "title": "Deputy Business Head - Sales",
+   "company": "THE HOUSE OF ABHINANDAN LODHA (HOABL)",
+   "url": "https://www.naukri.com/job-listings-deputy-business-head-sales-the-house-of-abhinandan-lodha-hoabl-greater-noida-8-to-12-years-011026937100",
+   "location": "Greater Noida",
+   "remote": false,
+   "posted_at": "2026-10-01T13:16:03.922000+00:00",
+   "description": "Experience: 8-12 Yrs\nEffective teamwork: This role must handle the team effectively by aligning the teams performance with the organizations sales goals\n . Education: MBA from a Tier 1 Business School is mandatory\nThe individual must possess effective teamwork,creativity,entrepreneurship,problem-solving skills,and the ability to advocate for customer needs\nMBA from Tier 1 Business School with 10+ years in sales leadership and expertise in sales strategy and market penetration\nLead sales department, develop and execute market strategies, manage sales operations and customer care, analyze sales performance and communicate with stakeholders\nSkills: Team Management, Sales Leadership, Strategic Sales Planning, Analytical Ability, Problem Solving, Revenue Maximization, Business Development, Customer Focus",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Real Estate",
+    "rating": "4.3",
+    "reviews": "5"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 79.0,
+   "reasons": [
+    "sales/BD-led role"
+   ],
+   "family": "Business Head",
+   "extra_links": {
+    "Naukri": "https://www.naukri.com/job-listings-deputy-business-head-sales-the-house-of-abhinandan-lodha-hoabl-delhi-ncr-8-to-12-years-011026937092"
+   },
+   "key": "a7487849f29f748b"
+  },
+  {
+   "source": "Naukri",
+   "title": "Deputy General Manager/General Manager - Sales (Closing)",
+   "company": "The House of Abhinandan Lodha",
+   "url": "https://www.naukri.com/job-listings-deputy-general-manager-general-manager-sales-closing-the-house-of-abhinandan-lodha-mumbai-suburban-7-to-12-years-011026936971",
+   "location": "Mumbai Suburban",
+   "remote": false,
+   "posted_at": "2026-10-01T13:14:08.369000+00:00",
+   "description": "Experience: 7-12 Yrs\nThe ideal candidate should have strong experience in real estate sales,an exceptional ability to close high-value deals,and a proven track record of managing and mentoring high-performing teams\nRequired Skills & Competencies \nExperience: 7 - 14 Years\n 7 14 years of experience in real estate sales,with strong exposure to direct closing and team management.\nMBA with 7-14 years in real estate sales and proven high-value deal closure experience\nLead and mentor sales closing team, drive end-to-end real estate transaction closures, manage stakeholder relationships, analyze sales metrics, and ensure compliance\nCompetitive compensation with performance incentives\nSkills: Deal Closure, Closing, Closing Deals, Sales Activities, Negotiation, Sales, Closure, End to End Sales",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Real Estate",
+    "rating": "4.3",
+    "reviews": "5"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 77.0,
+   "reasons": [
+    "sales/BD-led role"
+   ],
+   "family": "Business Head",
+   "extra_links": {
+    "Naukri": "https://www.naukri.com/job-listings-deputy-general-manager-general-manager-sales-closing-the-house-of-abhinandan-lodha-bengaluru-7-to-12-years-011026936951"
+   },
+   "key": "b5b72f1f5e5a5431"
+  },
+  {
+   "source": "Naukri",
+   "title": "General Manager Business Development",
+   "company": "vhr Professional Services",
+   "url": "https://www.naukri.com/job-listings-general-manager-business-development-vhr-professional-services-australia-canada-united-kingdom-uk-5-to-10-years-151024006243",
+   "location": "Australia, Canada, United Kingdom (UK)",
+   "remote": false,
+   "posted_at": "2026-09-30T20:41:29.826000+00:00",
+   "description": "Experience: 5-10 Yrs\nResponsible for helping organizations achieve better brand awareness and financial growth. They work with company leaders and sales and marketing professionals to review current market trends and suggest new business ideas improve sales margins.\nExperience in business development and strategic marketing\nAdvise company leaders on market trends and suggest new business ideas to improve sales margins\nSkills: Business Development Management, Business Management Skills, sales, Leadership, Top Management, General Management, Sales Management, B2B Sales, Territory Management, Business Management, Strategic Thinking, marketing, Team Building, Senior Management, Channel Sales Strategies",
+   "salary": "\u20b935-45 LPA",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Management Consulting",
+    "posted_by": "consultant",
+    "hiring_for": "Leading Company"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 71.0,
+   "reasons": [
+    "sales/BD-led role",
+    "pay \u20b935-45 LPA",
+    "abroad (Australia, Canada, United Kingdom (UK)), JD silent on visa"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "ffbd3dd3b40264ce"
+  },
+  {
+   "source": "Naukri",
+   "title": "EY - GDS Consulting - AI And DATA - Data Acquisition Category Manager",
+   "company": "EY",
+   "url": "https://www.naukri.com/job-listings-ey-gds-consulting-ai-and-data-data-acquisition-category-manager-ernst-young-bengaluru-5-to-10-years-011026502222",
+   "location": "Bengaluru",
+   "remote": false,
+   "posted_at": "2026-10-01T10:16:20+00:00",
+   "description": "Experience: 5-10 Yrs\nBachelor s degree or at least 5 years of relevant experience. . \n familiarity with Power BI preferred. . \nExperience in procurement,supply chain,commercial negotiation,or data vendor ecosystems preferred. . \n . Education Experience: . .\nBachelor s degree or at least 5 years of relevant experience. . \n familiarity with Power BI preferred. . \nExperience in procurement,supply chain,commercial negotiation,or data vendor ecosystems preferred. . \n . Education Experience: . .\nSkills: Supply chain, Procurement, Product management, Relationship management, Assurance, Analytical, Consulting, Strategic sourcing, Risk management, Business operations",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Accounting / Auditing",
+    "rating": "3.4",
+    "reviews": "16250"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 65.2,
+   "reasons": [
+    "manager-level title"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "7dcb58fa842fdbe1"
+  },
+  {
+   "source": "Naukri",
+   "title": "Lead-Strategy",
+   "company": "Deepak Nitrite",
+   "url": "https://www.naukri.com/job-listings-lead-strategy-deepak-nitrite-vadodara-10-to-13-years-011026014589",
+   "location": "Vadodara",
+   "remote": false,
+   "posted_at": "2026-10-01T06:16:16.835000+00:00",
+   "description": "Experience: 10-13 Yrs\nHelp the business anticipate and respond to market shifts to protect operations and growth objectives. Growth Pipeline & Inorganic Opportunities\nExperience in business case development, financial modeling, and market intelligence analysis\nIdentify new product opportunities, build business cases, drive margin improvement initiatives, support market entry and commercialization, track competitive and market trends, and assist in M&A evaluations\nSkills: Business Case Development, Portfolio Analysis, Market Intelligence, Competitive Intelligence, strategy",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Chemicals",
+    "rating": "3.8",
+    "reviews": "790"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 65.0,
+   "reasons": [
+    "abroad (Vadodara), JD silent on visa"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "cb46fcf23ec25e22"
+  },
+  {
+   "source": "Naukri",
+   "title": "Deputy Business Head - Sales",
+   "company": "Anika Industries",
+   "url": "https://www.naukri.com/job-listings-deputy-business-head-sales-anika-industries-ghaziabad-8-to-13-years-011026937448",
+   "location": "Ghaziabad",
+   "remote": false,
+   "posted_at": "2026-10-01T13:20:40.464000+00:00",
+   "description": "Experience: 8-13 Yrs\nDeputy Business Head - Sales \n The House of Abhinandan Lodha, Mumbai, Maharashtra, India (On-site)\n Job Summary \n The position is responsible for leading the sales department and driving customer growth. Develop market penetration strategies, plan advertising campaigns, offerings to retain existing customers and expand the customer base. The Sales Head oversees all sales activities, operations, customer care, and support systems. They assess the department's effectiveness, identify errors, and make necessary changes to achieve profitability, sales targets, and overall business goals. Additionally, the Sales Head plays a strategic role in developing company strategies, leading sales channels, and achieving revenue and profitability targets. They also analyze sales performance, competitors, and market trends to forecast sales and communicate findings to stakeholders. The Sales Head must possess effective teamwork, creativity, entrepreneurship, problem-solving skills, and the ability to advocate for customer needs.\n Role & responsibilities \n A. Leadership Role: \n As a part of the Sales Leadership team, the role leads the sales department and is responsible for retaining existing customers, increasing the customer base and sales through market penetration strategies, planning advertising campaigns (whenever required), and delivering new product offerings. He / She also manages all activities involved in sales, operations, customer care, and support system. He /develops and then assesses the department's effectiveness, identifies errors, and makes suitable changes in strategies to reach the targets and goals further, leading to overall profitability, sales, revenue generation, and business targets.\n B. Strategic Role: \n Plays a significant role in developing the strategy, leading the verticals, sales channels, and services of the company. Responsible to achieve the company's revenue and profitability targets.\n C. Analytical role: \n Takes up an analytical role in the company when He / She assesses and evaluates its effectiveness. He/ She analyses business tactics, sales strategies, performance analysis of the sales teams, competitor analysis, and market research. \n The role is also responsible for setting sales targets, determining sales initiatives' effectiveness, and understanding the need for change. The purpose of all these analytical functions is to monitor and forecast sales performance. Their analysis reports, presentations, and recommended strategy based on those analyses are conveyed to the stakeholders. Thus, He / She is also responsible for communication between the sales department and other departments, and the stakeholders.\n D. Competencies: \n Effective teamwork: This role must handle the team effectively by aligning the team's performance with the organization's sales goals. He / She should be capable of cross-functional collaboration.\n Creative and entrepreneurial: the ability to grow at a fast pace in the current market. Creativity and innovation make him/her a good Business Head - Sales\n Change agent: S/he should develop innovative strategies and lead change within the dynamic environment.\n Problem-solving ability: Identify internal and external challenges and hindrances in sales opportunities and solve them critically.\n Customer Advocate: to interact with customers effectively and efficiently and identifies the needs of consumers.\n Preferred candidate profile \n MBA from Tier 1 Institutes preferred.\n Minimum 8 years of post-MBA relevant experience.\nMBA from Tier 1 institute with 8+ years post-MBA experience in sales leadership\nLead sales department, develop market penetration and retention strategies, manage sales operations and customer care, analyze sales performance and market trends, communicate with stakeholders\nSkills: Market Penetration, Sales and Distribution, Sales Planning, Sales Analysis, Retention Strategies, Sales Forecasting, Revenue Generation",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Real Estate",
+    "rating": "4.3",
+    "reviews": "5"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 65.0,
+   "reasons": [
+    "sales/BD-led role",
+    "abroad (Ghaziabad), JD silent on visa"
+   ],
+   "family": "Business Head",
+   "extra_links": {
+    "Naukri": "https://www.naukri.com/job-listings-deputy-business-head-sales-anika-industries-noida-8-to-13-years-011026937442"
+   },
+   "key": "8d376e806a5984b8"
+  },
+  {
+   "source": "Naukri",
+   "title": "Support AI Operations Manager",
+   "company": "QAD",
+   "url": "https://www.naukri.com/job-listings-support-ai-operations-manager-qad-india-pvt-ltd-pune-10-to-15-years-011026503540",
+   "location": "Pune",
+   "remote": false,
+   "posted_at": "2026-10-01T10:45:52+00:00",
+   "description": "Experience: 10-15 Yrs\nJob Description We are looking for a Support AI Operations Manager to drive and coordinate the growing portfolio of AI initiatives across QAD Support. This role will provide dedicated ownership for ensuring AI opportunities are identified, prioritized, coordinated across teams, and successfully moved from concept and pilot through implementation, adoption, and measurable business outcomes. The ideal candidate combines strong project and program management skills with a practical understanding of AI technologies and delivery models. This person will serve as a bridge between Support and technical teams, bringing structure, governance, and accountability to AI initiatives without being responsible for hands-on AI development. This is an individual contributor role that will work closely with Support leadership and cross-functional partners across Engineering, Product, IT, Data, Security, and other relevant teams. Key Deliverables: AI Strategy, Roadmap Governance Own and maintain the Support AI roadmap, ensuring initiatives are aligned with Support priorities and broader QAD AI strategy. \n Establish and maintain governance processes to evaluate, prioritize, and manage AI opportunities across Support. \n Create consistent operating mechanisms for AI initiative reviews, status reporting, decision-making, and leadership visibility. \n Track the overall portfolio of AI initiatives, including milestones, dependencies, risks, resource requirements, and expected business outcomes. \n AI Project Program Management Manage AI use cases from initial intake and evaluation through prioritization, pilot, implementation, adoption, and ongoing optimization. \n Coordinate cross-functional AI projects across Support, Engineering, Product, IT, Data, Security, and other stakeholders. \n Develop project plans, establish milestones and owners, identify dependencies, and proactively remove roadblocks. \n Partner with technical teams and external vendors as needed to ensure initiatives are delivered effectively and in accordance with business requirements. \n Ensure AI initiatives have clear success criteria and measurable outcomes, including productivity improvements, cost savings, customer experience improvements, and impact on key Support metrics. \n AI Adoption Enablement Drive adoption of AI tools and capabilities across Support by partnering with leaders and teams to integrate AI into existing workflows and processes. \n Identify and address barriers to adoption, including process, technology, training, and change-management needs. \n Coordinate communications, training, documentation, and enablement activities to support successful implementation. \n Monitor adoption and effectiveness following implementation and identify opportunities for continued improvement. \n Opportunity Identification Continuous Improvement Partner with Support leaders and subject matter experts to identify opportunities where AI can improve operational performance and the customer experience. \n Evaluate potential use cases across areas such as Support productivity, case diagnostics, knowledge management, case resolution, customer self-service, and mean time to resolution (MTTR). \n Help assess the feasibility, potential value, risks, and organizational readiness of proposed AI use cases. \n Maintain awareness of emerging AI capabilities and identify opportunities to apply new technologies to Support operations. \n Risk, Security Data Governance Partner with technical, security, legal, and data governance teams to ensure AI initiatives comply with QADs AI, security, privacy, and data governance requirements. \n Ensure appropriate governance and risk considerations are incorporated throughout the AI project lifecycle. \n Help establish repeatable processes for evaluating and managing AI-related risks within Support. Qualifications \n Education Bachelor s Degree in Information Technology, Business Administration, or a related field; equivalent professional experience will also be considered. \n Experience: Overall 8-10+ years working within support with 2-3+ years of hands-on experience managing AI initiatives, AI projects, or AI-enabled business transformation programs. \n Additional experience in project management, program management, operations, or business transformation. \n Technical Skills: Practical understanding of AI technologies, use cases, implementation approaches, and AI delivery models; hands-on AI development experience is not required. \n Soft Skills: Demonstrated ability to manage multiple cross-functional initiatives simultaneously and drive projects from concept through implementation and adoption. \n Strong organizational and project management skills, with the ability to establish structure, manage competing priorities, and maintain accountability across stakeholders. \n Strong analytical skills and the ability to evaluate business cases, define success measures, and track outcomes and ROI. \n Excellent communication and stakeholder management skills, with the ability to effectively translate between business and technical teams. \n Experience working with technology, product, engineering, data, or IT teams. \n Ability to operate effectively in a fast-paced, evolving environment where priorities and technologies may change quickly. \n Strong problem-solving skills and a proactive approach to identifying opportunities and removing obstacles. \n Experience with Support, Customer Service, SaaS, or other technology-enabled operations is preferred. \nDisclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.\nSkills: business requirements, information technology, administration, customer service, ai, analytical skills, ai strategy, ai tools, diagnostics, ai technologies, ai development, business transformation, data governance, customer experience",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "IT Services & Consulting",
+    "rating": "3.1",
+    "reviews": "113"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 64.5,
+   "reasons": [
+    "manager-level title",
+    "junior band (2+ yrs)"
+   ],
+   "family": "AI Ops",
+   "extra_links": {},
+   "key": "16d3d41e2f1f0932"
+  },
+  {
+   "source": "Naukri",
+   "title": "Operations Manager - Hyderabad",
+   "company": "Stemz Healthcare",
+   "url": "https://www.naukri.com/job-listings-operations-manager-hyderabad-stemz-hyderabad-5-to-11-years-011026500843",
+   "location": "Hyderabad",
+   "remote": false,
+   "posted_at": "2026-10-01T10:08:26+00:00",
+   "description": "Experience: 5-11 Yrs\nJob Responsibilities : Manage the day-to-day activities of the Visa Medical Center accountable to for all Visa application related operations.\n Maintaining MIS (Daily Reports, Handling OT data, Incentive data), Monthly Business Reviews.\n Overall administrative and people management responsibility.\n To ensure highest level of service standards service quality are met during day to day operations at center.\n Monitor Security related issues.\n Training/ Mentoring the team and implementation of new processes, while working closely based on instructions from the Country Manager.\n Managing escalations for the center and provide effective resolutions.\n Assign staff duties and manage roster based on the trend analysis/footfall trend in each of the QMC.\n Ensuring compliance and timely updating of all regulatory approvals of the center.\n Responsibility for cash handover to accounts at the end of each day (as applicable).\nDisclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.\nSkills: Training, Administration, Compliance, MIS, Trend analysis, Management, Service quality, Monitoring",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Medical Services / Hospital",
+    "rating": "3.3",
+    "reviews": "120"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 63.2,
+   "reasons": [
+    "manager-level title"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "1fca362dc236ac13"
+  },
+  {
+   "source": "Naukri",
+   "title": "Manager - Sales & Business Operations",
+   "company": "Black Box",
+   "url": "https://www.naukri.com/job-listings-manager-sales-business-operations-blackbox-analytics-solutions-private-limited-gurugram-5-to-10-years-011026501869",
+   "location": "Gurugram",
+   "remote": false,
+   "posted_at": "2026-10-01T10:15:43+00:00",
+   "description": "Experience: 5-10 Yrs\nCRM Expertise: Advanced proficiency in Salesforce or Microsoft Dynamics 365 (Admin or power-user certification preferred)\n Education: Bachelor s degree in Business,Finance,Computer Science,or Data Analytics\nRequired Skills Qualifications \nExperience Education\nCRM Expertise: Advanced proficiency in Salesforce or Microsoft Dynamics 365 (Admin or power-user certification preferred)\n Education: Bachelor s degree in Business,Finance,Computer Science,or Data Analytics\nRequired Skills Qualifications \nExperience Education\nSkills: Performance management, Business analytics, Presales, Business intelligence, SCM, RFP, cisco, CRM, SQL, Business operations",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "IT Services & Consulting",
+    "rating": "2.8",
+    "reviews": "314"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 63.0,
+   "reasons": [
+    "manager-level title",
+    "sales/BD-led role"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "8b3ff03302548df9"
+  },
+  {
+   "source": "Naukri",
+   "title": "Operations Manager",
+   "company": "Ford Hospital and Research Centre (FHRC)",
+   "url": "https://www.naukri.com/job-listings-operations-manager-ford-hospital-and-research-centre-fhrc-patna-5-to-10-years-011026020611",
+   "location": "Patna",
+   "remote": false,
+   "posted_at": "2026-10-01T09:10:08.724000+00:00",
+   "description": "Experience: 5-10 Yrs\nDevelop and implement policies to improve operational efficiency,quality care,and patient satisfaction. Job Requirements : . 5-10 years of experience in healthcare operations or hospital administration\n5-10 years in healthcare operations with expertise in hospital front office, nursing, lab, radiology, and pharmacy management\nManage daily hospital operations, oversee patient registration, billing, coordinate medical staff, and implement policies to improve efficiency and patient care\nSkills: Healthcare Operations, Hospital Administration, Hospital Operations",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Petrochemical / Plastics / Rubber",
+    "rating": "3.8",
+    "reviews": "46"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 51.2,
+   "reasons": [
+    "manager-level title",
+    "abroad (Patna), JD silent on visa"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "924335359e20ccd6"
+  },
+  {
+   "source": "Naukri",
+   "title": "Business Operations and Control Manager",
+   "company": "M K Groups",
+   "url": "https://www.naukri.com/job-listings-business-operations-and-control-manager-m-k-groups-cuttack-6-to-10-years-011026911578",
+   "location": "Cuttack",
+   "remote": false,
+   "posted_at": "2026-10-01T04:48:30.754000+00:00",
+   "description": "Experience: 6-10 Yrs\nRequired skill . Cross-functional operations management. CRM,ERP,MIS and Excel or Sheets. Commercial,project and cash-flow understanding. People supervision and performance review. AI-assisted analysis with governance.\nExperience in cross-functional operations management with expertise in CRM, ERP, MIS, and AI-assisted analysis\nManage daily business execution, control lead-to-order and order-to-cash processes, enforce approval controls, and develop team capability\nSkills: Business Operations, project management, ERP, procurement, MIS, order-to-cash, CRM",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Power",
+    "rating": "2.8",
+    "reviews": "19"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 48.2,
+   "reasons": [
+    "manager-level title",
+    "abroad (Cuttack), JD silent on visa"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "9f4173f14e96225c"
+  }
+ ],
+ "backlog": [],
+ "rejects": {
+  "wrong_role": [
+   "Sr. Manager, Professional Services @ Opentext",
+   "Sr. Manager / AGM : Category & Marketing (LOVE ART) @ Gilpin Tours Travel Management",
+   "I&P-GN - SONG - Service - Salesforce Platforms- Senior Manager @ Accenture",
+   "I&P- GN - SONG - Service - GEN AI-Senior Manager @ Accenture",
+   "E Commerce- Key Accounts Manager @ Hdfc Bank",
+   "EMEA Transaction Management Group, Manager/Senior Manager @ Morgan Stanley",
+   "ISG Management- Senior Manager, ISG Divisional Data Office (Mumbai) @ Morgan Stanley",
+   "ISG Operations - Senior Manager, Portfolio Analytics Quants (Mumbai) @ Morgan Stanley",
+   "Senior Manager - Customer Service @ Tata Motors Global Services Limited",
+   "Senior Manager - Accounts (CA) @ The House of Abhinandan Lodha",
+   "Senior Manager - Accounts (CA) @ The House of Abhinandan Lodha",
+   "Senior Manager - Accounts (CA) @ The House of Abhinandan Lodha",
+   "Senior Manager - Accounts (CA) @ The House of Abhinandan Lodha",
+   "RIS Automation Solution Architect Senior Manager @ Accenture",
+   "RIS Automation Solution Architect Senior Manager @ Accenture",
+   "Institutional Equity Division - Senior Manager, Java (Mumbai) @ Morgan Stanley",
+   "Institutional Equity Division - Senior Manager @ Morgan Stanley",
+   "Manager/Senior Manager, Business Solutions Group- ISGM @ Morgan Stanley",
+   "Senior Software Engineer (Senior Manager) - Parametric @ Morgan Stanley",
+   "QD Build Engineer, Manager/Senior Manager, Fixed Income Division @ Morgan Stanley",
+   "Sr. Manager, Sales @ Schneider Electric",
+   "YASH Technologies is Hiring - SAP Professional Services Consultants @ Yash Technologies",
+   "Marketing Manager @ Felicity Adobe",
+   "Product Manager @ Tesco",
+   "Sourcing and Operations Manager @ The House of Abhinandan Lodha",
+   "Sourcing and Operations Manager @ The House of Abhinandan Lodha",
+   "Sourcing and Operations Manager @ The House of Abhinandan Lodha",
+   "Sourcing and Operations Manager @ The House of Abhinandan Lodha",
+   "IMU Sales Capture Senior Manager @ Accenture",
+   "IMU Sales Capture Senior Manager @ Accenture",
+   "Senior Manager - Accounts (CA) @ The House of Abhinandan Lodha",
+   "MANAGER TECH - FOOD,PHARMA,MICRO, GENERAL CHEMICAL @ Idma Laboratories",
+   "Assistant General Manager Sales @ The House of Abhinandan Lodha",
+   "Assistant General Manager Sales @ The House of Abhinandan Lodha",
+   "Assistant General Manager Sales @ The House of Abhinandan Lodha",
+   "Assistant General Manager Sales @ The House of Abhinandan Lodha",
+   "Assistant General Manager Sales @ The House of Abhinandan Lodha",
+   "Assistant General Manager Sales @ The House of Abhinandan Lodha",
+   "Assistant General Manager Sales @ The House of Abhinandan Lodha",
+   "Assistant General Manager Sales @ The House of Abhinandan Lodha",
+   "Assistant General Manager Sales @ The House of Abhinandan Lodha",
+   "Assistant General Manager Sales @ The House of Abhinandan Lodha",
+   "Assistant General Manager Sales @ The House of Abhinandan Lodha",
+   "Regional Manager Operations & Business development-Chennai @ Apollo Health and Lifestyle (AHLL)",
+   "S&C - GN - Finance - Finance Operations - Manager @ Accenture",
+   "Lead HR and Business Operations @ Staffing Global Network",
+   "Business Transformation - Manager @ EY",
+   "Sourcing and Operations Manager @ The House of Abhinandan Lodha",
+   "Referral Head @ Bonito Designs",
+   "Referral Head @ Bonito Designs",
+   "Referral Head @ Bonito Designs",
+   "Referral Head @ Bonito Designs",
+   "Referral Head @ Bonito Designs",
+   "Referral Head @ Bonito Designs",
+   "Referral Head @ Bonito Designs",
+   "Referral Head @ Bonito Designs",
+   "Referral Head @ Bonito Designs",
+   "Referral Head @ Bonito Designs",
+   "Referral Head @ Bonito Designs",
+   "Referral Head @ Bonito Designs",
+   "Referral Head @ Bonito Designs",
+   "Referral Head @ Bonito Designs",
+   "Referral Head @ Bonito Designs",
+   "Referral Head @ Bonito Designs",
+   "Referral Head @ Bonito Designs",
+   "Head of Structures, 8+ years, Pondicherry @ Talent Bee",
+   "Opening For Area Business Manager For OTC division @ Lupin",
+   "District Manager @ GVK Emergency Management and Research Institute (GVK EMRI)",
+   "Area Sales Manager @ Force Motors",
+   "Finance Transformation Target Operating Model -Manager @ PwC",
+   "Regional Sales Manager- Facade Builders Segment/ KAM through Architect @ The Search House",
+   "AGM  Procurement- Real Estate @ Uberlife Consulting",
+   "ServiceNow Architect @ Fusion Global Business Solutions",
+   "Deputy Sales Manager @ Executive Search",
+   "GCP Devops Lead/SRE Architect @ Datametica",
+   "Senior Computational Chemist - Drug Design @ Topia Life Sciences",
+   "Head Human Resource @ GVK Emergency Management and Research Institute (GVK EMRI)",
+   "Internal Auditor @ Forward",
+   "SAP MDG Consultant @ Tata Consultancy Services",
+   "Manager/Sr Analyst - Management Consulting @ Mercados Energy Markets",
+   "Assistant General Manager -Sales - Bangalore. @ Shri Lakshmi Steel Suppliers",
+   "Plant Human Resource Manager @ Happilo International",
+   "Finance Transformation Target Operating Model -Manager @ PwC",
+   "General Manager Purchase @ Hyvision System",
+   "Sap Testing Manager @ Deloitte Shared Services India",
+   "Brand And Creative Manager @ Trukker Technologies",
+   "Head Wealth Management @ Findoc Investmart",
+   "Head Operations -Manufacturing pune dehu talawade road meg @ HR Innovation Group",
+   "Executive Assistant (EA) To Head of Global Operations @ Facility Plus Services",
+   "Sourcing and Operations Manager @ The House of Abhinandan Lodha",
+   "Sourcing and Operations Manager @ The House of Abhinandan Lodha",
+   "Sourcing and Operations Manager @ The House of Abhinandan Lodha",
+   "Sourcing and Operations Manager @ The House of Abhinandan Lodha",
+   "Sourcing and Operations Manager @ The House of Abhinandan Lodha",
+   "Sourcing and Operations Manager @ The House of Abhinandan Lodha",
+   "Sourcing and Operations Manager @ The House of Abhinandan Lodha",
+   "Sourcing and Operations Manager @ The House of Abhinandan Lodha",
+   "Sourcing and Operations Manager @ The House of Abhinandan Lodha",
+   "Sourcing and Operations Manager @ The House of Abhinandan Lodha",
+   "Sourcing and Operations Manager @ The House of Abhinandan Lodha",
+   "Sourcing and Operations Manager @ The House of Abhinandan Lodha",
+   "Manager Operations @ Sykes",
+   "Centre Head - Branch Operations @ Dr Agarwals Eye Hospital",
+   "Senior Manager: BPO Operations @ NTT DATA, Inc.",
+   "Control  Tower Operation - Manager / Sr. Manager / Asst. Manager @ Elasticrun",
+   "Business Development Manager @ M/S Exhivio Events And Media",
+   "Business Development Manager-General Staffing @ Firstmeridian Global Services",
+   "Business Development Manager @ Paracoat Products",
+   "Business Development Manager - India @ Hastens",
+   "Business Development Managers - Freight Forwarding Industry @ Globus Transitos",
+   "Branch Manager (Sales / Business Development)- Top University of INDIA @ Kaamkaaj  India",
+   "Senior Manager/Manager - Business Development - Specialty Chemicals @ Purechase India",
+   "Business Development Manager @ Morepen Laboratories",
+   "Business Development Manager @ Trizone Entertainment",
+   "Business Development Manager- Educational ERP @ Infinity Infoway",
+   "Business Development Manager, Bangkok (Thailand) @ Acura Solutions",
+   "International Business Development Manager @ Adhaan Solutions",
+   "Business Development Manager - HVAC / MEP / ACMV @ LeanFlo Inc.",
+   "Senior Business Development Manager - Inspections(Softline & Hardline) @ SGS India",
+   "Business Development Manager @ Eco Logic Engineering",
+   "Business Development Manager - US IT Recruitment @ KLM Systems",
+   "Business Development Manager - MICE & Corporate Events @ Picante Media Pvt Ltd",
+   "Business Development Manager - Weddings & Parties @ Picante Media Pvt Ltd",
+   "Cybersecurity - Business Development Manager @ Tata Tele Business Services (TTBS)",
+   "Business Development Manager (Female) @ Makonis",
+   "Global Business Development Manager (Energy & Utility Automation), 30L @ Talent Bee",
+   "Business Development Manager @ Envision Technology Solutions",
+   "Business Development Manager - B2B - PMC @ Sycone Cpmc",
+   "Business Development Manager  Precast Construction @ Corporate Stalwarts",
+   "Business Development Manager @ Applause Designs",
+   "Business Development Manager from Recruitment Industry Only @ Excelvana",
+   "Business Development Manager  International Markets @ Hourglass It Solutions",
+   "Regional Sales Manager @ IIFL Finance",
+   "Channel Sales Manager @ The House of Abhinandan Lodha",
+   "Channel Sales Manager @ The House of Abhinandan Lodha",
+   "Channel Sales Manager @ The House of Abhinandan Lodha",
+   "IT Project Manager - AI Transformation (f/m/x) @ Sii Polska",
+   "Forward Deployed Engineer, AI Transformation @ Arcesium",
+   "Lead UX Designer @ Epam Systems",
+   "Forward Deployed Engineer - LLM / Generative AI @ Evnek",
+   "Lead Expert, Enterprise Functions - HR @ DSM Firmenich",
+   "GSI Technical Consultant @ Hitachi Vantara",
+   "Lead Product Manager @ Opentext",
+   "Sr. Technical Support Specialist- VIM @ Opentext",
+   "Senior Consultant - InfoArchive @ Opentext",
+   "Client Director - PS Sales @ Opentext",
+   "Lead Cloud Applications Consultant @ Opentext",
+   "Senior Solutions Architect @ Opentext",
+   "Senior UX/CX Designer-Product Design @ Optum",
+   "S&C Global Network - AI - CDI - Data Science Manager @ Accenture",
+   "AI / ML Engineer @ Accenture",
+   "Business Transformation Assoc Manager @ Accenture",
+   "Delivery Operations Team Lead @ Accenture",
+   "Delivery Operations Team Lead @ Accenture",
+   "Team Lead - Salesforce @ Ahead",
+   "Sr DevOps Engineer - Kiro Automation @ Intellias",
+   "Systems Architect - Cloud AIOps @ Epam Systems",
+   "DT Product Architect @ Talentico Consultancy Services",
+   "S&C GN - TS&T -Enterprise AI Value Strategy - Manager @ Accenture",
+   "S&C GN - TS&T -Enterprise AI Value Strategy - Manager @ Accenture",
+   "S&C Global Network - AI - CDI -Agentic AI - Senior Manager @ Accenture",
+   "Retail - Manager @ Accenture",
+   "Group Lead, Data Stewardship & Quality @ Heinz",
+   "Artificial Intelligence Engineer @ Factspan Analytics",
+   "Playwright Automation Test Engineer @ Sbase Technologies",
+   "AI Lead (C2H / Fixed-Term Contract / Full-Time) @ Eproductivity Software",
+   "Quality Architect @ Epam Systems",
+   "Quality Architect @ Epam Systems",
+   "Team Leader/Regional Head/Cluster Head/Playing Captain - UHNI Regional Head @ Emerald Management Services",
+   "Plant Head - Juices/Beverages/Dairy @ Abreast Global Consulting Private Limited",
+   "General Manager - Corporate Affairs & Policy Advocacy - FMCG @ Abreast Global Consulting Private Limited",
+   "Deputy General Manager - Industrial Relations - Manufacturing @ Abreast Global Consulting Private Limited",
+   "Commercial Manager - PET Preforms/Packaging - FMCG @ Abreast Global Consulting Private Limited",
+   "Senior Manager - Secondary Logistics @ Abreast Global Consulting Private Limited",
+   "Manager - Talent Acquisition - Technical/IT Hiring - Product Setup/FinTech @ Antrors HR Solutions",
+   "Senior Manager - Scientific & Regulatory Affairs - Food & Beverages/Nutraceuticals @ Abreast Global Consulting Private Limited",
+   "Senior Legal Manager - Litigation & Regulatory - FMCG - LLB/LLM @ Abreast Global Consulting Private Limited"
+  ],
+  "comp_below_floor": [
+   "Category Manager | Cakes, Bakery & Desserts @ Mega Hr Consultant [\u20b910-20 LPA]",
+   "General Manager @ Vijaya Management [\u20b99-10 LPA]",
+   "Cinema Operations Manager, Cinema Manager @ Miraj Group [\u20b95-7 LPA]",
+   "General Manager Sales/ AVP Sales @ G Square Housing [\u20b99.5-15 LPA]",
+   "Operations Head / COO - Retail Operations. @ B New Mobiles [\u20b915-20 LPA]",
+   "Operations Manager @ Sumitomo Chemical [\u20b912-18 LPA]",
+   "Retail Head - Titan / Tanishq Operations For North Bengal @ TOPSEL TOYOTA [\u20b912-15 LPA]",
+   "Operations Manager @ Huepress Fashion [\u20b94.75-6 LPA]",
+   "Operations Manager(Fruits and Vegetables) @ Jfpl Foods And Beverages [\u20b96-9 LPA]",
+   "Operations Manager @ Vicom Security [\u20b94.56-5.28 LPA]"
+  ]
+ }
+}
