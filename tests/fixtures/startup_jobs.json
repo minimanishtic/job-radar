@@ -1,0 +1,674 @@
+[{
+  "id": "10220386",
+  "title": "Chief of Staff to GVP Moveworks Sales (Director, EX Sales Strategy)",
+  "company": "ServiceNow",
+  "location": "Remote",
+  "job_type": "Full Time",
+  "salary": "USD 192000 - 300000",
+  "posted_at": "2026-09-28T23:22:03Z",
+  "company_logo": "https://startup.jobs/logos/10686",
+  "apply_link": "https://startup.jobs/chief-of-staff-to-gvp-moveworks-sales-director-ex-sales-strategy-servicenow-10220386",
+  "url": "https://startup.jobs/chief-of-staff-to-gvp-moveworks-sales-director-ex-sales-strategy-servicenow-10220386",
+  "source": "listing-api",
+  "fetched_at": "2026-10-02T08:45:45.400Z",
+  "tags": [
+    "Exec",
+    "Sales"
+  ],
+  "workplace_type": "remote",
+  "employment_type": "full-time",
+  "experience_bucket": "6+",
+  "salary_min": 192000,
+  "salary_max": 300000,
+  "salary_currency": "USD",
+  "city": "New York",
+  "country": "United States",
+  "country_code": "US",
+  "country_id": 77,
+  "state_id": 385,
+  "company_id": 10686,
+  "company_slug": "servicenow",
+  "role_ids": [
+    34,
+    35,
+    1842
+  ],
+  "location_parts": [
+    {
+      "type": "state",
+      "name": "New York",
+      "slug": "new-york"
+    },
+    {
+      "type": "country",
+      "name": "U.S.",
+      "slug": "united-states"
+    }
+  ],
+  "published_at_unix": 1790637723,
+  "created_at_unix": 1790670270,
+  "has_salary": true,
+  "salary_interval": "year",
+  "salary_min_usd": 192000,
+  "salary_max_usd": 300000,
+  "geo_lat": 40.7545858,
+  "geo_lng": -74.0001963,
+  "highlighted": false
+},
+{
+  "id": "10170021",
+  "title": "Chief of Staff - Strategy & Operations",
+  "company": "Scarpel Telecom",
+  "location": "Remote",
+  "job_type": "Full Time",
+  "posted_at": "2026-09-23T11:38:28Z",
+  "company_logo": "https://startup.jobs/logos/71703",
+  "apply_link": "https://startup.jobs/chief-of-staff-strategy-operations-scarpel-telecom-10170021",
+  "url": "https://startup.jobs/chief-of-staff-strategy-operations-scarpel-telecom-10170021",
+  "source": "listing-api",
+  "fetched_at": "2026-10-02T08:45:45.400Z",
+  "tags": [
+    "Exec",
+    "Ops"
+  ],
+  "workplace_type": "remote",
+  "employment_type": "full-time",
+  "salary_currency": "USD",
+  "company_id": 71703,
+  "company_slug": "scarpel-telecom",
+  "role_ids": [
+    27,
+    34
+  ],
+  "location_parts": [
+    {
+      "type": "text",
+      "name": "Worldwide"
+    }
+  ],
+  "published_at_unix": 1790163508,
+  "created_at_unix": 1790211222,
+  "has_salary": false,
+  "salary_interval": "year",
+  "highlighted": false
+},
+{
+  "id": "10151751",
+  "title": "Chief of Staff",
+  "company": "Sunrise Robotics Corporation",
+  "location": "Remote",
+  "job_type": "Full Time",
+  "posted_at": "2026-09-22T00:00:00Z",
+  "company_logo": "https://startup.jobs/logos/54571",
+  "apply_link": "https://startup.jobs/chief-of-staff-sunrise-robotics-corporation-10151751",
+  "url": "https://startup.jobs/chief-of-staff-sunrise-robotics-corporation-10151751",
+  "source": "listing-api",
+  "fetched_at": "2026-10-02T08:45:45.400Z",
+  "workplace_type": "remote",
+  "employment_type": "full-time",
+  "experience_bucket": "3-6",
+  "salary_currency": "USD",
+  "city": "Ljubljana",
+  "country": "Slovenia",
+  "country_code": "SI",
+  "country_id": 130,
+  "company_id": 54571,
+  "company_slug": "sunrise-robotics-corporation",
+  "role_ids": [
+    34
+  ],
+  "location_parts": [
+    {
+      "type": "country",
+      "name": "Slovenia",
+      "slug": "slovenia"
+    }
+  ],
+  "published_at_unix": 1790035200,
+  "created_at_unix": 1790097856,
+  "has_salary": false,
+  "salary_interval": "year",
+  "geo_lat": 46.0569465,
+  "geo_lng": 14.5057515,
+  "highlighted": false
+},
+{
+  "id": "10142831",
+  "title": "Chief of Staff, Sales (Nexis Solutions)",
+  "company": "RELX Inc. Company",
+  "location": "Remote",
+  "job_type": "Full Time",
+  "posted_at": "2026-09-21T00:00:00Z",
+  "company_logo": "https://startup.jobs/logos/70051",
+  "apply_link": "https://startup.jobs/chief-of-staff-sales-nexis-solutions-relx-inc-company-10142831",
+  "url": "https://startup.jobs/chief-of-staff-sales-nexis-solutions-relx-inc-company-10142831",
+  "source": "listing-api",
+  "fetched_at": "2026-10-02T08:45:45.401Z",
+  "tags": [
+    "Sales"
+  ],
+  "workplace_type": "remote",
+  "employment_type": "full-time",
+  "salary_currency": "USD",
+  "city": "New York",
+  "country": "United States",
+  "country_code": "US",
+  "country_id": 77,
+  "state_id": 385,
+  "company_id": 70051,
+  "company_slug": "relx-inc-company",
+  "role_ids": [
+    34,
+    35
+  ],
+  "location_parts": [
+    {
+      "type": "state",
+      "name": "New York",
+      "slug": "new-york"
+    },
+    {
+      "type": "country",
+      "name": "U.S.",
+      "slug": "united-states"
+    }
+  ],
+  "published_at_unix": 1789948800,
+  "created_at_unix": 1790043757,
+  "has_salary": false,
+  "salary_interval": "year",
+  "geo_lat": 40.7127753,
+  "geo_lng": -74.0059728,
+  "highlighted": false
+},
+{
+  "id": "10038878",
+  "title": "Chief of Staff (Office of the CBO)",
+  "company": "Firework",
+  "location": "Remote",
+  "job_type": "Full Time",
+  "posted_at": "2026-09-11T23:56:04Z",
+  "company_logo": "https://startup.jobs/logos/17440",
+  "apply_link": "https://startup.jobs/chief-of-staff-office-of-the-cbo-firework-10038878",
+  "url": "https://startup.jobs/chief-of-staff-office-of-the-cbo-firework-10038878",
+  "source": "listing-api",
+  "fetched_at": "2026-10-02T08:45:45.401Z",
+  "workplace_type": "remote",
+  "employment_type": "full-time",
+  "experience_bucket": "1-3",
+  "salary_currency": "USD",
+  "country": "India",
+  "country_code": "IN",
+  "country_id": 188,
+  "company_id": 17440,
+  "company_slug": "firework",
+  "role_ids": [
+    34
+  ],
+  "location_parts": [
+    {
+      "type": "country",
+      "name": "India",
+      "slug": "india"
+    }
+  ],
+  "published_at_unix": 1789170964,
+  "created_at_unix": 1789252702,
+  "has_salary": false,
+  "salary_interval": "year",
+  "geo_lat": 20.593684,
+  "geo_lng": 78.96288,
+  "highlighted": false
+},
+{
+  "id": "9904264",
+  "title": "Chief of Staff, Payer",
+  "company": "Headway",
+  "location": "Remote",
+  "job_type": "Full Time",
+  "salary": "USD 180000 - 225000",
+  "posted_at": "2026-09-03T00:00:00Z",
+  "company_logo": "https://startup.jobs/logos/38670",
+  "apply_link": "https://startup.jobs/chief-of-staff-payer-headway-co-9904264",
+  "url": "https://startup.jobs/chief-of-staff-payer-headway-co-9904264",
+  "source": "listing-api",
+  "fetched_at": "2026-10-02T08:45:45.401Z",
+  "workplace_type": "remote",
+  "employment_type": "full-time",
+  "experience_bucket": "3-6",
+  "salary_min": 180000,
+  "salary_max": 225000,
+  "salary_currency": "USD",
+  "country": "United States",
+  "country_code": "US",
+  "country_id": 77,
+  "company_id": 38670,
+  "company_slug": "headway-co",
+  "role_ids": [
+    34
+  ],
+  "location_parts": [
+    {
+      "type": "country",
+      "name": "U.S.",
+      "slug": "united-states"
+    }
+  ],
+  "published_at_unix": 1788393600,
+  "created_at_unix": 1788510114,
+  "has_salary": true,
+  "salary_interval": "year",
+  "salary_min_usd": 180000,
+  "salary_max_usd": 225000,
+  "geo_lat": 38.7945952,
+  "geo_lng": -106.5348379,
+  "highlighted": false
+},
+{
+  "id": "9881789",
+  "title": "Chief of Staff",
+  "company": "Trulioo",
+  "location": "Remote",
+  "job_type": "Full Time",
+  "salary": "CAD 140000 - 195000",
+  "posted_at": "2026-09-02T00:00:00Z",
+  "company_logo": "https://startup.jobs/logos/52753",
+  "apply_link": "https://startup.jobs/chief-of-staff-trulioo-com-9881789",
+  "url": "https://startup.jobs/chief-of-staff-trulioo-com-9881789",
+  "source": "listing-api",
+  "fetched_at": "2026-10-02T08:45:45.401Z",
+  "workplace_type": "remote",
+  "employment_type": "full-time",
+  "experience_bucket": "3-6",
+  "salary_min": 140000,
+  "salary_max": 195000,
+  "salary_currency": "CAD",
+  "city": "Vancouver",
+  "country": "Canada",
+  "country_code": "CA",
+  "country_id": 132,
+  "city_id": 309,
+  "company_id": 52753,
+  "company_slug": "trulioo-com",
+  "role_ids": [
+    34
+  ],
+  "location_parts": [
+    {
+      "type": "city",
+      "name": "Vancouver",
+      "slug": "vancouver"
+    },
+    {
+      "type": "country",
+      "name": "Canada",
+      "slug": "canada"
+    }
+  ],
+  "published_at_unix": 1788307200,
+  "created_at_unix": 1788441073,
+  "has_salary": true,
+  "salary_interval": "year",
+  "salary_min_usd": 100017,
+  "salary_max_usd": 139310,
+  "geo_lat": 49.2827291,
+  "geo_lng": -123.1207375,
+  "highlighted": false
+},
+{
+  "id": "9840886",
+  "title": "Chief of Staff",
+  "company": "Bjak",
+  "location": "Remote",
+  "job_type": "Full Time",
+  "posted_at": "2026-09-01T00:00:00Z",
+  "company_logo": "https://startup.jobs/logos/39044",
+  "apply_link": "https://startup.jobs/chief-of-staff-bjak-my-9840886",
+  "url": "https://startup.jobs/chief-of-staff-bjak-my-9840886",
+  "source": "listing-api",
+  "fetched_at": "2026-10-02T08:45:45.401Z",
+  "workplace_type": "remote",
+  "employment_type": "full-time",
+  "salary_currency": "USD",
+  "city": "Beijing",
+  "country": "China",
+  "country_code": "CN",
+  "country_id": 100,
+  "city_id": 307,
+  "company_id": 39044,
+  "company_slug": "bjak-my",
+  "role_ids": [
+    34
+  ],
+  "location_parts": [
+    {
+      "type": "city",
+      "name": "Beijing",
+      "slug": "beijing"
+    },
+    {
+      "type": "country",
+      "name": "China",
+      "slug": "china"
+    }
+  ],
+  "published_at_unix": 1788220800,
+  "created_at_unix": 1788313193,
+  "has_salary": false,
+  "salary_interval": "year",
+  "geo_lat": 39.904211,
+  "geo_lng": 116.407395,
+  "highlighted": false
+},
+{
+  "id": "9840883",
+  "title": "Chief of Staff",
+  "company": "Bjak",
+  "location": "Remote",
+  "job_type": "Full Time",
+  "posted_at": "2026-09-01T00:00:00Z",
+  "company_logo": "https://startup.jobs/logos/39044",
+  "apply_link": "https://startup.jobs/chief-of-staff-bjak-my-9840883",
+  "url": "https://startup.jobs/chief-of-staff-bjak-my-9840883",
+  "source": "listing-api",
+  "fetched_at": "2026-10-02T08:45:45.401Z",
+  "workplace_type": "remote",
+  "employment_type": "full-time",
+  "salary_currency": "USD",
+  "country": "Hong Kong",
+  "country_code": "HK",
+  "country_id": 79,
+  "company_id": 39044,
+  "company_slug": "bjak-my",
+  "role_ids": [
+    34
+  ],
+  "location_parts": [
+    {
+      "type": "country",
+      "name": "Hong Kong",
+      "slug": "hong-kong"
+    }
+  ],
+  "published_at_unix": 1788220800,
+  "created_at_unix": 1788313193,
+  "has_salary": false,
+  "salary_interval": "year",
+  "geo_lat": 22.3193039,
+  "geo_lng": 114.1693611,
+  "highlighted": false
+},
+{
+  "id": "9816915",
+  "title": "Chief of Staff, Strategic Health Partnerships",
+  "company": "Thrive Global",
+  "location": "Remote",
+  "job_type": "Full Time",
+  "salary": "USD 130000 - 160000",
+  "posted_at": "2026-08-31T20:17:30Z",
+  "company_logo": "https://startup.jobs/logos/52337",
+  "apply_link": "https://startup.jobs/chief-of-staff-strategic-health-partnerships-thrive-global-company-9816915",
+  "url": "https://startup.jobs/chief-of-staff-strategic-health-partnerships-thrive-global-company-9816915",
+  "source": "listing-api",
+  "fetched_at": "2026-10-02T08:45:45.401Z",
+  "tags": [
+    "Medical"
+  ],
+  "workplace_type": "remote",
+  "employment_type": "full-time",
+  "experience_bucket": "3-6",
+  "salary_min": 130000,
+  "salary_max": 160000,
+  "salary_currency": "USD",
+  "country": "United States",
+  "country_code": "US",
+  "country_id": 77,
+  "company_id": 52337,
+  "company_slug": "thrive-global-company",
+  "role_ids": [
+    34
+  ],
+  "location_parts": [
+    {
+      "type": "country",
+      "name": "U.S.",
+      "slug": "united-states"
+    }
+  ],
+  "published_at_unix": 1788207450,
+  "created_at_unix": 1788207870,
+  "has_salary": true,
+  "salary_interval": "year",
+  "salary_min_usd": 130000,
+  "salary_max_usd": 160000,
+  "geo_lat": 38.7945952,
+  "geo_lng": -106.5348379,
+  "highlighted": false
+},
+{
+  "id": "9791042",
+  "title": "Chief of Staff",
+  "company": "JustFix.nyc",
+  "location": "Remote",
+  "job_type": "Full Time",
+  "salary": "USD 90000 - 105000",
+  "posted_at": "2026-08-28T08:19:23Z",
+  "company_logo": "https://startup.jobs/logos/64109",
+  "apply_link": "https://startup.jobs/chief-of-staff-justfixnyc-9791042",
+  "url": "https://startup.jobs/chief-of-staff-justfixnyc-9791042",
+  "source": "listing-api",
+  "fetched_at": "2026-10-02T08:45:45.401Z",
+  "workplace_type": "remote",
+  "employment_type": "full-time",
+  "experience_bucket": "3-6",
+  "salary_min": 90000,
+  "salary_max": 105000,
+  "salary_currency": "USD",
+  "city": "New York",
+  "country": "United States",
+  "country_code": "US",
+  "country_id": 77,
+  "state_id": 385,
+  "company_id": 64109,
+  "company_slug": "justfixnyc",
+  "role_ids": [
+    34
+  ],
+  "location_parts": [
+    {
+      "type": "state",
+      "name": "New York",
+      "slug": "new-york"
+    },
+    {
+      "type": "country",
+      "name": "U.S.",
+      "slug": "united-states"
+    }
+  ],
+  "published_at_unix": 1787905163,
+  "created_at_unix": 1787933774,
+  "has_salary": true,
+  "salary_interval": "year",
+  "salary_min_usd": 90000,
+  "salary_max_usd": 105000,
+  "geo_lat": 40.7127753,
+  "geo_lng": -74.0059728,
+  "highlighted": false
+},
+{
+  "id": "9803981",
+  "title": "Chief of Staff",
+  "company": "Viewline Ventures",
+  "location": "Remote",
+  "job_type": "Full Time",
+  "posted_at": "2026-08-28T00:00:00Z",
+  "company_logo": "https://startup.jobs/logos/37742",
+  "apply_link": "https://startup.jobs/chief-of-staff-viewline-ventures-9803981",
+  "url": "https://startup.jobs/chief-of-staff-viewline-ventures-9803981",
+  "source": "listing-api",
+  "fetched_at": "2026-10-02T08:45:45.402Z",
+  "workplace_type": "remote",
+  "employment_type": "full-time",
+  "experience_bucket": "1-3",
+  "salary_currency": "USD",
+  "city": "Jersey City",
+  "country": "United States",
+  "country_code": "US",
+  "country_id": 77,
+  "state_id": 382,
+  "company_id": 37742,
+  "company_slug": "viewline-ventures",
+  "role_ids": [
+    34
+  ],
+  "location_parts": [
+    {
+      "type": "state",
+      "name": "New Jersey",
+      "slug": "new-jersey"
+    },
+    {
+      "type": "country",
+      "name": "U.S.",
+      "slug": "united-states"
+    }
+  ],
+  "published_at_unix": 1787875200,
+  "created_at_unix": 1788009152,
+  "has_salary": false,
+  "salary_interval": "year",
+  "geo_lat": 40.7195342,
+  "geo_lng": -74.0430133,
+  "highlighted": false
+},
+{
+  "id": "9740078",
+  "title": "Chief of Staff, CRO",
+  "company": "GitLab",
+  "location": "Remote",
+  "job_type": "Full Time",
+  "posted_at": "2026-08-24T21:41:11Z",
+  "company_logo": "https://startup.jobs/logos/262",
+  "apply_link": "https://startup.jobs/chief-of-staff-cro-gitlab-9740078",
+  "url": "https://startup.jobs/chief-of-staff-cro-gitlab-9740078",
+  "source": "listing-api",
+  "fetched_at": "2026-10-02T08:45:45.402Z",
+  "workplace_type": "remote",
+  "employment_type": "full-time",
+  "experience_bucket": "6+",
+  "salary_currency": "USD",
+  "country": "United States",
+  "country_code": "US",
+  "country_id": 77,
+  "company_id": 262,
+  "company_slug": "gitlab",
+  "role_ids": [
+    34
+  ],
+  "location_parts": [
+    {
+      "type": "country",
+      "name": "U.S.",
+      "slug": "united-states"
+    }
+  ],
+  "published_at_unix": 1787607671,
+  "created_at_unix": 1787652962,
+  "has_salary": false,
+  "salary_interval": "year",
+  "geo_lat": 38.7945952,
+  "geo_lng": -106.5348379,
+  "highlighted": false
+},
+{
+  "id": "9622170",
+  "title": "Chief of Staff - Commercial Strategy",
+  "company": "Arcadia",
+  "location": "Remote",
+  "job_type": "Full Time",
+  "salary": "USD 180000 - 220000",
+  "posted_at": "2026-08-20T14:34:44Z",
+  "company_logo": "https://startup.jobs/logos/19942",
+  "apply_link": "https://startup.jobs/chief-of-staff-commercial-strategy-arcadiahealthit-9622170",
+  "url": "https://startup.jobs/chief-of-staff-commercial-strategy-arcadiahealthit-9622170",
+  "source": "listing-api",
+  "fetched_at": "2026-10-02T08:45:45.402Z",
+  "tags": [
+    "Exec"
+  ],
+  "workplace_type": "remote",
+  "employment_type": "full-time",
+  "experience_bucket": "6+",
+  "salary_min": 180000,
+  "salary_max": 220000,
+  "salary_currency": "USD",
+  "country": "United States",
+  "country_code": "US",
+  "country_id": 77,
+  "company_id": 19942,
+  "company_slug": "arcadiahealthit",
+  "role_ids": [
+    34
+  ],
+  "location_parts": [
+    {
+      "type": "country",
+      "name": "U.S.",
+      "slug": "united-states"
+    }
+  ],
+  "published_at_unix": 1787236484,
+  "created_at_unix": 1787358342,
+  "has_salary": true,
+  "salary_interval": "year",
+  "salary_min_usd": 180000,
+  "salary_max_usd": 220000,
+  "geo_lat": 38.7945952,
+  "geo_lng": -106.5348379,
+  "highlighted": false
+},
+{
+  "id": "9016985",
+  "title": "Chief of Staff",
+  "company": "Coinbase",
+  "location": "Remote",
+  "job_type": "Full Time",
+  "salary": "USD 212330 - 249800",
+  "posted_at": "2026-08-14T23:15:15Z",
+  "company_logo": "https://startup.jobs/logos/306",
+  "apply_link": "https://startup.jobs/chief-of-staff-coinbase-9016985",
+  "url": "https://startup.jobs/chief-of-staff-coinbase-9016985",
+  "source": "listing-api",
+  "fetched_at": "2026-10-02T08:45:45.402Z",
+  "workplace_type": "remote",
+  "employment_type": "full-time",
+  "experience_bucket": "6+",
+  "salary_min": 212330,
+  "salary_max": 249800,
+  "salary_currency": "USD",
+  "country": "United States",
+  "country_code": "US",
+  "country_id": 77,
+  "company_id": 306,
+  "company_slug": "coinbase",
+  "role_ids": [
+    34
+  ],
+  "location_parts": [
+    {
+      "type": "country",
+      "name": "U.S.",
+      "slug": "united-states"
+    }
+  ],
+  "published_at_unix": 1786749315,
+  "created_at_unix": 1787066365,
+  "has_salary": true,
+  "salary_interval": "year",
+  "salary_min_usd": 212330,
+  "salary_max_usd": 249800,
+  "geo_lat": 38.7945952,
+  "geo_lng": -106.5348379,
+  "highlighted": false
+}]

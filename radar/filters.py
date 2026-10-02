@@ -32,13 +32,13 @@ _TITLE_BLOCK = re.compile(
     r"assistant|coordinator|recruiter|talent acquisition|accountant|nurse|physician|teacher|tutor|"
     r"driver|technician|cashier|clerk|receptionist|executive assistant|sales executive|account executive|"
     r"store|restaurant|hotel|resort|property|plant|warehouse|branch|site|factory|construction|hospital|clinic|"
-    r"pharmacy|retail store|dealership|franchise owner|campus|school)\b", re.I)
+    r"pharmacy|retail store|dealership|franchise owner|campus|school|walk-?in|garage|workshop)\b", re.I)
 # Functional heads (HR, finance, plant, legal...) share words like "GM"/"Head" but are not business roles.
 _FUNCTIONAL = re.compile(
-    r"\b(human resources|hr|hrbp|people|industrial relations|corporate affairs|policy|legal|finance|financial|accounts|accounting|"
+    r"\b(human resources?|hr|hrbp|people|industrial relations|corporate affairs|policy|legal|finance|financial|accounts|accounting|"
     r"tax|taxation|audit|compliance|procurement|purchase|sourcing|quality|production|manufacturing|maintenance|admin|"
     r"administration|facilities|treasury|payroll|it|cyber|security|engineering|r&d|regulatory|medical|clinical|credit|"
-    r"underwriting|collections|risk|investor relations|design|product design|content|editorial|legal)\b", re.I)
+    r"underwriting|collections|risk|machining|tooling|fabrication|mechanical|electrical|civil|investor relations|design|product design|content|editorial|legal)\b", re.I)
 # "associate"/"analyst" alone are junior; "associate director"/"associate vice president" are fine.
 _JUNIOR = re.compile(r"\b(associate|analyst|junior|jr\.?|entry level|executive)\b(?!\s+(director|vice president|vp|general manager))", re.I)
 _SENIOR_HINT = re.compile(r"\b(head|director|vp|vice president|chief|general manager|gm|lead|principal|senior manager|avp)\b", re.I)
@@ -75,8 +75,19 @@ def experience_range(text: str) -> tuple[int, int] | None:
 # ---------------------------------------------------------------- location
 
 INDIA = re.compile(
-    r"\b(india|bengaluru|bangalore|gurgaon|gurugram|noida|delhi|ncr|new delhi|mumbai|pune|hyderabad|chennai|"
-    r"kolkata|ahmedabad|jaipur|chandigarh|kochi|indore|lucknow|navi mumbai|thane|coimbatore|bhubaneswar|goa)\b", re.I)
+    r"\b(india|bharat|bengaluru|bangalore|gurgaon|gurugram|noida|greater noida|delhi|ncr|new delhi|faridabad|ghaziabad|"
+    r"mumbai|navi mumbai|thane|pune|hyderabad|secunderabad|chennai|kolkata|ahmedabad|gandhinagar|vadodara|baroda|surat|rajkot|"
+    r"jaipur|udaipur|chandigarh|mohali|panchkula|ludhiana|amritsar|kochi|cochin|trivandrum|thiruvananthapuram|kozhikode|"
+    r"coimbatore|madurai|mysore|mysuru|mangalore|mangaluru|hubli|indore|bhopal|nagpur|nashik|aurangabad|lucknow|kanpur|"
+    r"varanasi|prayagraj|allahabad|gorakhpur|dehradun|patna|ranchi|jamshedpur|bhubaneswar|cuttack|raipur|guwahati|"
+    r"visakhapatnam|vizag|vijayawada|goa|panaji|"
+    r"maharashtra|karnataka|tamil nadu|telangana|andhra pradesh|kerala|gujarat|rajasthan|uttar pradesh|haryana|punjab|"
+    r"madhya pradesh|west bengal|bihar|odisha|jharkhand|assam|uttarakhand|chhattisgarh)\b", re.I)
+# Indian job portals: a location there is India unless it names a foreign country.
+INDIA_PORTALS = {"Naukri", "IIMJobs", "Instahyre"}
+FOREIGN = re.compile(r"\b(usa|united states|us|uk|united kingdom|canada|australia|new zealand|germany|france|netherlands|"
+                     r"ireland|singapore|dubai|uae|abu dhabi|saudi|riyadh|qatar|doha|kuwait|oman|bahrain|malaysia|"
+                     r"europe|poland|japan|hong kong|london|new york|san francisco|toronto|sydney|melbourne)\b", re.I)
 REMOTE = re.compile(r"\b(remote|work from home|wfh|anywhere|distributed|worldwide|global)\b", re.I)
 # Remote, but fenced to a region that excludes India.
 REMOTE_FENCED = re.compile(
@@ -156,7 +167,13 @@ def location_tag(job: Job) -> tuple[str | None, str]:
 
     in_india = bool(INDIA.search(loc))
     remote = bool(job.remote) or bool(REMOTE.search(loc))
+    foreign = bool(FOREIGN.search(loc))
 
+    if job.source in INDIA_PORTALS:
+        if foreign:
+            # Overseas jobs on Indian portals are overwhelmingly immigration-agent listings.
+            return None, f"overseas listing on {job.source} (agent spam pattern)"
+        return ("Remote" if remote and not in_india else "India"), "India portal"
     if in_india:
         return "India", "India location"
     if neg:

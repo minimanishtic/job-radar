@@ -1,6 +1,6 @@
 # Job Radar config. Edit freely; the daily run reads this file.
 
-lookback_days: 1          # portals are asked for jobs posted in the last N days
+lookback_days: 2          # portals are asked for jobs posted in the last N days; already-sent jobs never repeat
 daily_cap: 40             # rows that land in "Today" on the sheet; the rest go to Backlog
 min_score: 45             # below this a job never reaches Today, even if the cap is not filled
 
@@ -21,13 +21,13 @@ queries:
 
 # Per-portal switches. Set enabled: false to stop paying for a portal.
 sources:
-  hiring_cafe:  {enabled: true,  max_items: 400}
+  hiring_cafe:  {enabled: true,  max_items: 400, global_search: true}   # also search worldwide; abroad roles need a visa/relocation signal to rank high
   naukri:       {enabled: true,  max_items: 200}
   iimjobs:      {enabled: true,  max_items: 200}
   instahyre:    {enabled: true,  max_items: 150}
   wellfound:    {enabled: true,  max_items: 150}
   builtin:      {enabled: true,  max_items: 150}
-  wttj:         {enabled: true,  max_items: 150}
+  wttj:         {enabled: true,  max_items: 60}    # priciest per job, mostly France
   yc:           {enabled: true,  max_items: 150}
   a16z:         {enabled: true,  max_items: 200}
   remotive:     {enabled: true,  max_items: 200}

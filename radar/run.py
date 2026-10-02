@@ -11,6 +11,7 @@ import argparse
 import importlib
 import json
 import os
+import re
 import sys
 import time
 import traceback
@@ -21,7 +22,7 @@ from pathlib import Path
 import yaml
 
 from . import apify, filters, llm, sheet
-from .models import Job
+from .models import Job, norm
 from .score import score
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -50,7 +51,7 @@ def fetch_all(cfg: dict, only: set[str] | None) -> tuple[list[Job], list[dict]]:
         entry = {"source": slug, "fetched": 0, "error": "", "usd": 0.0}
         try:
             mod = importlib.import_module(f"radar.sources.{slug}")
-            got = mod.fetch({"queries": cfg["queries"], "lookback_days": cfg["lookback_days"],
+            got = mod.fetch({**scfg, "queries": cfg["queries"], "lookback_days": cfg["lookback_days"],
                              "max_items": scfg.get("max_items", 200)})
             for j in got:
                 j.sources = [j.source]
@@ -115,6 +116,11 @@ def main(argv=None) -> int:
             rejects["wrong_role"].append(f"{j.title} @ {j.company}")
             continue
         j.family, fam_w = fam
+        exp = filters.experience_range(j.description)
+        if exp and exp[0] < 5 and not re.search(r"\b(head|director|vp|vice president|chief|general manager)\b", j.title, re.I):
+            stats["too_junior"] += 1
+            rejects["too_junior"].append(f"{j.title} @ {j.company} ({exp[0]}+ yrs)")
+            continue
         tag, why = filters.location_tag(j)
         if not tag:
             stats["location_blocked"] += 1
@@ -169,7 +175,7 @@ def main(argv=None) -> int:
     # 6. Cap with diversity: max 2 roles per company in Today.
     today_rows, backlog, per_co = [], [], Counter()
     for j in new:
-        co = j.company.lower().strip()
+        co = norm(j.company)[:12]  # prefix catches name variants of one employer
         if len(today_rows) < cfg["daily_cap"] and j.score >= cfg["min_score"] and per_co[co] < 2:
             today_rows.append(j)
             per_co[co] += 1

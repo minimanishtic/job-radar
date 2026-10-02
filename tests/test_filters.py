@@ -112,3 +112,16 @@ def test_sales_heads_ranked_below_business_heads():
     a = J(title="Business Head", location="Pune", posted_at=now); a.loc_tag = "India"
     b = J(title="Head of Sales & Business Development", location="Pune", posted_at=now); b.loc_tag = "India"
     assert score(a, 30, now) > score(b, 30, now)
+
+
+def test_india_portal_defaults_to_india_and_blocks_overseas_spam():
+    j = J(title="Business Head", location="Vadodara"); j.source = "Naukri"
+    assert filters.location_tag(j)[0] == "India"
+    j = J(title="General Manager", location="Australia, Canada, Germany"); j.source = "Naukri"
+    assert filters.location_tag(j)[0] is None
+    assert filters.location_tag(J(location="Cuttack, Odisha"))[0] == "India"
+
+
+def test_more_junk_titles_blocked():
+    for t in ["Deputy General Manager Human Resource", "Machining - General Manager", "Walk-in || General Manager"]:
+        assert not filters.role_family(J(title=t)), t
