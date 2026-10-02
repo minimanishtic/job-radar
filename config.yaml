@@ -44,3 +44,4 @@ ai:
   model: claude-haiku-4-5
   effort: low             # ignored on Haiku (no effort control there)
   review_top: 120         # how many of the best rule-scored jobs get an AI read each day
+  min_fit_for_today: 3    # AI fit at or below this goes to Backlog, never Today

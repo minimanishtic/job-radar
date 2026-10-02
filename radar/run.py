@@ -169,6 +169,7 @@ def main(argv=None) -> int:
                 if v["eligibility"] == "eligible" and j.loc_tag == "Abroad-unclear":
                     j.loc_tag = "Visa/Relocation"
                 j.score = round(0.55 * j.score + 4.5 * v["fit"], 1)
+                j.ai_fit = v["fit"]
                 j.reasons.insert(0, f"AI fit {v['fit']}/10: {v['fit_reason']}")
             else:
                 j.score = round(j.score * 0.8, 1)  # unreviewed jobs can't outrank reviewed ones on a tie
@@ -179,7 +180,8 @@ def main(argv=None) -> int:
     today_rows, backlog, per_co = [], [], Counter()
     for j in new:
         co = norm(j.company)[:12]  # prefix catches name variants of one employer
-        if len(today_rows) < cfg["daily_cap"] and j.score >= cfg["min_score"] and per_co[co] < 2:
+        weak_fit = getattr(j, "ai_fit", 10) <= cfg.get("ai", {}).get("min_fit_for_today", 3)
+        if len(today_rows) < cfg["daily_cap"] and j.score >= cfg["min_score"] and per_co[co] < 2 and not weak_fit:
             today_rows.append(j)
             per_co[co] += 1
         else:

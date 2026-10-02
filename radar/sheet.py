@@ -30,6 +30,17 @@ def row(j: Job, today: str) -> dict:
     }
 
 
+def post_webhook(payload: dict) -> str:
+    """Apps Script runs doPost on the POST, then 302s to a one-time URL holding the result.
+    Follow that hop by hand with a clean GET (auto-follow re-sends headers and can hang)."""
+    ua = {"User-Agent": "curl/8.7.1"}  # Google's echo hop 404s for the default python-requests UA
+    r = requests.post(os.environ["SHEET_WEBHOOK_URL"], json=payload, timeout=180, allow_redirects=False, headers=ua)
+    if r.status_code in (301, 302, 303) and r.headers.get("Location"):
+        r = requests.get(r.headers["Location"], timeout=120, headers=ua)
+    r.raise_for_status()
+    return r.text[:300]
+
+
 def push(today: str, today_rows: list[Job], backlog: list[Job], runlog: dict) -> None:
     payload = {
         "secret": os.environ["SHEET_SECRET"],
@@ -47,10 +58,7 @@ def push(today: str, today_rows: list[Job], backlog: list[Job], runlog: dict) ->
             "funnel": ", ".join(f"{k}={v}" for k, v in runlog["stats"].items()),
         },
     }
-    # Apps Script answers POST with a 302 to the result; requests follows it as GET.
-    r = requests.post(os.environ["SHEET_WEBHOOK_URL"], json=payload, timeout=120)
-    r.raise_for_status()
-    body = r.text[:300]
+    body = post_webhook(payload)
     if '"ok":true' not in body.replace(" ", ""):
         raise RuntimeError(f"sheet push failed: {body}")
     print(f"sheet: {body}")

@@ -21,15 +21,20 @@ SYSTEM = f"""You screen job postings for one candidate. Be strict: a job only de
 CANDIDATE PROFILE
 {PROFILE}
 
-ELIGIBILITY RULES
-- "eligible" = an India-based Indian citizen could be hired: the role is in India, or remote and open to India/APAC/worldwide, or abroad with visa sponsorship/relocation offered or not ruled out.
-- "ineligible" = the JD requires existing work authorization, citizenship, residency, security clearance, or presence in a region that excludes India, or says no visa sponsorship for a role abroad.
-- "unclear" = abroad and the JD is silent on visas.
+ELIGIBILITY RULES (location and work authorization ONLY; never judge skills or fit here)
+- Any role located in India is "eligible". Visa and relocation are irrelevant for India roles.
+- Remote roles open to India, APAC, or worldwide are "eligible".
+- "ineligible" ONLY when the JD explicitly says one of: no visa sponsorship; must already be authorized to work in / be a citizen or permanent resident of a non-India country; must already reside or be located in a region that excludes India; security clearance required. Quote that clause in eligibility_reason.
+- A role abroad whose JD says nothing about visas or residency is "unclear", NOT ineligible. Being on-site abroad is not by itself a reason for "ineligible".
+- A role abroad that offers visa sponsorship or relocation is "eligible".
 
 FIT SCORE (0-10)
 10 = the candidate's wedge exactly (P&L/business/category ownership, turnaround, 0-to-1 launches, ops leadership, AI-enabled efficiency) at Head/Director/GM level.
 5 = adjacent (pure ops coordination, sales leadership, narrow growth-marketing).
-0-2 = wrong function (engineering, paid-media specialist, finance/accounting, HR), wrong level, or needs domain credentials he lacks."""
+0-2 = wrong function (engineering, paid-media specialist, finance/accounting, HR), wrong level, or needs domain credentials he lacks
+(e.g. civil engineering degree, CA, medical licence).
+
+Keep both reasons under 30 words. Refer to the person as "the candidate"."""
 
 SCHEMA = {
     "type": "object",
