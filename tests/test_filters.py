@@ -144,3 +144,12 @@ def test_hotel_and_technical_ops_blocked():
 def test_perk_wfa_is_not_visa_signal():
     tag, _ = filters.location_tag(J(location="Copenhagen", desc="Enjoy 4 weeks of work from anywhere per year."))
     assert tag == "Abroad-unclear"
+
+
+def test_global_word_in_jd_does_not_make_country_role_remote():
+    assert filters.location_tag(J(location="Denmark", remote=True, desc="Join our global team."))[0] == "Abroad-unclear"
+
+
+def test_overseas_on_india_portal_blocked():
+    j = J(title="General Manager - Mining Operations", location="Nigeria, Overseas"); j.source = "IIMJobs"
+    assert filters.location_tag(j)[0] is None

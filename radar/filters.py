@@ -89,13 +89,20 @@ INDIA = re.compile(
 INDIA_PORTALS = {"Naukri", "IIMJobs", "Instahyre"}
 FOREIGN = re.compile(r"\b(usa|united states|us|uk|united kingdom|canada|australia|new zealand|germany|france|netherlands|"
                      r"ireland|singapore|dubai|uae|abu dhabi|saudi|riyadh|qatar|doha|kuwait|oman|bahrain|malaysia|"
-                     r"europe|poland|japan|hong kong|london|new york|san francisco|toronto|sydney|melbourne)\b", re.I)
+                     r"europe|poland|japan|hong kong|london|new york|san francisco|toronto|sydney|melbourne|overseas|abroad|"
+                     r"africa|nigeria|kenya|south africa|egypt|ghana|tanzania|uganda|ethiopia|zambia|mozambique|"
+                     r"nepal|bangladesh|sri lanka|maldives|indonesia|vietnam|thailand|philippines|china|korea|"
+                     r"italy|spain|switzerland|sweden|denmark|norway|finland|belgium|austria|portugal|mexico|brazil)\b", re.I)
 REMOTE = re.compile(r"\b(remote|work from home|wfh|anywhere|distributed|worldwide|global)\b", re.I)
 # Remote, but fenced to a region that excludes India.
 REMOTE_FENCED = re.compile(
     r"remote[^.\n]{0,25}\b(us|u\.s\.|usa|united states|canada|north america|uk|united kingdom|europe|eu|emea|"
     r"latam|latin america|americas|germany|france|spain|netherlands|australia|nz|est|pst|cet)\b(?![^.\n]{0,25}\b(india|apac|asia|worldwide|anywhere|global))"
     r"|\b(us|usa|uk|eu|emea|canada|europe|americas|latam)\s*[-–(,]?\s*(only\s+)?remote\b", re.I)
+# In a JD, "global" is too common to mean anything; only explicit hire-anywhere phrasing counts.
+WORLDWIDE_JD = re.compile(r"\b(work from anywhere in the world|anywhere in the world|hire (talent )?(from )?anywhere|"
+                          r"open to (candidates|applicants) (from )?(anywhere|worldwide|any country)|remote[- ](first|only),? (globally|worldwide)|"
+                          r"fully remote,? (globally|worldwide)|(based|located) anywhere)\b", re.I)
 ANYWHERE = re.compile(r"\b(anywhere|worldwide|global(ly)?|all countries|any country|any location|apac|asia)\b", re.I)
 
 # JD clauses that make an India-based applicant ineligible. Checked against description + location.
@@ -186,7 +193,7 @@ def location_tag(job: Job) -> tuple[str | None, str]:
         return None, "remote fenced to a non-India region"
     place = REMOTE.sub("", loc)
     place = re.sub(r"[^A-Za-z]+", " ", place).strip()
-    if remote and place and not ANYWHERE.search(f"{loc} {desc[:3000]}"):
+    if remote and place and not (ANYWHERE.search(loc) or WORLDWIDE_JD.search(desc)):
         remote = False
     if remote:
         if pos:
