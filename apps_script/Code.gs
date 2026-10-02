@@ -103,7 +103,7 @@ function fixColours() {
     const sh = ss.getSheetByName(name);
     if (!sh || sh.getLastRow() < 2) return;
     sh.getRange(2, 1, sh.getLastRow() - 1, sh.getLastColumn())
-      .setFontWeight('normal').setFontColor('#000000');
+      .setFontWeight('normal').setFontColor('#000000').setBackground(null);
   });
 }
 
