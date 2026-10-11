@@ -1,0 +1,1189 @@
+{
+ "runlog": {
+  "date": "2026-10-11",
+  "ran_at": "2026-10-11T06:06:23.453120+00:00",
+  "stats": {
+   "fetched": 1082,
+   "wrong_role": 829,
+   "too_junior": 27,
+   "comp_below_floor": 18,
+   "location_blocked": 16,
+   "cross_portal_dupes": 74,
+   "already_sent": 92,
+   "ai_reviewed": 26,
+   "ai_ineligible": 3,
+   "today": 10,
+   "backlog": 13
+  },
+  "sources": [
+   {
+    "source": "hiring_cafe",
+    "fetched": 49,
+    "error": "",
+    "secs": 162
+   },
+   {
+    "source": "naukri",
+    "fetched": 308,
+    "error": "",
+    "secs": 126
+   },
+   {
+    "source": "iimjobs",
+    "fetched": 34,
+    "error": "",
+    "secs": 21
+   },
+   {
+    "source": "instahyre",
+    "fetched": 236,
+    "error": "",
+    "secs": 556
+   },
+   {
+    "source": "wellfound",
+    "fetched": 7,
+    "error": "",
+    "secs": 61
+   },
+   {
+    "source": "builtin",
+    "fetched": 135,
+    "error": "",
+    "secs": 273
+   },
+   {
+    "source": "wttj",
+    "fetched": 29,
+    "error": "",
+    "secs": 147
+   },
+   {
+    "source": "yc",
+    "fetched": 18,
+    "error": "",
+    "secs": 36
+   },
+   {
+    "source": "a16z",
+    "fetched": 183,
+    "error": "",
+    "secs": 110
+   },
+   {
+    "source": "remotive",
+    "fetched": 1,
+    "error": "",
+    "secs": 0
+   },
+   {
+    "source": "startup_jobs",
+    "fetched": 0,
+    "error": "",
+    "secs": 32
+   },
+   {
+    "source": "ventureloop",
+    "fetched": 0,
+    "error": "",
+    "secs": 33
+   },
+   {
+    "source": "startups_gallery",
+    "fetched": 77,
+    "error": "",
+    "secs": 38
+   },
+   {
+    "source": "thehub",
+    "fetched": 5,
+    "error": "",
+    "secs": 69
+   }
+  ],
+  "apify_usd": 0.742,
+  "apify_by_actor": {
+   "valig/naukri-jobs-scraper": 0.0108,
+   "shahidirfan/Startup-Jobs-Scraper": 0.0006,
+   "clearpath/welcome-to-the-jungle-jobs-api": 0.0425,
+   "data_daemon/iimjobs-jobs-scraper": 0.128,
+   "memo23/wellfound-jobs-scraper": 0.02,
+   "blackfalcondata/hiringcafe-scraper": 0.0337,
+   "solidcode/builtin-scraper": 0.1112,
+   "getascraper/instahyre-jobs-scraper": 0.3954
+  },
+  "ai_tokens": {
+   "in": 63021,
+   "out": 2823,
+   "calls": 26
+  }
+ },
+ "today": [
+  {
+   "source": "IIMJobs",
+   "title": "Category Lead - eCommerce",
+   "company": "TAAS Partners",
+   "url": "https://www.iimjobs.com/j/category-lead-ecommerce-8-13-yrs-1739079",
+   "location": "Mumbai",
+   "remote": false,
+   "posted_at": "2026-10-11T00:20:58.919000+00:00",
+   "description": "Experience: 8-13 Yrs\nWork Overview:\n\nThe Category Lead will drive category growth, revenue strategy, and profitability across channels. The role involves defining category strategy, building a scalable product portfolio, and collaborating cross-functionally to deliver strong product-market fit and sustainable growth through data-driven decisions.\n\nKey Responsibilities:\n\n- Own the overall category P&L, driving long-term, scalable, and profitable growth across channels.\n\n- Define and lead the category strategy, ensuring alignment with brand vision, customer needs, and business goals.\n\n- Set direction for product, pricing, and assortment, ensuring strong alignment with quality, style, and market positioning.\n\n- Lead trend forecasting and market analysis to identify new opportunities, white spaces, and category expansion areas.\n\n- Drive category roadmap and growth plans, including portfolio expansion, vendor ecosystem development, and new initiatives.\n\n- Oversee assortment planning, inventory strategy, and demand planning to optimize availability and minimize inefficiencies.\n\n- Define and optimize pricing and margin architecture, partnering with supply chain and marketing to maximize profitability.\n\n- Collaborate with senior stakeholders across design, sourcing, marketing, and retail to drive category performance and customer experience.\n\n- Identify key growth levers and lead strategic initiatives to improve conversion, visibility, and overall category performance.\n\n- Champion data-driven decision-making and implement scalable processes, automation, and best practices across the category.\n\n- Lead, mentor, and develop team members while ensuring strong stakeholder alignment and execution excellence.\n\nEligibility:\n\n- Bachelors/Masters in Fashion, Technology, or MBA\n\n- 8+ years of experience in category management, buying, or merchandising (retail/e-commerce)\n\n- Strong exposure to D2C, e-commerce, or consumer businesses\n\n- Experience in scaling categories and managing P&L is preferred\n\n- Strong analytical mindset with ability to drive data-backed decisions\nSkills: Category Management, eCommerce, Buying, Merchandising",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "rating": 3.8,
+    "domain": "taaspartners.com",
+    "recruiter": "Ravi Gupta (Founder)",
+    "applicants": 341
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 83.3,
+   "reasons": [
+    "AI fit 8/10: P&L ownership, category scaling, profitability turnaround, cross-functional leadership, and data-driven ops align with candidate's wedge. Strong ecommerce/D2C background. Level fit (Category Lead/GM) matches target."
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "4cc9583a5aed8c26"
+  },
+  {
+   "source": "Startup Gallery",
+   "title": "Head of US Expansion & Business Development",
+   "company": "Partly",
+   "url": "https://jobs.ashbyhq.com/partly.com/31a39c1a-bab0-46e0-84f4-bf7ecef83893",
+   "location": "Austin, Texas",
+   "remote": false,
+   "posted_at": "2026-10-09T00:00:00+00:00",
+   "description": "Note: Partly is headquartered in Austin, TX with offices in London, UK, Christchurch, NZ and Auckland, NZ. Wherever you're based, we'll connect you with your nearest office for onboarding, and fly you to join the full team for our quarterly \"Season Openers\" (we cover travel and accommodation). If you're relocating to join us, we can also assist with relocation costs. \n\ud83d\ude80 Our Story\n Partly is building the infrastructure for anyone to repair anything. We believe everything built should be repairable, and we're building frontier AI to put repair knowledge to work, starting with the $2tn automotive market.\n Our model, Interpreter, is the first AI purpose-built to understand repair. Trained on 1M+ car models and 1B+ parts, it reads a repair job the way an estimator does, resolves damage into the exact purchasable part, and shows its reasoning with a confidence score. On real production jobs, an estimator working with Interpreter reaches 98.8% parts-list accuracy, against 92.1% with today's tools. It powers PartlyRepair, used by collision shops, workshops and suppliers to take the admin off the job; PartlyLabs, the agentic infrastructure enterprises use to deploy Interpreter across their own workflows; and a developer API.\n Founded by ex-Rocket Lab engineers, we've raised a $50m Series B led by DST Global (Anthropic, Airbnb, Meta, TikTok, Spotify), with Blackbird Ventures, WNDR, Activant Capital, Icehouse Ventures, Square Peg, Airtree and Ecliptic Venture Capital. Hear it from the team: Why Partly exists and AI at Partly .\n \ud83d\udd8d\ufe0f This role\n As Head of US Expansion & Business Development , you'll own Partly's entire commercial expansion in the US \u2014 bringing Interpreter, the world's first foundation model built for automotive repair, to the largest insurers, OEMs, suppliers and repair networks in the country. It's a hands-on role: you'll work directly with enterprise customers to understand their use cases and help them build on Partly's infrastructure, while building the team that takes it to scale. You'll be close to both the customer and the product, turning real use cases into partnerships that put Partly's AI Parts Infrastructure to work at scale.\n \u00a0 \ud83d\udcbb What will you do\n Own Partly's US expansion end-to-end \u2014 proposition, team, and commercial outcomes\n Bring Partly's AI Parts Infrastructure to the largest insurers, OEMs, suppliers and repair networks in the US\n Work directly with enterprise customers to understand their use cases and help them build on Interpreter\n Identify, develop and close high-value partnerships across the automotive parts and repair ecosystem\n Represent Partly at a senior level with insurers, OEMs, suppliers, and repair networks\n Build and lead a team of Business Development Managers and Solutions specialists to sell in Partly's infrastructure across the US\n \ud83e\udd77 Your skills\n \u00a0 Comfortable operating with significant autonomy and limited established process\n Founder/operator mentality \u2014 you've built something from zero before, not just scaled an existing motion\n People leadership \u2014 has hired and grown high-performing commercial teams\n Credibility across insurers, MSOs, OEM/dealer, and repair segments\n Ability to move fluidly between selling, shaping product requirements, and running the work like a project\n Prior experience building a market or category from scratch\n Bonus Experience\n Experience within a high-tech, infrastructure-first company with a fast-evolving product set and business model\n Exposure to category creation or market education in emerging or complex industries\n Familiarity with automotive parts, collision repair, or insurance/claims\n Please note: if you don't have all the skills or experience listed above but believe you could be outstanding in this role, please still consider applying. Many people count themselves out. We'd love the chance to learn more about you and why you're exceptional. \n \u00a0 \ud83c\udf81 Benefits\n Healthy, Catered Lunches - Enjoy fresh, healthy lunches every workday in our Auckland, Christchurch, London, and Austin offices. With no meal prep needed, you can eat, connect, and refuel with your team. (And yes, snacks and drinks are always on hand.)\n Healthy Body, Healthy Mind - We care about performing at our peak. Every team member gets a $1,500 annual wellness allowance (or local equivalent) on a Partly-branded card. Use it on things such as gym memberships, rock climbing, physical therapy, massage, doctor visits, prescriptions\u2014anything that you or your family need!\n Family Comes First - Primary caregivers receive 3 months of fully paid parental leave, plus a flexible return-to-work plan (four days a week at full pay for your first three months back).\n Workspaces That Inspire - Our brand-new, architecturally designed offices are built for collaboration and creativity, with great coffee, social spaces, and some of the best cafes just a few steps away.\n Getting Here Is On Us - If you commute to a Partly office or coworking space (atleast 4 days a week), choose from a paid 24/7 parking spot or a commuting allowance. One less thing to think about!\n Office-First with Flexibility - In cities where we have an office (Christchurch, Auckland, London, and Austin), we default to working from the office every day. This lets us move faster, make better decisions, and build strong relationships. We also operate with a high-trust environment, so you can manage your time around your life and flex your schedule to do your best work.\n Time Off - you can use your annual leave and sick leave from day one, no waiting to accrue it first. And if you ever go into a negative balance, that's fine too, we trust you to manage your own time off\n We Celebrate Together - From weekly happy hours and monthly lunches to quarterly season openers and an annual global offsite, we make time to connect, celebrate, and have fun as one team.\n Giving - We support charitable giving and will top up your donation by 33% for charities on the GiveWell list\n Equity - You'll receive share options (ESOP) with a 4-year vesting schedule and a 1-year cliff, true ownership in Partly from day one. Your strike price is a flat $0.01 per share, and you have up to 10 years to exercise.\n \ud83d\udeec Relocation\n If you're relocating to Partly HQ, whether from overseas or within the country, we offer a generous relocation allowance to help support your move.",
+   "salary": "",
+   "apply_url": "https://jobs.ashbyhq.com/partly.com/31a39c1a-bab0-46e0-84f4-bf7ecef83893/application",
+   "company_meta": {
+    "stage": "Series B",
+    "funding": "$50M",
+    "investors": "Blackbird, Square Peg, Octopus Ventures, Dylan Field, DST Global",
+    "industry": "Productivity",
+    "founded": "2021",
+    "hq": "Austin, United States",
+    "work_type": "Remote",
+    "website": "https://www.partly.com/",
+    "tagline": "Frontier AI for repair.",
+    "gallery_url": "https://startups.gallery/companies/partly",
+    "department": "Operations",
+    "employment_type": "FullTime",
+    "workplace": "OnSite",
+    "ats": "ashby"
+   },
+   "sources": [
+    "Startup Gallery"
+   ],
+   "loc_tag": "Visa/Relocation",
+   "score": 77.3,
+   "reasons": [
+    "AI fit 9/10: Exact wedge match: P&L ownership, 0-to-1 category building, enterprise partnerships, team leadership, AI infrastructure. Series B scale and US expansion align perfectly with candidate's profile.",
+    "sales/BD-led role",
+    "hin the country, we offer a generous relocation allowance to help support you"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "74df4d378ac1191f"
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "title": "GTM Strategy & Operations (FDE)",
+   "company": "Anthropic",
+   "url": "https://www.welcometothejungle.com/en/companies/anthropic/jobs/gtm-strategy-operations-fde_new-york_yypspex2",
+   "location": "New York, US",
+   "remote": null,
+   "posted_at": "2026-10-11T00:04:52+00:00",
+   "description": "Join Anthropic, a leading AI safety and research company. As the Strategy & Operations Lead for Forward Deployed Engineering (FDE), you will be responsible for building and executing the team's strategic plan, running business reviews, and shaping the commercial model. You will work closely with various teams, including Finance, Legal, and Revenue Operations, and will have a hands-on role in building models and dashboards. This is a unique opportunity to be at the forefront of AI development and make a meaningful impact.\n\nForward Deployed Engineering (FDE) embeds with our most strategic customers to build production AI systems on Claude. The team takes on work where no playbook exists yet, turns what works into repeatable patterns for partners and our field teams, and brings what it learns back to Product and Research. Demand for FDE is well ahead of the team\u2019s capacity, and the team is growing quickly across the Americas, Europe and Asia\n We\u2019re hiring a dedicated Strategy & Operations Lead for FDE. You\u2019ll be the strategy partner to FDE leadership and own the plan: headcount and capacity, the mix of work the team takes on, how engagements are priced and measured, and how more of the work moves to partners. You\u2019ll run the business reviews and build the reporting leadership uses to make these calls\n You\u2019ll sit on our GTM Strategy & Operations team, dedicated full time to FDE. You\u2019ll work closely with Finance, Deal Desk, Legal, Revenue Operations, Partnerships and Applied AI, and with the FDE program leads who run pre-sales and delivery. This is a hands-on role. You\u2019ll build the models and dashboards yourself and use Claude to automate as much of the reporting as you can\n Own the plan. Build FDE\u2019s annual and quarterly plan: headcount and hiring by region and role, capacity, utilization, and the mix of commercial, research and mission-driven engagements\n Model demand and capacity. Build the demand, capacity and staffing models behind the plan, with scenarios leadership can use for hiring and prioritization decisions\n Run the business reviews. Lead FDE\u2019s monthly and quarterly reviews. Set KPIs with FDE leadership, own the scorecard, and write the materials for GTM and company leadership\n Build the reporting. Work with Revenue Operations and Data Science to get engagement, staffing and outcome data into our systems so reporting runs without manual work. Measure what engagements lead to: production launches, consumption, expansion, and patterns partners reuse\n Shape the commercial model. Partner with Finance, Deal Desk and Legal on how FDE engagements are priced, packaged, discounted and contracted, and track the economics of the portfolio\n Scale through partners. Build the plan and the economics for moving more work to delivery partners: which engagements partners own, co-deliver or get Anthropic advice on, what capacity they need, and how we measure their quality and cost\n Design the org. Work with FDE leadership and People on new roles, manager spans and where new headcount lands as the team grows\n Lead cross-functional projects. Take on questions that span Sales, Applied AI, Customer Success, Product and Research, from defining the problem through to a decision and a working process\n Automate with Claude. Use Claude Code and agents to build and run the models, dashboards and workflows this role depends on\n Benefits\n Comprehensive health, dental, and vision insurance for you and your dependents\n Inclusive fertility benefits via Carrot Fertility\n 22 weeks of paid parental leave\n Flexible paid time off and absence policies\n Mental health support for you and your dependents\n Competitive salary and equity packages\n Optional equity donation matching at a 1:1 ratio, up to 25% of your equity grant\n Retirement plans with competitive matching\n Life and income protection plans\n $500/month flexible wellness and time saver stipend\n Commuter benefits\n Annual education stipend\n Home office stipends\n Relocation support for those moving for Anthropic\n Daily meals and snacks in the office\n\nUse AI tools in your own work today and want to push that much further\n Are comfortable working fast with imperfect data and simple processes that you improve as you go\n Understand how a services business makes and loses money: utilization, staffing mix, rates, backlog and margin, and how they connect to customer outcomes\n Have taken an unclear question to a recommendation, a decision and a process that other teams still use\n Earn the trust of senior technical and commercial leaders and can influence them without direct authority\n Have run planning cycles and business reviews for a senior leader and written the materials yourself\n Have worked in strategy and operations, business operations, strategic finance or consulting, including direct work with a professional services, implementation, solutions engineering or forward deployed team\n Are excited about Anthropic\u2019s mission to build AI that is safe and beneficial\n Can build a capacity or staffing model from scratch, explain every assumption in it, and pull the data yourself with SQL\n Experience at an AI, cloud or developer infrastructure company\n Experience in a consumption or usage-based business, including tying services work to product usage\n 10+ years in GTM strategy and operations, business operations or consulting\n Built or managed delivery partner programs, including subcontracting, co-delivery and partner economics\n We encourage you to apply even if you do not believe you meet every single qualification. Not all strong candidates will meet every single qualification as listed. Research shows that people who identify as being from underrepresented groups are more prone to experiencing imposter syndrome and doubting the strength of their candidacy, so we urge you not to exclude yourself prematurely and to submit an application if you\u2019re interested in this work\n Experience preparing materials for executive and board audiences\n Built the operations of a professional services or FDE team through a period of fast growth\n Worked on services pricing, statements of work and deal terms with Finance and Legal\n Enough technical fluency to talk with engineers about how LLM applications are built (agents, evals, MCP)\n Experience with Salesforce and professional services automation (PSA) tools",
+   "salary": "USD 270000-310000 yearly",
+   "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5427938008",
+   "company_meta": {
+    "industry": "Software, Artificial Intelligence / Machine Learning",
+    "size": 1035,
+    "contract_type": "full_time",
+    "experience": 5,
+    "language": "en",
+    "remote_policy": "unknown",
+    "hq_country": "US",
+    "company_website": "https://www.anthropic.com"
+   },
+   "sources": [
+    "Welcome to the Jungle"
+   ],
+   "loc_tag": "Visa/Relocation",
+   "score": 72.3,
+   "reasons": [
+    "AI fit 8/10: Candidate's P&L turnaround, ops leadership, team building, and AI automation expertise align strongly with GTM ops, capacity planning, and commercial modeling. Missing deep services/consulting background, but wedge fits well.",
+    "me office stipends Relocation support for those moving fo"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "3a55e60d0255013d"
+  },
+  {
+   "source": "Wellfound",
+   "title": "Chief of Staff, Founder's Office",
+   "company": "FlowGen Labs",
+   "url": "https://wellfound.com/jobs/4824071-chief-of-staff-founder-s-office",
+   "location": "San Francisco",
+   "remote": false,
+   "posted_at": "2026-10-09T11:58:42+00:00",
+   "description": "## About Us\n\nFlowGen Labs is a frontier enterprise AI company building the zero-touch enterprise: context-aware agents that operate inside highly customized SAP environments at machine speed, grounded in each company\u2019s ontology, live operational data, and operating procedures so complex workflows can run autonomously instead of relying on manual support teams. FlowGen is focused on turning legacy ERP from a system of record into an execution layer for finance and operations. Deployed at Fortune 500 companies across CPG, distribution, high tech, and oil and gas, FlowGen Labs brings together a frontier AI and SAP team from DeepMind, SAP, Meta AI, and Amazon AGI Labs.\n\n## Role Summary\n\nWork directly with the founders to turn FlowGen\u2019s most important company priorities into outcomes. You will create structure from ambiguity, connect decisions across engineering, deployments, sales, and operations, and own the work that needs to happen as we scale.\n\nThis is a hands-on role with broad ownership. You will move comfortably between company strategy and operational detail, identify the real constraint, and remain accountable until the problem is solved. You'll work on problems usually reserved for people with twice your experience, and we'll keep raising the scope as fast as you can take it. You will:\n\n- Drive cross-functional initiatives across hiring, customer delivery, go-to-market, and internal operations. Surface risks early, resolve dependencies, and keep important work moving.\n- Own strategic projects end to end, from framing the problem and evaluating options to driving execution and measuring results.\n- Build the company\u2019s operating cadence: clear priorities, accountable owners, useful metrics, and consistent follow-through on decisions.\n- Be an extension of the founders, driving high-impact initiatives across the company from idea through execution.\n- Build practical systems and use AI tools to automate repetitive work so the team can focus on product and customer outcomes.\n- Take on emerging problems that do not yet have an owner, build a repeatable approach, and hand it off as the team grows.\n\n## What We Are Looking For\n\n- 1+ years of full-time experience in a demanding environment: top consulting, banking, PE/VC, a high-growth startup, or something you founded. A track record matters more than a specific title.\n- You've consistently taken on more than your role asked for, and it showed in what you were trusted with next.\n- Exceptional problem-solving ability and strong business judgment. You can enter an unfamiliar situation, ask incisive questions, and turn an ambiguous problem into a concrete plan.\n- Strong analytical instincts and comfort building financial models, working with messy data, and translating analysis into decisions.\n- Ownership mentality, crisp communication, comfortable deciding with 80 percent information, and follow-through on the details.\n- No job is too small. You'll write the board memo in the morning and fix the onboarding spreadsheet in the afternoon, and you do both well.\n- The ability to earn trust and align business and technical teams, with discretion around confidential company information.\n- Hands-on use of AI tools and real curiosity about enterprise AI, agentic workflows, and how large companies actually operate.\n\nThis is a high-ownership operating role, not an executive assistant role.\n\n## Why Join\n\n- Work directly with the founders and shape how an early-stage frontier enterprise AI company scales.\n- Help define how autonomous agents operate inside the systems that run the world\u2019s largest companies.\n- Direct product and company impact with minimal bureaucracy.\n- A high bar for craft, velocity, accountability, and pragmatic shipping.\n\n## Logistics\n\n- Location: In person, San Francisco Bay Area\n- Employment: Full time\n- Total Compensation: $150,000\u2013$250,000 per year, including base salary and equity. The final package will depend on experience and scope.\n- Visa support and sponsorship available",
+   "salary": "$150k \u2013 $250k",
+   "apply_url": "",
+   "company_meta": {
+    "size": "11-50 employees",
+    "badges": [
+     "Actively Hiring",
+     "Growing fast",
+     "Recently funded"
+    ],
+    "company_url": "https://wellfound.com/company/flowgen-labs"
+   },
+   "sources": [
+    "Wellfound"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 63.8,
+   "reasons": [
+    "AI fit 8/10: Candidate's P&L turnaround, ops leadership, cross-functional team building, and hands-on AI systems work (agentic automation) align closely with Founder's Office scope. Early-stage, high-ownership environment matches wedge perfectly. Enterprise ops context is strong fit.",
+    "junior band (1+ yrs)",
+    "pay $150k \u2013 $250k",
+    "abroad, visa unknown",
+    "abroad (San Francisco), JD silent on visa"
+   ],
+   "family": "Chief of Staff",
+   "extra_links": {},
+   "key": "0318342735951255"
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "title": "General Manager (UK & Ireland)",
+   "company": "Deliverect",
+   "url": "https://www.welcometothejungle.com/en/companies/deliverect/jobs/general-manager-uk-ireland_london_pshbxvoq",
+   "location": "London, GB",
+   "remote": null,
+   "posted_at": "2026-10-11T00:07:52+00:00",
+   "description": "Join Deliverect, a leading software company revolutionizing digital ordering and commerce for restaurants, QSR, grocery, and retail businesses. As the General Manager for the UK & Ireland, you will be responsible for driving commercial performance and market strategy in the region. This hands-on leadership role encompasses new business, account management, partnerships, and customer success. You will lead the regional team, drive major enterprise opportunities, and develop strong customer and strategic partnerships. The position is based in London and requires regular presence in the office.\n\nJoin Deliverect, a market-leading software company transforming how restaurants, QSR, grocery and retail businesses manage digital ordering and commerce\n We are looking for an experienced General Manager, UK & Ireland to lead Deliverect\u2019s commercial performance and market strategy across the region\n This is a broad, hands-on leadership role spanning new business, account management, partnerships and customer success\n You will lead the regional team, drive major enterprise opportunities and ensure we continue to develop strong customers and strategic partnerships\n Based from our London office, you will also provide leadership across the wider UK & Ireland organisation, bringing teams together around clear priorities, performance and market opportunities\n This is a full-time, London based role, with regular presence in Deliverect\u2019s London Office\n Own and execute the UK & Ireland strategy, covering commercial growth, customer satisfaction, partnerships and market development\n Lead teams across New Business, Account Management and Partnerships, setting clear priorities and driving performance\n Lead major enterprise opportunities, RFPs and tenders across restaurant, QSR, grocery, convenience and retail\n Build strong relationships with key customers, driving retention, satisfaction and account growth\n Develop Deliverect\u2019s partner ecosystem, including POS providers, technology partners, delivery platforms and other strategic partners\n Remain hands-on in key opportunities, supporting proposition development, commercial negotiations and deal closure\n Own regional pipeline, forecasting, account planning and customer performance\n Work closely with Product, Marketing, Solutions Engineering, Implementation, Customer Success, Finance and Legal, ensuring UK & Ireland priorities are represented across the business\n Use customer, partner and market feedback to help shape Deliverect\u2019s product and go-to-market strategy\n Provide visible leadership within the London office, including regular UK & Ireland All Hands sessions and broader team alignment\n Coach and develop the regional commercial team, creating clear ownership and accountability\n Represent Deliverect at key customer, partner and industry engagements\n The role has leadership responsibility across New Business, Account Management and Partnerships\n You will combine regional strategy with hands-on execution, while ensuring the UK & Ireland market is strongly represented within Deliverect\u2019s wider global organisation\n\nExperience leading teams across new business, account management and partnerships\n Strong analytical skills across pipeline, forecasting, customer performance and market development\n A hands-on leadership style, able to move between strategy, team leadership and direct commercial involvement\n Proven track record of developing and closing complex enterprise opportunities, including RFP and tender processes\n Collaborative and comfortable working across multiple departments and global teams\n Experience building and developing strategic customer and partner relationships\n Understanding of technology integrations, APIs, POS ecosystems, digital ordering, commerce and/or last-mile delivery\n Strong commercial judgement, balancing new business growth with customer retention and expansion\n Strong commercial leadership experience within B2B SaaS, enterprise technology or a related environment\n Fluency in English is required, with strong written and verbal communication skills being essential",
+   "salary": "",
+   "apply_url": "https://jobs.lever.co/deliverect/424a86ad-73fc-4029-a39c-78b6705b80b2",
+   "company_meta": {
+    "industry": "Software",
+    "size": 463,
+    "contract_type": "full_time",
+    "experience": 3,
+    "language": "en",
+    "remote_policy": "unknown",
+    "hq_country": "US",
+    "company_website": "https://deliverect.com/"
+   },
+   "sources": [
+    "Welcome to the Jungle"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 62.0,
+   "reasons": [
+    "AI fit 7/10: Strong fit: GM-level P&L ownership, team leadership, enterprise sales, partnerships, and cross-functional ops. SaaS B2B aligns well. Not perfect wedge (turnaround/AI focus absent), but plausibly interview-worthy.",
+    "abroad, visa unknown",
+    "abroad (London, GB), JD silent on visa"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "df9723244c74af07"
+  },
+  {
+   "source": "Built In",
+   "title": "Head of AI Strategy & Operations",
+   "company": "Accela",
+   "url": "https://builtin.com/job/head-ai-strategy-operations/11608146",
+   "location": "Basel, KS, USA",
+   "remote": true,
+   "posted_at": "2026-10-10T00:00:00+00:00",
+   "description": "ABOUT THE ROLE Accela is seeking a Head of AI Strategy & Operations to help teams across the company use AI effectively and responsibly. You will shape our enterprise AI strategy, set practical standards, and guide investments that improve how people work and deliver measurable results. As Accela becomes an AI-first company, you will help turn that ambition into everyday practices, useful tools, and stronger employee capabilities. You will work with business and technical leaders to set priorities, support experimentation, and give executives a clear view of progress, costs, and risks. Each function will continue to own its workflows and results. This role combines strategic thinking, practical AI experience, and the ability to bring people together around shared goals. You will work closely with Product, Engineering, IT, Security, Legal, Privacy, GRC, HR, Finance, Procurement, and functional leaders to make responsible AI adoption easier and faster. Functions retain ownership of their workflows, delivery, and outcomes. You own the enterprise strategy, requirements, operating model, and portfolio visibility that help those teams execute consistently. You will partner closely to align enterprise requirements with operational needs and incorporate evidence from that portfolio into enterprise decisions. Responsibilities: Shape AI strategy. Develop Accela\u2019s enterprise AI strategy and investment priorities. Assess the company\u2019s AI capabilities and readiness, and align plans with business goals, available resources, and acceptable risk. Prioritize opportunities. Work with business and technical leaders to identify promising uses of AI. Weigh expected benefits, readiness, data needs, effort, risk, and cost. Define success measures and recommend which initiatives to fund, expand, adjust, or stop. Lead AI governance. Establish clear risk categories, review processes, and approval criteria so teams can move forward responsibly and efficiently. Set practical requirements. Translate legal, regulatory, contractual, and policy obligations\u2014including those related to government customers\u2014into clear requirements for security, privacy, data use, human oversight, and AI evaluation. Clarify ownership and decisions. Define responsibilities and handoffs from early experiments through deployment and retirement. Resolve conflicts between enterprise and functional requirements within your authority, document decisions, and respect existing approval responsibilities. Maintain portfolio visibility. Keep a current company-wide view of AI initiatives, approved tools, owners, investments, dependencies, and risks. Support employee adoption. Provide training suited to different roles, practical guides, templates, office hours, and peer learning. Build an AI champion network and use employee feedback to make approved tools and practices easier to use. Build team capabilities. Partner with functional leaders to address skill gaps, support changing roles, and set AI goals that improve workflows, quality, employee experience, and business results. Guide technology choices. Work with Engineering, IT, Security, and other responsible teams to select approved tools, reduce duplication, and develop reusable capabilities. Evaluate when to build, buy, or configure solutions. Establish technical standards. Partner with implementation teams on access controls, activity records, monitoring, incident response, and ongoing management of AI systems. Test ideas in practice. Use AI-assisted development and targeted prototypes to test assumptions before larger investments. Work closely with teams that build and operate production systems to understand technical constraints and trade-offs. Measure results and costs. Build an executive scorecard covering adoption, business outcomes, quality, reliability, risk, cost, and value. Work with Finance and functional owners to establish baselines, verify benefits, and identify underused capabilities. Lead through collaboration. Build trusted relationships across business and technical teams. Partner closely with the Senior Director, AI Transformation & Operations to align enterprise requirements with operational needs. Lead executive reviews with clear recommendations, decisions, and follow-through. Requirements: 6+ years of experience in AI, AI strategy, or technology strategy, including leadership of complex initiatives involving multiple teams. Experience establishing enterprise AI or technology governance, standards, operating practices, or adoption programs. Practical experience with large language models, retrieval, agents, workflow automation, AI evaluation, and AI-assisted development sufficient to prototype and assess solutions. Ability to prioritize opportunities, turn unclear business problems into actionable requirements, and deliver measurable operational or financial results. Strong communication, facilitation, and negotiation skills, including the ability to explain technical topics clearly, build agreement, and lead without direct authority. Relevant credentials, such as IAPP AIGP, ISO/IEC 42001 Lead Implementer, ISACA AAISM, CRISC, or CGEIT, or equivalent practical experience implementing enterprise AI governance. Preferred Requirements: Experience in enterprise SaaS, GovTech, or another regulated environment. Experience working with security, risk, or compliance teams. Experience building AI champion networks, employee learning programs, or shared internal AI capabilities. ABOUT ACCELA For nearly 20 years, Accela has been an industry leader in designing and delivering government software to improve efficiency, increase citizen engagement and enable the development of thriving communities. Today, citizens are savvy to how services should be delivered, and expect a consistently convenient, openly transparent view into their local government. While government agencies struggle to do more with less, our mission has never been more critical. Accela provides a robust, cloud-based platform of government software solutions that accelerate growth, efficiency, and transparency in communities of all sizes. From planning, to building, to service request management and more, Accela\u2019s SaaS offerings level the playing field for small and medium governments and enable smaller agencies to leverage larger city technologies. Our open and flexible technology helps agencies address specific needs today, while ensuring they are well prepared for the emerging challenges of the future. OUR COMMITMENT TO DIVERSITY, EQUITY, AND INCLUSION Accela believes in developing and nurturing a workplace community where our differences are celebrated, and everyone feels a sense of psychological safety and belonging. Accela is committed to putting resources and attention towards evolving our practices, policies, and philosophies to enable diversity to thrive and to support equity in opportunity for everyone. COMPENSATION AND WELL-BEING The annual base salary range for this full-time position is $240,000-$280,000 (less applicable taxes). The actual annual base salary offered may be adjusted based on a variety of factors, including but not limited to, location, education, skills, training, and experience. In addition to an annual base salary, this position is eligible for an annual bonus target. This is a discretionary bonus awarded based on company and individual goal achievement. Accela\u2019s U.S. team members will receive a generous benefits package consisting of options including flexible time off, comprehensive medical, dental, and vision plans, family planning benefits, 401(k) retirement savings plan with company match, health savings account with company contributions, flexible spending account, life, accident, and disability coverage, business travel insurance, employee assistance programs, and other well-being benefits. Accela is an Equal Opportunity Employer/Affirmative Action Employer and will respond to requests for job accommodations. All qualified applicants will receive consideration for employment without regard to race, sex, color, religion, national origin, protected veteran status, or based on disability, gender identity, and sexual orientation #LI-Remote",
+   "salary": "240K-280K Annually",
+   "apply_url": "",
+   "company_meta": {
+    "seniority": "Senior level",
+    "workplace": "Remote",
+    "company_url": "https://builtin.com/company/accela"
+   },
+   "sources": [
+    "Built In"
+   ],
+   "loc_tag": "Visa/Relocation",
+   "score": 60.0,
+   "reasons": [
+    "AI fit 7/10: Candidate's AI-native ops work and P&L turnarounds align well with enterprise AI strategy & governance leadership. Strong ops and cross-functional skills. Lacks explicit enterprise SaaS/GovTech depth and formal AI governance credentials, limiting fit slightly.",
+    "abroad, visa unknown",
+    "abroad (Basel, KS, USA), JD silent on visa"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "61d7768c16d78096"
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "title": "Chief of Staff (Global Sales)",
+   "company": "Reddit",
+   "url": "https://www.welcometothejungle.com/en/companies/reddit/jobs/chief-of-staff-global-sales_london_gmvsovn7",
+   "location": "London, GB",
+   "remote": null,
+   "posted_at": "2026-10-11T00:15:11+00:00",
+   "description": "Join Reddit as the Chief of Staff for Global Sales, where you will serve as a strategic operator and executive proxy for the EVP of Global Ad Sales. Your role will involve scaling executive attention, accelerating decision-making, and translating strategic priorities into clear execution. You will work closely with various teams to drive global alignment and maintain a seamless operational rhythm. The ideal candidate will have a strong background in sales strategy and operations, exceptional communication skills, and a deep understanding of the business rhythm in a high-growth environment.\n\nAs the Chief of Staff to the EVP of Global Ad Sales, you will serve as a high-leverage strategic operator, executive proxy, and force multiplier across the Global Sales Organization (GSO)\n Your key function is to scale executive attention, accelerate decision velocity, and translate GSO\u2019s highest strategic priorities into clear execution and follow-through.\n The ideal Chief of Staff operates with high EQ to maintain Reddit\u2019s open, collaborative, and accessible culture while ensuring that executive time is prioritized for high-impact drivers\n You will partner closely with Sales Strategy & Operations, regional sales leadership, and cross-functional executive teams to orchestrate a seamless operational rhythm and drive global alignment\n Filter & Route Inquiries: Establish clear operational paths for routine data requests, incident reporting, and tactical items below the executive level, freeing leadership bandwidth for major revenue initiatives\n Executive Proxy & Strategic Alignment: Represent the EVP in key cross-functional leadership forums, planning reviews, and offsites, building bottoms-up consensus and alignment before issues require top-down intervention\n Surface Field Signals: Synthesize customer sentiment, competitive dynamics, and field feedback directly from front-line sales teams to keep executive leadership deeply connected to market realities\n Pre-Frame Executive Decisions: Ensure material revenue proposals and strategic escalations reaching the EVP are pre-framed with clear context and explicit recommendations, allowing leadership to focus on high-order strategic decisions\n Orchestrate Business Cadence: Maintain the global sales operational rhythm, including leadership reviews, quarterly business reviews, strategic offsites, and key team communication forums, ensuring priorities are proactively tracked and fire drills are minimized\n Cross-Functional Alignment with Sales Strategy & Operations: Partner seamlessly with Sales Strategy & Operations by translating strategic outputs into operational workstreams, leadership narratives, and review frameworks\n Executive Communications & Collateral: Drive end-to-end preparation of strategic collateral, executive presentations, board materials, and organizational communications in close coordination with Internal Comms partners\n Track & Report on Key Commercial Initiatives: Track high-priority commercial initiatives and global sales bets, ensuring every key initiative has a clearly defined owner, success metrics, and milestones\n Accountability & Execution: Ensure regional and functional leaders leave executive reviews with clear action items and deadlines; track ongoing performance against overarching organization priorities\n Cross-Functional Initiative Support: Drive alignment and operational support for complex, multi-functional sales initiatives across GTM, Product, Marketing, and SS&O\n Benefits\n Comprehensive health benefits\n Flexible vacation & Reddit global days off\n Family planning funds & 4+ months paid parental leave\n Personal & professional development funds\n Paid volunteer time off\n Workspace & home office benefits\n\nIs organized and can build their own structure\n Is fact-based, and willing to be hypothesis-driven\n Proven track record of managing multiple priorities in a fast-paced environment\n Acts as a force multiplier vs. a barrier to their executive partner\n Results-oriented and committed to driving measurable impact\n Is humble\n Needs limited guidance and no instruction manual\n Deep understanding of the rhythm of the business in a high-growth environment\n Is an optimist\n The Ideal Candidate:\n Is a strong communicator\n Exceptional problem-solving skills, with a proven ability to synthesize complex data/insights and build actionable strategies around the highest impact opportunities\n Outstanding communication and relationship building skills, with the ability to build trust and influence across all levels\n Can effectively communicate with everyone from engineers to sales\n 10+ years of relevant experience in a Sales/revenue/business strategy & operations role within an ad sales organization\n Innovative operator, accustomed to leveraging technology (i.e. AI, tooling), to scale, improve and help the team operate more effectively\n Believes in Reddit\u2019s mission",
+   "salary": "USD 245800-344100 yearly",
+   "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/8249259",
+   "company_meta": {
+    "industry": "Software, Media",
+    "size": 4186,
+    "contract_type": "full_time",
+    "experience": 10,
+    "language": "en",
+    "remote_policy": "unknown",
+    "hq_country": "US",
+    "company_website": "https://www.redditinc.com"
+   },
+   "sources": [
+    "Welcome to the Jungle"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 56.6,
+   "reasons": [
+    "AI fit 7/10: Strong ops/strategy background and P&L leadership align well with CoS mandate to drive execution and alignment. However, this is staff/ops support rather than P&L ownership or revenue leadership\u2014a step down from his GM/Head target level.",
+    "sales/BD-led role",
+    "abroad, visa unknown",
+    "abroad (London, GB), JD silent on visa"
+   ],
+   "family": "Chief of Staff",
+   "extra_links": {
+    "Welcome to the Jungle": "https://www.welcometothejungle.com/en/companies/reddit/jobs/chief-of-staff-global-sales_new-york_gyzqcwum"
+   },
+   "key": "3ed4805062308f33"
+  },
+  {
+   "source": "Built In",
+   "title": "Associate Director, National Performance Strategy & Chief of Staff - Remote",
+   "company": "Optum",
+   "url": "https://builtin.com/job/associate-director-national-performance-strategy-chief-staff-remote/11608233",
+   "location": "Eden Prairie, MN, USA",
+   "remote": true,
+   "posted_at": "2026-10-10T00:00:00+00:00",
+   "description": "Requisition Number: 2379912 For those who want to invent the future of health care, here's your opportunity. We're going beyond basic care to health programs integrated across the entire continuum of care. Join us in making healthcare work better for everyone through people-led, responsible AI while Caring. Connecting. Growing together. Seeking a strategic execution leader and trusted advisor to National Performance leadership. This role combines Chief of Staff responsibilities with enterprise program leadership, driving strategic initiatives across Care at Home related to performance management, care delivery model enhancements, regulatory readiness, governance, and organizational effectiveness. The ideal candidate will bring strong executive partnership skills, enterprise program management expertise, and the ability to influence across a complex national organization. You'll enjoy the flexibility to work remotely * from anywhere within the U.S. as you take on some tough challenges. For all hires in the Minneapolis or Washington, D.C. area, you will be required to work in the office a minimum of four days per week. Primary Responsibilities: Partner with senior leaders to define priorities, facilitate decision-making, and drive execution of strategic objectives Manage leadership operating cadence, including staff meetings, performance reviews, planning sessions, and governance forums Ensure executive decisions are translated into actionable plans with clear ownership, accountability, and timelines Coordinate cross-functional work across Market Operations, Clinical Operations, Product, Reporting & Analytics, Technology, Compliance, Regulatory, Finance, and other business partners Proactively identify and manage risks, issues, dependencies, resource constraints, and competing priorities Ensure initiatives remain aligned with business objectives, regulatory requirements, and operational goals Facilitate monthly and quarterly performance reviews and business operating reviews Drive accountability and performance improvement across national and market teams You'll be rewarded and recognized for your performance in an environment that will challenge you and give you clear direction on what it takes to succeed in your role as well as provide development for other roles you may be interested in. Required Qualifications: 5+ years of experience in strategy, business operations, program management, portfolio management or related leadership roles Experience supporting executive leadership teams and driving organizational priorities Experience using Power BI, SharePoint, and Microsoft Office Suite Experience operating successfully in highly matrixed and rapidly evolving environments Proven advanced program and project management capabilities, including governance, planning, risk management, issue resolution, and stakeholder engagement Proven solid analytical and problem-solving skills with the ability to synthesize complex information into actionable recommendations Proven exceptional written, verbal, and executive communication skills Proven ability to influence and build consensus across multiple levels of leadership without direct authority Preferred Qualifications: Healthcare, managed care, home-based care, care management, population health, or provider operations experience Experience supporting enterprise performance management initiatives Experience supporting regulatory readiness and reporting initiatives Experience leading enterprise transformation and organizational change efforts Experience using Smartsheet, Microsoft Project, and/or Azure DevOps Familiarity with Home & Community Care Delivery, United Care at Home operations, and/or care delivery models of care *All employees working remotely will be required to adhere to UnitedHealth Group's Telecommuter Policy. Pay is based on several factors including but not limited to local labor markets, education, work experience, certifications, etc. In addition to your salary, we offer benefits such as, a comprehensive benefits package, incentive and recognition programs, equity stock purchase and 401k contribution (all benefits are subject to eligibility requirements). No matter where or when you begin a career with us, you'll find a far-reaching choice of benefits and incentives. The salary for this role will range from $112,700 - $193,200 annually based on full-time employment. We comply with all minimum wage laws as applicable. Application Deadline: This will be posted for a minimum of 2 business days or until a sufficient candidate pool has been collected. Job posting may come down early due to volume of applicants. At UnitedHealth Group, our mission is to help people live healthier lives and help make the health system work better for everyone. Together, we are shaping the future of healthcare by harnessing technology and innovation to make care simpler to navigate, more affordable and more connected for the people we serve. We are committed to creating an inclusive workplace where everyone feels welcomed, valued, heard and respected, empowering people to bring their authentic selves to work and strengthening our collective impact through diverse talents, backgrounds, experiences and perspectives. UnitedHealth Group and its affiliated brands are an Equal Employment Opportunity employer under applicable law and qualified applicants will receive consideration for employment without regard to race, national origin, religion, age, color, sex, sexual orientation, gender identity, disability, or protected veteran status, or any other characteristic protected by local, state, or federal laws, rules, or regulations. UnitedHealth Group and its affiliated brands are a drug-free workplace. Candidates are required to pass a drug test before beginning employment.",
+   "salary": "113K-193K Annually",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Artificial Intelligence \u2022 Big Data \u2022 Healthtech \u2022 Information Technology \u2022 Machine Learning \u2022 Software \u2022 Analytics",
+    "seniority": "Senior level",
+    "workplace": "Remote",
+    "company_url": "https://builtin.com/company/optum"
+   },
+   "sources": [
+    "Built In"
+   ],
+   "loc_tag": "Visa/Relocation",
+   "score": 55.5,
+   "reasons": [
+    "AI fit 6/10: Chief of Staff + strategy ops at Director level aligns with candidate's leadership/execution profile. Healthcare domain is new; lacks Care at Home specifics, but ops-scale and cross-functional influence match well.",
+    "abroad, visa unknown",
+    "abroad (Eden Prairie, MN, USA), JD silent on visa"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "7df44393078d0eb7"
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "title": "Chief of Staff (Office of the President)",
+   "company": "Cardless",
+   "url": "https://www.welcometothejungle.com/en/companies/cardless/jobs/chief-of-staff-office-of-the-president_san-francisco_zvnu2chk",
+   "location": "San Francisco, US",
+   "remote": false,
+   "posted_at": "2026-10-11T00:06:39+00:00",
+   "description": "Join our team as the Chief of Staff in the Office of the President. You will work closely with the founder and president, tackling complex interdisciplinary problems to ensure the company's success. Your journey will begin with shadowing the founder to gain a deep understanding of the business, followed by taking on increasingly challenging problems across the organization. This is an individual contributor role for those looking to enhance their problem-solving skills and learn leadership skills.\n\nYou will work extremely closely with, and act as a force multiplier to the founder and president: taking on our hardest, most complex, most interdisciplinary problems\u2026 to make sure the company runs well and wins!!\n First day: Welcome to the team. \ud83d\udc4b\n Shadowing: Shadow the founder to understand how the company works, and rapidly accumulate context on our business. You\u2019ll join exec team meetings, external pitches, interviews, product workshops \u2013 travel to visit partners and customers, and go very very deep on the most important problems\n Solve your first problem: You\u2019ll eventually get bored and feel compelled to dive in and start solving problems. At this stage you take on your first problem and solve it. This could be anything across the business\u2026 rebuilding an operational or product process, designing a new product feature, creating a new business line, etc\u2026\n Take on harder and harder problems: You\u2019ll continue operating as a problem solver across the business, and as you become formidable, the problems will grow more complicated and more impactful. Over time, you may fall in love with a specific part of the company and move into it full-time, or help us launch a new business line, or even (if /when the time is right) leave to start a company!\n This is an IC role. If you\u2019re looking to become a very effective problem solver, and learn founder leadership skills, this could be the right place!\n We plan to hire multiple CoS\u2019in the company. If it\u2019s important to you to be the only person in this role at the company, this role is not for you. However, we run our team lean, to ensure a very healthy opportunity: people ratio so opportunity will still abound!\n We work very hard \u2013 long hours, often on weekends (often on Sundays but never on Saturdays)\n Benefits\n \ud83d\udcb8 Competitive salaries, equity, and a 401(k) plan\n \ud83c\udfe5 Top-of-the-line healthcare (medical, vision, and dental), with 100% primary coverage and 75% dependent coverage for medical\n \ud83c\udf34 Unlimited paid time off, with a minimum of 15 days off per year\n \ud83d\udc76 Parental leave for birthing and non-birthing parents\n \u2708\ufe0f Team trips & offsites\n For in-office employees:\n \ud83c\udf71 Catered lunch at the office every day, plus plenty of snacks & drinks\n \ud83d\ude8e $250/month commuter assistance for public transit or our parking garage\n For remote employees:\n \ud83d\udda5\ufe0f $500 remote setup stipend to help you do your best work\n\nHumility\n You use writing as a tool to think precisely and clarify messy problems\n Intellectual vitality, you are endlessly curious about how to build a great business, and more broadly, how the worlds of finance and technology work\n Extremely driven \u2013 motivated to build an amazing company and an incredible career, because you love seeing what you\u2019re capable of\n Analytical and not afraid of data, but also able to think intuitively\n Move quickly and take ownership, by default. You feel pain when something isn\u2019t working well and an almost compulsive desire to fix it\n Technical. It\u2019s a way of thinking, not a store of knowledge (especially these days)\n 5+ years experience doing hard things: this could be through any of a wide range of experiences: consulting, banking, engineering, product, operating, founding a company, taking over a family business, etc\u2026",
+   "salary": "USD 150000-235000 yearly",
+   "apply_url": "https://jobs.ashbyhq.com/cardless/dd3ece39-47ea-4947-83c4-70b7636f20af",
+   "company_meta": {
+    "industry": "Finance",
+    "size": 54,
+    "contract_type": "full_time",
+    "experience": 5,
+    "language": "en",
+    "remote_policy": "no",
+    "hq_country": "US",
+    "company_website": "https://www.cardless.com/"
+   },
+   "sources": [
+    "Welcome to the Jungle"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 55.0,
+   "reasons": [
+    "AI fit 6/10: Chief of Staff role overlaps with candidate's Founder's Office/Strategy & Ops target and problem-solving strength, but lacks P&L ownership and turnaround focus he excels at. IC role, not Head-level.",
+    "abroad, visa unknown",
+    "abroad (San Francisco, US), JD silent on visa"
+   ],
+   "family": "Chief of Staff",
+   "extra_links": {},
+   "key": "0f30d72cf103805b"
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "title": "Senior Manager of Customer Strategy & Operations (East Coast)",
+   "company": "SentinelOne",
+   "url": "https://www.welcometothejungle.com/en/companies/sentinelone/jobs/senior-manager-of-customer-strategy-operations-east-coast_new-york_nuwjoz5u",
+   "location": "New-York, US",
+   "remote": true,
+   "posted_at": "2026-10-11T00:16:30+00:00",
+   "description": "Join SentinelOne as a Senior Manager of Customer Strategy & Operations. In this role, you will serve as a strategic and operational right hand to the Sr. Director of Customer Strategy & Operations, driving high-priority initiatives, owning business intelligence and planning, and supporting the integrated services strategy. You will have a direct impact on SentinelOne's growth and operational efficiency. The ideal candidate will have strong analytical and financial acumen, proven cross-functional execution skills, and the ability to operate as an extension of the CCO Office and functional leadership.\n\nWe\u2019re looking for people who are relentlessly curious and committed to continuous learning. AI is reshaping every function across our business, and we enable every team member, regardless of role or level, to build fluency in AI tools and concepts. Those who thrive here actively seek out new solutions, experiment thoughtfully, and apply what they learn to drive better, faster, smarter outcomes\n As a Senior Manager, Customer Strategy & Operations, you will be tasked with serving as a strategic and operational right hand to the Sr. Director of Customer Strategy & Operations, moving fluidly between business intelligence, cross-org program execution, strategy support, and executive decision prep\n This leader will have a direct impact on SentinelOne\u2019s growth and operational efficiency by driving the highest-priority functional initiatives, owning business intelligence and planning, and supporting the integrated services strategy across internal teams, customers, and the partner ecosystem\n Drive the highest-priority initiatives across the organization, ensuring work that crosses teams and functions does not stall between orgs; act as an extension of the functional leaders and Customer Strategy & Operations Team, helping prep decisions, frame trade-offs, solve problems that span multiple organizations, and keep leadership focused on what matters most across functions, such as renewals, customer experience, and detection and engineering; drive evaluation, decisioning, and implementation of tooling, automation, and AI, partnering with IT, Product, Engineering, and functional leaders to move from assessment to adoption; and support strategic initiative execution by coordinating cross-functional resources and activities, tracking milestones against plans, and ensuring alignment across services, product, and partner priorities\n Own business analysis and intelligence across key functional areas, including metrics and OKRs, performance tracking, root-cause analysis, and executive follow-up on gaps and opportunities; lead strategic planning and quarterly project management for priority initiatives, ensuring alignment between roadmap commitments, resource allocation, and business outcomes; and own revenue allocation and margin blending analysis for staff and non-staff resources, providing the financial visibility leadership needs to make informed investment and headcount decisions\n Support initiatives that span Services & Partners, Renewals & NRR, and Customer Intelligence & Communications, driving coordination, tracking progress, and escalating blockers; help surface insights and recommendations by synthesizing feedback from the Field, Channel, and Customers alongside key metrics to identify inflection points requiring pivots or enhancements; and support partnership strategy and go-to-market execution by helping evaluate existing partnerships, track prospective growth options, and coordinate activities that align with SentinelOne\u2019s product and services goals\n Partner with leaders to translate key organizational initiatives into OKRs and KPIs, establishing measurement frameworks and a cadence of reporting on progress; and provide clear executive-level reporting on initiative progress, business impact, risks, and decisions required, synthesizing data into narratives that drive action\n Build and maintain the operating cadence for the Customer Strategy & Operations function, including executive updates, operating reviews, decision logs, and initiative tracking; develop and refine frameworks, business cases, and analyses that enable the Sr. Director and CCO leadership to make faster, better-informed decisions; and communicate requirements for change effectively and quickly, in alignment with broader corporate goals and culture\n Take ownership over outcomes and continuously identify a better way of doing things where applicable; and identify operational friction and recurring failure points across the CX organization, translating those insights into process, tooling, or organizational improvements\n Benefits\n Medical, dental, and vision coverage\n Employee assistance program\n Gym reimbursement\n Incentive-based challenges\n Mental health and mindfulness\n Unlimited Time Off\n Grandparent Leave\n Volunteer Time Off\n Paid Sick Time\n Paid Holidays\n 16 weeks Gender-Neutral Parental Leave\n Restricted Stock Unit Program\n Flexible Spending Accounts\n Life Insurance\n Short and Long Term Disability Insurance\n 401K\n Team building activities\n Celebrations and social gatherings\n Community volunteering events\n Global all hands and local town hall events\n\nThe ideal candidate will bring strong analytical and financial acumen, proven cross-functional execution skills, and the ability to operate as an extension of the CCO Office and functional leadership\n Bachelor\u2019s degree or equivalent experience\n Strong analytical and financial acumen with demonstrated experience building business cases, financial models, margin analyses, and data-driven recommendations for senior leadership\n Strong project management skills, with the ability to prioritize tasks and meet deadlines in a fast-paced environment\n Experience operating as a strategic partner to senior leaders, including preparing executive decisions, framing trade-offs, and synthesizing complex operational data into clear recommendations\n Experience working closely with Services, Renewals, Sales, and Business Strategy organizations\n Excellent communication, interpersonal, and problem-solving skills, with the ability to effectively influence and collaborate with stakeholders at all levels\n Demonstrated ability to drive cross-functional initiatives across multiple organizations without direct authority, building alignment, tracking execution, and escalating effectively\n 7 or more years of experience in business operations, strategy, business intelligence, program management, management consulting, or a comparable role within a technology or SaaS company\n Knowledge of market research and data analysis techniques, with the ability to translate metrics into strategic insights\n Experience with tooling, automation, or AI evaluation and implementation within customer-facing or operational organizations",
+   "salary": "USD 164000-226000 yearly",
+   "apply_url": "https://www.sentinelone.com/jobs/?gh_jid=8005682003",
+   "company_meta": {
+    "industry": "Software, Artificial Intelligence / Machine Learning",
+    "size": 2800,
+    "contract_type": "full_time",
+    "experience": 5,
+    "language": "en",
+    "remote_policy": "fulltime",
+    "hq_country": "US",
+    "company_website": "https://www.sentinelone.com"
+   },
+   "sources": [
+    "Welcome to the Jungle"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 48.9,
+   "reasons": [
+    "AI fit 6/10: Candidate has strong P&L, ops, cross-functional leadership, and AI automation experience. Role emphasizes strategy, analytics, and ops execution\u2014adjacent to his wedge. However, this is support-staff-to-leadership rather than P&L ownership, and lacks his turnaround/0-to-1 launch focus.",
+    "manager-level title",
+    "abroad, visa unknown",
+    "abroad (New-York, US), JD silent on visa"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "5140b9bd7463f1ba"
+  }
+ ],
+ "backlog": [
+  {
+   "source": "Hiring Cafe",
+   "title": "General Manager",
+   "company": "Hyatt Regency",
+   "url": "https://hiring.cafe/job/zw0oerolu1f3tywo",
+   "location": "Porvorim, Goa, India",
+   "remote": false,
+   "posted_at": "2026-10-10T09:59:46.446000+00:00",
+   "description": "This leader cultivates a culture that blends care with curiosity and genuine connection. They drive performance through disciplined execution, teamwork, and a commitment to thoughtful service. They uphold the promise of dependable and welcoming hospitality across every interaction to achieve service excellence, colleague engagement, profitability and brand reputationOperational Excellence & Guest Experience :Ensure the hotel delivers seamless, high-quality, and service-focused experiences across a broad range of full-service operations, including rooms, F&B, meetings and events that reflect Hyatt\u2019s brand standards.Talent Development : Lead a people-first culture that attracts, develops, engages and retains top talent so they can be their best.Owner Relations : Build and maintain strong relationships with ownership, ensuring transparency, trust, and alignment on strategic direction and financial outcomes.Financial Leadership : Own the hotel\u2019s full P&L with direct accountability for key metrics such as revenue, GOP etc. Lead the annual budget and rolling forecast, actively manage variances and lead team in proactively taking timely actions to deliver financial targets.Brand Integrity : Ensure the hotel delivers reliable, welcoming, and high-quality experiences across all colleague and guest touchpoints in line with the brand standards and positioningCommercial Strategy : Drive market positioning, brand recognition, and revenue growth through innovative strategies and brand-centric leadership.Compliance & Sustainability : Ensure adherence to all operational, safety, and sustainability standards, protecting the wellbeing of colleagues and guests. Ensure compliance with Hyatt\u2019s ethics and compliance policy.\nProven leadership in full-service / upper-upscale hotels known for operational excellence, service consistency, and guest satisfactionStrong financial acumen with a demonstrated ability to balance operational efficiency and guest experience.Success in elevating guest satisfaction, brand sentiment, and owner relationsAdditional leadership experience from taskforce, project hotel openings, rebranding or repositioning within the full-service segment is an advantageExperience across multiple disciplines, brands and sizes of hotels, demonstrating strategic agility and cultural sensitivity is highly preferredGlobal exposure through leading in diverse cultural contexts with fluency in local relevance and international standards is highly preferred Job Details\nPrimary Location: IN-Goa, Hyatt Regency Goa Porvorim\nJob Level: General Manager, Full-time\nPay Basis: Yearly, Indian Rupee (INR)",
+   "salary": "",
+   "apply_url": "https://tas-hyatt.taleo.net/careersection/1/jobdetail.ftl?job=GOA001455&lang=en",
+   "company_meta": {
+    "visa_sponsorship": false,
+    "relocation": false,
+    "worldwide_ok": false,
+    "workplace_countries": [
+     "IN"
+    ],
+    "workplace_type": "Onsite",
+    "seniority": "Senior Level",
+    "role_type": "People Manager",
+    "job_category": "Business Operations",
+    "stage": "IPO",
+    "size": 50000,
+    "industry": "Hotels & Resorts, Restaurants, Real Estate",
+    "funding": {
+     "type": "IPO",
+     "year": 2009
+    },
+    "hq_country": "US",
+    "founded": 1957,
+    "tagline": "A full-service hotel brand delivering dependable and welcoming hospitality.",
+    "website": "hyatt.com",
+    "requirements_summary": "Proven leadership in full-service or upper-upscale hotels, strong financial acumen, success in elevating guest satisfaction and owner relations, and experience across multiple disciplines and brands."
+   },
+   "sources": [
+    "Hiring Cafe"
+   ],
+   "loc_tag": "India",
+   "score": 60.8,
+   "reasons": [
+    "AI fit 3/10: Candidate is a P&L operator and business leader, but hospitality hotel GM requires deep domain expertise in rooms, F&B, events operations, and guest service standards that candidate lacks. Wedge misaligned."
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "ec40cb8e33ffb578"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "Business Head - Sales - Employee Benefits - Insurance Broking Firm",
+   "company": "Zecruit",
+   "url": "https://www.iimjobs.com/j/business-head-sales-employee-benefits-insurance-broking-firm-1739059",
+   "location": "Bangalore",
+   "remote": false,
+   "posted_at": "2026-10-10T10:56:40.547000+00:00",
+   "description": "Experience: 5-10 Yrs\nJob description\n\nBusiness Head (Sales) - Employee Benefits\n\nLocation: Bangalore (On-site)\n\nThe Role\n\nWe're looking for a Business Head (Sales) - Employee Benefits to own and scale Mid-Market and Enterprise sales business. This is a high-impact leadership role responsible for building a predictable, high-performing revenue engine across accounts with annual premiums ranging from INR 50 lakh to INR 10 crore.\n\nYou'll be responsible for executing and running a predictable sales motion, driving a team of 8 to 15 business development managers. We are looking for someone who values process orientation, CRM hygiene, and deep domain knowledge of employee benefits insurance.\n\nThe role requires a strong understanding of Employee Benefits, deep insurer and enterprise relationships, and the ability to combine strategic leadership with strong execution. You should be meticulous in excel, CRM, running team stand-ups, and being organized with work.\n\nYou'll work closely with Marketing, Placement, Product, Client Success, and Revenue Operations to build a scalable sales organisation and strengthen its position in the enterprise market. Success in this role is measured by revenue growth, target achievement, ensuring input metrics that drive revenue, team performance, and the ability to consistently win high-value mid-market (30L - 3Cr GWP) and enterprise accounts (3Cr - 10Cr GWP).\n\nWhat You'll Own\n\n- Revenue and Business Growth: Own the Mid-Market and Enterprise Employee Benefits revenue charter and drive consistent, profitable growth.\n\n- Sales Strategy: Define and execute the go-to-market strategy, target account approach, sales processes, and revenue plans for the segment.\n\n- Enterprise Sales: Lead strategic and high-value opportunities, from solutioning and placement strategy through commercial negotiations and closure.\n\n- Sales Organisation: Build, lead, and scale a high-performing team of SDRs and AEs with clear goals, accountability, and performance rhythms.\n\n- Sales Engine: Build a predictable sales engine across prospecting, pipeline management, forecasting, conversion, and closure, with strong CRM discipline.\n\n- Team Coaching: Coach the team on consultative selling, enterprise deal strategy, negotiation, stakeholder management, and account planning.\n\n- Strategic Relationships: Build strong relationships with CHROs, HR Heads, CFOs, insurers, and other key stakeholders across the ecosystem.\n\n- Cross-functional Leadership: Work closely with Marketing, Placement, Product, Client Success, and Revenue Operations to improve deal outcomes, customer experience, and revenue growth.\n\n- Market and Expansion: Identify market opportunities, competitive insights, and cross-sell opportunities across Employee Benefits and relevant commercial insurance lines.\n\nWhat We're Looking For\n\n- 5 - 10+ years of experience in the insurance broking industry, with at least 2+ years in sales leadership or enterprise sales.\n\n- Strong experience in Employee Benefits, particularly in acquiring and closing Mid-Market and Enterprise accounts.\n\n- Demonstrated experience independently closing multiple large Employee Benefits accounts with annual premiums in the INR 5 - 20 crore+ range.\n\n- Proven track record of consistently achieving and exceeding annual revenue targets and building a high-performing sales organisation.\n\n- Experience managing and developing a sales team of 10 - 20+ members, with the ability to establish strong performance and accountability mechanisms.\n\n- Deep relationships with private and public sector insurers, along with a strong understanding of placement, pricing, underwriting, claims, and portfolio dynamics.\n\n- Strong network among CHROs, HR Heads, CFOs, Finance leaders, and other enterprise decision-makers.\n\n- Strong understanding of modern CRM systems, sales technology, sales analytics, and marketing automation, with the ability to use data to drive sales decisions.\n\n- Excellent consultative selling, negotiation, executive communication, stakeholder management, and strategic account management skills.\n\n- Experience across Non-EB insurance lines such as Liability and Property is a plus, particularly for driving cross-sell opportunities.\n\n- Strong bias for action, operational rigour, ownership, and the ability to operate effectively in a high-growth environment.\n\nWhy This Role\n\n- Own a business, not just a sales target, shape the strategy and scale Mid-Market and Enterprise Employee Benefits business.\n\n- Build a high-performing sales organisation i.e hire, coach, and lead a team of some of the strongest sales talent in the industry.\n\n- Work on high-value enterprise accounts and build relationships with leading companies and senior decision-makers across India.\n\n- Partner directly with senior leadership and have a meaningful influence on growth strategy and go-to-market.\n\n- Significant earning potential through a combination of fixed compensation, performance incentives, and ESOPs.\n\n- Be part of a technology-first insurance brokerage transforming how businesses buy and manage Employee Benefits.\n\nHow We'll Measure Success (First 6 - 12 Months)\n\n- Achievement of Mid-Market and Enterprise revenue targets.\n\n- Growth in new business revenue and overall contribution from the Employee Benefits vertical.\n\n- Number and value of new strategic enterprise and mid-market accounts acquired.\n\n- Quality, size, and predictability of the sales pipeline.\n\n- Improvement in pipeline-to-revenue conversion and sales cycle efficiency.\n\n- Forecast accuracy and CRM discipline across the sales organisation.\n\n- Productivity, performance, and ramp-up of the SDR and AE teams.\n\n- Successful hiring, development, and retention of high-performing sales talent.\n\n- Growth in average deal size and strategic account penetration.\n\n- Contribution to cross-sell opportunities across Employee Benefits and other relevant insurance lines.\n\n- Development of a scalable and repeatable sales engine that can support sustained growth beyond the first year.\nSkills: Sales, Corporate Sales, B2B Sales, Sales Head, Business Head, P&L, Sales Strategy, BFSI Sales",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Financial Services (Broking)",
+    "posted_by": "consultant",
+    "rating": 3.8,
+    "domain": "zecruit.ai",
+    "recruiter": "Shalini Pandey (Talent Acquisition Specialist)",
+    "applicants": 8
+   },
+   "sources": [
+    "IIMJobs",
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 56.8,
+   "reasons": [
+    "AI fit 4/10: Candidate has P&L and team leadership, but lacks insurance broking domain expertise and deep enterprise sales credentials. This is a specialist sales-leadership role requiring deep EB/insurance knowledge he doesn't have.",
+    "sales/BD-led role",
+    "junior band (2+ yrs)"
+   ],
+   "family": "Business Head",
+   "extra_links": {
+    "Naukri": "https://www.naukri.com/job-listings-business-head-sales-employee-benefits-zecruit-bengaluru-5-to-10-years-101026014220",
+    "IIMJobs": "https://www.iimjobs.com/j/business-head-sales-employee-benefits-insurance-broking-firm-1739059"
+   },
+   "key": "952e1db3488ad54d"
+  },
+  {
+   "source": "Naukri",
+   "title": "Head of Operations- PMS/AIF",
+   "company": "Intellectual Capital Hr Consulting",
+   "url": "https://www.naukri.com/job-listings-head-of-operations-pms-aif-intellectual-capital-hr-consulting-mumbai-10-to-20-years-081026940366",
+   "location": "Mumbai",
+   "remote": false,
+   "posted_at": "2026-10-08T12:13:46.974000+00:00",
+   "description": "Experience: 10-20 Yrs\nDegree in finance,Business Administration,or related field. . - Relevant experience in PMS back office. - In-depth knowledge of financial regulations and compliance. - Proven track record of managing operational teams. - Excellent communication and organizational skills. - Strong analytical and problem-solving abilities\nDegree in finance or related field with experience in PMS back office and expertise in Wealth Spectrum software\nOversee PMS back-office functions, ensure error-free financial transactions, manage regulatory compliance, coordinate teams, and handle escalations\nSkills: PMS Operations, Aif Operations, Back Office Operations, Backend Operations",
+   "salary": "\u20b925-40 LPA",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Recruitment / Staffing",
+    "posted_by": "consultant",
+    "hiring_for": "Intellectual Capital HR Consulting"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 54.1,
+   "reasons": [
+    "AI fit 2/10: Role requires deep PMS/AIF back-office and financial compliance expertise. Candidate is a P&L and business strategy leader, not a financial operations specialist. Misaligned function and domain credentials.",
+    "pay \u20b925-40 LPA"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "1c79a6ab9fdefbb5"
+  },
+  {
+   "source": "Built In",
+   "title": "Business Head",
+   "company": "Weekday, Inc.",
+   "url": "https://builtin.com/job/business-head/11607866",
+   "location": "Gurugram, Haryana, IND",
+   "remote": false,
+   "posted_at": "2026-10-10T00:00:00+00:00",
+   "description": "\ud835\udde7\ud835\uddf5\ud835\uddf6\ud835\ude00 \ud835\uddff\ud835\uddfc\ud835\uddf9\ud835\uddf2 \ud835\uddf6\ud835\ude00 \ud835\uddf3\ud835\uddfc\ud835\uddff \ud835\uddfc\ud835\uddfb\ud835\uddf2 \ud835\uddfc\ud835\uddf3 \ud835\ude01\ud835\uddf5\ud835\uddf2 \ud835\uddea\ud835\uddf2\ud835\uddf2\ud835\uddf8\ud835\uddf1\ud835\uddee\ud835\ude06'\ud835\ude00 \ud835\uddf0\ud835\uddf9\ud835\uddf6\ud835\uddf2\ud835\uddfb\ud835\ude01\ud835\ude00 \ud835\udde6\ud835\uddee\ud835\uddf9\ud835\uddee\ud835\uddff\ud835\ude06 \ud835\uddff\ud835\uddee\ud835\uddfb\ud835\uddf4\ud835\uddf2: \ud835\udde5\ud835\ude00 \ud835\udfef\ud835\udfec\ud835\udfec\ud835\udfec\ud835\udfec\ud835\udfec\ud835\udfec - \ud835\udde5\ud835\ude00 \ud835\udff0\ud835\udfec\ud835\udfec\ud835\udfec\ud835\udfec\ud835\udfec\ud835\udfec (\ud835\uddf6\ud835\uddf2 \ud835\udddc\ud835\udde1\ud835\udde5 \ud835\udfef\ud835\udfec-\ud835\udff0\ud835\udfec \ud835\udddf\ud835\udde3\ud835\uddd4) Experience: 15+ yrs Location: Gurgaon, Haryana, India Job Type: Full-time We are looking for a strategic and commercially driven Business Head \u2013 Commercial Interiors & Interior Architecture to lead business growth, project delivery, client relationships, and operational excellence. The role requires a strong combination of business leadership, commercial acumen, design understanding, and project management expertise within the commercial interiors industry. The ideal candidate will have a proven track record of driving revenue, developing strategic client relationships, managing large-scale interior projects, and building high-performing teams. This position offers the opportunity to shape business strategy, strengthen market presence, and deliver high-quality commercial interior solutions aligned with client objectives. Requirements Key Responsibilities Develop and execute business strategies to drive revenue growth, profitability, and market expansion in commercial interiors and interior architecture . Identify new business opportunities across corporate offices, workplaces, commercial establishments, and other relevant segments. Build and maintain relationships with corporate clients, architects, consultants, developers, and decision-makers. Lead client acquisition, presentations, proposal development, commercial negotiations, and contract closures. Oversee the complete project lifecycle, including client briefing, design conceptualisation, space planning, budgeting, design development, execution, and handover. Ensure interior architecture and design solutions align with client requirements, functionality, aesthetics, technical feasibility, and brand guidelines. Review project estimates, BOQs, tender documents, vendor quotations, budgets, and commercial proposals to maintain cost efficiency and profitability. Monitor project schedules, resource allocation, procurement, quality, and execution standards across multiple engagements. Collaborate with design, engineering, procurement, project management, and site execution teams to ensure seamless project delivery. Establish and monitor business performance metrics, revenue targets, project margins, cost controls, and client satisfaction. Lead, mentor, and develop high-performing teams across business development, design, and project execution. Identify operational improvements, strengthen internal processes, and implement scalable systems for business growth. Stay informed about commercial interior design trends, workplace strategies, materials, technologies, and evolving client expectations. Manage project risks, resolve escalations, and ensure adherence to contractual commitments, safety requirements, and applicable standards. What Makes You a Great Fit 15+ years of professional experience in commercial interiors, interior architecture, workplace design, or related sectors, with substantial business leadership exposure. Proven experience leading business operations, driving revenue growth, and managing large commercial interior projects. Strong understanding of commercial interiors, interior architecture, space planning, materials, finishes, and construction methodologies . Demonstrated expertise in business development, enterprise client acquisition, commercial negotiations, and strategic account management. Strong financial acumen, including project costing, budgeting, BOQs, margin management, and profitability analysis. Experience managing multidisciplinary teams and coordinating design, procurement, and execution functions. Excellent leadership, communication, presentation, and stakeholder-management skills. Ability to balance design quality, commercial objectives, operational efficiency, and timely project delivery. Strong strategic thinking, problem-solving capabilities, and a results-oriented approach. A degree in Interior Design, Interior Architecture, Architecture, Civil Engineering, or a related discipline is preferred.",
+   "salary": "3M-4M Annually",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Artificial Intelligence \u2022 HR Tech \u2022 Professional Services \u2022 Software",
+    "seniority": "Expert/Leader",
+    "workplace": "On-site",
+    "company_url": "https://builtin.com/company/weekday-inc"
+   },
+   "sources": [
+    "Built In"
+   ],
+   "loc_tag": "India",
+   "score": 53.6,
+   "reasons": [
+    "AI fit 2/10: Commercial interiors requires 15+ years sector experience, design/architecture credentials, and interior project expertise. Candidate's edtech/AI ops background doesn't translate to this specialized domain."
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "086acbc5afb6608a"
+  },
+  {
+   "source": "Naukri",
+   "title": "Urgent Hiring - (General Manager - Preowned Cars)",
+   "company": "Bhatia & Co",
+   "url": "https://www.naukri.com/job-listings-urgent-hiring-general-manager-preowned-cars-bhatia-co-bhilwara-10-to-15-years-250926036296",
+   "location": "Bhilwara",
+   "remote": false,
+   "posted_at": "2026-10-08T07:28:49.124000+00:00",
+   "description": "Experience: 10-15 Yrs\nManage used car sales, lead teams, drive business development, procure and evaluate vehicles, manage pricing, stock and customer relationships, execute marketing strategies, improve profitability and reporting. \nTo Apply: 7300012352Experienced used-car sales professional with strong team leadership, vehicle evaluation, pricing, procurement, customer handling, business development, stock management and profitability skills.\nMBA/Graduate with 10-15 years experience in used car sales as GM/DGM, skilled in evaluation, pricing, negotiation, and business development\nManage used car sales, lead team, handle procurement, pricing, evaluation, customer relations, stock, marketing, profitability, and reporting to ensure growth and satisfaction\nSkills: Used Car Sales, Team Handling, Pricing & Negotiation, Stock Management, Customer Relationship Management, Sales Management, Business Development, Vehicle Evaluation, Sales Reporting, Vehicle Procurement",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Automobile (Automobile Dealers)",
+    "rating": "3.7",
+    "reviews": "67"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 50.2,
+   "reasons": [
+    "AI fit 2/10: Candidate is a P&L/ops/category leader, not a used-car sales specialist. Role requires deep automotive retail domain expertise he lacks."
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "b5ddf5316f313741"
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "title": "Strategy & Operations Lead",
+   "company": "Snap Inc.",
+   "url": "https://www.welcometothejungle.com/en/companies/snap-inc/jobs/strategy-operations-lead_santa-monica_ys2iz6k7",
+   "location": "Santa Monica, US",
+   "remote": false,
+   "posted_at": "2026-10-11T00:16:48+00:00",
+   "description": "Join Snap as a Strategy & Operations Lead, where you will own the support content program and its various surfaces, including the Snapchat Support help center and in-app support. You will define the roadmap, run the operating rhythm, and ensure the quality and reliability of these experiences. This is a hands-on role that requires building, configuring, testing, and troubleshooting systems. You will also be responsible for operating support chatbots, maintaining platform governance, and defining success measures for the program.\n\nWe\u2019re looking for a Lead, Strategy & Operations to join Snap! As a member of the Platform Operations team, you will own the support content program and the surfaces it runs on end to end, including the Snapchat Support help center, in-app support surfaces, support chatbots and AI agents, and the underlying support platform\n You\u2019ll define the roadmap, run the operating rhythm, and own the quality and reliability of these experiences, with the goal of improving support content discovery and resolving Snapchatter issues at scale\n This is a hands-on operating role: you won\u2019t just plan the work, you\u2019ll build, configure, test, and troubleshoot the systems that deliver it\n Own the roadmap for help center, in-app, and chatbot support content, and write, edit, and publish content for product launches, policy changes, and workflow updates while maintaining the style guide and taxonomy\n Own and improve the AI-assisted authoring workflow and internal tooling the content program runs on, and define where automation should scale to improve leverage, speed, and quality\n Operate support chatbots and ticketing systems in production: author and optimize answer flows, troubleshoot bot behavior, routing, alerting, and integrations, and act as a first responder during incidents\n Support and quality-assure automations tied to credential validation, account access, authentication flows, and support intake forms, and tune automated ticket handling in partnership with Platform Operations teams\n Own regulatory support flows and form governance, including intake and reporting forms, escalation and appeals paths, and regional launches, translating legal and policy requirements into durable, auditable operating models with Legal and Policy\n Maintain platform governance and integration hygiene: integration upkeep, authentication and token migrations, admin and configuration hygiene, email alias governance, and access management\n Run the sprint and backlog cadence, recurring reviews and readouts, and change communications that keep cross-functional partners aligned on what is changing, when, and why\n Define success measures for the program and be accountable for measurable improvements in content discovery, self-serve resolution, automation rate, quality, and reliability\n Benefits\n Up to 28 weeks of parental leave and return-to-work program\n Adoption, surrogacy, infertility, and fertility preservation benefits\n Backup child care coverage, center-based care support, & caregiver assistance\n Dependent Daycare Flexible Spending Account\n Lactation rooms (based on office location) and breastmilk shipping coverage\n Services to support your path to parenthood & beyond - fertility support & family planning via Carrot, SNOO, Hinge Health\n For Snap, employees taking care of loved ones with complex, chronic, or ongoing care needs (i.e. parent with Dementia, spouse with Cancer, child with Autism), your family can save time, money, & stress with Wellthy\n Short-term disability, long-term disability, basic life insurance, and AD&D insurance\n Comprehensive medical coverage, including PPO, HDHP with HSA, and HMO options\n Dental coverage, including orthodontia benefits\n Vision coverage, including frame and contact allowance and LASIK benefits\n Free membership to One Medical for primary and urgent healthcare services\n Business Travel Insurance\n Gym perks and discounts\n Team fitness classes and races\n Sports leagues\n Cooking and nutritional workshops\n Well-being reimbursement\n Unlimited access to virtual physical therapy with Anthem\n 15 sessions per year of mental health for you + dependents through Lyra\n Generous time off and leave programs. In the US, this includes the following:\n Up to 3 weeks (120 hours) of vacation time and 1 floating holiday for non-exempt team members\n 15 sick and safe days per year\n 12 paid holidays per year\n Speaker series, classes, and subscriptions to educational programs\n Meditation and yoga classes\n Social gatherings, team outings, and volunteering programs\n Snap Inc. provides a 401(k) plan that allows you to save on a pre-tax, Roth, and after-tax basis for your retirement (yes, we even have the Mega backdoor option!) Snap will also match 100% up to 3% of your contribution and then 50% on your 4th and 5th%\n Flexible Spending Accounts for healthcare, daycare and commuter\n Health Savings Account with employer contributions\n Rocket Lawyer memberships\n Financial education programs\n Snap exclusive discounts and perks\n Compensation packages that let you share in Snap\u2019s long-term success!\n\nExcellent verbal and written communication skills, with high attention to detail and a strong editorial eye\n Fluent, judicious use of approved AI-assisted tools to build and iterate on internal tools, mocks, and workflow automation, and the judgment to validate outputs where quality, policy, privacy, safety, or customer impact is involved\n Comfort operating close to the technical layer, reasoning about integrations, configuration, authentication, and automated workflows, and troubleshooting them under production pressure\n BA/BS degree or equivalent years of experience in Communications, Operations, Marketing, or a related field\n Excellent problem-solving skills, with the ability to translate ambiguous business and regulatory challenges into structured, actionable plans\n Experience owning support or help content, customer support operations, or programs that serve large consumer audiences\n Deep, hands-on fluency with the systems a modern support operation runs on: content management and ticketing platforms (Zendesk or equivalent), support chatbots, and website and product analytics\n Strong interpersonal skills and the ability to influence and align stakeholders across Operations, Product, Engineering, Legal, and Policy\n 6+ years of experience in program or project management, support or marketing content, or a closely related field\n Ability to own a domain end to end: define the operating model, set priorities and explicit trade-offs, and drive durable outcomes without formal authority\n Composure and clear judgment during incidents, ambiguity, and shifting requirements\n Experience operating a support chatbot or conversational-AI support surface in production, including authoring answer flows and troubleshooting live behavior\n Experience building lightweight internal tooling or workflow automation, including with AI-assisted development tools\n Experience operationalizing regulatory or compliance requirements into support flows, intake and reporting forms, or appeals and escalation paths\n Experience with Zendesk administration, integrations, and authentication or token migrations, and familiarity with ticketing tools such as Jira\n Hands-on experience with a ticketing or content management platform (Zendesk strongly preferred) and comfort using data to inform decisions\n Experience with localization and quality-assurance teams, processes, and systems\n Experience analyzing and improving website or in-app search and content discovery (SEO)\n Web content development experience, including HTML and CSS\n Previous experience at a consumer technology, communications, or social media company\n Passion for supporting the Snapchat community and understanding what makes for a great customer, business, and platform experience",
+   "salary": "USD 142000-214000 yearly",
+   "apply_url": "https://wd1.myworkdaysite.com/en-US/recruiting/snapchat/snap/job/Los-Angeles-California/Lead--Support-Content-Program-Manager_R0046390-1",
+   "company_meta": {
+    "industry": "Software, Media",
+    "size": 7859,
+    "contract_type": "full_time",
+    "experience": 5,
+    "language": "en",
+    "remote_policy": "punctual",
+    "hq_country": "US",
+    "company_website": "https://www.snap.com"
+   },
+   "sources": [
+    "Welcome to the Jungle"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 43.2,
+   "reasons": [
+    "AI fit 3/10: Candidate is a P&L/business operator, not a support-ops specialist. Role needs deep Zendesk, chatbot, and support-content expertise the candidate lacks. Wrong functional fit despite ops leadership experience.",
+    "abroad, visa unknown",
+    "abroad (Santa Monica, US), JD silent on visa"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "c73f0ac20869828c"
+  },
+  {
+   "source": "Startup Gallery",
+   "title": "Growth Lead",
+   "company": "Taste Labs",
+   "url": "https://jobs.ashbyhq.com/Taste-Labs/4b22a3ae-e6be-4689-be11-8fd3da1f24db",
+   "location": "San Francisco",
+   "remote": false,
+   "posted_at": "2026-10-09T00:00:00+00:00",
+   "description": "About the company \nTaste Labs is building the data and infrastructure layer for taste.\nOur goal is to end AI slop. To make AI feel right, not just be correct. We raised $18.5M in seed co-led by Amplify and CRV, and most frontier labs are already customers.\nAI has nailed objective domains and can generate anything. The hard part left is judgement: what fits, what feels like you, what's actually GREAT. We're turning that into something measurable, starting with design.\nWe do it on two sides: building the post-training data and RL environments that teach taste to frontier models, and the context and verification tools agents need to produce work that's more creative, more on-brand, more right.\nIf that problem excites you, you'll like it here!\n About the role \nTo solve the problem of AI slop, we need to be able to attract the best TasteMakers out there. Your role will be around growing and productizing this community.\nYou\u2019ll apply growth playbooks to grow the top of funnel. You will own the systems, metrics, and process improvements to \u201cproductize\u201d our funnel.\nYou should think like a product person, leverage like a growth person, you care for creativity like a marketer, and execute like an operations person.\n Example problems you\u2019d work on \n Growing the community top of funnel: working with ops, recruiting and design to map gaps in the community and plan growth tactics to increase qualified top of funnel in each (e.g. email marketing, ads, growth hacking, referrals)\n Process design: design the process to improve the top of funnel, mid funnel and bottom funnel of the community\n Data analysis and supply graph: you\u2019d setup the systems and analysis to map the health, engagement and skills of our community, in order to inform top of funnel and bottom funnel changes\n Retention: you\u2019ll create retention and engagement tactics for the current community members.\n Growth hacking: you\u2019ll come up with clever ways to grow this and other products in a non-obvious way.\n Ads & SEO: you\u2019ll setup SEO tactics and in the future, targeted ads\n Messaging: you\u2019ll craft messaging and comms plans to nail the delivery of these tactics\n Reward design: you\u2019ll think through monetization, gamification and reward design\n Who we\u2019re looking for \n Startup mindset: you move quickly, you\u2019re scrappy, you have a can-do attitude and you do whatever it takes\n You deeply care about people: you want to create great experiences and care about the details\n You\u2019re comfortable with data, excel, and claude code/cursor/codex. You have experience running analysis and setting up databases or dashboards\n You have experience in or feel excited by learning domains like SEO or paid ads.\n You have experience in growth, operations, community or generalist startup roles",
+   "salary": "$150K - $220K",
+   "apply_url": "https://jobs.ashbyhq.com/Taste-Labs/4b22a3ae-e6be-4689-be11-8fd3da1f24db/application",
+   "company_meta": {
+    "stage": "Seed",
+    "funding": "$18.5M",
+    "investors": "CRV, Amplify Partners",
+    "industry": "AI",
+    "founded": "2026",
+    "hq": "San Francisco, United States",
+    "work_type": "Onsite",
+    "website": "https://tastelabs.com/",
+    "tagline": "The taste layer for AI.",
+    "gallery_url": "https://startups.gallery/companies/taste-labs",
+    "department": "Product & Operations Staff",
+    "employment_type": "FullTime",
+    "workplace": "OnSite",
+    "ats": "ashby"
+   },
+   "sources": [
+    "Startup Gallery"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 40.3,
+   "reasons": [
+    "AI fit 3/10: Growth/ops-adjacent but not P&L ownership or turnaround. Heavy paid-media, SEO, community growth\u2014outside candidate's core wedge of business P&L and AI-enabled ops transformation.",
+    "pay $150K - $220K",
+    "abroad, visa unknown",
+    "abroad (San Francisco), JD silent on visa"
+   ],
+   "family": "Growth",
+   "extra_links": {},
+   "key": "73ed3ea04de27b8b"
+  },
+  {
+   "source": "Built In",
+   "title": "AVP, Chief of Staff to the CTO",
+   "company": "Voya Financial",
+   "url": "https://builtin.com/job/avp-chief-staff-cto/11594063",
+   "location": "Atlanta, GA, USA; Stamford, CT, USA; New York, NY, USA; Boston, MA, USA",
+   "remote": false,
+   "posted_at": "2026-10-09T00:00:00+00:00",
+   "description": "Together we fight for everyone\u2019s opportunity for a better financial future. We will do this together \u2014 with customers, partners and colleagues. We will fight for others, not against: We will stand up for and champion everyone\u2019s access to opportunities. The status quo is not good enough \u2026 we believe every individual and every community deserves access to financial opportunities. We are determined to support both individuals and communities in reaching a better financial future.\u00a0 We know that reaching this future depends on our actions today. Like our Purpose Statement, Voya believes in being bold and committed to action.\u00a0 We are committed to a work environment where the differences that we are born with \u2014 and those we acquire throughout our lives \u2014 are understood, valued and intentionally pursued. We believe that our employees own our culture and have a responsibility to foster an environment where we all feel comfortable bringing our whole selves to work. Purposefully bringing our differences together to positively influence our culture, serve our clients and enrich our communities is essential to our vision. Are you ready to join a company with a strong purpose and a winning culture? Start your Voyage \u2013 Apply Now The AVP, Chief of Staff (CoS) will be a strategic partner to the Chief Technology Officer (CTO), deeply knowledgeable across the technology organization and embodying Voya's culture. This role reports to the CTO and leads the execution of technology strategy, operating rhythm, and business planning for the tech organization. The CoS acts as a trusted advisor and key liaison, facilitating communication and collaboration between the CTO's office, engineering leadership, and business partners across the enterprise. Profile Description: Serve as a strategic partner to the CTO and technology leadership team, driving key initiatives and ensuring alignment between the technology roadmap and enterprise business goals. Lead cross-functional projects spanning engineering, infrastructure, security, and product teams; facilitate communication between departments and monitor progress toward objectives. Analyze technology performance data, delivery metrics, and industry trends to provide actionable recommendations that support decision-making and organizational growth. Oversee budgeting, fiscal management, and resource allocation across technology projects and operations, including vendor and capital spend. Prepare executive-level reports, presentations, and communications for the CTO, board, and other internal and external stakeholders. Own the CTO's operating cadence \u2014 leadership meetings, all-hands, QBRs, offsites \u2014 and ensure follow-through on action items and decisions. Maintain high standards of confidentiality and integrity in all interactions and data handling, including sensitive technology, security, and personnel matters. Support the execution of organizational priorities and manage special projects as assigned by the CTO (e.g., reorganizations, major program launches, M&A technology integration). Stay informed of evolving technology trends, emerging tools (including AI/automation), and regulatory or security considerations relevant to a financial services technology organization. Demonstrated track record of shaping organizational strategy and driving strategic initiatives to achieve business objectives. Skills & Competencies: Strong critical thinking and problem-solving abilities, with a demonstrated capacity to evaluate complex technical and organizational situations and recommend effective solutions. Strong leadership and interpersonal skills; credibility with engineering and technical leaders. Advanced proficiency in project management tools and financial/budget analysis. Ability to communicate effectively with both highly technical and non-technical audiences. High level of professionalism, discretion, and ethical judgment. Knowledge & Experience: Bachelor's degree in business administration, computer science, engineering, management, or a related field. 7+ years in a leadership or managerial role, preferably within technology, financial services, or a related industry. Prior experience as a Chief of Staff or in a technology organization (engineering, IT, product) strongly preferred. Experience analyzing data (technical, financial, or operational) and translating it into recommendations for senior leaders. Ability to thrive in a fast-paced, dynamic environment. Excellent written and verbal communication skills. Exceptional organizational and multitasking skills. Ability to manage confidential information with discretion and integrity. Proficiency in project and communication software (MS Office, Teams, OneNote); working understanding of budgeting and fiscal management. Previous experience working closely with executive leadership or in a Chief of Staff capacity is advantageous. Compensation Pay Disclosure: Voya is committed to pay that\u2019s fair and equitable, which means comparable pay for comparable roles and responsibilities. The below annual base salary range reflects the expected hiring range(s) for this position in the location(s) listed. In addition to base salary, Voya offers incentive opportunities (i.e., annual cash incentives, sales incentives, and/or long-term incentives) based on the role to reward the achievement of annual performance objectives. Please note that this salary information is solely for candidates hired to perform work within one of these locations, and refers to the amount Voya Financial is willing to pay at the time of this posting. Actual compensation offered may vary from the posted salary range based upon the candidate\u2019s geographic location, work experience, education, licensure requirements and/or skill level and will be finalized at the time of offer. Salaries for part-time roles will be prorated based upon the agreed upon number of hours to be regularly worked. $191,850 - $239,810 USD Be Well. Stay Well. Voya provides the resources that can make a difference in your lives. To us, this means thriving physically, financially, socially and emotionally. Voya benefits are designed to help you do just that. That\u2019s why we offer an array of plans, programs, tools and resources with one goal in mind: To help you and your family be well and stay well. What We Offer Health, dental, vision and life insurance plans 401(k) Savings plan \u2013 with generous company matching contributions (up to 6%) Voya Retirement Plan \u2013 employer paid cash balance retirement plan (4%) Tuition reimbursement up to $5,250/year Paid time off \u2013 including 20 days paid time off, nine paid company holidays and a flexible Diversity Celebration Day. Paid volunteer time \u2014 40 hours per calendar year Learn more about Voya benefits (download PDF) Critical Skills At Voya, we have identified the following critical skills which are key to success in our culture: Customer Focused : Passionate drive to delight our customers and offer unique solutions that deliver on their expectations. Critical Thinking : Thoughtful process of analyzing data and problem solving data to reach a well-reasoned solution. Team Mentality : Partnering effectively to drive our culture and execute on our common goals. Business Acumen : Appreciation and understanding of the financial services industry in order to make sound business decisions. Learning Agility : Openness to new ways of thinking and acquiring new skills to retain a competitive advantage. Learn more about Critical Skills Equal Employment Opportunity Voya Financial is an equal-opportunity employer. Voya Financial provides equal opportunity to qualified individuals regardless of race, color, sex, national origin, citizenship status, religion, age, disability, veteran status, creed, marital status, sexual orientation, gender identity, genetic information, or any other status protected by state or local law. Reasonable Accommodations Voya is committed to the inclusion of all qualified individuals. As part of this commitment, Voya will ensure that persons with disabilities are provided reasonable accommodations. If reasonable accommodation is needed to participate in the job application or interview process, to perform essential job functions, and/or to receive other benefits and privileges of employment, please reference resources for applicants with disabilities. Misuse of Voya's name in fraud schemes",
+   "salary": "192K-240K Annually",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Fintech \u2022 Insurance \u2022 Financial Services",
+    "seniority": "Senior level",
+    "workplace": "On-site",
+    "company_url": "https://builtin.com/company/voya-financial"
+   },
+   "sources": [
+    "Built In"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 37.8,
+   "reasons": [
+    "AI fit 3/10: Chief of Staff role is ops-adjacent but lacks P&L ownership, P&L turnaround, or business category leadership. Candidate's wedge is P&L operator and AI transformation, not pure tech ops coordination.",
+    "abroad, visa unknown",
+    "abroad (Atlanta, GA, USA; Stamford, CT, USA; New), JD silent on visa"
+   ],
+   "family": "Chief of Staff",
+   "extra_links": {},
+   "key": "e22aef7936693aac"
+  },
+  {
+   "source": "Built In",
+   "title": "Chief of Staff Innovation & Technology",
+   "company": "City of Charlotte",
+   "url": "https://builtin.com/job/chief-staff-i-t-technology-services-officer/11600981",
+   "location": "Charlotte, NC, USA",
+   "remote": false,
+   "posted_at": "2026-10-09T00:00:00+00:00",
+   "description": "Department:  Innovation and Technology Department Salary:  $145,541.00 - $209,213.74 Commensurate with Experience Welcome to the City of Charlotte Charlotte is America\u2019s Queen City, opening her arms to a diverse and inclusive community of residents, businesses and visitors alike. Here you will find a safe, family-oriented city where people work together to help everyone thrive. The mission of the City of Charlotte is to deliver quality public services and promote the safety, health, and quality of life for all residents. Our guiding principles include: Attracting and retaining a skilled and diverse workforce Valuing teamwork, openness, accountability, productivity, and employee development Providing all customers with courteous, responsive, accessible, and seamless quality services Taking initiative to identify, analyze, and solve problems Collaborating with stakeholders to make informed decisions SUMMARY Position Title:  Technology Services Officer Working Title:  Chief of Staff The Chief of Staff is a senior leadership role that serves as the right hand to the Deputy Director of Innovation and Technology in driving operational alignment, strategic execution, and cross-functional coordination across the department. This role helps translate executive priorities into actionable plans, ensures key initiatives move forward, and provides the structure, communication, and follow-through needed to support department-wide execution. The Chief of Staff serves as a trusted partner to the Deputy Director and a key connector across Innovation and Technology divisions, City departments, external partners, and vendors. The role provides leadership for special projects, executive communications, budget and procurement coordination, and partnership support, while ensuring the Deputy Director has the information, insight, and operational support needed to make timely decisions. Key Responsibilities Strategic Execution & Operational Alignment Partner with the Deputy Director to translate department priorities into actionable plans, timelines, and follow-up. Lead coordination of cross-functional initiatives that require input, alignment, or execution across multiple teams. Track progress on key priorities, identify risks or barriers, and elevate decision points to the Deputy Director. Strengthen operating rhythms, including leadership meetings, executive updates, project reviews, and department communication cadences. Lead special projects or priority assignments on behalf of the Deputy Director, ensuring work is well-organized, clearly communicated, and completed on schedule. Lead engagement with division-level leaders to support cross-divisional alignment, elevate department-wide issues, and serve as a connection point between senior leaders and the Executive Leadership Team. Ensure follow-through on decisions made by the Deputy Director and Executive Leadership Team by tracking commitments, owners, timelines, and outcomes. Budget, Procurement & Resource Management Support leadership oversight of the Innovation and Technology budget portfolio by coordinating budget updates, tracking key issues, and preparing materials for decision-making. Coordinate with finance, procurement, and division leaders to support budget planning, forecasting, expenditure tracking, and resource discussions. Provide leadership and coordination for procurement-related activities, including contract tracking, renewal planning, vendor follow-up, and procurement status reporting. Identify budget or procurement risks, process gaps, delays, or decision points that require leadership attention. Help ensure purchasing, contracts, and vendor activity are aligned with department priorities, timelines, and City requirements. Executive Communication & Briefing Support Develop executive-level communications, presentations, memos, talking points, and briefing materials for the Deputy Director. Synthesize complex information into clear, concise updates, recommendations, and decision points. Support department-wide communication efforts, including leadership updates, town halls, employee communications, and executive reporting. Ensure communications are aligned with department priorities, leadership direction, and the Deputy Director\u2019s voice. Prepare the Deputy Director for key meetings, presentations, partner discussions, and strategic conversations. Coordinate responses to urgent, sensitive, or high-priority matters on behalf of the Deputy Director, ensuring timely follow-up and alignment with City protocols. External Partnerships & Strategic Engagement Support the Deputy Director\u2019s external partnership efforts with civic, academic, nonprofit, technology, and private-sector partners. Coordinate partner meetings, agendas, briefing materials, follow-ups, and next steps. Help identify opportunities to connect partner capabilities with department priorities, innovation initiatives, pilot opportunities, and community-facing programs. Track partnership commitments, timelines, and outcomes to ensure follow-through and visibility. Support planning and coordination for external convenings, site visits, panels, and strategic engagement opportunities. Help prepare materials for elected officials, executive leadership, community stakeholders, and external partners as needed. Process Improvement & Team Coordination Identify opportunities to improve internal processes, meeting rhythms, documentation, and information-sharing practices. Support change management efforts by helping teams understand new processes, expectations, timelines, and decision points. Coordinate across teams to clarify ownership, reduce duplication, and improve follow-through. Build strong working relationships across Innovation and Technology, City departments, vendors, and external partners. Help foster a culture of accountability, collaboration, responsiveness, and service-oriented leadership. Coordinate with City Manager\u2019s Office, Budget, HR, Finance, Procurement, Communications, and other central functions to advance department priorities. Qualifications & Skills Minimum Qualifications High School Graduate or Equivalent and eleven (11) years of related work experience OR 2 Year College Degree and nine  (9) years of related work experience OR Bachelor's Level Degree and seven (7) year of related work experience OR Master's Level Degree and five (5) years of related work experience or an equivalent combination of education and relevant experience that provides the necessary knowledge, skills, and abilities to successfully perform the essential job duties. Preferred Qualifications Bachelor\u2019s degree in Business Administration, Public Administration, Organizational Leadership, Communications, Information Technology, Finance, or a related field. 7+ years of experience in strategic operations, project leadership, executive support, budget coordination, procurement, communications, or organizational execution. Experience leading cross-functional work in a complex organization. Strong executive presence, judgment, discretion, and ability to work with senior leaders. Excellent written and verbal communication skills, including the ability to prepare polished executive-level materials. Ability to synthesize complex information into clear recommendations, action plans, and decision points. Strong organizational skills with the ability to manage multiple priorities, deadlines, and stakeholders. Experience supporting budget, procurement, vendor, or resource planning processes. Demonstrated ability to build relationships, drive follow-through, and move work forward through influence. CONDITIONS OF EMPLOYMENT The City\u2019s Background Check Policy requires background checks to be conducted on final internal or external candidate(s) applying for any position with the City of Charlotte. The type of information that will be collected as part of a background check includes, but is not limited to: reference checks, social security verification, education verification, criminal conviction record check, and, if applicable, a credit history check, sex offender registry and motor vehicle records check. Background checks must be in compliance with all federal and state statutes, such as the Fair Credit Reporting Act (FCRA). The checks must be consistent with the guidelines set forth by these laws requiring organizations to obtain a candidate\u2019s written authorization before obtaining a criminal background report, motor vehicle records check or credit report; and to properly store and dispose of information derived from such reports. Final candidates must pass a pre-employment drug-screening test and physical examination. During the selection process, candidates may be asked to take a skills test, and/or participate in other assessments. The City of Charlotte is an Equal Opportunity Employer and does not unlawfully discriminate on the basis of race, religion, color, sex, national origin, marital status, age, disability, sexual orientation, political affiliation or on the basis of actual or perceived gender as expressed through dress, appearance, or behavior. Our culture is to serve the community honorably. HOW TO APPLY Apply online. Federal law requires employers to provide reasonable accommodations to qualified individuals with disabilities. Please tell us if you require a reasonable accommodation to apply for a job. You are welcome to visit the City of Charlotte Human Resources Department lobby, where self-service application kiosks are available. They are located in our office at 700 East 4th Street, Suite 200, Charlotte, NC 28202. We are open Monday through Friday, from 9:30 a.m. to 3:30 p.m. (EST), excluding official City holidays. For questions about your application or the hiring process, please email Careers@ci.charlotte.nc.us . The City of Charlotte is committed to making our services and programs accessible to all. Upon request, auxiliary aids, written materials in alternate formats, language access, and other reasonable accommodations or modifications will be provided. To make a request, please fill out the Innovation & Technology ADA request form or call 704.336.4120. BENEFITS The City of Charlotte provides a comprehensive benefits package to eligible employees. Click here to learn more about the City of Charlotte\u2019s benefits. The City of Charlotte is a drug and alcohol-free workplace.",
+   "salary": "146K-209K Annually",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Other \u2022 Professional Services \u2022 Utilities",
+    "seniority": "Expert/Leader",
+    "workplace": "On-site",
+    "company_url": "https://builtin.com/company/city-of-charlotte"
+   },
+   "sources": [
+    "Built In"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 37.0,
+   "reasons": [
+    "AI fit 3/10: Chief of Staff is ops/execution-focused, but government/public sector bureaucracy and budget coordination differ sharply from candidate's P&L, revenue-growth, and AI-transformation wedge. Not a strategic growth or turnaround role.",
+    "abroad, visa unknown",
+    "abroad (Charlotte, NC, USA), JD silent on visa"
+   ],
+   "family": "Chief of Staff",
+   "extra_links": {},
+   "key": "8fcefb56aec6e785"
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "title": "Head of Business Development (Histocompatibility & Immunogenetics Laboratories)",
+   "company": "Anthony Nolan",
+   "url": "https://www.welcometothejungle.com/en/companies/anthony-nolan/jobs/head-of-business-development-histocompatibility-immunogenetics-laboratories_london_f6e6mhsh",
+   "location": "London, GB",
+   "remote": false,
+   "posted_at": "2026-10-11T00:04:27+00:00",
+   "description": "Join Anthony Nolan, a pioneering charity dedicated to saving the lives of people with blood cancer. As the Head of Business Development for our Histocompatibility & Immunogenetics Laboratories, you will lead the commercial growth and development of our laboratory services, while providing strategic leadership to the Business Delivery and Laboratory Operations functions. You will develop and deliver our commercial strategy, identify new markets and opportunities, and ensure the effective operation of our laboratory services. This role offers a range of benefits, including flexible working, enhanced family leave policies, and a dedicated learning and development platform.\n\nThe Head of Business Development is responsible for leading the commercial growth and development of Anthony Nolan H&I Laboratories, while providing strategic leadership to the Business Delivery and Laboratory Operations functions\n You will develop and deliver our commercial strategy, proactively identifying new markets, customers and opportunities while developing existing customer relationships. You will own opportunities from initial prospecting and engagement through proposition development, pricing and negotiation to implementation, working across the laboratories and wider organisation to convert opportunities into sustainable services\n Your responsibility extends beyond business development. You will lead the teams that support the delivery and effective operation of our laboratory services, ensuring that commercial ambition is matched by the capacity, infrastructure and operational support needed to deliver successfully\n Your wider remit includes strategic oversight of areas such as laboratory asset management, health and safety, temperature and environmental monitoring, facilities and building management, working with specialist teams across Anthony Nolan to ensure our laboratory environment remains safe, compliant, resilient and fit for purpose\n Reporting to the Director of Laboratory Operations, you will lead the Business Delivery Supervisor and Laboratory Operations Supervisor and work closely with scientific, quality and operational leaders across Anthony Nolan\n Benefits\n Family friendly policies: Enhanced maternity, paternity, adoption and dependents leave support our colleagues to put their family and loved ones first and maintain a healthy work/life balance\n Flexible working: Many of our colleagues work in a hybrid way, with some time spent working on site and some from home, and we also offer flexible working arrangements where possible\n Learning & development: With a dedicated online learning platform, workshops open to all and run by both colleagues and external providers, a management development plan, and much more, we\u2019re fostering a culture of constant learning\n Holidays: 27 days of annual leave, plus bank holidays (and the ability to swap up to two bank holiday days per year!\n Pension: The Anthony Nolan Pension Scheme is open to all eligible employees, with the option for enhanced contributions after 6 months\u2019 service\n Employee Assistance Programme (EAP): Mental health support through a 24/7 confidential helpline, structured counselling sessions and a wellbeing portal\n Medicash: Claim back medical costs such as dental bills, new glasses and physiotherapy\n Cycle & Green Car Scheme: Order a bike or lease a car through salary sacrifice and save on National Insurance and income tax\n Discounts, Cashback & GymFlex: 1000s of discounts and cashback deals on retailers and consumer orgs, as well as discounted gym memberships by salary sacrifice\n Travel Insurance & Loan: Colleagues and their families are covered by our Group Travel Insurance, and you can purchase a travel card to pay off monthly\n Life Assurance: All colleagues are covered at 4x their annual salaries, so you can be sure that your family will be supported\n Rental Deposit Advance: Apply for an interest-free advance to help you cover the cost of a rental deposit, and pay it off over 12 months\n\nAn understanding of regulated healthcare, diagnostics, life sciences or laboratory environments\n The ability to understand customer requirements and influence internal stakeholders to turn opportunities into deliverable services\n Significant business development, commercial or strategic account experience within healthcare, diagnostics, life sciences, biotechnology or a related sector\n Strong leadership experience, with the ability to lead teams spanning both commercial and operational responsibilities in a complex environment\n Experience overseeing operational delivery, with an understanding of the infrastructure, assets, systems and support functions required to deliver effective services\n Excellent communication, influencing and stakeholder-management skills\n Strong external relationship-building and networking skills, with the ability to represent an organisation confidently with prospective customers and partners\n Experience developing proposals, pricing and commercial models and leading commercial negotiations and contracts\n A demonstrable track record of identifying, developing and converting new business opportunities and delivering commercial growth\n Experience developing commercial strategy and building a pipeline of prospective customers, partners and opportunities\n Experience managing budgets, commercial performance and business planning",
+   "salary": "GBP 59697-59697 yearly",
+   "apply_url": "https://anthonynolan.teamtailor.com/jobs/8463054-head-of-business-development-histocompatibility-immunogenetics-laboratories",
+   "company_meta": {
+    "industry": "Finance",
+    "size": 509,
+    "contract_type": "full_time",
+    "experience": 5,
+    "language": "en",
+    "remote_policy": "punctual",
+    "hq_country": "GB",
+    "company_website": "http://www.anthonynolan.org/"
+   },
+   "sources": [
+    "Welcome to the Jungle"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 36.6,
+   "reasons": [
+    "AI fit 2/10: Candidate excels at P&L/category turnarounds and ops leadership, but this role demands healthcare/diagnostics/life sciences domain expertise he lacks. Wrong sector and domain credentials required.",
+    "sales/BD-led role",
+    "abroad, visa unknown",
+    "abroad (London, GB), JD silent on visa"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "5ca9a02cbad570dd"
+  },
+  {
+   "source": "Built In",
+   "title": "Commercial Strategy and Operations Specialist, Senior II",
+   "company": "Bloomberg Industry Group",
+   "url": "https://builtin.com/job/commercial-strategy-and-operations-specialist-senior-ii/11592565",
+   "location": "Arlington, VA, USA",
+   "remote": false,
+   "posted_at": "2026-10-09T00:00:00+00:00",
+   "description": "Leads complex deal strategy, pricing decisions, contract review, and execution; partners with Sales, Finance, Product, Engineering, and Legal to optimize commercial operations, drive process improvements, provide deal desk expertise, mentor team members, and support commercial initiatives, pricing programs, and operational governance. What you will do : Deal Strategy & Execution Evaluate requests and obtain approvals for pricing exceptions, complex discounts, and non-standard deal structures; determine approvable options aligned with company policy. Structure and deliver proposals for complex deals, ensuring timely approvals, clear customer positioning, and alignment with business objectives. Support Sales at a high service level through the full deal lifecycle, balancing speed, customer needs, and governance. Review and prepare contracts and sales documentation to ensure accuracy and compliance. Cross-Functional Partnership Collaborate with Sales and Service, Product Business Units, Legal, and Finance to develop deal and pricing strategies. Communicate pricing rationale clearly to internal stakeholders, ensuring proposals and contracts are easy to position and understand. Partner with Engineering team to design and implement system modifications as needed. Analytics & Continuous Improvement Track Deal Desk activity and performance, identifying trends and opportunities for standardization, cross-pod training, and other process improvements. Provide data-driven recommendations on pricing, discounting, and program effectiveness. Team Leadership & Enablement Provide day-to-day guidance, mentorship, and support to Commercial Operations specialists, helping prioritize work and unblock complex deal scenarios. Act as the Deal Desk subject matter expert for new commercial initiatives, including pricing strategies, sales programs, and product/pricing pilots, evaluating operational impacts and enabling successful go-to-market execution. Reinforce consistent application of pricing policies, processes, and best practices across the team. Support onboarding and training initiatives to elevate team capability and ensure high-quality execution. You need to have : Bachelor\u2019s degree in Business, Finance, Operations, or a related field A minimum of 7 years\u2019 experience in an appropriate combination of 1) sales or marketing, including experience in sales strategy or operations, deal review and pricing negotiation, 2) working with Bloomberg Industry Group or similar products and pricing; consulting experience a plus. Demonstrated experience supporting complex deal structuring, pricing strategy, and contract review Strong understanding of pricing principles, discounting frameworks, and commercial policy governance Experience collaborating cross-functionally with Sales, Finance, Product, and Legal teams Proven ability to analyze data, identify trends, and translate insights into actionable recommendations Experience mentoring or guiding team members in a lead or informal leadership capacity Strong communication skills, with the ability to clearly explain complex pricing and deal concepts to both internal stakeholders and customers Highly organized, detail-oriented, and able to manage multiple priorities in a fast-paced environment Experience working with CRM systems (e.g., Salesforce) and data/reporting tools preferred Compensation Range: $120,000.00-$150,000.00 Placement in the salary range will be decided upon completion of the interview process. Salary determination will be determined based on factors including but not limited to relevant experience, demonstrated skills related to the requirements of the role, education, certifications, and geographic location. Equal Opportunity Bloomberg Industry Group maintains a continuing policy of non-discrimination in employment. It is Bloomberg Industry Group\u2019s policy to provide equal opportunity and access for all persons, and the Company is committed to attracting, retaining, developing, and promoting the most qualified individuals without regard to age, ancestry, color, gender identity or expression, genetic predisposition or carrier status, marital status, national or ethnic origin, race, religion or belief, sex, sexual orientation, sexual and other reproductive health decisions, parental or caring status, physical or mental disability, pregnancy or maternity/parental leave, protected veteran status, status as a victim of domestic violence, or any other classification protected by applicable law (\u201cProtected Characteristic\u201d). Bloomberg prohibits treating applicants or employees less favorably in connection with the terms and conditions of employment, in all phases of the employment process, because of one or more Protected Characteristics (\u201cDiscrimination\u201d).",
+   "salary": "120K-150K Annually",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Information Technology \u2022 Legal Tech \u2022 Professional Services \u2022 Business Intelligence",
+    "seniority": "Senior level",
+    "workplace": "On-site",
+    "company_url": "https://builtin.com/company/bloomberg-industry-group"
+   },
+   "sources": [
+    "Built In"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 36.6,
+   "reasons": [
+    "AI fit 4/10: Candidate has P&L and ops leadership, but this is deal desk/commercial ops\u2014narrower than his business ownership wedge. Lacks pricing/contracting specialization his background shows.",
+    "abroad, visa unknown",
+    "abroad (Arlington, VA, USA), JD silent on visa"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "b5df20e32d8b4d15"
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "title": "AI Strategy & Business Transformation - Stage de fin d'\u00e9tudes (H/F) - Nantes",
+   "company": "Wavestone",
+   "url": "https://www.welcometothejungle.com/en/companies/wavestone/jobs/ai-strategy-business-transformation-stage-de-fin-d-etudes-h-f-nantes_nantes",
+   "location": "Nantes, FR",
+   "remote": null,
+   "posted_at": "2026-10-10T22:02:08+00:00",
+   "description": "Rejoignez Wavestone, un cabinet de conseil international qui accompagne les grandes transformations strat\u00e9giques. En tant que stagiaire en strat\u00e9gie IA et transformation des affaires, vous contribuerez \u00e0 des projets passionnants et stimulants, tout en d\u00e9veloppant vos comp\u00e9tences et votre expertise.\n\nCompany Description\n Rejoignez un cabinet de conseil international qui accompagne les grandes transformations strat\u00e9giques.\u00a0\n Nous sommes Wavestone : des\u00a0expert\u00b7es\u00a0passionn\u00e9\u00b7es\u00a0et\u00a0orient\u00e9\u00b7es\u00a0solutions, qui placent l\u2019humain au c\u0153ur de la performance et de la croissance.\u00a0Ambitieux\u00b7ses\u00a0et en pleine expansion, nous d\u00e9veloppons sans cesse notre portefeuille de clients et de projets, avec une port\u00e9e internationale et une r\u00e9elle volont\u00e9 de g\u00e9n\u00e9rer un impact positif.\u00a0\n \u00cates-vous un vrai team\u00a0player, port\u00e9 par des valeurs fortes ? \u00cates-vous\u00a0curieux\u00b7se\u00a0et\u00a0d\u00e9termin\u00e9\u00b7e, avec l\u2019envie d\u2019apprendre chaque jour ? \u00cates-vous du genre \u00e0 relever les d\u00e9fis sans h\u00e9siter ? Alors vous \u00eates au bon endroit. Rejoignez Wavestone et exprimez votre potentiel dans un environnement stimulant et collaboratif, o\u00f9 l\u2019on transforme les d\u00e9fis d\u2019aujourd\u2019hui en opportunit\u00e9s de demain.\u00a0\n Pour plus d'informations, consulter \u00a0 www.wavestone.com . \u00a0\n Job Description\n IA et ses enjeux :\u00a0 \n L'intelligence artificielle red\u00e9finit aujourd'hui les m\u00e9tiers, les processus et les mod\u00e8les op\u00e9rationnels des organisations. De la banque \u00e0 l'industrie, en passant par le secteur public, les entreprises cherchent \u00e0 identifier les cas d'usage les plus cr\u00e9ateurs de valeur et \u00e0 transformer durablement leurs activit\u00e9s gr\u00e2ce \u00e0 l'IA.\n En rejoignant Wavestone Nantes, vous contribuerez \u00e0 accompagner ces transformations aux c\u00f4t\u00e9s de grandes organisations fran\u00e7aises et internationales, en travaillant sur des probl\u00e9matiques m\u00ealant strat\u00e9gie, innovation, transformation m\u00e9tier et adoption de l'IA.\n Chez Wavestone, un stage est avant tout une exp\u00e9rience de consultant.\n Pourquoi rejoindre le bureau / business unit de Nantes ? \n Avec pr\u00e8s de 150 consultant(e)s , le bureau de Nantes combine la proximit\u00e9 d'une \u00e9quipe \u00e0 taille humaine et la richesse d'expertises vari\u00e9es tout en \u00e9tant rattach\u00e9 \u00e0 un grand groupe.\n Nos \u00e9quipes accompagnent les acteurs majeurs du Grand Ouest sur des enjeux de Data & Intelligence Artificielle , Cybers\u00e9curit\u00e9 , Cloud\u00a0 et Transformation IT . Cette diversit\u00e9 nous permet d'adresser des probl\u00e9matiques complexes qui d\u00e9passent les fronti\u00e8res d'une seule expertise.\n Concr\u00e8tement, vous \u00e9voluerez dans un environnement o\u00f9 les \u00e9quipes collaborent r\u00e9guli\u00e8rement sur des missions pluridisciplinaires, au croisement des enjeux technologiques, organisationnels et m\u00e9tiers.\n Nous recrutons avant tout sur le potentiel . Plus qu'une expertise d\u00e9j\u00e0 acquise, nous recherchons des \u00e9tudiant(e)s capables d'apprendre rapidement, de s'adapter \u00e0 des contextes vari\u00e9s et de s'int\u00e9resser \u00e0 des probl\u00e9matiques multiples. Selon votre parcours, vos centres d'int\u00e9r\u00eat et les opportunit\u00e9s de mission du moment, vous pourrez ainsi d\u00e9couvrir diff\u00e9rentes facettes du conseil et construire progressivement votre trajectoire au sein du cabinet.\n Rejoindre Nantes, c'est int\u00e9grer une \u00e9quipe dynamique, en forte croissance, o\u00f9 la curiosit\u00e9, l'esprit d'initiative et l'envie d'apprendre sont valoris\u00e9s autant que les comp\u00e9tences techniques.\n Qu'est-ce qu'on fait \u00e0 Nantes? \n Cette approche est rendue possible par la compl\u00e9mentarit\u00e9 des communaut\u00e9s d'expertise pr\u00e9sentes \u00e0 Nantes, qui travaillent quotidiennement ensemble pour accompagner les transformations de nos clients :\n Communaut\u00e9 Cybers\u00e9curit\u00e9 \n La cybers\u00e9curit\u00e9 est aujourd'hui au c\u0153ur des transformations num\u00e9riques. Nos \u00e9quipes accompagnent les organisations dans la ma\u00eetrise de leurs risques, la s\u00e9curisation de leurs transformations et le renforcement de leur r\u00e9silience.\n Nous intervenons notamment sur :\n la gestion des risques cyber, la conformit\u00e9 r\u00e9glementaire et la gouvernance de la s\u00e9curit\u00e9 (ISO 27001, NIS2, RGPD, infrastructures critiques, gestion de crise) ;\n la s\u00e9curisation des programmes de transformation digitale, des environnements cloud et des plateformes data ;\n les enjeux d'identit\u00e9 num\u00e9rique et de contr\u00f4le des acc\u00e8s (IAM, PAM, CIAM, MFA, PKI) ;\n l'audit, les tests d'intrusion, le Red Teaming et la r\u00e9ponse aux incidents.\n Communaut\u00e9 Transformation IT (CTO / CIO Advisory) \n Nous aidons les Directions des Syst\u00e8mes d'Information \u00e0 se transformer pour r\u00e9pondre aux nouveaux enjeux m\u00e9tiers, technologiques et organisationnels.\n Nos consultants interviennent sur des sujets tels que :\n la d\u00e9finition de strat\u00e9gies Data & IA et l'accompagnement des usages associ\u00e9s ;\n la transformation cloud, l'automatisation, le DevOps et les programmes de migration ;\n les environnements de travail collaboratifs et les nouvelles fa\u00e7ons de travailler (Microsoft 365, Entra ID, Digital Workplace) ;\n l'organisation et la performance des \u00e9quipes IT (TOM IT, ITSM, transformation des DSI, gestion des comp\u00e9tences) ;\n les enjeux de num\u00e9rique responsable, Green IT et gouvernance ESG.\n Communaut\u00e9 Data & Intelligence Artificielle \n L'IA transforme rapidement les organisations. Nous accompagnons nos clients dans la d\u00e9finition, le d\u00e9ploiement et l'adoption de solutions cr\u00e9atrices de valeur.\n Nos interventions couvrent notamment :\n la strat\u00e9gie Data & IA, la gouvernance, les mod\u00e8les op\u00e9rationnels et le pilotage de programmes de transformation ;\n la ma\u00eetrise des risques li\u00e9s \u00e0 l'IA et \u00e0 l'IA g\u00e9n\u00e9rative (AI Act, RGPD, IA responsable, gouvernance et conformit\u00e9) ;\n l'accompagnement au d\u00e9ploiement de solutions telles que Microsoft Copilot, Gemini ou Claude et la conduite des d\u00e9marches d'acculturation associ\u00e9es ;\n l'identification, le cadrage et l'industrialisation de cas d'usage IA \u00e0 forte valeur ajout\u00e9e ;\n le d\u00e9veloppement d'agents IA, l'automatisation de processus et la modernisation des services ;\n les sujets \u00e0 l'intersection entre Intelligence Artificielle et cybers\u00e9curit\u00e9, qu'il s'agisse d'utiliser l'IA pour renforcer la s\u00e9curit\u00e9 ou de s\u00e9curiser les syst\u00e8mes d'IA.\n Et l'IA dans tous \u00e7a? Ce que vous pourrez explorer \n Selon votre secteur d'accueil et le sujet retenu, vous pourrez contribuer \u00e0 des travaux autour de :\n l'identification et la priorisation de cas d'usage IA cr\u00e9ateurs de valeur ;\n la transformation des processus m\u00e9tier gr\u00e2ce \u00e0 l'IA g\u00e9n\u00e9rative et aux agents IA ;\n l'accompagnement des directions m\u00e9tiers dans l'adoption de l'IA ;\n la d\u00e9finition de feuilles de route de transformation IA ;\n la mesure de la valeur et des b\u00e9n\u00e9fices g\u00e9n\u00e9r\u00e9s par les programmes IA ;\n la conduite du changement et l'acculturation des collaborateurs ;\n l'\u00e9volution des modes de travail et des organisations \u00e0 l'\u00e8re de l'IA.\n\nVotre parcours \n Vous \u00eates en derni\u00e8re ann\u00e9e d\u2019une \u00e9cole d\u2019ing\u00e9nieurs, de commerce ou d\u2019une formation universitaire \u00e9quivalente et recherchez votre stage de fin d\u2019\u00e9tudes.\n Vous avez un int\u00e9r\u00eat marqu\u00e9 pour la Data, l\u2019IA, la cybers\u00e9curit\u00e9 ou la transformation digitale .\n Vous avez d\u00e9j\u00e0 eu une premi\u00e8re exp\u00e9rience \u00e0 travers un stage, projet acad\u00e9mique, projet associatif ou exp\u00e9rience professionnelle sur des sujets d\u2019analyse, de technologie, de transformation ou de gestion de projet.\n Vos comp\u00e9tences \n Esprit d\u2019analyse, de synth\u00e8se et go\u00fbt pour la r\u00e9solution de probl\u00e9matiques complexes.\n Curiosit\u00e9 intellectuelle et forte envie d\u2019apprendre.\n Capacit\u00e9 \u00e0 structurer une r\u00e9flexion et \u00e0 formuler des recommandations.\n Bon relationnel et go\u00fbt pour le travail en \u00e9quipe.\n Aisance \u00e0 l\u2019oral comme \u00e0 l\u2019\u00e9crit.\n Int\u00e9r\u00eat pour les enjeux business et la cr\u00e9ation de valeur par la technologie.\n Ce serait un plus \n Une premi\u00e8re exp\u00e9rience ou un projet en Data, IA / GenAI, Cybers\u00e9curit\u00e9 ou transformation digitale .\n Des connaissances en gouvernance Data/IA, IA responsable, AI Act ou RGPD .\n Une exp\u00e9rience en gestion de projet, analyse m\u00e9tier ou animation d\u2019ateliers.\n Une premi\u00e8re utilisation d\u2019outils ou technologies li\u00e9s \u00e0 la Data et \u00e0 l\u2019IA.\n Langues \n Fran\u00e7ais : courant.\n Anglais : niveau C1 minimum.\n Aucune exp\u00e9rience pr\u00e9alable en conseil n\u2019est requise. Nous recherchons avant tout des \u00e9tudiant\u00b7es curieux\u00b7ses, engag\u00e9\u00b7es et capables d\u2019apprendre rapidement, avec l\u2019envie de comprendre des probl\u00e9matiques complexes et de contribuer \u00e0 des solutions concr\u00e8tes.\n Additional Information\n Sujet de stage / Ecandrement : \n En parall\u00e8le de vos missions de conseil sous la responsabilit\u00e9 d'un manager, vous serez accompagn\u00e9(e) par un(e) tuteur(rice) sur un sujet de stage en lien avec les enjeux du cabinet. Cette exp\u00e9rience vous permettra d'approfondir une th\u00e9matique, d'explorer de nouvelles approches et de d\u00e9velopper votre expertise sur un sujet concret.\n Processus de recrutement : \n Tout au long de votre processus de recrutement, vous serez accompagn\u00e9(e) par un(e) charg\u00e9(e) de recrutement.Le processus se d\u00e9roule en trois \u00e9tapes :\n un \u00e9change t\u00e9l\u00e9phonique ;\n un entretien RH ;\n une session finale d'entretiens avec des consultant(e)s du bureau de Nantes, en pr\u00e9sentiel ou \u00e0 distance.\n Pr\u00e9-embauche en CDI : \n Ce stage s'inscrit dans une logique de pr\u00e9-embauche : notre ambition est de recruter de futur(e)s consultant(e)s ayant vocation \u00e0 poursuivre l'aventure Wavestone \u00e0 l'issue de leur stage.\n T\u00e9l\u00e9travail :\u00a0 \n Le stage est bas\u00e9 \u00e0 Nantes avec 1 \u00e0 2 jours de t\u00e9l\u00e9travail par semaine .\n Gratification mensuelle : \n 1 500 \u20ac et 1 800 \u20ac / mois (sur grilles).\n Localisation :\u00a0 \n Bureau de Nantes : 6 rue Nathalie Sarraute, 44200 Nantes.\n En rejoignant Wavestone, vous b\u00e9n\u00e9ficierez de : \n Happy Trainees : un stage alliant missions clients, veille technologique et d\u00e9veloppement d\u2019une expertise de pointe sur les enjeux IA.\n Career Model : une trajectoire de carri\u00e8re personnalis\u00e9e, avec des opportunit\u00e9s d\u2019\u00e9volution rapides gr\u00e2ce \u00e0 Wavestone Horizon.\n Further Training : un large catalogue de formations et certifications (Cloud, DevOps, GenAI, etc.) pour apprendre en continu.\n Smartworking : un mode de travail flexible favorisant autonomie, \u00e9quilibre et collaboration.\n A Great Place To Work : n\u00b01 Great Place To Work\u00ae 2025 en France dans la cat\u00e9gorie des entreprises de plus de 2 500 collaborateurs.\n Parce que votre r\u00e9ussite est notre priorit\u00e9, nous adaptons nos processus de recrutement et votre environnement de travail \u00e0 vos besoins sp\u00e9cifiques. Cette d\u00e9marche confidentielle garantit \u00e0 chacun les meilleures conditions pour exprimer pleinement son potentiel.",
+   "salary": "",
+   "apply_url": "https://jobs.smartrecruiters.com/Wavestone1/744000154678122-ai-strategy-business-transformation-stage-de-fin-d-etudes-h-f-nantes?sid=9fa97eed-f39f-400a-9fc4-128b3ed356c4",
+   "company_meta": {
+    "industry": "Organization / Management, Strategy, Change Management",
+    "size": 6111,
+    "revenue": "954,3 M\u20ac",
+    "founded": 1990,
+    "contract_type": "internship",
+    "language": "fr",
+    "remote_policy": "unknown",
+    "hq_country": "FR",
+    "company_website": "https://www.wavestone.com/fr"
+   },
+   "sources": [
+    "Welcome to the Jungle"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 30.1,
+   "reasons": [
+    "AI fit 1/10: This is an internship for final-year students; candidate has 9+ years seniority and targets Head/Director roles. Wrong level and career stage entirely.",
+    "abroad, visa unknown",
+    "abroad (Nantes, FR), JD silent on visa"
+   ],
+   "family": "AI Ops",
+   "extra_links": {},
+   "key": "ea8d68909f8386a6"
+  },
+  {
+   "source": "Built In",
+   "title": "Senior UX Researcher - Enterprise AI Adoption & Workforce Transformation",
+   "company": "Infinitive",
+   "url": "https://builtin.com/job/senior-ux-researcher-enterprise-ai-adoption-workforce-transformation/11608414",
+   "location": "McLean, VA, USA",
+   "remote": false,
+   "posted_at": "2026-10-10T00:00:00+00:00",
+   "description": "About Infinitive Infinitive is a data and AI consultancy that enables its clients to modernize, monetize and operationalize their data to create lasting and substantial value. We possess deep industry and technology expertise to drive and sustain adoption of new capabilities. We match our people and personalities to our clients' culture while bringing the right mix of talent and skills to enable high return on investment. Infinitive has been named \u201cBest Small Firms to Work For\u201d by Consulting Magazine 9 times, most recently in 2026. Infinitive has also been named a Washington Post \u201cTop Workplace\u201d, Washington Business Journal \u201cBest Places to Work\u201d, and Virginia Business \u201cBest Places to Work.\u201d About the Role Infinitive is seeking an experienced Senior UX Researcher \u2013 Enterprise AI Adoption & Workforce Transformationto support a large U.S. financial institution in accelerating the adoption and effective use of artificial intelligence across its workforce. This role is focused on understanding how associates actually work, where they encounter friction, and how AI tools can help them become more effective, productive, and confident in their day-to-day responsibilities. The ideal candidate is a highly curious, hands-on researcher who enjoys observing people in their working environments, asking thoughtful questions, facilitating discussions, and uncovering opportunities that may not be immediately obvious to users or leadership. Working across multiple Lines of Business (LOBs), functions, and associate skill levels, you will conduct observational studies, interviews, focus groups, and usability assessments to understand how associates interact with existing processes, enterprise applications, and emerging AI capabilities. You will go beyond collecting feedback. You will translate research findings into clear, prioritized, actionable recommendations that help technology, product, training, and change management teams improve the associate experience and accelerate the adoption of AI. This is an opportunity to help shape how AI becomes a practical, trusted, and valuable part of everyday work at one of the country's largest financial institutions. Key Responsibilities Understand How Associates Work Conduct hands-on observational research, including contextual inquiries, workflow shadowing, and task-based studies, to understand how associates perform their daily responsibilities. Identify repetitive activities, manual processes, information discovery challenges, knowledge gaps, and workflow inefficiencies that may present opportunities for AI-enabled improvements. Evaluate how associates currently use AI assistants, copilots, enterprise search, knowledge tools, and other available technologies. Understand variations in workflows, technology proficiency, and AI adoption across different LOBs, teams, and job functions. Distinguish between challenges that can be addressed through improved training, better tool capabilities, workflow redesign, or broader organizational changes. Lead Focus Groups and User Research Design, organize, and facilitate focus groups, user interviews, workshops, and structured user studies across diverse associate populations. Engage associates ranging from AI beginners to experienced users to understand differences in needs, confidence, behaviors, and expectations. Create a comfortable, productive research environment that encourages candid feedback and surfaces unmet needs, frustrations, and practical opportunities. Conduct usability testing and task-based evaluations of AI tools, prototypes, and existing enterprise workflows. Develop surveys and qualitative research instruments to measure adoption barriers, associate sentiment, usability, confidence, and perceived value. Partner with LOB leaders and program stakeholders to identify research participants and ensure appropriate representation across teams and roles. Identify AI Adoption Opportunities and Barriers Analyze associate workflows to identify where AI can help reduce effort, improve quality, accelerate information discovery, and support better decision-making. Identify obstacles to adoption, including limited AI knowledge, unclear use cases, lack of trust, ineffective prompting practices, difficult user experiences, or workflow integration challenges. Observe how associates formulate questions and prompts, evaluate AI-generated responses, and incorporate AI outputs into their work. Identify opportunities to improve AI proficiency through targeted coaching, practical examples, reusable prompts, and role-specific training. Recommend ways to make AI capabilities more accessible, intuitive, relevant, and useful within existing business processes. Recognize where human judgment, oversight, data protection, and established banking controls remain essential. Turn Research Into Actionable Insights Synthesize observational findings, interviews, focus groups, surveys, and available usage analytics into clear, evidence-based insights. Translate research into practical recommendations for product enhancements, AI use cases, associate enablement, workflow improvements, and adoption strategies. Prioritize findings based on associate impact, business value, adoption potential, feasibility, and implementation effort. Create workflow maps, user journeys, associate personas, opportunity assessments, and concise research summaries. Identify quick wins that can improve the associate experience immediately, alongside longer-term opportunities for AI-enabled transformation. Partner with technology, product, training, and change management teams to turn recommendations into measurable actions. Follow up on implemented improvements to assess whether they address the original associate challenges. Measure Adoption and Productivity Impact Establish research approaches and baseline measures to understand current workflows, AI proficiency, and adoption maturity. Combine qualitative findings with available quantitative measures, including tool usage, task completion time, user satisfaction, friction points, and self-reported productivity. Identify opportunities to evaluate time savings, reduced manual effort, improved task quality, and increased associate confidence. Conduct follow-up studies to evaluate changes in behavior and effectiveness following training, product improvements, or process changes. Help identify differences between tool availability, actual adoption, effective usage, and measurable business value. Develop practical insights that enable program leadership to understand where AI adoption is working, where additional support is needed, and what to prioritize next. Collaborate Across the Enterprise Work closely with AI adoption leaders, LOB stakeholders, product managers, UX designers, technology teams, learning and development, and change management partners. Present research findings and recommendations to business sponsors and senior leaders in concise, actionable formats. Facilitate working sessions to align stakeholders around research findings, priorities, and next steps. Establish repeatable methods for gathering feedback and identifying emerging associate needs as AI capabilities evolve. Maintain appropriate research documentation, participant consent, confidentiality, and compliance with enterprise policies for employee information and sensitive banking data. Required Qualifications 6+ years of experience in UX research, user research, human factors, design research, organizational research, or a closely related discipline. Demonstrated experience planning and conducting observational research, contextual inquiries, workflow studies, interviews, and usability assessments in enterprise environments. Strong experience designing and facilitating focus groups, workshops, and qualitative user studies involving diverse participant groups. Proven ability to uncover underlying problems, distinguish symptoms from root causes, and translate findings into actionable recommendations. Experience studying how employees interact with enterprise applications, technology-enabled workflows, or digital workplace tools. Strong qualitative research skills, complemented by practical experience with surveys, basic quantitative analysis, and behavioral data. Ability to work across multiple business functions, stakeholder groups, and organizational levels. Excellent facilitation, active listening, critical thinking, synthesis, and executive communication skills. Experience developing clear research deliverables such as journey maps, workflow assessments, usability findings, opportunity maps, and prioritized recommendations. Ability to operate independently, manage multiple research initiatives, and adapt to changing program priorities. Understanding of research ethics, confidentiality, informed consent, and responsible handling of employee information. Bachelor's degree in Human-Computer Interaction, Psychology, Anthropology, Sociology, Design, or a related discipline, or equivalent practical experience. Preferred Qualifications Experience researching enterprise AI adoption, generative AI assistants, copilots, or AI-enabled productivity tools. Experience supporting technology adoption or workforce transformation initiatives within a large financial institution or other highly regulated enterprise. Familiarity with how generative AI can support knowledge work, document analysis, information retrieval, writing, summarization, research, and process improvement. Understanding of AI-related user behaviors, including trust, confidence, prompt effectiveness, output validation, and appropriate human oversight. Experience with organizational change management, associate enablement, learning programs, or digital transformation. Experience conducting research across multiple Lines of Business or large, geographically distributed employee populations. Familiarity with research and collaboration platforms such as Dovetail, UserTesting, Qualtrics, Microsoft Forms, Miro, Figma, or similar tools. Ability to analyze available enterprise AI usage telemetry and combine behavioral data with direct research observations. Consulting experience, particularly in client-facing roles requiring strong stakeholder engagement and executive communication. Infinitive is required by law in some jurisdictions to include a reasonable estimate of the compensation range for this role. The determination of this range includes various factors not limited to skill set, level, experience, relevant training, and licensure and certifications. Compensation decisions are dependent on the facts and circumstances of each case. A reasonable estimate of the current range for this role in the U.S. is $124,000 - $169,00.00. Infinitive is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, protected veteran status, or any other characteristic protected by applicable federal, state, or local law.",
+   "salary": "124K-169K Annually",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "AdTech \u2022 Information Technology \u2022 Marketing Tech",
+    "seniority": "Senior level",
+    "workplace": "On-site",
+    "company_url": "https://builtin.com/company/infinitive"
+   },
+   "sources": [
+    "Built In"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 28.8,
+   "reasons": [
+    "AI fit 1/10: Candidate is a P&L/business operator and AI systems builder. This is a UX research specialist role requiring HCI/psychology credentials and domain expertise the candidate lacks. Wrong function entirely.",
+    "abroad, visa unknown",
+    "abroad (McLean, VA, USA), JD silent on visa"
+   ],
+   "family": "AI Ops",
+   "extra_links": {},
+   "key": "94c87f4442354821"
+  }
+ ],
+ "rejects": {
+  "wrong_role": [
+   "Branch:Deputy Branch Operations Head @ Axis Bank",
+   "Branch:Branch Head @ Axis Bank",
+   "Branch:Branch Operations Head @ Axis Bank",
+   "Head of Sales @ Asite",
+   "RB-LS:Business Development Manager - Corporate Salary Relationship @ Axis Bank",
+   "RB-LS:Service RM - Corporate Salary @ Axis Bank",
+   "RB-LS:Sales Manager-SA @ Axis Bank",
+   "RB-LS:Business Development Manager-SA @ Axis Bank",
+   "Management Trainee (BBA/MBA) @ Digitals AI Inc",
+   "Management Trainee @ Digitals AI Inc",
+   "Assistant Manager-Mechanical-BOP @ Adani Power",
+   "Manager - Mechanical (TG_Piping) @ Adani Group",
+   "Assistant Manager - eContent & Analytics (Gurgaon, IN) @ Nestl\u00e9",
+   "Assistant Director Of Sales @ Hilton",
+   "Professor/Associate Professor/Assistant Professor- Management \u2013 General Management (Shirpur Campus) @ NMIMS",
+   "Line-2 Warehouse DET for MP (1538) @ Daikin Industries, Ltd.",
+   "Engineer I - Field Service @ Vertiv",
+   "External Hiring|Assitant Manager- Quality|International|04122026 @ Teleperformance",
+   "RB-LS: Assistant Manager Sales - Corporate Salary Relationship @ Axis Bank",
+   "CBG:Sales Manager - Branch - Business Loans @ Axis Bank",
+   "General Manager - Restaurant @ JW Marriott",
+   "Senior Business ARC Analyst @ Castrol",
+   "Gas Turbine Service Engineering Technical Data-Management Engineer @ Siemens Energy",
+   "Senior General Accountant (Global SSC) @ Egis",
+   "General Accounting Lead @ Egis",
+   "Relationship Manager-Banca @ Universal Sompo General Insurance",
+   "CA Intern @ UBS",
+   "Sr. Design Engineer - Metal @ Faurecia",
+   "Key Account Management - Assistant Manager - Nearbuy @ Paytm",
+   "Team Lead, Financial Reporting @ Stantec",
+   "Technical Program Manager, AI Products, ISM Product Operations @ Google",
+   "INC030: Apprentice, Air Operations @ FedEx Logistics AMEA",
+   "Lead Software Engineer Java Full Stack Developer @ JPMorgan Chase",
+   "Global Regulatory Manager, GRSS&C @ Novartis",
+   "Manager - Trademark @ Cognizant",
+   "Senior Product Specialist (177167) @ HCLTech",
+   "Information Security and Systems Lead, (Associate) Director @ IDinsight",
+   "Associate Director - Cyber Security (AI & Data Science) @ TIAA",
+   "Manager- Core Projects @ Believe",
+   "AM Transformation Business Analyst @ UBS",
+   "Machine Learning Engineer (Model Bring-Up) @ Cerebras Systems",
+   "Campus-Competent (169875) @ HCLTech",
+   "Sr ML & AI Engineer @ HERE Technologies",
+   "Senior Manager - Cyber Risk, Governance & Managed Services @ Kroll",
+   "Business Development Head   Real Estate @ Freelance",
+   "Cluster Business Head-Credit Life Channel @ Skywings Advisors",
+   "Business Head - Collections @ BharatHire.Com Private Limited",
+   "Business Development Manager @ N J Suresh And Associates",
+   "Branch Head (Agency Business Partner) @ HDFC Life",
+   "Procurement Category Manager @ Lodha",
+   "Pharmacovigilance Services Assoc Manager @ Accenture",
+   "Senior Manager (Head) - Houseekeeping @ Max Healthcare",
+   "Group Brand Manager - Vaccines @ Dr Reddys",
+   "Professional Services Network Consultant @ Cognizant",
+   "Business Transformation Senior Manager @ Accenture",
+   "Senior Manager @ Thyrocare",
+   "RIS Automation Solution Architect Senior Manager @ Accenture",
+   "Mobility Advisory & Service Sr Analyst @ Accenture",
+   "Sr Manager - TAX - FS - TAX - ITTS - Transfer Pricing @ EY",
+   "E Commerce Lead @ MALABAR GOLD & DIAMONDS",
+   "YASH Technologies is Hiring - SAP Professional Services Consultants @ Yash Technologies",
+   "Senior Manager - Digital Commerce @ Pepsico",
+   "I&P GN - I&E - Retail- Senior Manager - Process Excellence-PE @ Accenture",
+   "Business Transformation Assoc Manager @ Accenture",
+   "Mobility Advisory & Service Specialist @ Accenture",
+   "I&F Decision Sci Practitioner Assoc Mgr @ Accenture",
+   "I&F Decision Sci Practitioner Assoc Mgr @ Accenture",
+   "I&F Decision Sci Practitioner Assoc Mgr @ Accenture",
+   "I&F Decision Sci Practitioner Assoc Mgr @ Accenture",
+   "Launch Planning Manager @ Dr Reddys",
+   "Sr Manager Direct Procurement Sourcing Management @ Schneider Electric",
+   "Senior Manager - Finance Operation (OTC/P2P) with WPP SSC!!! @ WPP",
+   "Manager/Senior Manager - CRM (Campaign Management) @ Indifi Technologies",
+   "Product Manager @ Tesco",
+   "RIS Automation Solution Architect Senior Manager @ Accenture",
+   "Sr Manager - EHS (South Region) / Environment @ Diageo",
+   "Manager/Sr Manager, Client Solutions @ Wework",
+   "Senior Manager - Procurement @ Akshaya Patra Foundation",
+   "Head of Professional Services @ Lenskart",
+   "Manager Product - OTC @ Lupin",
+   "Marketing Manager @ MALABAR GOLD & DIAMONDS",
+   "Manager - General Sales Support @ Pepsico",
+   "Executive Assistant To General Manager @ IHG Hotels & Resorts",
+   "Assistant General Manager - Sales (Head Excellence) @ Renew",
+   "Restaurant General Manager @ Being Bharat Romeo Lane Hospitality Llp",
+   "Assistant General Manager For Hotel In Badami Karnataka @ Lotus Heritage",
+   "Assistant General Manager - Sales @ Raveshia Realtors",
+   "Walk-in || Restaurant General Manager @ Jubilant FoodWorks (JFL)",
+   "General Manager Manufacturing Engineering @ Future Gate Hr Solutions",
+   "Assistant General Manager (AGM) Electrical @ Spike Engineers",
+   "Assistant General Manager @ Talent Corner Hr Services",
+   "Civil Deputy General Manager / Site / QS/ Planning Engineer - Chennai @ Omkar Staffing Solutions",
+   "Assistant General Manager-Safety @ Gaurs",
+   "General Manager - Legal @ PERSOL",
+   "Executive Secretary To General Manager @ East India Hotels (EIH)",
+   "Restaurant General Manager @ Paul Restaurants",
+   "General Manager -Finance @ Naukri E-hire",
+   "Clinic General manager @ Winthru Consulting & Training",
+   "Senior General Manager (Electrical) @ Maverick Power Solutions",
+   "Senior Manager / General Manager (Internal Audit) @ Nirala Infratech",
+   "Assistant Manager - General Ledger (GL) @ Flex",
+   "Production Manager @ M/S Centric Steel Limited",
+   "Finance & Business Operations Manager @ Pupscribe Enterprises",
+   "Manager - Operations (Insurance Sales process) @ Hexaware Technologies",
+   "Lead HR and Business Operations @ Staffing Global Network",
+   "Finance Ecosystem Operation Manager @ Alstom Transportation",
+   "Delivery Operations Associate Manager @ Accenture",
+   "Commercial Operations Associate Manager @ Accenture",
+   "Assistant Manager - Operations @ A.P. Moller Maersk",
+   "Technical Operations Manager @ Kwality Recruitments Mumbai",
+   "Walk-in || Ienergizer Gurgaon is hiring Sr. Manager Operations For UK process @ Ienergizer",
+   "Head of FP&A @ Zodiac HR Consultants",
+   "Walk-in || TPA Head @ Sewa Sadan Eye Hospital Trust",
+   "HNI Desk Head @ AnandRathi",
+   "Head of Debt Syndication @ Intellectual Capital Hr Consulting",
+   "Head of Debt Syndication @ Intellectual Capital Hr Consulting",
+   "Head of Debt Syndication @ Intellectual Capital Hr Consulting",
+   "Head of Debt Syndication @ Intellectual Capital Hr Consulting",
+   "Head of Debt Syndication @ Intellectual Capital Hr Consulting",
+   "Head of Debt Syndication @ Intellectual Capital Hr Consulting",
+   "Head of Debt Syndication @ Intellectual Capital Hr Consulting",
+   "Head of Debt Syndication @ Intellectual Capital Hr Consulting",
+   "Head of Debt Syndication @ Intellectual Capital Hr Consulting",
+   "Head of Debt Syndication @ Intellectual Capital Hr Consulting",
+   "Head of Debt Syndication @ Intellectual Capital Hr Consulting",
+   "Head of Debt Syndication @ Intellectual Capital Hr Consulting",
+   "Head of Debt Syndication @ Intellectual Capital Hr Consulting",
+   "Head of Debt Syndication @ Intellectual Capital Hr Consulting",
+   "Head of Debt Syndication @ Intellectual Capital Hr Consulting",
+   "Head of Debt Syndication @ Intellectual Capital Hr Consulting",
+   "Head of Debt Syndication @ Intellectual Capital Hr Consulting",
+   "Head ECM @ Intellectual Capital Hr Consulting",
+   "Head ECM @ Intellectual Capital Hr Consulting",
+   "Head ECM @ Intellectual Capital Hr Consulting",
+   "Head ECM @ Intellectual Capital Hr Consulting",
+   "Head ECM @ Intellectual Capital Hr Consulting",
+   "Head ECM @ Intellectual Capital Hr Consulting",
+   "Head ECM @ Intellectual Capital Hr Consulting",
+   "Head ECM @ Intellectual Capital Hr Consulting",
+   "Head ECM @ Intellectual Capital Hr Consulting",
+   "Head ECM @ Intellectual Capital Hr Consulting",
+   "Head ECM @ Intellectual Capital Hr Consulting",
+   "Head ECM @ Intellectual Capital Hr Consulting",
+   "Head ECM @ Intellectual Capital Hr Consulting",
+   "Senior Technical Success Manager @ Zscaler Softech",
+   "Senior Technical Success Manager @ Zscaler Softech",
+   "Territory Sales Manager-Operations @ Nayara Energy",
+   "Apigee Architect @ Sidgs Digisol",
+   "Sap Project Manager @ Conqueri Technologies",
+   "Vessel Logistics Advisor @ ExxonMobil",
+   "Outside Sales Engineer @ Msa Instruments",
+   "Manager Manufacturing @ Kennametal",
+   "Technical Lead - Fund Accounting Platforms (AWS/Python) @ Vanguard Technologies",
+   "Senior Manager - Talent Acquisition (Consumer & Pharma Hiring) @ Piramal Pharma Limited",
+   "IT - Cybersecurity Lead @ Reliance Industries (RIL)",
+   "EUC & Device Strategy Lead @ Conglomerateit Services",
+   "Environmental Consultant @ Ecotech Compliance",
+   "Sales Manager @ Eminence HR",
+   "Manager  - Corporate Business & Co-operation (B2B ) @ SML Limited",
+   "Cloud AI Platform Architect @ EY",
+   "Area Sales Manager @ Opus Global Services",
+   "Network Manager @ Naman Accofin Opc",
+   "Head Food And Beverage @ Z Tech",
+   "Corporate Sales Manager @ Uniscans And Labs",
+   "Data Engineering Manager @ Careernet",
+   "Marketing Manager @ Cs Trade Link",
+   "Senior Warehouse Manager @ The Pant Project",
+   "Chief Technical Officer @ Rama Reflection",
+   "Confluent Kafka Tech Lead Required with Experience 9 - 18 years. @ Lightup Technologies",
+   "Corporate Events Sales Manager @ BCD Meetings & Events",
+   "In-Charge Pharmacy@Madhapur @ Sahrudaya Health Care",
+   "Hiring For V.P Sales/Sales Head-Real Estate @ Bop Realty",
+   "Principal Architect Data Engineering @ Crescendo Global Leadership Hiring India",
+   "Executive Strategist To Management (Pref. with top Business School) @ Propel Industries",
+   "New Client Acquisition Manager @ AnandRathi",
+   "Operations Head @ GHAR Soaps",
+   "Head-D2C @ Super Knit Industries",
+   "Vice President/ Head For Debt Syndication @ Intellectual Capital Hr Consulting",
+   "Vice President/ Head For Debt Syndication @ Intellectual Capital Hr Consulting",
+   "Vice President/ Head For Debt Syndication @ Intellectual Capital Hr Consulting",
+   "Vice President/ Head For Debt Syndication @ Intellectual Capital Hr Consulting",
+   "Vice President/ Head For Debt Syndication @ Intellectual Capital Hr Consulting",
+   "Vice President/ Head For Debt Syndication @ Intellectual Capital Hr Consulting",
+   "Vice President/ Head For Debt Syndication @ Intellectual Capital Hr Consulting",
+   "Vice President/ Head For Debt Syndication @ Intellectual Capital Hr Consulting",
+   "Vice President/ Head For Debt Syndication @ Intellectual Capital Hr Consulting",
+   "Vice President/ Head For Debt Syndication @ Intellectual Capital Hr Consulting",
+   "Vice President/ Head For Debt Syndication @ Intellectual Capital Hr Consulting",
+   "Vice President/ Head For Debt Syndication @ Intellectual Capital Hr Consulting",
+   "Vice President/ Head For Debt Syndication @ Intellectual Capital Hr Consulting",
+   "Vice President/ Head For Debt Syndication @ Intellectual Capital Hr Consulting",
+   "Franchise Business Development Manager @ Acce Global Group",
+   "Business Development Manager @ Jeena & Company",
+   "Business Development Manager \u2013 Apparel B2B Sales @ Sheetal Enterprises",
+   "Business Development Manager @ Kotak Life Insurance",
+   "Business Development Manager @ Taurian Pharma Pvt. Ltd.",
+   "Business Development Manager  Enterprise  Goregaon Mumbai @ Shivoham Infosolutions",
+   "Senior Business Development Manager @ Intellectual Capital Hr Consulting",
+   "Senior Business Development Manager - Credit Rating Advisory. @ Intellectual Capital Hr Consulting",
+   "Senior Business Development Manager @ Intellectual Capital Hr Consulting"
+  ],
+  "too_junior": [
+   "AI Transformation Solutions Consultant @ Google (3+ yrs)",
+   "Operations Manager - Customer Service Inbound @ Hexaware Technologies (2+ yrs)",
+   "Operations Manager @ ZOOP (4+ yrs)",
+   "Business Operations Manager @ Marriott International (3+ yrs)",
+   "Operations Manager - Travel Booking @ Travelsage (4+ yrs)",
+   "Senior Lead, Enterprise Strategy and Operations (R5624) @ Shield AI (4+ yrs)",
+   "Manager, Business Strategy & Operations @ Salma Health (3+ yrs)",
+   "AI Strategy & Ops Manager @ Savvy Wealth (2+ yrs)",
+   "Vertical Sales Strategy and Operations @ ElevenLabs (4+ yrs)",
+   "Partnerships Strategy & Operations @ ElevenLabs (4+ yrs)",
+   "BizOps, Founder's Office @ Rox (2+ yrs)",
+   "Country Manager @ Waypoint Port Services Limited (3+ yrs)",
+   "Strategy & Operations Manager (Specialty Travel & Events) @ Navan (4+ yrs)",
+   "Growth Lead @ Roboflow (4+ yrs)",
+   "Vertical Sales Strategy and Operations @ ElevenLabs (4+ yrs)",
+   "Lead Generation Strategy and Operations @ ElevenLabs (4+ yrs)",
+   "GTM Strategy and Operations, APAC @ Harvey (2+ yrs)",
+   "GTM Strategy and Operations, APAC @ Harvey (2+ yrs)",
+   "Partnerships Strategy & Operations @ ElevenLabs (4+ yrs)",
+   "Marketplace Strategy & Operations Manager @ Zipline (4+ yrs)",
+   "Senior Product Operations Manager, Fraud @ Deel (3+ yrs)",
+   "Lead Generation Strategy and Operations @ ElevenLabs (4+ yrs)",
+   "Vertical Sales Strategy and Operations @ ElevenLabs (4+ yrs)",
+   "AI Strategy & Ops Manager @ Savvy Wealth (2+ yrs)",
+   "Sales Operations Manager | United States | Remote @ Grafana Labs (4+ yrs)",
+   "Partnerships Strategy & Operations @ ElevenLabs (4+ yrs)",
+   "Brokerage Operations Manager @ Savvy Wealth (3+ yrs)"
+  ],
+  "comp_below_floor": [
+   "Cluster Business Head @ Aspire Erp Systems Pune [\u20b98.5-11 LPA]",
+   "Business Head @ Keelambi Agritech [\u20b912-22 LPA]",
+   "Area Business Head-Banca Channel @ Skywings Advisors [\u20b99-12 LPA]",
+   "Head Of Business Development And Operations @ Perfektion (asia) [\u20b96-12 LPA]",
+   "Category Head @ Bamantra Talent Solutions [\u20b914-22.5 LPA]",
+   "General Manager @ Shree Constructions & Leisure Private Limited [\u20b97-12 LPA]",
+   "General Manager @ Anand Sports [\u20b94.8-8.4 LPA]",
+   "General Manager @ Drunkenfox Foodworks Llp [\u20b93.6-7.2 LPA]",
+   "Deputy General Manager/ General Manager Transmission line @ Reliance Elektrik Works [\u20b98-15 LPA]",
+   "General Manager Operations @ All Warehouses [\u20b91-1.5 LPA]",
+   "General Manager -  Leisure Travel @ Arihant Hr Consultancy [\u20b96-8.4 LPA]",
+   "Deputy General Manager @ Landmark ADV [\u20b915-18 LPA]",
+   "General Manager (Service) @ Dhoot Auto [\u20b98-11 LPA]",
+   "General Manager Business Development @ Austra Energy India [\u20b912-20 LPA]",
+   "General Manager-E Comm(Marketplaces) II Retail Fashion Brand II Mumbai @ Bridging Talents [\u20b919-20 LPA]",
+   "Head Operations @ Taas Partners [\u20b918-20 LPA]",
+   "Head DP and KYC Operations @ Intellectual Capital Hr Consulting [\u20b95-10 LPA]",
+   "Head -DP & KYC Operations @ Intellectual Capital Hr Consulting [\u20b98-10 LPA]"
+  ],
+  "location_blocked": [
+   "General Manager @ Wes India [Australia, Canada, Germany] -> overseas listing on Naukri (agent spam pattern)",
+   "Head - International Business @ Precision Metal Products [United Arab Emirates (UAE), United States (USA)] -> overseas listing on Instahyre (agent spam pattern)",
+   "Managing Director, Head of Business Development @ Matter Family Office [Denver, CO, USA] -> JD blocks: cted by law. We are unable to sponsor work visas.",
+   "Head of Business Operations @ Insycle [New York, NY, USA] -> JD blocks: emote arrangements. Candidates should be based in the Eastern or C",
+   "Chief of Staff, Acquisitions Project Manager, Business Cards & Payments (Remote-Eligible) @ Capital One [Richmond, VA, USA] -> JD blocks: s time, Capital One will not sponsor a new applicant for",
+   "Chief of Staff @ Morgan Stanley [New York, NY, USA] -> JD blocks: qualify, applicants must be legally authorized to work in the United States a",
+   "Chief of Staff - Samlino Group @ Samlino Group [Lisbon, PRT] -> JD blocks: y in English and an EU work permit is required. Start date and Tra",
+   "Chief of Staff @ 9 Mothers [Austin, TX, USA] -> JD blocks: environment. Active security clearance or the ability to o",
+   "Head of PMO & Product Operations @ Capital One [McLean, VA, USA; Richmond, VA, USA] -> JD blocks: s time, Capital One will not sponsor a new applicant for",
+   "Senior Organizational Change Management Specialist \u2013 AI Transformation @ Onepoint [Ottawa, ON, CAN] -> JD blocks: btain the following security clearance: Reliability Status",
+   "GTM Strategy & Operations Manager, Post-Sales @ Zip [San Francisco / Remote (US)] -> remote fenced to a non-India region",
+   "GTM Strategy & Operations Manager, Post-Sales @ Zip [San Francisco / New York City / Remote (US)] -> remote fenced to a non-India region",
+   "Business Operations Manager @ Zip [San Francisco / Remote (US)] -> remote fenced to a non-India region",
+   "Director, AI Solutions Strategy & Planning @ Instacart [Canada - Remote (ON, AB, BC, or NS Only)] -> remote fenced to a non-India region",
+   "Associate Director, Business Development @ Anduril [Washington, District of Columbia, United States] -> JD blocks: active U.S. Secret security clearance Ability and willin",
+   "Senior Product Operations Manager @ LiveKit [United States (Remote), Canada (Remote)] -> remote fenced to a non-India region"
+  ],
+  "ai_ineligible": [
+   "Chief of Staff @ Surface Labs -> JD explicitly requires in-person in SF 5 days/week; candidate is India-based and role offers no remote option despite visa sponsorship.",
+   "Chief of Staff to the Borough Commissioner @ NYC Parks Arsenal West -> Role explicitly restricted to current NYC City employees or those on civil service lists. JD states: \"ONLY OPEN TO CURRENT CITY EMPLOYEES.\"",
+   "CX Strategy & Operations Manager @ LogicMonitor -> JD explicitly states: \"we are not able to provide new sponsorship for employment-based visas that require an initial petition or application by the employer.\" Candidate is India-based requiring visa sponsorship."
+  ]
+ }
+}
