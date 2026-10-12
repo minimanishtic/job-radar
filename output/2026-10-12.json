@@ -1,0 +1,880 @@
+{
+ "runlog": {
+  "date": "2026-10-12",
+  "ran_at": "2026-10-12T06:16:01.912752+00:00",
+  "stats": {
+   "fetched": 806,
+   "too_old": 1,
+   "wrong_role": 640,
+   "comp_below_floor": 17,
+   "location_blocked": 6,
+   "too_junior": 15,
+   "cross_portal_dupes": 35,
+   "already_sent": 72,
+   "ai_reviewed": 20,
+   "ai_ineligible": 3,
+   "today": 3,
+   "backlog": 14
+  },
+  "sources": [
+   {
+    "source": "hiring_cafe",
+    "fetched": 19,
+    "error": "",
+    "secs": 73
+   },
+   {
+    "source": "naukri",
+    "fetched": 261,
+    "error": "",
+    "secs": 133
+   },
+   {
+    "source": "iimjobs",
+    "fetched": 42,
+    "error": "",
+    "secs": 22
+   },
+   {
+    "source": "instahyre",
+    "fetched": 236,
+    "error": "",
+    "secs": 668
+   },
+   {
+    "source": "wellfound",
+    "fetched": 3,
+    "error": "",
+    "secs": 63
+   },
+   {
+    "source": "builtin",
+    "fetched": 87,
+    "error": "",
+    "secs": 248
+   },
+   {
+    "source": "wttj",
+    "fetched": 26,
+    "error": "",
+    "secs": 173
+   },
+   {
+    "source": "yc",
+    "fetched": 6,
+    "error": "",
+    "secs": 24
+   },
+   {
+    "source": "a16z",
+    "fetched": 114,
+    "error": "",
+    "secs": 72
+   },
+   {
+    "source": "remotive",
+    "fetched": 0,
+    "error": "",
+    "secs": 0
+   },
+   {
+    "source": "startup_jobs",
+    "fetched": 0,
+    "error": "",
+    "secs": 33
+   },
+   {
+    "source": "ventureloop",
+    "fetched": 0,
+    "error": "",
+    "secs": 34
+   },
+   {
+    "source": "startups_gallery",
+    "fetched": 3,
+    "error": "",
+    "secs": 5
+   },
+   {
+    "source": "thehub",
+    "fetched": 9,
+    "error": "",
+    "secs": 77
+   }
+  ],
+  "apify_usd": 0.704,
+  "apify_by_actor": {
+   "shahidirfan/Startup-Jobs-Scraper": 0.0006,
+   "clearpath/welcome-to-the-jungle-jobs-api": 0.0306,
+   "valig/naukri-jobs-scraper": 0.0119,
+   "data_daemon/iimjobs-jobs-scraper": 0.16,
+   "memo23/wellfound-jobs-scraper": 0.02,
+   "blackfalcondata/hiringcafe-scraper": 0.005,
+   "solidcode/builtin-scraper": 0.0703,
+   "getascraper/instahyre-jobs-scraper": 0.4055
+  },
+  "ai_tokens": {
+   "in": 36471,
+   "out": 1957,
+   "calls": 20
+  }
+ },
+ "today": [
+  {
+   "source": "Naukri",
+   "title": "Regional Head Sales and Operations",
+   "company": "Aarons Visions",
+   "url": "https://www.naukri.com/job-listings-regional-head-sales-and-operations-aarons-visions-kolkata-hyderabad-chennai-9-to-14-years-060924018236",
+   "location": "Kolkata, Hyderabad, Chennai",
+   "remote": false,
+   "posted_at": "2026-10-11T19:32:52.464000+00:00",
+   "description": "Experience: 9-14 Yrs\nSource and manage channels from the market to win deals\nGood knowledge and understanding of retail facilities, products, operations and current market trends Understanding Identifying changing market trends and ecommerce .\nGood knowledge of retail facilities, products, operations, and ecommerce market trends\nSource and manage market channels to win deals and identify changing market trends\nSkills: Team Management, Top Management, Sales, Regional Management, Strategic Sourcing, Efficiency Management, Brand Strategy, Brand Management, Client Servicing, head Operations, Business Development, Corporate Sales, Enterprise Sales, Strategic Communication",
+   "salary": "\u20b970-80 LPA",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Consumer Electronics & Appliances",
+    "posted_by": "consultant",
+    "hiring_for": "Confidential"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 74.6,
+   "reasons": [
+    "AI fit 6/10: Candidate has P&L ownership, team leadership (90+), and ops efficiency experience. Sales and channel focus less core to his wedge; regional ops head aligns moderately with his background.",
+    "sales/BD-led role",
+    "pay \u20b970-80 LPA"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "642744e2d5694d5e"
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "title": "HEAD OF OPERATIONS HANDS-ON",
+   "company": "Click&Care",
+   "url": "https://www.welcometothejungle.com/en/companies/click-care/jobs/head-of-sales-sante-h-f_paris_CLICK_XY159x7",
+   "location": "Paris, FR",
+   "remote": false,
+   "posted_at": "2026-10-11T20:48:10+00:00",
+   "description": "Rejoignez Click&Care, une entreprise \u00e0 fort impact social. En tant que Head of Operations, vous serez responsable de la structuration, de l'optimisation et de l'\u00e9chelle de nos op\u00e9rations. Vous superviserez toutes les \u00e9quipes op\u00e9rationnelles, garantirez la qualit\u00e9 du service, optimiserez et automatiserez les processus, piloterez la rentabilit\u00e9 et exercerez un leadership transformationnel. Ce poste est r\u00e9solument op\u00e9rationnel et de terrain, avec un contact quotidien avec les \u00e9quipes.\n\nVOTRE R\u00d4LE \n Vous\u00a0\u00eates\u00a0 le\u00a0garant\u00a0du\u00a0fonctionnement\u00a0op\u00e9rationnel\u00a0global \u00a0et\u00a0de\u00a0l\u2019exp\u00e9rience\u00a0Click&Care,\u00a0pour\u00a0les\u00a0familles\u00a0comme\u00a0pour\u00a0les\u00a0intervenants.\n Votre\u00a0mission\u00a0:\u00a0 structurer,\u00a0optimiser\u00a0et\u00a0scaler \u00a0nos\u00a0op\u00e9rations\u00a0afin\u00a0d\u2019\u00e9lever\u00a0la\u00a0qualit\u00e9,\u00a0r\u00e9duire\u00a0les\u00a0co\u00fbts\u00a0et\u00a0augmenter\u00a0la\u00a0rentabilit\u00e9.\n Vous\u00a0\u00eates\u00a0membre\u00a0du\u00a0 Comit\u00e9\u00a0de\u00a0Direction \u00a0et\u00a0un\u00a0acteur\u00a0cl\u00e9\u00a0de\u00a0la\u00a0croissance.\n Un\u00a0poste\u00a0r\u00e9solument\u00a0op\u00e9rationnel\u00a0et\u00a0de\u00a0terrain. \u00a0Vous\u00a0n\u2019\u00eates\u00a0pas\u00a0seulement\u00a0un\u00a0architecte\u00a0de\u00a0process\u00a0:\u00a0vous\u00a0\u00eates\u00a0au\u00a0contact\u00a0quotidien\u00a0des\u00a0\u00e9quipes,\u00a0vous\u00a0ouvrez\u00a0les\u00a0dossiers,\u00a0vous\u00a0pilotez\u00a0au\u00a0d\u00e9tail.\u00a0Le\u00a0management\u00a0de\u00a0proximit\u00e9\u00a0d\u2019\u00e9quipes\u00a0en\u00a0croissance\u00a0est\u00a0au\u00a0c\u0153ur\u00a0du\u00a0r\u00f4le.\n VOS PRINCIPALES MISSIONS \n 1. Structurer\u00a0et\u00a0piloter\u00a0les\u00a0op\u00e9rations \n Superviser\u00a0l\u2019ensemble\u00a0des\u00a0\u00e9quipes\u00a0op\u00e9rationnelles.\n Construire\u00a0et\u00a0industrialiser\u00a0les\u00a0process\u00a0cl\u00e9s\u00a0:\u00a0recrutement,\u00a0affectation,\u00a0suivi\u00a0qualit\u00e9,\u00a0planning,\u00a0alertes,\u00a0remplacements,\u00a0facturation\u2026\n D\u00e9finir\u00a0les\u00a0 KPIs \u00a0de\u00a0performance\u00a0et\u00a0de\u00a0qualit\u00e9.\n 2.\u00a0Garantir\u00a0la\u00a0qualit\u00e9\u00a0du\u00a0service \n Assurer\u00a0un\u00a0haut\u00a0niveau\u00a0de\u00a0satisfaction\u00a0des\u00a0familles\u00a0et\u00a0des\u00a0intervenants.\n Renforcer\u00a0la\u00a0stabilit\u00e9\u00a0des\u00a0intervenants\u00a0(turnover,\u00a0absent\u00e9isme,\u00a0engagement).\n Mettre\u00a0en\u00a0place\u00a0des\u00a0standards\u00a0qualit\u00e9\u00a0mesurables\u00a0et\u00a0contr\u00f4lables\n 3.\u00a0Optimiser\u00a0et\u00a0automatiser \n D\u00e9ployer\u00a0des\u00a0outils\u00a0d\u2019automatisation.\n R\u00e9duire\u00a0les\u00a0temps\u00a0de\u00a0traitement,\u00a0les\u00a0co\u00fbts\u00a0et\u00a0les\u00a0erreurs.\n Am\u00e9liorer\u00a0la\u00a0productivit\u00e9\u00a0de\u00a0l\u2019ensemble\u00a0de\u00a0la\u00a0cha\u00eene\u00a0op\u00e9rationnelle.\n 4.\u00a0Piloter\u00a0la\u00a0rentabilit\u00e9 \n Identifier\u00a0et\u00a0activer\u00a0les\u00a0leviers\u00a0d\u2019am\u00e9lioration\u00a0(taux\u00a0d\u2019heures\u00a0remplies,\u00a0planning,\u00a0marges).\n Travailler\u00a0en\u00a0transversal\u00a0avec\u00a0la\u00a0Finance\u00a0et\u00a0le\u00a0Produit\u00a0pour\u00a0optimiser\u00a0le\u00a0P&L.\n 5.\u00a0Leadership\u00a0&\u00a0transformation \n Recruter,\u00a0structurer\u00a0et\u00a0faire\u00a0grandir\u00a0les\u00a0\u00e9quipes.\n Fixer\u00a0un\u00a0cap\u00a0exigeant,\u00a0recadrer\u00a0avec\u00a0justesse,\u00a0tenir\u00a0une\u00a0\u00e9quipe\u00a0en\u00a0p\u00e9riode\u00a0de\u00a0forte\u00a0pression\n Installer\u00a0une\u00a0culture\u00a0d\u2019excellence,\u00a0de\u00a0responsabilisation\u00a0et\u00a0d\u2019am\u00e9lioration\u00a0continue.\n Accompagner\u00a0le\u00a0passage\u00a0\u00e0\u00a0l\u2019\u00e9chelle\u00a0et\u00a0g\u00e9rer\u00a0les\u00a0phases\u00a0de\u00a0croissance\u00a0rapide\n\nVous\u00a0\u00eates\u00a0un(e)\u00a0leader\u00a0op\u00e9rationnel(le)\u00a0exp\u00e9riment\u00e9(e),\u00a0capable\u00a0de\u00a0faire\u00a0grandir\u00a0une\u00a0organisation\u00a0en\u00a0forte\u00a0croissance,\u00a0 et\u00a0qui\u00a0aime\u00a0rester\u00a0en\u00a0contact\u00a0du\u00a0terrain .\n Comp\u00e9tences\u00a0recherch\u00e9es \n 7+\u00a0ans\u00a0d\u2019exp\u00e9rience\u00a0en\u00a0 Direction\u00a0des\u00a0Op\u00e9rations ,\u00a0id\u00e9alement\u00a0dans\u00a0services\u00a0\u00e0\u00a0la\u00a0personne\u00a0/\u00a0aide\u00a0\u00e0\u00a0domicile,\u00a0\u00e0\u00a0d\u00e9faut\u00a0healthtech\u00a0ou\u00a0autre\u00a0service\u00a0B2C/B2B2C\u00a0\u00e0\u00a0forte\u00a0volum\u00e9trie,\n Expert(e)\u00a0en\u00a0 structuration,\u00a0optimisation\u00a0et\u00a0automatisation \u00a0des\u00a0op\u00e9rations.\n Exp\u00e9rience\u00a0en\u00a0am\u00e9lioration\u00a0de\u00a0la\u00a0qualit\u00e9\u00a0et\u00a0en\u00a0r\u00e9duction\u00a0des\u00a0co\u00fbts.\n Solide\u00a0culture\u00a0data\u00a0&\u00a0KPI.\n Leadership\u00a0naturel,\u00a0capacit\u00e9\u00a0\u00e0\u00a0entra\u00eener\u00a0et\u00a0\u00e0\u00a0tenir\u00a0une\u00a0\u00e9quipe\u00a0avec\u00a0fermet\u00e9.\n Sens\u00a0aigu\u00a0du\u00a0service,\u00a0rigueur,\u00a0hauteur\u00a0de\u00a0vue\u00a0et\u00a0pragmatisme.\n Formation \n Grande\u00a0\u00e9cole\u00a0d\u2019ing\u00e9nieur\u00a0ou\u00a0de\u00a0commerce,\u00a0formation\u00a0universitaire\u00a0de\u00a0haut\u00a0niveau,\u00a0 ou\u00a0parcours\u00a0\u00e9quivalent \n Exp\u00e9rience\u00a0op\u00e9rationnelle\u00a0d\u00e9montr\u00e9e\u00a0dans\u00a0un\u00a0contexte\u00a0comparable \n Ce\u00a0que\u00a0nous\u00a0offrons \n Un\u00a0r\u00f4le\u00a0cl\u00e9\u00a0dans\u00a0une\u00a0entreprise\u00a0\u00e0\u00a0fort\u00a0impact\u00a0social.\n Une\u00a0feuille\u00a0de\u00a0route\u00a0ambitieuse,\u00a0avec\u00a0 une\u00a0grande\u00a0autonomie \u00a0et\u00a0un\u00a0vrai\u00a0pouvoir\u00a0de\u00a0transformation.\n La\u00a0possibilit\u00e9\u00a0de\u00a0 construire\u00a0un\u00a0mod\u00e8le\u00a0op\u00e9rationnel\u00a0scalable ,\u00a0soutenu\u00a0par\u00a0la\u00a0technologie\u00a0et\u00a0l\u2019innovation.\n Un\u00a0environnement\u00a0bienveillant,\u00a0engag\u00e9\u00a0et\u00a0exigeant.\n Package\u00a0comp\u00e9titif,\u00a0BSPCE\u00a0possibles\u00a0selon\u00a0profil.\n Nos\u00a0valeurs\u00a0d\u2019entreprise\u00a0:\u00a0Excellence,\u00a0Agilit\u00e9,\u00a0Innovation,\u00a0Engagement,\u00a0Responsabilit\u00e9.",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Mobile Apps, SaaS / Cloud Services, Health, Home Care Services, SocialTech / GreenTech",
+    "size": 25,
+    "founded": 2018,
+    "contract_type": "full_time",
+    "experience": 7,
+    "language": "fr",
+    "remote_policy": "punctual",
+    "hq_country": "FR",
+    "company_website": "https://clickandcare.fr/"
+   },
+   "sources": [
+    "Welcome to the Jungle"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 62.0,
+   "reasons": [
+    "AI fit 7/10: Candidate is a P&L/ops leader who structures, scales, and automates operations to improve profitability and quality\u2014core mission here. Strong team leadership. Missing direct home-care/services sector experience, but consumer ops background transfers well.",
+    "abroad, visa unknown",
+    "abroad (Paris, FR), JD silent on visa"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "f5c20d17ea4cd227"
+  },
+  {
+   "source": "Built In",
+   "title": "Manager, AI Transformation ANZ",
+   "company": "Eli Lilly and Company",
+   "url": "https://builtin.com/job/manager-ai-transformation-anz/11610077",
+   "location": "Sydney, New South Wales, AUS",
+   "remote": false,
+   "posted_at": "2026-10-12T00:00:00+00:00",
+   "description": "At Lilly, the work is demanding because patients are waiting. We unite caring with discovery to help make life better for people around the world, knowing that every decision, every detail, and every day matters. Headquartered in Indianapolis, Indiana, our over 50,000 employees around the globe take on complex challenges to discover and deliver life-changing medicines, strengthen how health is understood and managed, and support the communities we serve. This is hard, urgent, selfless work\u2014but it\u2019s work worth doing. If you\u2019re driven by purpose and ready to bring your best to work that truly matters for patients, we invite you to join us. This newly created position is accountable for the AI agenda across Lilly Australia\u2019s commercial business. You will determine which AI solutions are developed, build many of them directly, and lead sales, marketing and analytics teams in adopting AI effectively as part of their everyday work. The role combines strategic planning, hands-on development, implementation and coaching. At times you will be developing Python code and prompt chains to convert a complex analytical process into a working AI tool. At others, you will be working with a sales team to help them use that tool well and to critically assess its outputs. You will lead through influence and be accountable for accelerating commercial AI adoption across Australia and New Zealand. Key responsibilities AI strategy and roadmap Develop and maintain a prioritised roadmap of AI solutions for the commercial business, aligned to global policy and strategy. Act as the trusted adviser on where AI will and will not deliver value, and the rationale behind each position. Track and report on both adoption and business impact. Solution development Design, build and test AI tools using Python, SQL and prompt engineering with enterprise AI models. Lead the establishment of an AI-ready data foundation. Integrate AI capability into the analytics environment the business already uses. Evaluate and select external vendors where purchasing is preferable to building. Replace ad hoc data requests with governed, standardised extracts built on agreed definitions. Governance and risk management Establish and own the local AI governance framework for commercial use cases. Define how solutions are validated prior to release and monitored thereafter, including quality controls, early-warning indicators and rollback procedures. Maintain the AI use-case register, providing a single view of how and where AI is applied across the commercial function. Own the semantic layer, metric definitions and master-data rules, ensuring field teams, managers and AI tools operate from a single source of truth. Adoption and capability building Design and deliver training and coaching for field sales, managers, marketing and analytics colleagues, with the objective of building a self-sufficient field force. Develop change and implementation plans for each rollout and lead associated communications. Support affiliate-wide AI programmes and the internal advocate network. Measures of success at 12 months Several AI solutions are live and adopted, with users able to articulate the benefits to their work. A working framework for developing, training and deploying AI solutions is in place and in active use across the business. Global solutions are assessed on merit, with those that benefit local patients and customers implemented, and others declined with feedback provided. The field force uses AI confidently and independently, without reliance on central analytics support. Qualifications and experience Essential Demonstrated success deploying large-scale AI solutions within a large multinational organisation, including adoption and change management, not only technical delivery. Full working rights in Australia. 8+ years\u2019 experience in commercial analytics, insights, or AI enablement, transformation or governance. Hands-on capability in Python, SQL and prompt engineering with enterprise language models. Strong business intelligence and modern data platform skills. Proven ability to build alignment with both commercial leaders and compliance stakeholders. Experience training and coaching users at all levels, from field representatives to senior leaders. A university degree. Preferred Pharmaceutical or life sciences experience (strongly preferred). MBA or equivalent postgraduate qualification. Experience with agentic AI tooling. Experience with CRM systems and the data they generate. Experience designing governance or validation frameworks for AI or analytics outputs. Ideal candidate You may be a commercial analyst who has become the organisation\u2019s leading AI practitioner and is ready to own the agenda rather than support it. Alternatively, you may be a transformation leader with a technical background who is most effective when building the solutions you are asking others to adopt. If either describes you, we would welcome your application. Occasional domestic and international travel is required. Lilly is dedicated to helping individuals with disabilities to actively engage in the workforce, ensuring equal opportunities when vying for positions. If you require accommodation to submit a resume for a position at Lilly, please complete the accommodation request form (https://careers.lilly.com/us/en/workplace-accommodation) for further assistance. Please note this is for individuals to request an accommodation as part of the application process and any other correspondence will not receive a response. Lilly\u00a0does not discriminate on the basis of age, race, color, religion, gender, sexual orientation, gender identity, gender expression, national origin, protected veteran status, disability or any other legally protected status. #WeAreLilly",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Healthtech \u2022 Biotech \u2022 Pharmaceutical",
+    "seniority": "Senior level",
+    "workplace": "On-site",
+    "company_url": "https://builtin.com/company/eli-lilly-and-company"
+   },
+   "sources": [
+    "Built In"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 54.9,
+   "reasons": [
+    "AI fit 7/10: The candidate has direct AI transformation experience (agentic systems, cost-reduction focus) and P&L/ops leadership. However, lacks pharma domain expertise and enterprise data governance depth; role emphasizes hands-on coding more than his business leadership wedge.",
+    "manager-level title",
+    "abroad, visa unknown",
+    "abroad (Sydney, New South Wales, AUS), JD silent on visa"
+   ],
+   "family": "AI Ops",
+   "extra_links": {},
+   "key": "dad7d1f03dc378be"
+  }
+ ],
+ "backlog": [
+  {
+   "source": "Naukri",
+   "title": "Head Operations",
+   "company": "Aarons Visions",
+   "url": "https://www.naukri.com/job-listings-head-operations-aarons-visions-pune-chennai-bengaluru-10-to-18-years-050123000279",
+   "location": "Pune, Chennai, Bengaluru",
+   "remote": null,
+   "posted_at": "2026-10-11T19:47:36.900000+00:00",
+   "description": "Experience: 10-18 Yrs\nAs the Delivery Lead Operations Head, you will lead the team and manage stakeholders, ensure operational effectiveness and strategic alignment, resolve conflicts, and implement the overall account strategy.\nExperience in operations and client relationship management\nLead team and stakeholders, ensure operational effectiveness, resolve conflicts, implement account strategy\nSkills: Team Management, head Operations, Business Operations, Operations, Operations Management, Client Management, Sourcing management, client sourcing, Client Relationship Management, Client Servicing, Client Interaction, Client Relationship",
+   "salary": "\u20b918-33 LPA",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Electronic Components / Semiconductors",
+    "posted_by": "consultant",
+    "hiring_for": "Confidential"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 69.2,
+   "reasons": [
+    "AI fit 4/10: Operations Head role fits adjacent ops-leadership wedge, but lacks semiconductor/delivery/client-services depth. Salary \u20b918-33L below candidate's \u20b930L floor.",
+    "pay \u20b918-33 LPA"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "985ff8caed57fbbd"
+  },
+  {
+   "source": "Naukri",
+   "title": "General Manager Business Development",
+   "company": "Aarons Visions",
+   "url": "https://www.naukri.com/job-listings-general-manager-business-development-aarons-visions-ahmedabad-chennai-bengaluru-7-to-12-years-271122001045",
+   "location": "Ahmedabad, Chennai, Bengaluru",
+   "remote": false,
+   "posted_at": "2026-10-11T19:35:19.108000+00:00",
+   "description": "Experience: 7-12 Yrs\nResponsible for helping organizations achieve better brand awareness and financial growth. They work with company leaders and sales and marketing professionals to review current market trends and suggest new business ideas improve sales margins.\nExperience in business consulting and marketing strategy development\nHelp organizations improve brand awareness and financial growth by analyzing market trends and suggesting new business ideas\nSkills: Business Consulting, Business Development, Business Process Improvement, B2B Sales, Corporate Sales, Developing Marketing Strategies, Sales, Project Management, Client Relationship Management, Business Process Transformation, Digital Sales, Business Analysis",
+   "salary": "\u20b935-90 LPA",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Building Material",
+    "posted_by": "consultant",
+    "hiring_for": "Confidential"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 66.4,
+   "reasons": [
+    "AI fit 4/10: Adjacent fit: business development and consulting skills present, but lacks category P&L ownership, turnaround track record, and ops leadership depth. Building materials sector not in strong sectors list.",
+    "sales/BD-led role",
+    "pay \u20b935-90 LPA"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "f8de2d60673b602a"
+  },
+  {
+   "source": "Naukri",
+   "title": "Unit Head Operations",
+   "company": "BR Healthcare Ventures",
+   "url": "https://www.naukri.com/job-listings-unit-head-operations-br-healthcare-ventures-new-delhi-5-to-10-years-101026016212",
+   "location": "New Delhi",
+   "remote": false,
+   "posted_at": "2026-10-10T14:54:38.070000+00:00",
+   "description": "Experience: 5-10 Yrs\nKey Focus: P&L (Profit & Loss) management,daily clinical / non-clinical coordination,patient experience,and statutory compliance\nExperience in hospital operations with expertise in P&L management and statutory compliance\nOversee daily clinical and non-clinical coordination, manage patient experience, and ensure regulatory compliance\nSkills: Hospital Administration",
+   "salary": "50,000-70,000",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Medical Services / Hospital"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 61.5,
+   "reasons": [
+    "AI fit 4/10: P&L and ops leadership align, but healthcare hospital operations lacks the candidate's edtech/consumer/marketplace/AI-native sector depth and turnaround scale."
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "00130aaab76b2844"
+  },
+  {
+   "source": "Naukri",
+   "title": "General Manager - Marketing",
+   "company": "Minivel Services",
+   "url": "https://www.naukri.com/job-listings-general-manager-marketing-minivel-services-mumbai-all-areas-10-to-16-years-111026004402",
+   "location": "Mumbai (All Areas)",
+   "remote": false,
+   "posted_at": "2026-10-11T13:23:53.914000+00:00",
+   "description": "Experience: 10-16 Yrs\nBachelors / Masters degree in Marketing,Communications,Business Administration,or related field. . Fluency in English and Hindi required\nPreferred candidate profile . Strong expertise in digital marketing,brand strategy,and stakeholder management\n Marathi preferred\n Analyze consumer insights and campaign performance to optimize engagement and customer experience\nExpertise in digital marketing, brand strategy, and stakeholder management with a degree in Marketing or related field\nDevelop and execute 360\u00b0 marketing strategies, lead campaigns and events, manage tenant and media communications, and analyze campaign performance\nSkills: 360 Degree Marketing, Marketing Strategy, Brand Management, Event Management, SEM, SEO, Marketing Communication, CRM",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Real Estate",
+    "posted_by": "consultant"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 57.4,
+   "reasons": [
+    "AI fit 2/10: GM-Marketing is a pure marketing/brand function. Candidate is a P&L/category operator, not a marketing specialist. Wrong function and career trajectory."
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "daacebb85182710c"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "Friss India - Head - Sales - Independent Business & Revenue Builder",
+   "company": "Friss India",
+   "url": "https://www.iimjobs.com/j/friss-india-head-sales-independent-business-revenue-builder-1739124",
+   "location": "Pune",
+   "remote": true,
+   "posted_at": "2026-10-12T04:30:12.853000+00:00",
+   "description": "Experience: 5-10 Yrs\nSALES HEAD - INDEPENDENT BUSINESS & REVENUE BUILDER\n\nFriss India - NexGen AI Products - India Market Development\n\nABOUT FRISS INDIA:\n\nFriss India develops and delivers NexGen AI-powered products and technology solutions across EdTech, B2B and digital business infrastructure, with business opportunities spanning India, GCC, the USA, Europe and LATAM. We are seeking an exceptional Sales Head - Business & Revenue Builder to lead market development for Friss Zero Pro, EdTech solutions and B2B products across India.\n\nThis is not a conventional job, a desk-bound position or a role for someone looking for a comfortable routine. It is an independent business-building opportunity for an ambitious professional who genuinely wants to achieve more in life, build something meaningful, create measurable commercial value and grow alongside the company.\n\nROLE, RESPONSIBILITIES & OWNERSHIP:\n\nThe selected candidate will independently develop the Indian market from scratch, identify target industries, acquire corporate and institutional clients, build strategic partnerships, leverage professional networks and convert opportunities into paying customers. This is a 100% Remote + Field Sales + Hybrid role, with the flexibility to work from anywhere while remaining accountable for business outcomes. You will report directly to the CEO and operate with limited hand-holding.\n\nOur lean-team model requires self-starters who can identify problems, develop solutions, make decisions, execute quickly and take complete ownership. We do not measure success by hours spent sitting at a desk, meetings attended or reports prepared. We measure success by execution, customer acquisition, commercial outcomes and revenue generated.\n\nWHO SHOULD APPLY:\n\n- A minimum of 5+ years of relevant sales, business development or corporate market development experience is mandatory. We need a hungry, ambitious, fast-learning and solution-oriented professional who wants to progress in life and is prepared to take responsibility for their own growth. If your expectation is to sit at home without actively developing business, spend your time only studying or planning, wait for instructions, or depend on continuous supervision, this role is not for you.\n\n- Our lean organisation values professionalism, accountability, collaboration and constructive problem-solving. Unnecessary internal issues, avoidable conflicts, excuses and activities that distract from business objectives have no place in our working culture. If you prefer a highly structured environment with constant supervision and minimal accountability, please do not apply. We want independent performers who can work from anywhere, deliver results and create growth for themselves and Friss India.\n\nMANDATORY APPLICATION REQUIREMENTS:\n\nBefore applying, thoroughly research the Friss India portal, Friss India AI and our NexGen products, particularly Friss Zero Pro, EdTech solutions and B2B offerings. Submit your updated resume, cover letter, recent photograph, present location, current CTC/total annual compensation, and details of your three biggest professional achievements. Additionally, explain how you can generate immediate business for Friss India, which corporate or institutional relationships you can leverage, how you would convert your existing contacts and previous professional relationships into paying customers, and what measurable business outcomes you can deliver in your first 30 - 90 days.\n\nTell us why you are the right person for this role and how your experience, network and execution capabilities will create a commercial advantage. Immediate joiners are strongly preferred. Incomplete applications or applications submitted without understanding our business and products will not qualify for Phase 1 screening.\n\nOUR EXPECTATIONS & SELECTION STANDARD:\n\nWe are building a performance-driven organisation with a lean-team structure, high ownership and a strong focus on revenue. This role offers an opportunity for a capable professional to build a market, develop valuable relationships, strengthen commercial expertise and grow with Friss India. We expect initiative, integrity, professional maturity, fast execution and accountability from Day 1.\n\nThe right candidate will not wait for opportunities to arrive; they will identify opportunities, approach decision-makers, develop solutions, close business and create measurable results. We want someone who grows personally and professionally while contributing directly to the company's growth. Read this Job Description carefully, understand Friss India and Friss India AI, research our products and apply only if you have the hunger to build, the courage to take ownership and the ability to deliver revenue. We are hiring a Business Builder and Revenue Builder - not merely filling a designation.\nSkills: Sales, Sales Head, Education Sales, IT Sales",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "rating": 3.8,
+    "domain": "frissindia.in",
+    "recruiter": "Priyanka (Senior Human Resource)",
+    "applicants": 5
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 57.0,
+   "reasons": [
+    "AI fit 3/10: Candidate is a P&L/category owner, not a sales hunter or business development specialist. Sales-only roles fall outside his wedge; lacks hands-on B2B sales background needed here.",
+    "sales/BD-led role"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "86f67bd84a3c0791"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "Vice President/Senior Vice President - Growth & Marketing - Online/Internet",
+   "company": "HR LOBBY",
+   "url": "https://www.iimjobs.com/j/vice-presidentsenior-vice-president-growth-marketing-onlineinternet-12-20-yrs-1739152",
+   "location": "Gurgaon/Gurugram",
+   "remote": false,
+   "posted_at": "2026-10-12T05:46:31.098000+00:00",
+   "description": "Experience: 12-20 Yrs\nLocation: Gurgaon, Haryana\n\nTeam: Marketing & Revenue | Reports to: CEO\n\nType: Full-time | Executive Leadership\n\nRole Summary:\n\nWe are seeking a high-impact VP/SVP of Growth & Marketing to lead and scale all growth and marketing efforts across the organization. This role is equal parts strategic and hands-on-responsible for managing the marketing P&L, optimizing customer acquisition cost (CAC), maximizing return on ad spend (ROAS), and directly influencing the company's top-line revenue.\n\nYou will build and lead a world-class team, architect the growth engine across paid and organic channels, and partner closely with cross-functional leadership (product, finance, operations) to create and execute high-ROI initiatives.\n\nKey Responsibilities:\n\n1. Marketing P&L Ownership:\n\n- Take full accountability for the marketing budget and spend efficiency. Own the allocation, ROI analysis, forecasting, and rebalancing of budget across all channels to drive sustainable revenue growth.\n\n2. Revenue & CAC Efficiency:\n\n- Drive company revenue growth while systematically lowering CAC through rigorous optimization of customer journeys, channel efficiency, targeting, and funnel conversion strategies.\n\n3. ROAS Optimization:\n\n- Establish, track, and optimize ROAS across all paid media channels. Drive aggressive testing to scale high-performing campaigns while pruning low-ROI activities.\n\n4. Strategic Growth Planning:\n\n- Define and execute the company's growth strategy, balancing short-term results with long-term brand-building initiatives. Build a structured experimentation framework and set clear OKRs.\n\n5. Full-Funnel Growth Execution:\n\n- Own and optimize acquisition, conversion, retention, and reactivation efforts across performance marketing, SEO, email, content, referrals, affiliates, partnerships, and lifecycle marketing.\n\n6. Cross-Functional Leadership:\n\n- Collaborate with Sales, Product, Finance, and Ops to align growth strategies with product improvements, pricing, LTV expansion, and customer experience.\n\n7. Performance Management & Analytics:\n\n- Set up marketing performance dashboards. Rigorously track KPIs, including CAC, ROAS, LTV, and funnel conversion rates. Report transparently to executive leadership and investors.\n\n8. Team Building & Leadership:\n\n- Build, mentor, and lead a high-performing Growth & Marketing team. Hire functional experts across paid, lifecycle, content, and analytics.\n\n9. Channel Mix Strategy:\n\n- Continuously evaluate and restructure the mix of paid ads, affiliates, and organic channels to ensure scalability and cost-efficiency.\n\n10. Customer-Centric Campaigning:\n\n- Leverage customer insights to craft compelling, omnichannel campaigns and storytelling that resonated convert.\n\nIdeal Candidate Profile:\n\n- Proven track record in leading growth and marketing at a fast-paced, scaling company.\n\n- Deep experience owning marketing budgets and making data-backed investment decisions.\n\n- Strong analytical and financial acumen with an obsession for CAC, ROAS, and unit economics.\n\n- Expertise across growth channels: performance, SEO, CRM/lifecycle, content, and partnerships.\n\n- Strong leadership and team-building capabilities.\n\n- A relentless focus on outcomes and a bias for action and experimentation.\n\n- Executive presence with experience reporting to C-level leaders and board members.\nSkills: Marketing Head, Marketing, SEM / SEO, Performance Marketing",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "rating": 3.8,
+    "domain": "izestglobal.com",
+    "recruiter": "Neeraj Pateria (Senior Talent Acquisition Specialist)",
+    "applicants": 1804
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 55.3,
+   "reasons": [
+    "AI fit 3/10: Role is pure growth/performance-marketing specialist with heavy paid-media and CAC/ROAS focus. Candidate is a P&L turnaround and ops-efficiency leader, not a marketing function owner or paid-media expert."
+   ],
+   "family": "Growth",
+   "extra_links": {},
+   "key": "6bef63c514d8f40a"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "Deputy General Manager - Quantity Surveying & Billing - Real Estate",
+   "company": "MyndCrest Business Solutions",
+   "url": "https://www.iimjobs.com/j/deputy-general-manager-quantity-surveying-billing-real-estate-1739126",
+   "location": "Delhi NCR",
+   "remote": false,
+   "posted_at": "2026-10-12T04:42:00.914000+00:00",
+   "description": "Experience: 15-22 Yrs\nPosition Purpose:\n\nWe are looking for a senior Quantity Surveying and Billing professional to lead the QS, billing, cost management and commercial control function across large-scale real estate projects. The role will be responsible for accurate project costing, effective budget control, timely contractor billing, quantity verification, variation management, commercial closure and cost optimisation across projects.\n\nKey Responsibilities:\n\n1. Quantity Surveying and Cost Management:\n\n- Lead the complete Quantity Surveying function across assigned projects.\n\n- Review BOQs, estimates, quantities, specifications and rates.\n\n- Validate quantities based on drawings and site requirements.\n\n- Monitor project budgets and cost-to-completion.\n\n- Identify cost overruns, leakages and opportunities for cost optimisation.\n\n- Prepare and review project cost reports and forecasts.\n\n2. Billing and Certification:\n\n- Lead contractor/sub-contractor billing and certification.\n\n- Review and certify RA Bills, final bills and measurement sheets.\n\n- Ensure accurate quantity measurement and reconciliation.\n\n- Review material consumption and material reconciliation.\n\n- Ensure timely processing and closure of contractor bills.\n\n- Coordinate with Finance for payment processing and cash-flow planning.\n\n3. Contracts and Commercial Management:\n\n- Review work orders, contracts and commercial terms.\n\n- Manage variations, deviations, extra items and rate analysis.\n\n- Evaluate contractor claims and commercial proposals.\n\n- Support resolution of commercial disputes.\n\n- Ensure contractual compliance throughout the project lifecycle.\n\n- Drive timely commercial closure of completed packages/projects.\n\n4. Tendering and Procurement Support:\n\n- Review tender BOQs and cost estimates.\n\n- Participate in tender evaluation and commercial comparison.\n\n- Prepare comparative statements and support contractor negotiations.\n\n- Evaluate vendor/sub-contractor commercial proposals.\n\n- Support finalisation of work orders and purchase orders.\n\n5. Budget and MIS:\n\n- Prepare project budgets and periodic cost forecasts.\n\n- Monitor Budget vs Actual expenditure.\n\n- Track committed cost, projected cost and cost-to-completion.\n\n- Prepare monthly commercial MIS for senior management.\n\n- Highlight risks, deviations and corrective actions.\n\n6. Project Coordination:\n\n- Work closely with Projects, Design, Procurement, Contracts, Finance and Planning teams.\n\n- Participate in project review meetings.\n\n- Ensure commercial implications of design changes and project decisions are evaluated.\n\n- Provide commercial inputs for project planning and decision-making.\n\n7. Team Leadership:\n\n- Lead and mentor the QS and Billing team.\n\n- Establish standard processes for measurement, billing, certification and reconciliation.\n\n- Review team performance and ensure timely deliverables.\n\n- Build strong commercial discipline across project sites.\n\nCandidate Profile:\n\nEssential Qualifications:\n\n- B.E./B.Tech in Civil Engineering - Mandatory.\n\n- Additional qualification in Construction Management / Quantity Surveying / Contracts Management will be preferred.\n\nExperience:\n\n- 15 - 22+ years of relevant experience.\n\n- Strong experience in real estate / construction projects.\n\n- Experience handling large-scale residential, commercial or mixed-use developments.\n\n- Current/recent designation should ideally be AGM / DGM / Senior Manager / equivalent leadership level.\n\nFunctional Expertise:\n\n- Quantity Surveying\n\n- Project Billing\n\n- BOQ and Estimation\n\n- Cost Management\n\n- Budgeting\n\n- Contractor Billing\n\n- Rate Analysis\n\n- Quantity Verification\n\n- Material Reconciliation\n\n- Variation and Claims\n\n- Contracts\n\n- Tendering\n\n- Commercial Closure\n\n- Cost-to-Completion\n\n- Project MIS\nSkills: Billing, Cost Management, Tendering, Construction Project Management, Contracts",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "rating": 3.8,
+    "domain": "myndcrestsolutions.com",
+    "recruiter": "MYNDCREST BUSINESS VENTURES PRIVATE LIMITED (CEO)",
+    "applicants": 0
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 53.5,
+   "reasons": [
+    "AI fit 1/10: Role requires civil engineering degree (mandatory) and deep quantity surveying/billing expertise. Candidate is a P&L/business operator, not a construction QS professional. Wrong domain and credentials."
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "56fc859705cd15f3"
+  },
+  {
+   "source": "Naukri",
+   "title": "General Manager Sales",
+   "company": "Royal Green Realty",
+   "url": "https://www.naukri.com/job-listings-general-manager-sales-royal-green-realty-rohtak-sonipat-9-to-14-years-121026004053",
+   "location": "Rohtak, Sonipat",
+   "remote": false,
+   "posted_at": "2026-10-12T05:47:06.219000+00:00",
+   "description": "Experience: 9-14 Yrs\n510 years of experience in the Real Estate industry,with expertise in Channel Sales,Channel Partner Management,Target Planning,and Team Management\n5-10 years experience in Real Estate with expertise in Channel Sales and Partner Management\nDevelop sales strategies, manage sales team, analyze performance data, and maintain client relationships\nSkills: Business Development, Real Estate Sales, Sales, Lead Generation",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Real Estate",
+    "rating": "3.7",
+    "reviews": "19"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 51.4,
+   "reasons": [
+    "AI fit 2/10: Real estate sales leadership is outside the candidate's wedge (edtech, consumer, fintech, AI-ops). Lacks real estate domain and channel sales expertise.",
+    "sales/BD-led role"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "d1c10dcfcceb1173"
+  },
+  {
+   "source": "Naukri",
+   "title": "Head of Business-Real Estate",
+   "company": "Achyutam International",
+   "url": "https://www.naukri.com/job-listings-head-of-business-real-estate-achyutam-international-hyderabad-chennai-bengaluru-10-to-20-years-091026029432",
+   "location": "Hyderabad, Chennai, Bengaluru",
+   "remote": false,
+   "posted_at": "2026-10-09T12:09:52.236000+00:00",
+   "description": "Experience: 10-20 Yrs\nExperience: 10+ years . Industry: Real Estate . Qualification: Bachelors degree in Business,Commerce,Marketing or relevant field\n10+ years experience in real estate with a Bachelor's in Business, Commerce, or Marketing\nDevelop growth strategies, lead sales and marketing, build partnerships, evaluate property projects, manage customer relations, analyze market trends, optimize operations, and oversee financial and risk management\nSkills: Business Strategy, Operational Excellence, New Business Development, Property Development, Governance Risk and Compliance, Market Intelligence",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Engineering & Construction",
+    "posted_by": "consultant"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 50.2,
+   "reasons": [
+    "AI fit 2/10: Real estate is outside candidate's core sectors (edtech, consumer, quick-commerce). No P&L turnaround or 0-to-1 launch precedent in this domain."
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "d3d6b3d7805759bf"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "Chief of Staff - Family Office",
+   "company": "MSK Brawn",
+   "url": "https://www.iimjobs.com/j/chief-of-staff-family-office-1739122",
+   "location": "Chennai",
+   "remote": false,
+   "posted_at": "2026-10-12T04:28:13.465000+00:00",
+   "description": "Experience: 8-15 Yrs\nQualifications:\n\n- Must have CA, CFA, or MBA (Finance).\n\nExperience:\n\n- 10 - 15+ years of relevant experience in a Family Office, Multi-Family Office, Wealth Management, Private Banking, Investment Management or similar environment.\n\n- Experience in Wealth Advisory Firm is a must. Minimum years of experience can be 8 - 10 years.\n\nTechnical Skills:\n\n- Strong understanding of asset allocation, portfolio construction, investment analysis and traditional and alternative investment strategies.\n\n- Experience with HNI/UHNI or promoter-family portfolios, including financial analysis, IPS drafting and customised portfolio design.\n\n- Strong knowledge of leading fund houses, investment managers and wealth-management strategies in India and globally.\n\nPersonal Attributes:\n\n- High integrity, discretion and confidentiality, with an entrepreneurial, hands-on and ownership-oriented mindset.\nSkills: Wealth Management, Private Banking, Portfolio Management, Financial Analysis, CA, CFA, Chief of Staff, Banking",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "rating": 3.8,
+    "domain": "mskbrawn.in",
+    "recruiter": "Mandar Sudhakar Karmarkar (Consultant)",
+    "applicants": 4
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 48.5,
+   "reasons": [
+    "AI fit 1/10: Candidate is a P&L/ops operator, not a wealth management or finance professional. Role requires CA/CFA/MBA (Finance) and deep HNI portfolio expertise he lacks."
+   ],
+   "family": "Chief of Staff",
+   "extra_links": {},
+   "key": "0002000ecbbd9425"
+  },
+  {
+   "source": "Naukri",
+   "title": "Operations Manager - Karnataka",
+   "company": "Klm Axiva Finvest",
+   "url": "https://www.naukri.com/job-listings-operations-manager-karnataka-klm-axiva-finvest-hubballi-mangaluru-mysuru-bengaluru-belagavi-9-to-14-years-091026503746",
+   "location": "Hubballi, Mangaluru, Mysuru, Bengaluru, Belagavi",
+   "remote": false,
+   "posted_at": "2026-10-09T12:40:18+00:00",
+   "description": "Experience: 9-14 Yrs\nLead and support branch teams to achieve operational targets. . Education: Bachelor s Degree in Finance,Commerce,Business Administration,or a related field\nLead and support branch teams to achieve operational targets. . Education: Bachelor s Degree in Finance,Commerce,Business Administration,or a related field\nSkills: Business administration, Head Business Development, Branch operations, Lead Operations, Commerce, Management, Operations, Process compliance, Monitoring",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Banking",
+    "rating": "4.3",
+    "reviews": "1082"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 43.3,
+   "reasons": [
+    "AI fit 3/10: Operations Manager is pure ops coordination, not P&L ownership or business head level. Candidate's wedge is category/business head with P&L accountability and turnaround track record\u2014this role is too junior and narrow.",
+    "manager-level title"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {
+    "Naukri": "https://www.naukri.com/job-listings-operations-manager-tamil-nadu-klm-axiva-finvest-madurai-tiruppur-salem-chennai-tiruchirappalli-coimbatore-9-to-14-years-091026503747"
+   },
+   "key": "bd23a7c766daa352"
+  },
+  {
+   "source": "Naukri",
+   "title": "Operations Manager",
+   "company": "Cotiviti",
+   "url": "https://www.naukri.com/job-listings-operations-manager-cotiviti-pune-10-to-17-years-230626012025",
+   "location": "Pune",
+   "remote": false,
+   "posted_at": "2026-10-09T19:00:36.004000+00:00",
+   "description": "Experience: 10-17 Yrs\nInterested candidates can share their resume - Jitendra.pandey@cotiviti.com / 7350534498\n POSITION DESCRIPTION \n JOB TITLE: Manager Operations \n Summary: \n The Manager Post Pay Audit is responsible for leading and optimizing post-payment audit operations, ensuring strategic alignment with Cotivitis business objectives. This role oversees multiple teams, drives operational excellence, and ensures compliance with industry regulations. The Manager plays a crucial role in improving audit efficiency, developing high-performing teams, managing client relationships, and implementing process enhancements to maximize claim recovery and audit accuracy.\n Key Responsibilities: \n Strategic Oversight: Develop and execute strategic audit plans to drive efficiency, accuracy, and revenue growth. Oversee multiple audit teams and projects, ensuring alignment with business objectives. Ensure scalability and adaptability of audit processes to accommodate changing industry trends and regulations.\n Operational Excellence: Oversee and manage day-to-day operational activities, ensuring adherence to established policies, procedures, and quality standards. Leverage data-driven insights to make informed decisions and implement best practices that drive operational excellence.\n Process Optimization & Innovation: Identify gaps in audit methodologies and implement data-driven process improvements. Identify gaps in audit methodologies and implement data-driven process improvements. Drive continuous improvement projects to enhance audit recovery rates and reduce operational inefficiencies. Leverage analytics and reporting tools to track trends and optimize decision-making.\n Financial & Performance Management: Develop and manage audit budgets, ensuring cost-effective operational execution. Drive key performance metrics such as audit efficiency, recovery success rate, and accuracy. Monitor financial performance and align audit strategies to maximize profitability and ROI. Identify new revenue opportunities within audit operations and contribute to business expansion initiatives.\n Leadership: Provide strong leadership to the team, setting clear expectations and fostering a results-driven culture. Mentor, coach, and develop team members to enhance their capabilities, ensuring professional growth and career progression. Drive succession planning and career development initiatives within the audit function.\n Stakeholder Management & Communication: Serve as the primary point of contact for senior stakeholders, clients, and leadership teams. Provide in-depth audit performance reports, insights, and recommendations to senior management. Lead client discussions, addressing concerns and presenting data-driven solutions to optimize claim recovery. Establish strong relationships with internal and external stakeholders to drive collaboration and business success.\n Strategic Planning & Execution: Assist in developing and executing strategic initiatives to achieve departmental and organizational goals. Align team objectives with broader business strategies, ensuring seamless execution of initiatives. Contribute to risk assessment, business continuity planning, and process automation efforts.\n Performance Monitoring & Reporting: Develop and maintain robust reporting frameworks to track operational performance, productivity, and efficiency. Generate detailed reports, dashboards, and presentations for senior management, providing actionable insights. Ensure accurate documentation of processes, performance metrics, and compliance-related activities. Utilize data analytics tools to track trends, forecast challenges, and recommend strategic improvements.\n Drive Team Engagement: Drive team engagement, motivation, and professional development through structured coaching and leadership initiatives. Empower team members with skills to improve their confidence, product knowledge, and communication skills.\n Data Analysis: Utilize internal tools and databases to assess claim accuracy and detect patterns of incorrect billing. Utilize data analytics tools to detect payment trends, anomalies, and fraud indicators. Develop and refine audit methodologies to improve accuracy and efficiency. Assist in process improvement initiatives by identifying workflow enhancements.\n Quality Control: Work closely with quality audit teams to identify trends, errors, and areas for improvement. Enforce compliance with payer policies, regulatory guidelines, and internal audit standards.\n People Management : Maintain efficient workflow by holding direct reports accountable for the quality and efficiency of their work. Build and maintain positive internal working relationships with all department employees by communicating in a professional manner. Provides visual and verbal support to the team by remaining accessible.\n Performance Management: Provide guidance and effectively coach employees to achieve desired results and overall performance, encourage discussions to achieve long-term growth. Ensure all direct reports execute objectives using a developmental plan/ninety (90) day plan and regular performance reviews, posting productivity, quality and deadline results. Maintain consistency in applying company and departmental policy decisions by accurately and timely documenting employee files, including attendance, performance information, documented warnings, time off requests, coaching information, training information.\n Performance Review: Conduct regular performance reviews, coaching sessions, and feedback discussions to drive individual and team development. Provide informal feedback on an ongoing basis and formal feedback in the annual performance evaluation process to identify and develop talent.\n Hiring & Disciplinary Actions: Manage staffing through the appropriate hiring and disciplinary actions in collaboration with HR.\n Critical Thinker: Demonstrates adeptness in identifying errors and exceptions that result in valid claims. Has an eye for irregularities. Ability to analyze data, identify inconsistencies and formulate workable solutions. Makes logical, well-reasoned and timely decisions.\n Initiative Taker: Shows initiative and a willingness to engage in all areas of the audit. Reaches beyond current tasks to add value to audit team. Goes the extra step to solving problems instead of waiting for someone else to solve them. Successfully integrates and multi-tasks new assignments.\n Technically Capable: Demonstrates competency with tools of the job including but not limited to computers, word processing & spreadsheet applications, web systems, Cotiviti and Client systems, and data file structures. Can efficiently download and format common file types.\n Delivers Results: Delivers results consistently with high level of integrity. Meets or exceed goals at expected levels of quality and productivity. Demonstrates willingness and readiness to take on more responsibility in support of the audit.\n Relevant Experience and Educational Requirements: \n At least 10 years of relevant experience (auditing, claims, billing, reimbursement, data analysis).\n Candidate with US healthcare experience preferred.\n Management experience ( Supervisor level or Higher)\n Must have ability to positively handle/manage stress, such as high work volume and frequent change.\n Excellent analytical skills with ability to troubleshoot problems and find root causes.\n Bachelor\u2019s degree is mandatory.\n Computer proficiency in Microsoft Office (Word, Excel, Outlook); Access preferred.\n Strong interest in working with large data sets and various databases.\n Healthcare industry experiences desired.\n Skills and Competencies: \n A solid understanding of data crunching and excel.\n Strong analytical, critical thinking and problem-solving skills.\n Must be detail-oriented and flexible to work in a fast-paced, dynamic environment.\n Excellent verbal and written communication skills.\n Excel proficiency, Access proficiency will be an added advantage.\n Strong organizational skills and adaptive capacity for rapidly changing priorities and workloads.\n Ability to work well independently and maintain focus on a topic for prolonged periods of time.\n Exhibits good listening skills and can accurately capture and implement requests.\n Ability to collaborate with teams on projects involving the onshore team.\n Ability to think \u201cout of the box\u201d.\n Professional with ability to handle confidential information.\n Ability to handle multiple tasks, prioritize and meet deadlines.\n Comfort in working with team members that are remote and located in the US, India or other geographies.\n Ability to work within a matrix organization.\n Self-motivated and driven to succeed.\n Job Demands: \n Review team performance based on historical data and quality scores generated by MIS and QA department. \n Active involvement in client communication to discuss feedback on agent performance weekly staffing and shift roster. \n Liaison between support function and operations to ensure smooth functioning of day-to-day activities. \n Responsible for data management in terms of dashboards and sending reports to clients. \n Keep a tab on login hours, productive time and ensure adherence to the standards by the client.\n Organize continuous feedback sessions for teams to sensitize them to important quality parameters.\n Review quality scores monthly and allocate agents in a PIP (Performance Improvement Plan) if required.\n Manage Client/onshore team interactions as and when required.\n Occasional requirement to travel (primarily related to training and Company meetings) within India or US.\n Ability to work seated at a computer for long periods of time.\n Candidate should be ready to work in different shifts, including night shift.\n Willing to work from office all five days of the week.\n Disclaimer: \n This job description is intended to describe the general nature and level of work being performed and is not to be construed as an exhaustive list of responsibilities, duties and skills required. This job description does not constitute an employment agreement and is subject to change as the needs of Cotiviti and requirements of the job change.\n10+ years in auditing/claims with US healthcare experience preferred, Bachelor's degree, strong data analysis and Excel skills\nLead and optimize post-payment audit operations, manage multiple teams, drive process improvements, ensure compliance, handle client and stakeholder communications, and oversee performance and financial management\nSkills: Operations Manage, Call Center Operations, Transition Management, Process Management, Customer Service Management, Shrinkage, BPO Operations, US Helathcare, Process Optimization, SLA Management, Customer Service Operations, RCM, Operations Management",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "BPM / BPO",
+    "rating": "3.4",
+    "reviews": "797"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 42.2,
+   "reasons": [
+    "AI fit 3/10: BPO audit operations management lacks the P&L ownership, category turnaround, and 0-to-1 launches that define the candidate's wedge. Role is process/compliance-heavy, not strategy-driven business growth.",
+    "manager-level title"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "90e0729f695d65a6"
+  },
+  {
+   "source": "Naukri",
+   "title": "Operations Manager",
+   "company": "Wipro",
+   "url": "https://www.naukri.com/job-listings-operations-manager-wipro-kolkata-9-to-14-years-091026032555",
+   "location": "Kolkata",
+   "remote": false,
+   "posted_at": "2026-10-09T12:51:22.135000+00:00",
+   "description": "Experience: 9-14 Yrs\nPreferred candidate profile\nExperience in people and performance management with quality management skills and coaching ability\nManage daily activities of call/email team, handle customer escalations, ensure service goals, manage KPIs, oversee compliance and process improvements\nSkills: Customer Service, Team Handling, Order Management, Customer Support, Non Voice Process",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "IT Services & Consulting",
+    "rating": "3.6",
+    "reviews": "70232"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 37.7,
+   "reasons": [
+    "AI fit 2/10: Operations manager coordinating call/email teams is pure tactical ops\u2014not P&L ownership, category leadership, or strategic business transformation. Misaligned with candidate's business head/GM wedge.",
+    "manager-level title"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "e292df41b4ae2094"
+  },
+  {
+   "source": "Naukri",
+   "title": "Operations Manager - Coding",
+   "company": "Practolytics",
+   "url": "https://www.naukri.com/job-listings-operations-manager-coding-practolytics-hyderabad-9-to-14-years-091026501772",
+   "location": "Hyderabad",
+   "remote": false,
+   "posted_at": "2026-10-09T12:26:28+00:00",
+   "description": "Experience: 9-14 Yrs\nLead and manage end-to-end coding operations to achieve business objectives. \n Drive productivity, quality, and coding accuracy to ensure high-quality results. \n Ensure consistent meeting of SLA and compliance requirements. \n Manage team performance and operational efficiency to achieve desired outcomes. \n Develop and implement strategies to improve coding operations and overall performance. \n Collaborate with cross-functional teams to align with business goals. \n Disclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.\nSkills: operations, operations manager, compliance, cpc, sla, communication and interpersonal skills",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "BPM / BPO",
+    "rating": "4.0",
+    "reviews": "6"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 37.7,
+   "reasons": [
+    "AI fit 2/10: Operations Manager in BPO coding is operational execution, not P&L ownership or strategic category/business leadership. Misaligned with candidate's wedge and seniority level.",
+    "manager-level title"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "8f8012786ad01e1e"
+  }
+ ],
+ "rejects": {
+  "wrong_role": [
+   "Branch:Branch Head @ Axis Bank",
+   "Branch:Branch Operations Head @ Axis Bank",
+   "AVC:Virtual RM-Priority @ Axis Bank",
+   "RB-LS:Business Development Manager-SA @ Axis Bank",
+   "RB-LS:Business Development Manager - Corporate Salary Relationship @ Axis Bank",
+   "RB-LS:Service RM - Corporate Salary @ Axis Bank",
+   "Lead Engineer - Piping & Mechanical Equipment Design @ Caterpillar Inc.",
+   "Management Trainee (BBA/MBA) @ Digitals AI Inc",
+   "Management Trainee @ Digitals AI Inc",
+   "Assistant Manager-Mechanical-BOP @ Adani Power",
+   "Manager - Mechanical (TG_Piping) @ Adani Group",
+   "Assistant Manager - eContent & Analytics (Gurgaon, IN) @ Nestl\u00e9",
+   "Assistant Director Of Sales @ Hilton",
+   "Professor/Associate Professor/Assistant Professor- Management \u2013 General Management (Shirpur Campus) @ NMIMS",
+   "Global Regulatory Manager, GRSS&C @ Novartis",
+   "Manager - Trademark @ Cognizant",
+   "Senior Product Specialist (177167) @ HCLTech",
+   "Associate Director - Cyber Security (AI & Data Science) @ TIAA",
+   "Business Development Head   Real Estate @ Freelance",
+   "Business Head - Collections @ BharatHire.Com Private Limited",
+   "Business Development Manager @ N J Suresh And Associates",
+   "Business Development Manager @ Kotak Life Insurance",
+   "Branch Head (Agency Business Partner) @ HDFC Life",
+   "Business Development Manager-Recruitment Industry @ Careernet",
+   "Business Development Manager - Equipment sales @ Careerist Management Consultants",
+   "Business Development Manager @ Shivani Petrochem",
+   "Business Development Manager @ Evigo Charge Pvt. Ltd.",
+   "Head Business Analyst @ IPI Technolab",
+   "Business Development - Manager @ Iron Systems",
+   "Business Development Manager @ Payoneer",
+   "Senior Business Development Manager - IT Services @ Tescra",
+   "Business Development Manager @ Jeena & Company",
+   "CFO - Commercial Head & Finance | P&L & Business Leadership @ Anantam Hr Surat",
+   "Business Development Manager @ 99yellow",
+   "Senior Business Development Manager @ KREO Design & Innovation",
+   "Business Development Manager  US Staffing @ Prudent Globaltech Solutions",
+   "Business Development Manager Marketing / SALE , MNC CO , Mega @ HR Innovation Group",
+   "Senior Business Development Manager Marketing / SALE , MNC CO , Mega @ HR Innovation Group",
+   "Business Development Manager @ MyNextTrip (MNT) A unit of Ashiyana Manuserv Private Limited",
+   "Business Development Manager @ Excel Rapidtech Private Limited",
+   "Business Development Manager @ Jai Hr Management Consultancy Services",
+   "Business Development Manager @ Tirwin Management Services",
+   "Business Development Manager - SAP Sales @ Nexucon Consultancy Services",
+   "Pharmacovigilance Services Assoc Manager @ Accenture",
+   "Professional Services Data Integrator - AWS @ pcs Infotech",
+   "Professional Services - Software Developer @ pcs Infotech",
+   "Group Brand Manager - Vaccines @ Dr Reddys",
+   "Business Transformation Senior Manager @ Accenture",
+   "Senior Manager @ Thyrocare",
+   "RIS Automation Solution Architect Senior Manager @ Accenture",
+   "Mobility Advisory & Service Sr Analyst @ Accenture",
+   "Sr Manager - TAX - FS - TAX - ITTS - Transfer Pricing @ EY",
+   "E Commerce Lead @ MALABAR GOLD & DIAMONDS",
+   "YASH Technologies is Hiring - SAP Professional Services Consultants @ Yash Technologies",
+   "Senior Manager - Digital Commerce @ Pepsico",
+   "I&P GN - I&E - Retail- Senior Manager - Process Excellence-PE @ Accenture",
+   "Business Transformation Assoc Manager @ Accenture",
+   "Mobility Advisory & Service Specialist @ Accenture",
+   "I&F Decision Sci Practitioner Assoc Mgr @ Accenture",
+   "I&F Decision Sci Practitioner Assoc Mgr @ Accenture",
+   "I&F Decision Sci Practitioner Assoc Mgr @ Accenture",
+   "I&F Decision Sci Practitioner Assoc Mgr @ Accenture",
+   "Launch Planning Manager @ Dr Reddys",
+   "Manager - Trademark @ Cognizant",
+   "Manager/Senior Manager - CRM (Campaign Management) @ Indifi Technologies",
+   "RIS Automation Solution Architect Senior Manager @ Accenture",
+   "Sr Manager - EHS (South Region) / Environment @ Diageo",
+   "Manager/Sr Manager, Client Solutions @ Wework",
+   "Senior Manager - Procurement @ Akshaya Patra Foundation",
+   "Head of Professional Services @ Lenskart",
+   "Marketing Manager @ MALABAR GOLD & DIAMONDS",
+   "Sr Manager /AGM (PSR & NABL, Analytical) @ Uflex",
+   "Senior Manager - Engineering @ Schneider Electric",
+   "Senior Manager - Machine Shop Production - Powertrain @ Tata Motors",
+   "Manager - General Sales Support @ Pepsico",
+   "Manager \u2013 General Legal @ Avant Garde",
+   "Executive Assistant To General Manager @ IHG Hotels & Resorts",
+   "Restaurant General Manager @ Being Bharat Romeo Lane Hospitality Llp",
+   "Assistant General Manager - Sales (Head Excellence) @ Renew",
+   "Assistant General Manager For Hotel In Badami Karnataka @ Lotus Heritage",
+   "Assistant General Manager (AGM) Electrical @ Spike Engineers",
+   "Civil Deputy General Manager / Site / QS/ Planning Engineer - Chennai @ Omkar Staffing Solutions",
+   "Assistant General Manager @ Talent Corner Hr Services",
+   "Executive Secretary To General Manager @ East India Hotels (EIH)",
+   "Hotel General Manager Top Management @ Aarons Visions",
+   "General Manager - Legal @ PERSOL",
+   "Restaurant General Manager @ Paul Restaurants",
+   "Clinic General manager @ Winthru Consulting & Training",
+   "Production Manager @ M/S Centric Steel Limited",
+   "Assistant Manager - Civil Projects @ Aachi Group",
+   "Corporate Sales Manager @ Uniscans And Labs",
+   "Area Sales Manager @ Atcorp",
+   "Zonal Sales Manager - Oncology- Mumbai @ Talent Corner Hr Services",
+   "Center Manager @ Uniscans And Labs",
+   "Finance Ecosystem Operation Manager @ Alstom Transportation",
+   "Delivery Operations Associate Manager @ Accenture",
+   "Commercial Operations Associate Manager @ Accenture",
+   "Assistant Manager - Operations @ A.P. Moller Maersk",
+   "Walk-in || Ienergizer Gurgaon is hiring Sr. Manager Operations For UK process @ Ienergizer",
+   "HNI Desk Head @ AnandRathi",
+   "Head of FP&A @ Zodiac HR Consultants",
+   "Walk-in || TPA Head @ Sewa Sadan Eye Hospital Trust",
+   "Senior Technical Success Manager @ Zscaler Softech",
+   "Senior Technical Success Manager @ Zscaler Softech",
+   "Technical Recruiter Team Lead @ Cloud Raptor",
+   "Vessel Logistics Advisor @ ExxonMobil",
+   "Manager Manufacturing @ Kennametal",
+   "Technical Lead - Fund Accounting Platforms (AWS/Python) @ Vanguard Technologies",
+   "Senior Key Account Manager (OEM Sales) @ Tropicool Car Gadgets",
+   "Senior Engineering Manager @ Atlassian",
+   "Sr UX Designer @ Glance",
+   "Program Manager Medical @ Sanofi",
+   "RailSoc Cyber Platform Manager 1 1 @ Alstom Transportation",
+   "Lead Software Engineer - AIOps/Gen AI @ Wells Fargo",
+   "Principal Engineer - AVI load balancer, F5 Big-IP @ Wells Fargo",
+   "Procurement Head - Interior Design @ Sone India",
+   "Senior Manager @ Prop Solutions4u",
+   "Technical Lead: AI Architect @ Appalus Services India",
+   "Senior Cloud DevOps Engineer @ Brightstar Telecommunications India",
+   "Costing & Budgeting Manager @ The House of Abhinandan Lodha",
+   "Team Lead(Full-Stack) - Software Engineering @ Esko",
+   "Cloud Architect @ Intellect Design Arena",
+   "Platform, Automation and Integration Engineer @ Vericence",
+   "Recruitment Specialist @ Hdfc Bank",
+   "Sales Manager_Medical Dveices @ TeamLease Digital",
+   "Executive Vice President - Treasury @ Tresvista Financial Services",
+   "Information Security GRC Analyst @ GP Strategies",
+   "B2B Sales Manager(Construction materials) @ Talent Corner Hr Services",
+   "Senior Manager - Store Design @ Kushals.com",
+   "Lead SDET Engineer @ WITS Corp",
+   "Environmental Consultant @ Ecotech Compliance",
+   "Sales Manager @ Eminence HR",
+   "Operations Head @ GHAR Soaps",
+   "Production Operations Head pune dehu talawade road meg @ HR Innovation Group",
+   "City Operations Head - Hyderabad @ Firstclub",
+   "AGM Operation For Furnishing Sector For Mumbai and Banglore Location @ New Greoupcareer Focus Consultancy West Bengal",
+   "Manager, Operations - Remote @ Prime Therapeutics",
+   "Manager - Operations (Cold Chain) @ Hind Terminals Pvt Ltd",
+   "Head-D2C @ Super Knit Industries",
+   "Sr Manager @ Glyptic Kolkata",
+   "App Growth Marketing Specialist @ Greedygame Media",
+   "AI Data Analyst, SQL Revenue & Growth Analytics (Claude LLMs)- Remote @ Bhavnaditya Accounting And Order Services",
+   "Senior Sales Professional @ Maker's Muse",
+   "Product Sales Specialist @ Proactive Data Systems",
+   "Relationship Manager (Female) - A private Bank @ Openmind Hr Solutions",
+   "Area Manager @ Medtronic",
+   "APAC Sales Enablement Specialist @ Agilent Technologies",
+   "Manager / Deputy Manager HR & IR - Goa ( Mines Welfare Officer) @ JSW Steel",
+   "Cybersecurity Infrastruture - DSPM SME @ Kyndryl",
+   "Senior Software Development Engineer in Test @ Kaseya Software",
+   "Staff Software Development Engineer in Test @ Kaseya Software",
+   "Enterprise Strategy & Planning lead @ PERSOL",
+   "Procurement and Planning Manager @ Achyutam International",
+   "Wealth Relationship Manager @ Axis Bank",
+   "Senior FP&A Analyst, Cloud Hosting @ Gitlab",
+   "Bookkeeper @ Sterry",
+   "Senior Enterprise Account Executive - India (Mumbai) @ Neo4j",
+   "Scrum Master -  GenAI @ Deloitte US-India Offices",
+   "Sr. Staff Integration Engineer (Security Platform and Data Pipelines) @ Zscaler Softech",
+   "Security Architect 10-12 Yr @ Tata Consultancy Services",
+   "Project Lead-Enterprise Apps @ Birlasoft",
+   "Sr Key Account Specialist-India @ Kennametal",
+   "Jr Key Account Specialist-India @ Kennametal",
+   "Senior CRM Developer @ TMF Group",
+   "Protocol Validation Engineer @ Ethernovia",
+   "Senior Manager Health buddy Acquisition @ Estalvis Advisors",
+   "Senior Partner Solutions Engineer - APAC @ Talkdesk",
+   "Business Development Manager @ Taurian Pharma Pvt. Ltd.",
+   "Business Development Manager  Enterprise  Goregaon Mumbai @ Shivoham Infosolutions",
+   "Business Development Manager @ Vshr Unnati",
+   "Business Development Manager @ Agexdisp India (artguild Inc)",
+   "Business Development Manager (BDM) @ V3 Outsourcing Sol",
+   "Global Business Development Manager @ Clinvigilant Research",
+   "Business Development Manager @ Cct Digisol",
+   "Business Development Manager @ Zycor India Pvt. Ltd.",
+   "Business Manager @ Thyrocare",
+   "Product Sales/ BD Manager -ESP / Email Marketing SaaS @ Madhees",
+   "Business Development Manager (Technical Sales -Railways) @ ideazmeet (Infotrends Software Solutions)",
+   "Business Development Manager @ Tds Placements",
+   "Business Development Manager Technology Staffing @ Learnfly",
+   "Business Development Manager @ Altius Telecom Infrastructure Trust",
+   "Automation Excellence Lead @ A.P. Moller Maersk",
+   "IT Delivery Professional @ Infosys",
+   "A&CD - UX Design Lead (Contract) @ Alstom Transportation",
+   "Lead Consultant @ Opentext",
+   "Sr. Software Developer @ Opentext",
+   "Lead Cloud Service Manager @ Opentext",
+   "C++/Java Lead Software Developer @ Opentext",
+   "Sr. Business Analyst @ Opentext",
+   "Sr. Consultant @ Opentext",
+   "Manager, Software Development- .NET, Cloud @ Opentext",
+   "Sr. Consultant (SAP ABAP, OOPS) VIM @ Opentext",
+   "Sr. Revenue Operations Analyst @ Opentext",
+   "Architect @ Opentext",
+   "Expert- Global Sales Variable Compensation (QC, PMT) @ Hitachi Vantara",
+   "Oil & Gas Senior Consultant @ Infosys",
+   "Aveva PI/Energy Components Consultant @ Infosys",
+   "Principal UX/CX Designer - Multiple Locations @ Optum",
+   "Transformation Senior Consultant @ Capgemini",
+   "Business Process Architect @ Accenture"
+  ],
+  "comp_below_floor": [
+   "Business Head @ Keelambi Agritech [\u20b912-22 LPA]",
+   "Area Business Head-Banca Channel @ Skywings Advisors [\u20b99-12 LPA]",
+   "Category Head @ Bamantra Talent Solutions [\u20b914-22.5 LPA]",
+   "General Manager @ Shree Constructions & Leisure Private Limited [\u20b97-12 LPA]",
+   "Deputy General Manager/ General Manager Transmission line @ Reliance Elektrik Works [\u20b98-15 LPA]",
+   "General Manager Operations @ All Warehouses [\u20b91-1.5 LPA]",
+   "General Manager - Leisure Travel @ Arihant Hr Consultancy [\u20b96-8.4 LPA]",
+   "Deputy General Manager II Skill and Education @ Common Service Centres (CSC) [\u20b96-10 LPA]",
+   "Deputy General Manager Supply Chain Management @ Shri Balaji Presses [\u20b98.4-12 LPA]",
+   "General Manager Business Development @ Udbhabana Business Solutions Jabalpur [\u20b98-10 LPA]",
+   "General Manager (Service) @ Dhoot Auto [\u20b98-11 LPA]",
+   "General Manager-E Comm(Marketplaces) II Retail Fashion Brand II Mumbai @ Bridging Talents [\u20b919-20 LPA]",
+   "Leadership Opportunity : Operations Manager : Mumbai : Max 16 LPA @ Outpace Consulting Services [\u20b911-16 LPA]",
+   "Homecare Operations Manager @ Athulya Assisted Living [\u20b95-10 LPA]",
+   "Operations Manager QSR @ Sanjoga Foods & Trading [\u20b96-10 LPA]",
+   "Operations Manager @ R2R Consults [\u20b910-14 LPA]",
+   "Operations Manager - Female @ Asrithas Group [\u20b95-6 LPA]"
+  ],
+  "location_blocked": [
+   "General Manager @ Wes India [Australia, Canada, Germany] -> overseas listing on Naukri (agent spam pattern)",
+   "HEAD-AGRO Operations-Contract Farmining-MNC-SOUTH Africa @ Vesat Management [South Africa] -> overseas listing on Naukri (agent spam pattern)",
+   "Head - International Business @ Precision Metal Products [United Arab Emirates (UAE), United States (USA)] -> overseas listing on Instahyre (agent spam pattern)",
+   "Chief of Staff - Samlino Group @ Samlino Group [Lisbon, PRT] -> JD blocks: y in English and an EU work permit is required. Start date and Tra",
+   "Head of PMO & Product Operations @ Capital One [McLean, VA, USA; Richmond, VA, USA] -> JD blocks: s time, Capital One will not sponsor a new applicant for",
+   "Senior Organizational Change Management Specialist \u2013 AI Transformation @ Onepoint [Ottawa, ON, CAN] -> JD blocks: btain the following security clearance: Reliability Status"
+  ],
+  "too_junior": [
+   "Operations Manager @ Ashirbad House Keeping Services (3+ yrs)",
+   "Category Manager - eCommerce/Fashion & Lifestyle @ HiringBlaze (4+ yrs)",
+   "Operations Manager @ ZOOP (4+ yrs)",
+   "Business Operations Manager @ Marriott International (3+ yrs)",
+   "Operations Manager - Travel Booking @ Travelsage (4+ yrs)",
+   "Senior Lead, Enterprise Strategy and Operations (R5624) @ Shield AI (4+ yrs)",
+   "Manager, Business Strategy & Operations @ Salma Health (3+ yrs)",
+   "AI Strategy & Ops Manager @ Savvy Wealth (2+ yrs)",
+   "Vertical Sales Strategy and Operations @ ElevenLabs (4+ yrs)",
+   "Partnerships Strategy & Operations @ ElevenLabs (4+ yrs)",
+   "Country Manager @ Waypoint Port Services Limited (3+ yrs)",
+   "Strategy & Operations Manager (Specialty Travel & Events) @ Navan (4+ yrs)",
+   "Vertical Sales Strategy and Operations @ ElevenLabs (4+ yrs)",
+   "Lead Generation Strategy and Operations @ ElevenLabs (4+ yrs)",
+   "Partnerships Strategy & Operations @ ElevenLabs (4+ yrs)"
+  ],
+  "ai_ineligible": [
+   "Chief of Staff @ Nox Metals -> JD explicitly requires 'US citizen/visa only'\u2014no sponsorship for India-based candidates.",
+   "Chief of Staff to the Borough Commissioner @ NYC Parks Arsenal West -> Role explicitly restricted to current NYC City employees or those on civil service lists. Candidate is India-based with no authorization to work in USA without sponsorship; JD provides no visa sponsorship.",
+   "CX Strategy & Operations Manager @ LogicMonitor -> JD explicitly states: \"we are not able to provide new sponsorship for employment-based visas.\" Candidate requires visa sponsorship to work in the USA."
+  ]
+ }
+}
