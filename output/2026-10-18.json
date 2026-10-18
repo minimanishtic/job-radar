@@ -1,0 +1,932 @@
+{
+ "runlog": {
+  "date": "2026-10-18",
+  "ran_at": "2026-10-18T04:52:50.685263+00:00",
+  "stats": {
+   "fetched": 1033,
+   "wrong_role": 828,
+   "comp_below_floor": 20,
+   "location_blocked": 20,
+   "too_junior": 17,
+   "cross_portal_dupes": 17,
+   "already_sent": 111,
+   "ai_reviewed": 20,
+   "ai_ineligible": 3,
+   "today": 6,
+   "backlog": 11
+  },
+  "sources": [
+   {
+    "source": "hiring_cafe",
+    "fetched": 49,
+    "error": "",
+    "secs": 155
+   },
+   {
+    "source": "naukri",
+    "fetched": 266,
+    "error": "",
+    "secs": 133
+   },
+   {
+    "source": "iimjobs",
+    "fetched": 23,
+    "error": "",
+    "secs": 12
+   },
+   {
+    "source": "instahyre",
+    "fetched": 282,
+    "error": "",
+    "secs": 1060
+   },
+   {
+    "source": "wellfound",
+    "fetched": 3,
+    "error": "",
+    "secs": 73
+   },
+   {
+    "source": "builtin",
+    "fetched": 128,
+    "error": "",
+    "secs": 371
+   },
+   {
+    "source": "wttj",
+    "fetched": 24,
+    "error": "",
+    "secs": 152
+   },
+   {
+    "source": "yc",
+    "fetched": 7,
+    "error": "",
+    "secs": 25
+   },
+   {
+    "source": "a16z",
+    "fetched": 200,
+    "error": "",
+    "secs": 127
+   },
+   {
+    "source": "remotive",
+    "fetched": 0,
+    "error": "",
+    "secs": 0
+   },
+   {
+    "source": "startup_jobs",
+    "fetched": 6,
+    "error": "",
+    "secs": 34
+   },
+   {
+    "source": "ventureloop",
+    "fetched": 0,
+    "error": "",
+    "secs": 34
+   },
+   {
+    "source": "startups_gallery",
+    "fetched": 40,
+    "error": "",
+    "secs": 26
+   },
+   {
+    "source": "thehub",
+    "fetched": 5,
+    "error": "",
+    "secs": 73
+   }
+  ],
+  "apify_usd": 0.754,
+  "apify_by_actor": {
+   "clearpath/welcome-to-the-jungle-jobs-api": 0.0335,
+   "shahidirfan/Startup-Jobs-Scraper": 0.0326,
+   "valig/naukri-jobs-scraper": 0.0227,
+   "data_daemon/iimjobs-jobs-scraper": 0.0,
+   "memo23/wellfound-jobs-scraper": 0.0257,
+   "blackfalcondata/hiringcafe-scraper": 0.0337,
+   "solidcode/builtin-scraper": 0.134,
+   "getascraper/instahyre-jobs-scraper": 0.4713
+  },
+  "ai_tokens": {
+   "in": 45660,
+   "out": 2157,
+   "calls": 20
+  }
+ },
+ "today": [
+  {
+   "source": "IIMJobs",
+   "title": "Robokidz Eduventures - Chief of Staff - Founder's Office",
+   "company": "Robokidz Eduventures",
+   "url": "https://www.iimjobs.com/j/robokidz-eduventures-chief-of-staff-founders-office-1740507",
+   "location": "Pune",
+   "remote": false,
+   "posted_at": "2026-10-17T07:18:01.376000+00:00",
+   "description": "Experience: 5-8 Yrs\nChief of Staff to the Founder & CEO\n\nFounder's Office - Robokidz Eduventures Limited - Listed on BSE SME\n\nLocation: Pune (on-site + travel) | Type: Full-time | Experience: 5 - 8 years | Reports to: Founder & CEO\n\nIndustry: K-12 STEM, Robotics & AI Education | Team: Founder's Office - high-trust, high-ownership\n\nAbout Robokidz:\n\nRobokidz Eduventures Limited is a Pune-based K-12 STEM, Robotics and AI education company, listed on the SME Platform of BSE Limited since September 2026. Since 2014, Robokidz has set up Atal Tinkering Labs and STEM labs in 2,500+ schools and reached over 15 lakh students across India - backed by its own BIS-certified robotics kits, curriculum and teacher training, the Drag-on.ai AI & Coding platform, and Young Engineers' Academy (YEA!) centres run by its wholly owned subsidiary, Robokidz Retails Pvt. Ltd.\n\nAbout the Role:\n\nAs a newly listed company scaling across schools, government programmes, retail centres and new markets, Robokidz needs its Founder focused on the decisions only he can make. The Chief of Staff will be his strategic partner and force-multiplier: running the company's operating rhythm, driving the Founder's top priorities to completion across functions, and acting as his trusted voice with the leadership team, board and key stakeholders.\n\nThis is a high-trust, high-visibility role for a builder with a founder mindset. You think like an owner, work across every function, and are equally comfortable building a board presentation in the morning and resolving an operational bottleneck in the afternoon.\n\nAI proficiency is non-negotiable. We want an AI-first Chief of Staff who already uses the latest AI tools every day to research, analyse, draft and automate, and who will lead AI adoption across the company. Applications without a practical AI use case will not be considered.\n\nKey Responsibilities:\n\n1. Strategy & Founder's Priorities:\n\n- Translate the Founder's vision into a clear annual and quarterly plan, with measurable goals for each function\n\n- Own the Founder's top-priorities list and drive each initiative to completion, with regular progress reporting\n\n- Lead strategic projects end to end - new business lines, strategic partnerships, and market expansion\n\n- Prepare analysis, business cases and recommendations that help the Founder make faster, better decisions\n\n- Act as a sounding board: bring an independent point of view and challenge the Founder's thinking where needed\n\n2. Operating Rhythm & Execution:\n\n- Design and run the management cadence - weekly leadership review, monthly business review, and quarterly planning\n\n- Build a single MIS dashboard covering sales, order book, collections, project execution and cash\n\n- Track decisions and action items from leadership meetings and hold owners accountable to closure\n\n- Identify bottlenecks across functions - projects, sales, accounts, operations and YEA centres - and unblock them, escalating to the Founder only when needed\n\n- Represent the Founder in internal meetings and with external stakeholders when he cannot attend\n\n3. Listed-Company, Board & Investor Management:\n\n- Own the board and investor calendar with the Company Secretary and Accounts - board and committee meetings, AGM, and results timelines\n\n- Prepare board presentations, investor updates, and material for analyst and investor meetings\n\n- Coordinate with merchant bankers, auditors, lenders and advisors on the Founder's behalf\n\n- Ensure the Founder walks into every board, investor, banker and government meeting fully briefed\n\n4. People, Organisation & Culture:\n\n- Work with HR to build a transparent performance-review and promotion framework, so people decisions follow a clear, fair process\n\n- Support hiring and onboarding for leadership and other key roles\n\n- Drive the Founder's internal communication - town halls, leadership notes and policy announcements\n\n- Act as a trusted, neutral bridge between the Founder and the leadership team\n\n5. AI-First Productivity & Systems:\n\n- AI for decisions: Use ChatGPT, Claude, Gemini, Perplexity, Microsoft Copilot (or equivalent) daily for research, analysis, drafting and decision support\n\n- Workflows & automation: Build custom AI assistants (Custom GPTs, Claude Projects, Gemini Gems) and automations (Zapier, Make, Zoho Flow) for the Founder's Office and leadership team\n\n- Company-wide adoption: Identify high-impact AI use cases across functions, pilot them, and measure the time and cost saved\n\n- Systems: Strengthen business systems (Zoho and related tools) so management data flows from one source of truth\n\n- Data safety: Fact-check all AI output and enforce company policy on what may be shared with AI tools, especially price-sensitive information\n\n6. Founder's Time & Confidentiality:\n\n- Manage the Founder's priorities and time allocation, working with the office administration team on calendar, travel and logistics\n\n- Handle unpublished price-sensitive information (UPSI) with complete discretion, in line with the Company's Code of Conduct under the SEBI (Prohibition of Insider Trading) Regulations, 2015\n\nWhat Success Looks Like:\n\nFirst 90 days:\n\n- A one-page Chief of Staff mandate agreed with the Founder and announced to the leadership team\n\n- Weekly leadership review and monthly MIS running, with one dashboard the Founder trusts\n\n- Each of the Founder's top five priorities has an owner, a plan and a deadline, with visible progress\n\n- The year's board and investor calendar is mapped, with material prepared well ahead of each date\n\n- At least three high-impact AI workflows live in the Founder's Office\n\nFirst 12 months:\n\n- The Founder spends measurably less time on operational follow-up and more on strategy, investors and growth\n\n- At least one major strategic initiative delivered end to end\n\n- The performance-review and promotion framework is rolled out across the company\n\nWho Should Apply:\n\n- MBA / PGDM from a reputed institute, or a Chartered Accountant; an engineering background is a plus\n\n- 5 - 8 years' experience, including 2+ years in management consulting, investment banking / private equity, a Founder's Office or Chief of Staff role, or strategy at a high-growth company\n\n- Exposure to listed companies, capital markets or board-level work is strongly preferred\n\n- Strong financial acumen - comfortable with P&L, cash flow, working capital and business cases\n\n- Advanced, hands-on user of the latest AI tools - able to show real work done with them, not just awareness\n\n- Excellent structured thinking, writing and presentation skills; fluent English and Hindi (Marathi an advantage)\n\n- Proven ability to influence senior people without formal authority\n\n- High integrity, discretion and maturity with confidential matters\n\n- Valid passport; comfortable with domestic and international travel\n\n- Education-sector experience is a plus, not a requirement\n\nSelection Process:\n\n- Step 1 - Screening of CV and application note\n\n- Step 2 - Case assignment: using AI tools of your choice, analyse a business problem from a set of company documents and recommend a course of action (short deck plus one-page memo)\n\n- Step 3 - Case presentation to the Founder & CEO, followed by leadership interactions and reference checks\n\nWhat We Offer:\n\n- Direct partnership with the Founder & CEO of a newly listed company, with exposure to the board, investors, bankers and government stakeholders\n\n- Real ownership: lead strategic initiatives end to end, not just coordinate them\n\n- Competitive compensation with a performance-linked component\n\nHow to Apply:\n\nSend your CV with a short note (max. 200 words) covering (a) a strategic initiative you led end to end and its outcome, and (b) one practical example of AI in your work - what you built or automated, which tools you used, and the impact.\n\nSubject: Chief of Staff - [Your Name]\nSkills: Chief of Staff, Strategy Consulting, Corporate Strategy, P&L",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "rating": 3.8,
+    "domain": "robokidz.co.in",
+    "recruiter": "None (CEO)",
+    "applicants": 68
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 85.6,
+   "reasons": [
+    "AI fit 9/10: Exact match: P&L ownership, category turnarounds, 0-to-1 launches, ops leadership, team scaling, AI automation hands-on. Founder's Office role aligns perfectly with target. Only gap: MBA/CA preferred but not blockers given 9+ years track record."
+   ],
+   "family": "Chief of Staff",
+   "extra_links": {},
+   "key": "3b34b94abb83c2c9"
+  },
+  {
+   "source": "Built In",
+   "title": "Head of Business Operations (Team)",
+   "company": "XFL Properties LLC DBA United Football League",
+   "url": "https://builtin.com/job/head-business-operations-team/11736751",
+   "location": "Rhode Island, USA; St. Louis, MO, USA; Colorado Springs, CO, USA; Washington, DC, USA",
+   "remote": true,
+   "posted_at": "2026-10-17T00:00:00+00:00",
+   "description": "Position: Head of Business Operations (TEAM) Reporting to: VP, Team Business Operations Location: Colorado Springs, DC, Rhode Island, and St. Louis ABOUT THE UFL The United Football League (UFL) is the premier professional spring football league, powered by the visionary leadership and investment of Mike Repole and Impact Capital, RedBird Capital Partners, FOX, Dany Garcia, Dwayne Johnson, and ESPN. Built on innovation, accessibility, and competitive excellence, the UFL delivers the most engaging professional football experience in the world\u2014for both players and fans. The league features eight teams and is focused on building the next era of spring football, with expansion planned for 2028 and beyond. ABOUT THE ROLE Drive Market Strategy for the Next Era of Professional Football. The United Football League is seeking strategic, relationship-driven, and performance-oriented leaders for our team markets. You will be responsible for growing the team\u2019s business and brand within its local market by driving revenue, expanding fan engagement, strengthening community presence, and delivering experiences for fans and partners. The Head of Business Operations (Team) owns the local business strategy and performance, leading the integration of ticketing, sponsorship, marketing, communications, and game day experience that deliver market growth objectives. \u00a0Success in this role requires you to align people, resources, and partnerships around a clear vision while building a culture of accountability and execution. \u00a0As a senior business leader in the market, you will cultivate key relationships, identify growth opportunities and lead a cross-function team focused on delivering measurable business results. The UFL is hiring this role in each of our team markets across the league, seeking leaders who are energized by building businesses, growing brands, developing people, and advancing the growth of professional football in their communities. WHAT YOU WILL DO Integrated Business Leadership Develop and execute a local market business plan that aligns ticketing, sponsorship, marketing, communications, and fan engagement strategies around shared business objectives. Orchestrate all business functions as an interconnected ecosystem maximizing the impact of every marketing campaign, partnership activation, earned media opportunity, and fan engagement initiative. Establish clear performance metrics and accountability across all local business functions and continuously evaluate effectiveness against goals. Market Leadership + Brand Building Serve as the steward of the UFL\u2019s reputation and long-term growth in market, ensuring all business activities strengthen brand equity and community relevance. Build and maintain strategic relationships with corporate, civic, media, community, and sports stakeholders. Identify and cultivate strategic relationships that create new business opportunities, expand audience reach, and accelerate market growth. Revenue Generation Own and deliver against team revenue targets, with a primary focus on sponsorship and ticket sales performance. Support the development and closing of high-value partnership opportunities. Create integrated commercial programs that leverage marketing, communications, sponsorship, community engagement, and game day experiences to drive measurable business outcomes. Optimize local revenue strategies to maximize partner value, attendance, and overall market performance. Marketing, Fan Growth, and Game Day Experience Lead the development, partnership, and execution of integrated local marketing and game day campaigns that drive awareness, attendance, and fan engagement. Partner with League game operations, marketing, partnerships, and local staff to shape a high-quality game-day experience Champion a performance marketing mindset, using data and insights to acquire, retain, and grow the fan base. Ensure all campaigns align with league brand standards while reflecting local market insights. Collaborate with league teams to scale national partnerships into local market activations. People Leadership and Business Operations Build and develop a high-performing team across ticketing, partnerships marketing, communications and game day experience. Manage local business operations, budget, and resources against clear KPIs. Foster a culture of accountability, collaboration, and professional growth. WHAT YOU WILL BRING BA/BS required. MA/MBA preferred. 10 + years of progressive experience in marketing, sponsorship sales, and/or revenue generation, preferably in sports, media, or entertainment. Demonstrated success in selling and activating corporate partnerships and driving measurable revenue growth. Strong background in consumer marketing, brand building, and fan development strategies. Proven ability to lead integrated marketing and revenue organizations. Experience owning and delivering against revenue targets. Deep understanding of local market dynamics and community engagement. Strong executive presence with the ability to influence internal and external stakeholders. Experience operating in a fast-paced, high-growth or start-up environment. Exceptional communication, presentation, and relationship-building skills. Budget management and strategic planning experience. Willingness and ability to serve as a public-facing leader and spokesperson. Experience in the sports and entertainment industries preferred. OTHER DUTIES Please note this job description is not designed to cover or contain a comprehensive listing of activities, duties or responsibilities that are required of the employee for this job. Duties, responsibilities, and activities may change at any time with or without notice. ADDITIONAL DETAILS \u25cf \u00a0 \u00a0 \u00a0Location: Colorado Springs, DC, Rhode Island, and St. Louis \u25cf \u00a0 \u00a0 \u00a0Hybrid role; presence required at all games and key events. \u25cf \u00a0 \u00a0 \u00a0Flexible schedule including nights, weekends, and holidays. \u25cf \u00a0 \u00a0 \u00a0Local travel required; moderate out-of-market travel (<25%). \u25cf \u00a0 \u00a0 \u00a0Other duties as assigned by the VP, Team Business Operations COMPENSATION We are committed to offering competitive, market-based compensation. The final base salary will be determined based on a variety of factors, including relevant experience, qualifications, skills, and geographic location. Actual compensation may vary based on individual qualifications and the location of the role. The anticipated annual base salary range for this role is $150,000 \u2013 $200,000. In Washington, DC, the annual base salary range is $195,000 - $235,000. This role is eligible for annual incentive and/or comprehensive benefits, including medical/dental/vision/life insurance, a 401(k) plan, unlimited PTO and offers a discretionary bonus. The actual base salary offered will depend on a variety of factors, including, without limitation, the qualifications of the individual applicant for the position, years of relevant experience, level of education attained, certifications or other professional licenses held, and if applicable, the location of the position. EQUAL EMPLOYMENT OPPORTUNITY STATEMENT The UFL maintains a strong policy of equal opportunity in employment. \u00a0It is our objective to recruit, hire, and retain the most qualified individuals without regard to race, color, religion, sex, sexual orientation or identity, national origin, age, disability, veteran status, or any other characteristic or status protected by applicable federal, state, or local law. \u00a0Our equal employment philosophy applies to all aspects of employment, including recruitment, compensation, benefits, training, promotions, transfers, job benefits, and terminations.",
+   "salary": "150K-235K Annually",
+   "apply_url": "",
+   "company_meta": {
+    "seniority": "Expert/Leader",
+    "workplace": "Remote",
+    "company_url": "https://builtin.com/company/xfl-properties-llc-dba-united-football-league"
+   },
+   "sources": [
+    "Built In"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 60.0,
+   "reasons": [
+    "AI fit 7/10: Strong P&L ownership, revenue leadership, and cross-functional team building align well. Sports/entertainment domain differs from target sectors; lacks sponsorship sales depth versus his category P&L expertise.",
+    "abroad, visa unknown",
+    "abroad (Rhode Island, USA; St. Louis, MO, USA; C), JD silent on visa"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "e41ace79432103ab"
+  },
+  {
+   "source": "Built In",
+   "title": "Director, Strategy & Operations\u2014Employee Experience Group",
+   "company": "ServiceNow",
+   "url": "https://builtin.com/job/director-strategy-operations-employee-experience-group/11737789",
+   "location": "Mountain View, CA, USA",
+   "remote": false,
+   "posted_at": "2026-10-17T00:00:00+00:00",
+   "description": "Company Description It all started when engineer Fred Luddy wrote code that automated a tedious task for his coworker, Phyllis. She cried tears of joy. That moment inspired Fred to build a company that could do that for everyone\u2014freeing people from busywork so they could focus on meaningful work. Today, ServiceNow is the AI control tower for business reinvention. Our ServiceNow AI platform brings together any AI, any data, and any workflow\u2014 helping 85% of the Fortune 500\u00ae work smarter, faster, and better. We're building an AI-native culture where technology and talent are unstoppable together. And we're just getting started. Join us to put AI to work for people. Job Description This is a high-impact role at the center of how the Employee Experience Group sets its direction, places its bets, and scales. The Director of Strategy & Operations will work alongside senior product leadership to shape the business strategy, translate market opportunities into investment priorities, and build the operating model needed to deliver durable growth. You will bring together Product, Engineering, Sales, Marketing, and Finance around the decisions that matter most\u2014from where to invest and how to win in the market to how success is measured. You will lead annual and long-range planning, develop the market and competitive insights that inform our choices, and turn strategy into focused, coordinated execution across the business. We are looking for a trusted advisor and hands-on builder\u2014someone who sees around corners, brings structure to ambiguity, and can move fluidly from executive-level strategy to the work required to make it real. The right leader will combine sharp business judgment, analytical depth, and strong influence with the energy to build what does not yet exist. Responsibilities Serve as a strategic advisor to product and business leadership, providing analysis and recommendations on priorities, investment choices, operating tradeoffs, and execution plans Own the business unit\u2019s annual and long-range planning and financial modeling, including forecasting, annual operating plans, OKRs, budget, and headcount in partnership with Finance Develop outside-in perspectives on the employee experience and enterprise AI markets, including market sizing, growth drivers, customer trends, and competitive dynamics Translate complex, ambiguous business questions into structured analyses, clear recommendations, and executable plans Own the business unit\u2019s planning and operating cadences, business reviews, and executive reporting to create visibility, accountability, and alignment across leadership Define the KPIs, targets, dashboards, and performance frameworks used to assess business health, growth, and execution Partner with and influence Sales, Marketing, Product, and Finance on go-to-market strategy, providing analysis and recommendations on pricing and packaging, sales plays, and growth opportunities Identify operating gaps and design scalable processes, decision mechanisms, and systems that improve execution velocity and organizational effectiveness Partner on high-priority cross-functional initiatives from problem definition through implementation, influencing clear ownership, milestones, risk management, and measurable outcomes Build the first version when needed\u2014developing analyses, tools, processes, and operating mechanisms before scaling them through the organization Qualifications To be successful in this role you have: 10\u201312+ years of overall experience, including either 2+ years of management consulting experience combined with 4+ years of product strategy experience at a SaaS or AI company, or 6+ years of product strategy experience at a SaaS or AI company Demonstrated ownership of complex business planning, operating rhythms, and cross-functional initiatives with measurable results Strong strategic and analytical judgment, including the ability to develop hypotheses, build structured analyses, interpret data, and translate findings into decisions; hands-on financial modeling capability, with the ability to create models and review and challenge analyst output Experience partnering with senior executives and influencing across Product, Engineering, Sales, Marketing, and Finance in a matrixed organization Excellent written and verbal communication skills, with the ability to simplify complex topics and create clear executive-level narratives A hands-on, outcome-oriented approach and a track record of building practical solutions in ambiguous, fast-moving environments Experience with go-to-market strategy and pricing and packaging is preferred People leadership experience is preferred Additional Information Work Personas We approach our distributed world of work with flexibility and trust. Work personas (flexible, remote, or required in office) are categories that are assigned to ServiceNow employees depending on the nature of their work and their assigned work location. Learn more here . To determine eligibility for a work persona, ServiceNow may confirm the distance between your primary residence and the closest ServiceNow office using a third-party service. Equal Opportunity Employer ServiceNow is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, national origin, age, disability, gender identity,\u00a0 veteran status, or any other category protected by law. In addition, all qualified applicants with arrest or conviction records will be considered for employment in accordance with legal requirements. Accommodations We strive to create an accessible and inclusive experience for all candidates. If you require a reasonable accommodation to complete any part of the application process, or are unable to use this online application and need an alternative method to apply, please contact globaltalentss@servicenow.com for assistance. Export Control Regulations For positions requiring access to controlled technology subject to export control regulations, including the U.S. Export Administration Regulations (EAR), ServiceNow may be required to obtain export control approval from government authorities for certain individuals. All employment is contingent upon ServiceNow obtaining any export license or other approval that may be required by relevant export control authorities. From Fortune. \u00a92026 Fortune Media IP Limited. All rights reserved. Used under license.",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Artificial Intelligence \u2022 Cloud \u2022 HR Tech \u2022 Information Technology \u2022 Productivity \u2022 Software \u2022 Automation",
+    "seniority": "Expert/Leader",
+    "workplace": "Hybrid",
+    "company_url": "https://builtin.com/company/servicenow"
+   },
+   "sources": [
+    "Built In"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 55.3,
+   "reasons": [
+    "AI fit 7/10: Director-level Strategy & Ops role with P&L ownership, cross-functional leadership, and business planning align well with candidate's category/business ops background. However, heavy emphasis on product strategy and SaaS financial modeling vs. his AI-ops and edtech turnaround wedge reduces perfect fit slightly.",
+    "junior band (2+ yrs)",
+    "abroad, visa unknown",
+    "abroad (Mountain View, CA, USA), JD silent on visa"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "cbee2ad261c62361"
+  },
+  {
+   "source": "Built In",
+   "title": "Chief of Staff for the Office of Development",
+   "company": "NYC Parks Arsenal West",
+   "url": "https://builtin.com/job/chief-staff-office-development/11737283",
+   "location": "New York, NY, USA",
+   "remote": false,
+   "posted_at": "2026-10-17T00:00:00+00:00",
+   "description": "Job Description About the Agency: The Department of Housing Preservation and Development (HPD) oversees housing standards across all 3.7 million homes in New York City. As the nation\u2019s largest municipal housing agency, HPD is responsible for building and preserving affordable housing, protecting tenants from harassment and displacement, and holding landlords accountable across the five boroughs. Under Commissioner Dina Levy and the Mamdani Administration, HPD is pursuing an ambitious housing agenda focused on the needs of New York\u2019s tenants. With a broad set of tools including standards enforcement, tenant resources, and the creation of new affordable housing, HPD is committed to making New York City a more affordable place for renters and homeowners alike. Your Team: The Office of Development\u2019s overall strategy is to support the Mayor\u2019s Housing Plan to create and preserve 300,000 affordable homes by 2026, in close collaboration with other HPD offices, as well as other city, state and federal agencies. The Office of Development administers a broad range of programs and is comprised of nine divisions that administer or support a range of programs. These include: -\tExecutive Office of Operations and Policy -\tNew Construction Finance -\tSpecial Needs Housing -\tBuilding and Land Development Services (BLDS) -\tHomeownership Opportunities and Preservation -\tPreservation Finance -\tPortfolio Management and Conversions -\tHousing Incentives -\tCompliance and Enforcement Your Impact: Reporting to the Deputy Commissioner of Development, the Chief of Staff will play a key role in developing policy and coordinating the implementation of agency priorities. This position will include broad contact with Development senior staff, the Office of the Commissioner and other internal and external partners. Your Role: The Chief of Staff will serve as a development liaison in the following ways: Establish and promote a culture of problem-solving, trust and collaboration across and within development teams and leadership. Facilitate annual budget planning process in coordination with Capital Planning and development production programs to ensure targets and available resources are available and aligned. Roll out new policies and priorities in coordination with Office of Development leadership. Advance the priorities of the Deputy Commissioner of Development which may include representing the Office at external meetings, including those with City Hall leadership, and conveying Deputy Commissioner priorities and needs to other key agency leadership. Additional tasks in support of the Deputy Commissioner may include preparing material such as memos, presentations and emails in support of their priorities. Support interagency initiatives that impact development work and priorities and identifying subject matter experts to support related initiatives on behalf of HPD and the Office of Development. Delegate critical workloads, analyses and input across relevant development teams to ensure expertise is utilized and development feedback and perspective is targeted and considered. Support and communicate three roles that report directly to the Chief of Staff, including an Executive Assistant, Policy Analyst and the Deputy Chief of Staff. Ensure direct reports are supported with clear portfolio and expectations as well as opportunities for feedback. Ensure Deputy Commissioner and Commissioner priorities are communicated to development leadership and staff, and key staff feedback is reviewed and considered by leadership. Respond to time sensitive data requests and exercises related to development\u2019s portfolio, pulling in development staff as needed. Communicate critical production targets and milestones with partners within and outside of the agency. Model new programs and policies to ensure they work with business teams and existing resources. Work closely with the Office\u2019s Executive Operations and Policy team in support of a broad portfolio of workstreams including staff training and support, hiring and civil service, fiscal management and coordination, strategic process redesign, data and analytics, technology and coordination across the Directors of Operations. Coordinate regularly with the following HPD offices and teams outside of development: o\tOffice of Neighborhood Strategies (ONS), ensuring alignment between housing production programs and ONS\u2019s neighborhood planning initiatives and pre-development efforts, especially around the Requests for Proposals drafting, review, and selection process. o\tOffice of Legal Affairs (OLA), especially related to assisting the OLA with Dept. of Investigation requests and coordinating with the Deputy General Counsel for Real Estate Transactions on projected development closing pipeline. o\tCommunications and Intergovernmental Relations teams, ensuring timely responses to inquiries from these offices; direct contact for event planning and press requests concerning Office of Development projects and policies. o\tCapital Planning team, to ensure budgetary needs are communicated at a high level, and projections ensure resources will be available to meet various production-related targets. Your Responsibilities: Key responsibilities include but are not limited to: Manage three direct reports including the Executive Assistant for the Deputy Commissioner, the Deputy Chief of Staff and a Policy Analyst. Represent the Deputy Commissioner at meetings as needed. Facilitate policy and program design to support the Mayor\u2019s Housing Plan. Other duties as required to assist operations in Development. The Department of Housing Preservation & Development and the City of New York is an equal opportunity employer. Preferred skills -\tCandidates should have excellent analytical, writing, interpersonal, and organizational skills and a demonstrated ability to be both a team player and a team leader, as situations merit. -\tComfort and proven ability to delegate tasks and responsibilities. -\tFamiliarity with financial modeling and business process analysis is a plus. -\tFamiliarity with human resources and operations management is a plus. -\tCandidates should have strong organizational skills and the ability to collaborate with existing expertise. In addition, candidate should be able to perform complex tasks with limited supervision and have a demonstrated ability to meet deadlines and manage multiple projects in a timely manner. -\tCandidates must be comfortable representing the Deputy Commissioner in meetings with senior agency staff. -\tSignificant experience in affordable housing development, community development, planning or public administration, or a related area is strongly preferred. -\tPrior government agency experience is preferred, as is an advanced degree. ADMINISTRATIVE BUSINESS PROMOT - 1000C Qualifications 1. A master\u2019s degree from an accredited college or university with a major in business administration, public administration, urban planning, economics, urban affairs, marketing research, finance, or political science and three years of satisfactory full-time professional experience handling business promotion related to capital projects, urban planning, economic development, or financial development at least two years of which must have been in a managerial or executive capacity; or 2. A baccalaureate degree from an accredited college or university and five years of satisfactory full-time professional experience as described in \"1\" above, including two years of managerial or executive experience described in \"1\" above; or 3. A satisfactory combination of education and/or experience equivalent to \"1\" or \"2\" above. Thirty (30) graduate semester credits from an accredited college or university will be considered equivalent to one year of the required experience. However, all candidates must have two years of managerial or executive experience as described in \"1\" above and a four-year high school diploma or its educational equivalent. Experience in a managerial capacity must include, but is not limited to, responsibilities such as: strategic planning for an office/division; creating and implementing policies; setting standards and best practices defining and documenting project scope; root cause analysis with recommendations; collaborating with other managers and executives to define future state of a program; and/or forecasting. Experience in an executive capacity must include, but is not limited to, responsibilities such as managing multiple bureaus, areas and/or divisions; formulating the organizational strategy/governance; formulating the organization's architectural strategy; developing, setting and enforcing the organization's policies; developing partnerships; and/or developing the organization's budget, cost savings, and revenue generation. Additional Information The City of New York is an inclusive equal opportunity employer committed to recruiting and retaining a diverse workforce and providing a work environment that is free from discrimination and harassment based upon any legally protected status or protected characteristic, including but not limited to an individual's sex, race, color, ethnicity, national origin, age, religion, disability, sexual orientation, veteran status, gender identity, or pregnancy.",
+   "salary": "68K-143K Annually",
+   "apply_url": "",
+   "company_meta": {
+    "seniority": "Senior level",
+    "workplace": "On-site",
+    "company_url": "https://builtin.com/company/nyc-parks-arsenal-west"
+   },
+   "sources": [
+    "Built In"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 54.2,
+   "reasons": [
+    "AI fit 6/10: Strong ops/strategy background and multi-stakeholder coordination experience. However, lacks affordable housing/public sector expertise and deep government agency experience preferred. CoS role is adjacent to his P&L/business ops wedge.",
+    "abroad, visa unknown",
+    "abroad (New York, NY, USA), JD silent on visa"
+   ],
+   "family": "Chief of Staff",
+   "extra_links": {},
+   "key": "bf216637cb45bfca"
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "title": "GTM Strategy & Operations Manager (Special Projects)",
+   "company": "Motive",
+   "url": "https://www.welcometothejungle.com/en/companies/motive/jobs/gtm-strategy-operations-manager-special-projects_new-york_ybc2zn5g",
+   "location": "New-York, US",
+   "remote": true,
+   "posted_at": "2026-10-18T00:10:50+00:00",
+   "description": "Join our team as a GTM Strategy & Operations Manager, where you will shape and execute strategic initiatives to improve business performance within our International and MCS Sales and Account Management teams. You will translate business priorities into actionable plans, develop rigorous analysis and recommendations, and serve as a trusted advisor to business leaders and cross-functional partners. This role requires strong analytical skills, proficiency in AI tools, and experience in business strategy or sales operations.\n\nAs a GTM Strategy & Operations Manager, you will shape and execute strategic initiatives that improve business performance within our International and MCS Sales and Account Management teams\n You will translate business priorities into actionable plans, develop rigorous analysis and recommendations, and serve as a trusted advisor to business leaders and cross-functional partners\n You will bring a data-driven perspective to planning, forecasting, performance management, and operational improvement while influencing departmental objectives and go-to-market effectiveness\n Serve as a strategic operations business partner to business leaders, supporting a large and complex organization\n Translate complex data and business problems into clear priorities, recommendations, and measurable outcomes\n Build alignment with senior stakeholders and ensure initiatives move from planning through execution\n Develop comprehensive project plans and lead large, cross-functional initiatives from scoping through execution, coordinating stakeholders across Sales, Systems, Business Intelligence, Finance, Marketing, and other partners\n Analyze business performance, pipeline, capacity, and broader trends to surface opportunities and risks\n Improve processes, reporting, planning mechanisms, and decision-making frameworks\n\nThis role is ideal for a strategic, analytical, and execution-oriented operator who can navigate complex business questions, identify opportunities, and drive solutions from insight through implementation\n Ability to build consensus across teams and communicate effectively with senior stakeholders\n Proficiency with AI tools, including LLMs, agents, Apps Script, and workflow automation tools, to improve efficiency and accuracy\n Strong analytical skills and the ability to synthesize complex data into practical recommendations\n Experience in business strategy, sales strategy, sales operations, business operations, consulting, finance, or a related analytical function\n Advanced proficiency in Google Sheets or Excel and Salesforce\n Strong ownership, sound judgment, attention to detail, and the ability to prioritize in a fast-paced environment\n Demonstrated success leading projects with broad scope from planning through execution",
+   "salary": "USD 147000-211000 yearly",
+   "apply_url": "https://job-boards.greenhouse.io/gomotive/jobs/8811671002",
+   "company_meta": {
+    "industry": "Software, Artificial Intelligence / Machine Learning",
+    "size": 4000,
+    "contract_type": "full_time",
+    "experience": 3,
+    "language": "en",
+    "remote_policy": "fulltime",
+    "hq_country": "US",
+    "company_website": "https://gomotive.com/"
+   },
+   "sources": [
+    "Welcome to the Jungle"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 53.4,
+   "reasons": [
+    "AI fit 7/10: Strong ops-strategy background with P&L ownership, cross-functional leadership, and AI automation expertise. Role emphasizes GTM execution and process improvement, aligning with candidate's business ops + AI transformation strengths. Manager-level scope fits wedge.",
+    "manager-level title",
+    "abroad, visa unknown",
+    "abroad (New-York, US), JD silent on visa"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "d436dfb6230c510f"
+  },
+  {
+   "source": "Built In",
+   "title": "Strategy & Business Operations Manager",
+   "company": "B-Stock",
+   "url": "https://builtin.com/job/strategy-business-operations-manager/11736165",
+   "location": "Boston, MA, USA; San Mateo, CA, USA",
+   "remote": false,
+   "posted_at": "2026-10-17T00:00:00+00:00",
+   "description": "JOB SUMMARY As a member of our Strategy & Business Operations team, you will lead planning and delivery of high priority projects.\u00a0 Projects include accelerating new offerings, identifying and fostering new partnerships, streamlining our operating rhythm, and fostering cross-functional collaboration.\u00a0 The team partners with business and product leaders to drive B-Stock\u2019s strategy, identify opportunities for growth and investment, and drive innovation and best-in-class execution across teams.\u00a0 You'll also raise how the team works by applying AI to accelerate research, analysis, and synthesis, building toward more automated approaches to recurring strategy and operations work over time. \u00a0 This person would report directly to the Vice President of Strategy & Business Operations. ESSENTIAL JOB DUTIES AND RESPONSIBILITIES Drive end-to-end strategic projects to define and accelerate the company\u2019s top growth priorities Lead B-Stock\u2019s foray into new segments, offerings, or partnerships leveraging the depth of B-Stock\u2019s data, customer relationships, and network Develop strategic frameworks to identify market growth opportunities for B-Stock Help business leaders and executives make smart decisions and drive them to implementation by bringing data, analysis, and industry expertise to bear. Identify and implement AI-enabled workflows and automations within Strategy & Business Operations to compress analysis cycles and scale the team's output Design and run the operating cadence \u2014 planning cycles, business reviews, and cross-functional execution \u2014 turning strategy into delivered outcomes, not just recommendations. MINIMUM QUALIFICATIONS, JOB SKILLS, ABILITIES 5+ years in a strategy, consulting, finance, or business-operations role where you personally drove problems from hypothesis to delivered result You're highly analytical and quantitatively fluent \u2014 you bring rigor to decisions and structure ambiguous problems, model in spreadsheets, pressure-test assumptions, and quantify the size of the prize. You have a bias to impact \u2014 you've owned initiatives from strategy through execution and can point to outcomes you shipped You communicate with clarity and influence \u2014 distilling complex analysis into simple, actionable recommendations that help executives make fast, confident decisions Hands-on experience applying AI tools within analytical or operating workflows to build automations or multi-step processes, and comfort quickly adopting new AI capabilities as they emerge You have a learning mindset and adapt quickly - we learn new things every day PREFERRED QUALIFICATIONS Two-sided marketplace, Retail, Logistics and/or Supply Chain experience Interest in or exposure to reverse logistics, returns, or the circular economy Experience taking a new product, segment, or initiative from 0-to-1 MBA or advanced degree from a top program, or equivalent experience The pay rate for this role will range between $110,000 to $150,000, per annum. We consider many factors when determining salary offers, such as the applicant\u2019s work experience, education and training, skills, market data, and internal equity. EMPLOYEE BENEFITS Competitive compensation packages, including bonus and options Medical, Dental, and Vision benefits Paid Time Off, telecommuting, and matching 401(K) Support for continuing education Team offsites, social events, and extracurricular activities are a staple Snacks, drinks, and the occasional box of donuts THE COMPANY B-Stock is the world's largest B2B re-commerce platform, connecting sellers and buyers of returned, trade-in, and overstock inventory. Our customers range from today\u2019s top brands and retailers that want best-in-class inventory resale management to tens of thousands of entrepreneurs looking to purchase valuable merchandise for their resale businesses. While the amount of returned and overstock inventory continues to grow, there is also growing pressure on retailers and consumers to adopt a more circular economy and keep products in use as long as possible. Accordingly, the need for re-commerce solutions - to find products a second life - has never been greater! At B-Stock we\u2019re proud to play a large part in powering resale, reuse, and the circular economy through our platform: annually we sell over 130 million items across all categories and conditions, equating to 400 million pounds of inventory. We believe there is tremendous value in and demand for this inventory - no matter the category, condition, or location. With hundreds of thousands transactions completed annually, B-Stock gives buyers a simple and direct way to buy valuable products directly from retailers and offers sellers a technology-driven replacement for traditional resale methods, while boosting operational efficiency, recovery rates, and cycle time. Led by eBay veterans and backed by top investors including Spectrum Equity, True Ventures, and Susquehanna Growth Equity, B-Stock shows no signs of slowing down. Our core values have shaped the company we are today and will continue to drive our success for many years to come. For more information, visit bstock.com/careers/ OUR VALUES Make Each Dollar Count Whether it\u2019s the recovery amount or a buyer\u2019s budget, money matters to all of our clients. And because each dollar matters to them, it matters to us. Take Our Work Seriously, Not Ourselves Everything at B-Stock continues to grow - everything but our egos, that is. We\u2019re not afraid to let loose and laugh (often at ourselves). Do The Hard Things Today That Will Pay Off Tomorrow We\u2019re willing to sacrifice and endure, fail and adapt to reach our long-term goals. Use Trust As The Best Measure Of Success The trust we earn along the way is more valuable than money. Without trust from both our buyers and sellers, our business won\u2019t succeed. Find Strength In Numbers Use our passion for data to provide value to our customers, improve ourselves, and develop new ways to delight our buyers and sellers. No applicant will face discrimination/harassment based on race, color, ancestry, national origin, religion, age, gender, marital domestic partner status, sexual orientation, gender identity, disability status, or veteran status. Above and beyond discrimination/harassment based on \u201cprotected categories,\u201d B-Stock also strives to prevent other, subtler forms of inappropriate behavior (e.g., stereotyping) from ever gaining a foothold in our office. Whether blatant or hidden, barriers to success have no place at B-Stock. Work Authorization required.",
+   "salary": "110K-150K Annually",
+   "apply_url": "",
+   "company_meta": {
+    "seniority": "Senior level",
+    "workplace": "On-site",
+    "company_url": "https://builtin.com/company/b-stock"
+   },
+   "sources": [
+    "Built In"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 51.4,
+   "reasons": [
+    "AI fit 7/10: Strong fit: candidate excels at strategy, P&L ownership, 0-to-1 launches, cross-functional leadership, and AI-enabled operations. Marketplace/logistics experience and seniority level align well. Relocation need is the blocker.",
+    "manager-level title",
+    "abroad, visa unknown",
+    "abroad (Boston, MA, USA; San Mateo, CA, USA), JD silent on visa"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "0a23fe5c860e30dd"
+  }
+ ],
+ "backlog": [
+  {
+   "source": "IIMJobs",
+   "title": "Channel Head - Business Development - Organized Wealth",
+   "company": "Numeric Talent Solutions",
+   "url": "https://www.iimjobs.com/j/channel-head-business-development-organized-wealth-1740489",
+   "location": "Mumbai",
+   "remote": false,
+   "posted_at": "2026-10-17T05:42:56.038000+00:00",
+   "description": "Experience: 10-14 Yrs\nROLE OVERVIEW:\n\nWe are looking for a strategic and commercially driven Channel Head - Business Development to grow the Organized Wealth channel by strengthening relationships with private banks, foreign banks and wealth management partners. The role will lead channel strategy, drive AUM and sales growth, expand customer acquisition, and build strong partnerships across Equity, Debt, Alternatives and PMS.\n\nKEY RESPONSIBILITIES:\n\n- Develop and execute the channel business plan to grow AUM, gross and net sales, SIP business and customer acquisition across assigned distribution partners.\n\n- Build, deepen and manage senior-level relationships with private banks, foreign banks and wealth management institutions.\n\n- Identify growth opportunities by analysing partner performance, market trends, competitor activity and distributor-specific business potential.\n\n- Partner with investment, research and product teams to communicate fund-house views, showcase product performance and support product approvals and platform onboarding.\n\n- Lead commercial discussions and negotiate competitive, sustainable pricing and revenue-sharing arrangements while protecting AMC profitability.\n\n- Design and drive joint campaigns, product-focused initiatives and strategic projects with distribution partners to improve business outcomes.\n\n- Coordinate with regional sales teams to align channel priorities, support regional targets and monitor performance through regular business reviews.\n\n- Work across Retail, Institutional Sales, Alternatives (PMS/AIF/RE) and Offshore teams to identify cross-channel opportunities.\n\n- Maintain strong engagement with partner research, product and central sales teams to improve product visibility, recommendations and AUM retention.\n\n- Lead, coach and develop the team, establish clear performance expectations and drive accountability and productivity.\n\nKEY SUCCESS MEASURES:\n\n- Growth in AUM, gross sales, net sales, SIPs and customer acquisition.\n\n- Strength and depth of strategic banking and wealth-management partnerships.\n\n- Partner activation, product approvals, campaign effectiveness and sales productivity.\n\n- Profitable commercial arrangements and achievement of channel-wide targets.\n\nIDEAL CANDIDATE PROFILE:\n\n- Relevant experience in the Asset Management / Mutual Fund industry, with strong exposure to organized wealth and distribution partnerships.\n\n- Established relationships with private banks, foreign banks and wealth management platforms.\n\n- Demonstrated capability in channel business development, sales strategy, AUM growth and senior stakeholder management.\n\n- Strong commercial negotiation, analytical, communication and cross-functional project management skills.\n\n- Experience leading teams and influencing regional sales stakeholders to deliver business targets.\nSkills: Channel Management, Sales, Wealth Management, BFSI Sales, Private Banking",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "domain": "numerictalent.com",
+    "recruiter": "None (HR Consultant)",
+    "applicants": 3
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 60.4,
+   "reasons": [
+    "AI fit 4/10: Channel sales & partnership leadership aligns with his stakeholder management and growth strategy experience, but lacks direct BFSI/wealth/asset management domain credentials and P&L ownership depth the role prioritizes.",
+    "sales/BD-led role"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "5850f3731441677b"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "Chief of Staff - Political Office - Consulting",
+   "company": "Keystone Strategies",
+   "url": "https://www.iimjobs.com/j/chief-of-staff-political-office-consulting-1740474",
+   "location": "Goa",
+   "remote": false,
+   "posted_at": "2026-10-17T04:55:11.850000+00:00",
+   "description": "Experience: 5-8 Yrs\nChief of Staff - Political Office\n\nLocation: Goa\n\nExperience: 5 - 8 Years\n\nAbout the Role:\n\nWe are seeking a highly capable, politically aware, and execution-driven Chief of Staff to oversee the day-to-day functioning of a senior political leader's office in Goa.\n\nThe role requires a professional who can combine political understanding, administrative efficiency, stakeholder management, and strategic coordination. The Chief of Staff will work closely with the political leadership to translate priorities into actionable plans, manage teams, and ensure seamless coordination across political, organisational, public outreach, and administrative activities.\n\nKey Responsibilities:\n\n1. Office Management & Administration:\n\n- Oversee the daily operations of the political office.\n\n- Manage the leader's schedule, meetings, engagements, and official correspondence.\n\n- Establish systems for task allocation, follow-ups, reporting, and accountability.\n\n- Coordinate with internal teams, external agencies, and service providers.\n\n2. Political & Strategic Coordination:\n\n- Assist the leadership in planning and executing political and organisational initiatives.\n\n- Coordinate with party functionaries, constituency representatives, community leaders, and other stakeholders.\n\n- Track political developments, emerging public issues, and organisational priorities across Goa.\n\n- Prepare briefing notes, presentations, reports, and actionable recommendations for the leadership.\n\n3. Stakeholder & Public Relations:\n\n- Serve as a key coordination point between the political office and external stakeholders.\n\n- Facilitate meetings and engagements with community organisations, civil society, government officials, and media representatives.\n\n- Oversee public grievance documentation, escalation, and follow-up.\n\n- Maintain professional relationships with key stakeholders across the state.\n\n4. Team & Project Management:\n\n- Supervise administrative, communications, research, and field coordination teams.\n\n- Monitor deliverables, timelines, and performance across ongoing projects.\n\n- Coordinate public events, constituency programmes, outreach initiatives, and leadership engagements.\n\n- Ensure effective communication between the leadership and execution teams.\n\n5. Communications & Research:\n\n- Coordinate with communications and media teams to ensure timely dissemination of official information.\n\n- Support speech preparation, policy research, public statements, and leadership briefings.\n\n- Monitor relevant media coverage and public developments.\n\n- Maintain confidentiality and discretion in handling sensitive information.\n\nCandidate Requirements:\n\n- 5 - 8 years of relevant experience in political consulting, public affairs, public policy, government relations, administration, or senior executive office management.\n\n- Strong understanding of Goa's political, social, and administrative landscape.\n\n- Demonstrated experience managing teams, coordinating multiple stakeholders, and executing complex projects.\n\n- Excellent organisational, interpersonal, communication, and problem-solving skills.\n\n- Ability to work independently, manage competing priorities, and deliver under tight deadlines.\n\n- High standards of professionalism, discretion, and confidentiality.\n\n- Strong written and verbal communication skills in English. Knowledge of Konkani, Marathi, and Hindi will be an advantage.\n\n- Willingness to work flexible hours when required.\n\nPreferred Profile:\n\nCandidates with prior experience working in a political leader's office, political consulting organisation, government office, public affairs firm, or senior leadership support role will be preferred.\n\nWe are looking for someone who takes ownership, anticipates challenges, manages people effectively, and ensures that the political office functions with professionalism, efficiency, and accountability.\nSkills: Chief of Staff, Public Policy, Political Consulting",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "domain": "keystone-india.com",
+    "recruiter": "None (Partner)",
+    "applicants": 40
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 57.5,
+   "reasons": [
+    "AI fit 3/10: Candidate has P&L and ops leadership experience but lacks political consulting, government relations, or political office background. Not his target function or sector."
+   ],
+   "family": "Chief of Staff",
+   "extra_links": {},
+   "key": "88b1cff45ff06d33"
+  },
+  {
+   "source": "Naukri",
+   "title": "Zonal Marketing General Manager",
+   "company": "Savir Power And Automation",
+   "url": "https://www.naukri.com/job-listings-zonal-marketing-general-manager-savir-power-and-automation-bengaluru-delhi-ncr-mumbai-all-areas-8-to-13-years-131026012507",
+   "location": "Bengaluru, Delhi / NCR, Mumbai (All Areas)",
+   "remote": null,
+   "posted_at": "2026-10-17T10:37:34.193000+00:00",
+   "description": "Experience: 8-13 Yrs\nEducation: Bachelors degree in Marketing,Business Administration,Electronics Engineering,or Information Technology\nPreferred candidate profile \n an MBA is often preferred .\n5-10+ years in electronic security marketing with expertise in IP/analog CCTV, VMS, and AI analytics\nLead zonal sales and marketing for CCTV and security solutions, develop business, manage teams and partners, execute B2B/B2C strategies, drive demand generation, and oversee budgets\nSkills: Sales and Marketing, Fiber Optics, Sales, Industrial Sales, Government Sales, CCTV System, Business Development, Automation Sales",
+   "salary": "\u20b920-25 LPA",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Industrial Automation",
+    "rating": "4.7",
+    "reviews": "13"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 57.4,
+   "reasons": [
+    "AI fit 2/10: Role is narrowly specialized in CCTV/security marketing and sales execution. Candidate's strength is P&L turnaround and AI ops, not electronic security domain or field sales leadership."
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "a676a43c0418f03e"
+  },
+  {
+   "source": "Hiring Cafe",
+   "title": "General Manager - Cotton",
+   "company": "Arvind Group",
+   "url": "https://hiring.cafe/job/qirmoqwld8sdlidb",
+   "location": "Ahmedabad, Gujarat, India",
+   "remote": false,
+   "posted_at": "2026-10-16T18:30:00+00:00",
+   "description": "Head - Cotton SourcingLocation: AhmedabadRole PurposeLead end-to-end cotton sourcing and supply chain management across all Arvind businesses, ensuring cost optimization, supply continuity, risk management, and strategic procurement decisions.Key ResponsibilitiesDevelop and execute cotton sourcing strategy across businesses.Manage end-to-end procurement, contracting, logistics, inventory, and supplier relationships.Monitor domestic and international commodity markets and anticipate price trends.Lead hedging and price risk management through global and domestic exchanges.Drive market intelligence, forecasting, and data-driven procurement decisions.Collaborate with business, operations, and finance teams to align sourcing with business needs.Lead digital and analytics initiatives within sourcing and supply chain.Desired Profile15+ years of experience in cotton sourcing, commodity procurement, or supply chain management.Strong preference for candidates from the cotton industry; professionals from agro-commodities or other commodity sectors with proven sourcing expertise may also be considered.Strong exposure to international hedging and commodity risk management.Excellent understanding of market dynamics, pricing trends, and supply-demand economics.Analytical, digital-first mindset with strong commercial acumen.High-potential leader, preferably in the 30-40 age bracket, though exceptional candidates with relevant experience will be considered regardless of age.",
+   "salary": "",
+   "apply_url": "https://arvind.darwinbox.in/ms/candidatev2/main/careers/jobDetails/a6aba132d7b85c",
+   "company_meta": {
+    "visa_sponsorship": false,
+    "relocation": false,
+    "worldwide_ok": false,
+    "workplace_countries": [
+     "IN"
+    ],
+    "workplace_type": "Onsite",
+    "seniority": "Senior Level",
+    "min_yoe": 15,
+    "role_type": "People Manager",
+    "job_category": "Supply Chain / Logistics / Procurement",
+    "stage": "Post-IPO Equity",
+    "size": 24693,
+    "industry": "Apparel & Textile Manufacturing, Water & Wastewater Utilities, Telecommunications, Electronics Manufacturing",
+    "funding": {
+     "type": "Post-IPO Equity",
+     "amount": 57000000,
+     "year": 2026
+    },
+    "hq_country": "IN",
+    "founded": 1931,
+    "tagline": "A textile and apparel conglomerate managing cotton sourcing and supply chain across its businesses.",
+    "website": "arvind.com",
+    "requirements_summary": "15+ years in cotton sourcing or commodity procurement; strong preference for cotton industry experience; expertise in international hedging and commodity risk management; analytical and digital-first mindset; commercial acumen."
+   },
+   "sources": [
+    "Hiring Cafe"
+   ],
+   "loc_tag": "India",
+   "score": 54.7,
+   "reasons": [
+    "AI fit 2/10: Role requires 15+ years commodity/cotton sourcing expertise and hedging credentials. Candidate is a P&L/category operator in edtech/consumer, not supply chain or commodities specialist."
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "ccd353f1ce0c1d01"
+  },
+  {
+   "source": "Startup.jobs",
+   "title": "Head of Growth",
+   "company": "Clera",
+   "url": "https://startup.jobs/head-of-growth-clera-10500687",
+   "location": "Remote",
+   "remote": true,
+   "posted_at": "2026-10-17T00:00:00+00:00",
+   "description": "",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "employment_type": "full-time",
+    "experience": "3-6",
+    "tags": "Marketing",
+    "company_slug": "clera"
+   },
+   "sources": [
+    "Startup.jobs"
+   ],
+   "loc_tag": "Remote",
+   "score": 52.6,
+   "reasons": [
+    "AI fit 3/10: Growth Head typically means growth-marketing/demand-gen. Candidate is P&L/category operator, not a specialist marketer. Wrong function.",
+    "remote, no region fence found"
+   ],
+   "family": "Growth",
+   "extra_links": {},
+   "key": "1ac89099dd79d70e"
+  },
+  {
+   "source": "Naukri",
+   "title": "General Manager Research And Development (IOL & Ophthalmic Implants)",
+   "company": "Biotech Vision Care",
+   "url": "https://www.naukri.com/job-listings-general-manager-research-and-development-iol-ophthalmic-implants-biotech-vision-care-ahmedabad-10-to-20-years-161026015130",
+   "location": "Ahmedabad",
+   "remote": false,
+   "posted_at": "2026-10-16T07:27:55.804000+00:00",
+   "description": "Experience: 10-20 Yrs\nRole Objective: \n A key objective of this role is to lead the end-to-end R&D strategy, product-development roadmap and technical execution for the organization's IOL portfolio, ophthalmic implantable devices and ophthalmic surgical items.\n The role is responsible for providing technical leadership in optical design, IOL power calculation, new-product development, design controls, regulatory compliance, clinical and technology evaluation, product commercialization, and continuous improvement.\n Desired Candidate Profile \n Education \n Minimum: \n B.E./B.Tech, M.Tech, M.S. or Ph.D. in:\n Optics / Optical Engineering\n Biomedical Engineering\n Desirable: \n Advanced specialization in Optical Engineering, Biomedical Engineering or ophthalmic medical-device development.\n Experience Requirement \n Minimum: \n 10+ years of progressive R&D experience in the ophthalmic / medical-device industry.\n Significant hands-on and leadership experience in IOLs, ophthalmic implantable devices and/or ophthalmic surgical items.\n Experience managing product development from concept through commercialization in a regulated environment.\n Desirable: \n Experience leading multidisciplinary R&D teams.\n Exposure to working with international customers and Quality Agreements.\n Experience in technology transfer, licensing and external innovation partnerships.\n Role Requirements \n Strong working knowledge of ISO 13485, 21 CFR Part 820, ISO 11979 series and ISO 14971, with hands-on experience in design controls, risk management and Design History Files.\n Deep understanding of optical design and IOL power calculation methodology, with proficiency in Zemax or equivalent optical-design software.\n Experience in domestic and international product registrations and regulatory audits.\n Exposure to PMCF, clinical studies, product-performance analysis and competitor benchmarking.\n Role & Responsibilities \n Own the end-to-end R&D strategy and roadmap for the organizations IOL portfolio, ophthalmic implantable devices and ophthalmic surgical items, in alignment with business and regulatory objectives.\n Lead, mentor and build the Optical Engineering R&D team, including allocation of resources, setting of objectives and review of technical output across all active projects.\n Provide overall technical direction for the optical design of new and existing IOL models using Zemax or equivalent software, including power calculation methodology and design-file documentation.\n Drive the design and development of new ophthalmic implantable devices and surgical items from concept through design verification and validation, design transfer and commercialization.\n Own the regulatory strategy and compliance of R&D deliverables in accordance with ISO 13485, 21 CFR Part 820, ISO 11979 series and ISO 14971, including risk management files, Design History Files and technical documentation.\n Act as the senior R&D interface with cross-functional teams for domestic and international product registrations, submissions and audits.\n Oversee R&D protocol development, execution and reporting for international customers under the applicable Quality Agreements.\n Provide senior technical oversight to the manufacturing function on product-related issues, root-cause investigations, CAPA and continuous improvement for IOLs, implantable devices and surgical items.\n Direct clinical-affairs activities relevant to R&D, including PMCF and clinical-study design inputs, outcome and rejection-trend analysis, and competitor and technology benchmarking, to guide product-development priorities.\n Lead strategic technology evaluation and business-development activities, including assessment of new technologies, evaluation of technology-transfer and licensing opportunities, and negotiation and management of collaboration and IP agreements with external inventors, doctors and institutions.\n Own and govern the development, verification and lifecycle management of IOL power calculation tools (web and mobile platforms), including functional requirements, validation and user documentation.\n Build and sustain strategic relationships with doctors, hospitals, universities, optical engineers and advisory boards, including conducting advisory-board and physician meetings across relevant platforms, to support innovation pipelines, clinical collaboration and market insight.\n Represent R&D in cross-functional and leadership forums, providing technical inputs for business planning, budgeting, capital expenditure and new-product introduction decisions.\n Establish and monitor departmental KPIs, project timelines and quality metrics, and report R&D performance and risks to senior leadership.\n Ensure a strong quality and compliance culture within R&D, with personal and team conduct maintained at high professional standards appropriate to a regulated medical-device manufacturing environment.\n Functional Skills Required \n Ability to manage product development through design verification and validation, design transfer and commercialization.\n Experience in root-cause investigations, CAPA and continuous improvement for manufactured products.\n Capability in technology evaluation, technology transfer, licensing and IP agreement management.\n Knowledge of lifecycle management of software applications, such as IOL power calculation tools (web and mobile).\n Behavioral Skills Required \n Strategic thinking with the ability to align R&D priorities to business goals.\n Strong leadership and people-development skills to build and mentor high-performing teams.\n Effective communication and stakeholder management with internal teams, international customers, doctors and institutions.\n Negotiation and relationship-building skills.\n High ownership, accountability and a results-driven approach to timelines and KPIs.\n Commitment to quality, compliance and high professional standards.\n Team Size to be Handled: \n 5 direct reports at Manager and Assistant Manager level.\n Important Links: \n Website: https://biotechhealthcare.com/ \n LinkedIn: https://www.linkedin.com/company/biotechhealthcare/ \n Instagram: Biotech Vision Care \n Biotech is an Equal Opportunity Organization promoting diversity while ensuring no discrimination on any ground, including gender, race, religion, age, sexual orientation, disability, etc.\nPh.D./M.Tech in Optical or Biomedical Engineering with 10+ years in ophthalmic R&D, expertise in IOL power calculation and ISO 13485 compliance\nLead end-to-end R&D strategy, manage optical design and product development, ensure regulatory compliance, and oversee clinical and technology evaluations\nSkills: Optical Engineering, Zemax, IOL Design, IOL Power Calculation, Optical Performance, Medical Device Design Controls & Compliance, Design Verification, Validation Testing, ISO 13485, ISO 11979",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Medical Devices & Equipment",
+    "rating": "3.5",
+    "reviews": "201"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 50.2,
+   "reasons": [
+    "AI fit 1/10: Candidate is a P&L/business operator, not an R&D engineer. Role requires deep optical engineering, Zemax, IOL power calculation, and 10+ years medical-device R&D\u2014credentials candidate lacks entirely."
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "b63e062a6dfc24fa"
+  },
+  {
+   "source": "Naukri",
+   "title": "Operations Manager/ Sr Manager",
+   "company": "First Credit Ites",
+   "url": "https://www.naukri.com/job-listings-operations-manager-sr-manager-first-credit-ites-private-limited-mumbai-nagpur-thane-nashik-pune-chhatrapati-sambhajinagar-8-to-10-years-151026503882",
+   "location": "Mumbai, Nagpur, Thane, Nashik, Pune, Chhatrapati Sambhajinagar",
+   "remote": false,
+   "posted_at": "2026-10-15T10:59:12+00:00",
+   "description": "Experience: 8-10 Yrs\nEligibility Criteria: . - Minimum 10+ years of experience in Collections Operations. - At least 5+ years in a people management role. - Experience with reputed BPO / KPO or captive setups. - Exposure to banking,credit cards,loans,or telecom collections preferred. - Graduation mandatory\n MBA preferred\nExperience: 10+ Years\nEligibility Criteria: . - Minimum 10+ years of experience in Collections Operations. - At least 5+ years in a people management role. - Experience with reputed BPO / KPO or captive setups. - Exposure to banking,credit cards,loans,or telecom collections preferred. - Graduation mandatory\n MBA preferred\nExperience: 10+ Years\nSkills: bpo, dialer, operations manager, loans, people management, kpo, client satisfaction, banking, analytics, handle escalations, operations, stakeholder management, call quality, compliance, segmentation, telecom, skip tracing",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "BPM / BPO",
+    "rating": "3.5",
+    "reviews": "13"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 42.2,
+   "reasons": [
+    "AI fit 3/10: Collections BPO/KPO operations is misaligned with candidate's wedge (P&L turnaround, category ownership, AI transformation). Wrong domain and function for his profile.",
+    "manager-level title"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "3243d5293f0c5f45"
+  },
+  {
+   "source": "Built In",
+   "title": "Chief of Staff",
+   "company": "NYC Parks Arsenal West",
+   "url": "https://builtin.com/job/chief-staff/11737281",
+   "location": "New York, NY, USA",
+   "remote": false,
+   "posted_at": "2026-10-17T00:00:00+00:00",
+   "description": "Job Description The Agency You\u2019ll Join: The New York City Mayor\u2019s Office is responsible for overseeing city services throughout the five boroughs, coordinating public agencies and departments, and managing public property. The administration is leading the fight in making the city more affordable, reducing inequality, improving public safety, ensuring delivery of efficient and effective services, and working to make New York City\u2019s economy stronger. We value leadership, transparency, fairness, and efficiency as we actively seek diverse talents from various sectors to join our team. For current job opportunities, visit our careers page. The Team You\u2019ll Work With: The Mayor\u2019s Office for International Affairs connects New York City to the world by building partnerships with the international community, including the United Nations, foreign governments, consulates, trade missions, and global city networks. As home to one of the world\u2019s largest immigrant populations and the headquarters of the United Nations, New York City is uniquely positioned to serve as a global center for solidarity, collaboration, and problem-solving. The Office advances the City\u2019s priorities through international cooperation and city diplomacy, strengthening relationships between international partners, City agencies, and local communities. Through diplomatic engagement and global partnerships, the Office works to elevate the voices and diversity of New Yorkers while ensuring that global cooperation delivers tangible benefits for working people across the five boroughs. The Problems You\u2019ll Solve: The Chief of Staff oversees the strategic coordination and day-to-day operations of the Mayor\u2019s Office of International Affairs. Working closely with the Commissioner and Deputy Commissioners, the Chief of Staff ensures alignment across teams and oversees the Office\u2019s legal affairs, communications, and operations. The role translates the Commissioner\u2019s priorities into coordinated action, strengthens internal management and accountability, and fosters collaboration with City Hall, City agencies, and external partners to advance the Office\u2019s mission. The Chief of Staff also cultivates a collaborative, creative, and solutions-oriented team culture that encourages innovation, shared ownership, and effective cross-office problem-solving. Specifically, the Chief of Staff will: -\tServe as the Commissioner\u2019s principal liaison to City Hall, City agencies, diplomatic missions, and key external stakeholders. -\tOversee the Office\u2019s legal affairs, communications, and operations, ensuring effective coordination across functions. -\tDrive implementation of the Commissioner\u2019s priorities, aligning teams, resources, and deliverables around shared goals. -\tCoordinate work across teams and Deputy Commissioners, ensuring alignment on office-wide initiatives and priorities. -\tFoster a collaborative and creative workplace culture that encourages initiative, strengthens teamwork, and supports innovative approaches to advancing the Office\u2019s mission. -\tEstablish project plans, timelines, and accountability mechanisms for key initiatives and strategic projects. -\tAdvise the Commissioner on strategy, organizational priorities, and emerging issues, and coordinate executive briefings and scheduling. -\tLead special projects and resolve cross-functional challenges on behalf of the Commissioner. About You: -\tYou have demonstrated supervisory or management experience, including experience leading staff, coordinating teams, or overseeing organizational functions. -\tYou have demonstrated experience managing complex, cross-functional projects involving multiple stakeholders, deadlines, and competing priorities. -\tYou have strong knowledge of New York City government and/or international institutions and multilateral fora; familiarity with international law or diplomatic protocol is a plus. -\tYou have excellent strategic, organizational, written, and verbal communication skills, with the ability to work effectively with senior officials, City agencies, and external partners. Additional Information -\tIn addition to the resume, a cover letter is required to apply. Special Assistant (MA)-MGRL - 0668A Qualifications -\tBachelor\u2019s degree and 7+ years of relevant experience in government, international affairs, public policy, project management, operations, or a related field; an advanced degree is preferred. -\tAdvanced degree and 8+ years of relevant experience in government, international affairs, public policy, project management, operations, or a related field. -\tMinimum 8 years of progressive experience leading people and teams, with increasing responsibility for team performance, talent development, and organizational outcomes. -\tMinimum of 10 years of relevant professional experience, with progressively increasing leadership and management responsibilities. Additional Information The City of New York is an inclusive equal opportunity employer committed to recruiting and retaining a diverse workforce and providing a work environment that is free from discrimination and harassment based upon any legally protected status or protected characteristic, including but not limited to an individual's sex, race, color, ethnicity, national origin, age, religion, disability, sexual orientation, veteran status, gender identity, or pregnancy.",
+   "salary": "150K-160K Annually",
+   "apply_url": "",
+   "company_meta": {
+    "seniority": "Expert/Leader",
+    "workplace": "On-site",
+    "company_url": "https://builtin.com/company/nyc-parks-arsenal-west"
+   },
+   "sources": [
+    "Built In"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 40.7,
+   "reasons": [
+    "AI fit 3/10: Chief of Staff is ops/coordination-heavy but lacks P&L ownership, revenue impact, or 0-to-1 launches. Candidate's strength is business turnaround and AI-enabled efficiency, not government affairs or diplomatic coordination.",
+    "abroad, visa unknown",
+    "abroad (New York, NY, USA), JD silent on visa"
+   ],
+   "family": "Chief of Staff",
+   "extra_links": {},
+   "key": "65e0590b79dda515"
+  },
+  {
+   "source": "Startup.jobs",
+   "title": "Chief of Staff, Science",
+   "company": "Datavant",
+   "url": "https://startup.jobs/chief-of-staff-science-datavant-company-10503310",
+   "location": "Remote (U.S.)",
+   "remote": true,
+   "posted_at": "2026-10-16T20:16:07+00:00",
+   "description": "",
+   "salary": "USD 160000 - 190000 / year",
+   "apply_url": "",
+   "company_meta": {
+    "employment_type": "full-time",
+    "experience": "6+",
+    "country": "United States",
+    "company_slug": "datavant-company"
+   },
+   "sources": [
+    "Startup.jobs"
+   ],
+   "loc_tag": "Visa/Relocation",
+   "score": 40.7,
+   "reasons": [
+    "AI fit 3/10: Chief of Staff role focuses on strategy & ops support, not P&L ownership or business turnarounds. Not the candidate's core wedge.",
+    "abroad, visa unknown",
+    "abroad (Remote (U.S.)), JD silent on visa"
+   ],
+   "family": "Chief of Staff",
+   "extra_links": {},
+   "key": "b59cf2091bde2870"
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "title": "Head of GTM Strategy and Planning",
+   "company": "Fireworks AI",
+   "url": "https://www.welcometothejungle.com/en/companies/fireworks-ai/jobs/gtm-planning-lead_us_surnscbv",
+   "location": "US",
+   "remote": null,
+   "posted_at": "2026-10-17T00:10:32+00:00",
+   "description": "Join our team as the Head of GTM Strategy and Planning. In this role, you will be responsible for translating our go-to-market strategy into capacity plans, territories, quotas, and incentive design. You will operate as a strategic advisor to GTM and Finance leadership, balancing competitiveness, simplicity, scalability, and financial discipline. Your work will directly influence revenue predictability, seller behavior, retention, and long-term growth. You will lead capacity planning, overall target design, and the annual Go-To-Market planning process. Additionally, you will partner with Finance and GTM leadership to model capacity needs and establish planning frameworks and analytics.\n\nReporting to the Head of Sales Strategy & Analytics, the GTM Planning Lead is responsible for translating GTM strategy into capacity plans, territories, quotas, and incentive design that drives the right outcomes across direct and partner motions\n You will operate as a strategic advisor to GTM and Finance leadership, balancing competitiveness, simplicity, scalability, and financial discipline\n You will lead capacity planning (HC and GPU), overall target design (booking, consumption, pipegen), that enables Fireworks\u2019 rapid expansion across the globe. Your work will directly influence revenue predictability, seller behavior, retention, and long-term growth\n Consumption, commit and usage economics are core to how we sell and how our business grows. The right candidate has intimate knowledge of business models that rely on a usage-based or hybrid commercial model \u2014 not only license ARR \u2014 and can design capacity plans that meet our strategic objectives\n Design and drive the annual Go-To-Market planning process for the COO organization\n Leading GTM capacity planning and target-setting, translating growth targets into coverage, headcount, and productivity plans across Sales, Field Engineering and CS\n Developing and evolving target-setting methodologies, ensuring targets are grounded in market opportunity, historical performance, and productivity expectations\n Partnering with Finance and GTM leadership to model capacity needs, ramp assumptions, productivity, and hiring requirements for annual and long-range planning, including scenario models that show the tradeoffs between headcount, pipeline, compute supply, productivity, and revenue before decisions are made\n Establishing planning frameworks and analytics to monitor capacity, quota attainment, and productivity and inform in-year adjustments\n Design and manage process to forecast GPU demand; Ensure alignment with GPU management team\n Build and own a native end-to-end process and tooling for automation of business plan modeling\n Partner with Data Engineering and GTM Engineering on source-of-truth data (CRM, billing/usage, roster/quotas) so calculations are reproducible and auditable\n\n9+ years in GTM planning, quota setting, and/or productivity-related revenue operations work streams at a high-growth company, including ownership of a plan presented to a board or CFO\n Significant experience interacting with C-suite Executives and closely partnering with Leaders at the VP level and below\n Significant experience in relevant fields and a comprehensive understanding of go-to-market design & sales planning, including territory design and incentive compensation\n Advanced analytical and financial modeling skills with a superb ability to drive high value insights\n SQL and BI fluency, and experience with a planning or forecasting platform (for example Anaplan, Clari or Xactly)\n Hands-on experience planning a consumption-based or hybrid commit-plus-usage business\n BA/BS degree in engineering, accounting, finance, economics or other quantitative fields preferred\n Experience at an AI/ML infrastructure, developer tools, or API-first company\n Familiarity with manager overrides, overlay roles (e.g. SAs / field engineers), marketplace/channel nuances, and self-serve \u2192 sales-assisted conversions\n Background in investment banking, finance or management consulting\n Experience scaling a GTM organization through hypergrowth",
+   "salary": "USD 250000-300000 yearly",
+   "apply_url": "https://jobs.ashbyhq.com/fireworks/66663e61-2849-4aa1-ba89-3a51ccd31aef",
+   "company_meta": {
+    "industry": "Artificial Intelligence / Machine Learning",
+    "size": 157,
+    "contract_type": "full_time",
+    "experience": 7,
+    "language": "en",
+    "remote_policy": "unknown",
+    "hq_country": "US",
+    "company_website": "https://fireworks.ai"
+   },
+   "sources": [
+    "Welcome to the Jungle"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 37.5,
+   "reasons": [
+    "AI fit 2/10: Candidate is a P&L/category operator, not a GTM planning/RevOps specialist. Lacks SQL, BI, quota-setting, and consumption-model forecasting credentials this role requires.",
+    "abroad, visa unknown",
+    "abroad (US), JD silent on visa"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "4b1d99ff32386eca"
+  },
+  {
+   "source": "Built In",
+   "title": "Lead I, Operations & Strategy",
+   "company": "The Education Trust",
+   "url": "https://builtin.com/job/lead-i-operations-strategy/11737712",
+   "location": "New York, NY, USA",
+   "remote": false,
+   "posted_at": "2026-10-17T00:00:00+00:00",
+   "description": "ABOUT THE ORGANIZATION AND THE OPPORTUNITY The Education Trust \u2013 New York (ETNY) seeks a Lead I, Operations & Strategy to join the organization\u2019s New York office. The Operations & Strategy Lead I will join a staff committed to fulfilling the mission of closing opportunity gaps that disproportionately affect students of color and students from low-income backgrounds. Reporting to the Deputy Director of Strategy & Operations, this role serves as the functional operational and strategy lead, independently managing day-to-day operations, people and culture workstreams, and key administrative processes. Primary responsibilities include project management; ensuring accuracy and timeliness for finance-related processes and procedures (e.g., contracts, invoices, grant reports, reimbursements, and reconciliations); and supporting the Deputy Director in developing and implementing the office\u2019s strategic plan. This is an exciting opportunity to support ETNY staff in delivering on our mission to advance educational equity by leading strong, people-centered operational processes and systems. EdTrust is committed to advancing policies and practices to dismantle the racial and economic barriers embedded in the U.S. education system. Through our research and advocacy, EdTrust improves equity in education from preschool through college, engages diverse communities dedicated to equity and justice, and increases political and public will to build an education system where all students will thrive. This role, available immediately, is based in our New York office and primarily works from a home office in New York or New Jersey. This position reports to the Deputy Director of Strategy & Operations at EdTrust\u2014New York. ABOUT THE ROLE Major responsibilities include, but are not limited to, the following: Partner with the Executive Director & Deputy Executive Director to translate the long-term vision for the Operations function in our New York office into short and long-term goals with relevant work plans Serve as the primary administrator and manager of our project management system (Asana), designing and maintaining workflows, dashboards, project templates, and reporting systems that support cross-team initiatives, organizational priorities, and effective project management Increase cross-team collaboration and efficiency through the design, implementation, and continuous improvement of internal systems and processes (e.g., meeting cadences, project governance, and accountability structures) Design, coordinate, and implement people and culture-related projects and programs to strengthen team culture and support compliance in collaboration with the National office Support the Deputy Director in developing and implementing the ETNY three-year strategic plan Manage day-to-day office finance and administration-related matters in collaboration with the office Executive Assistant \u2013 including budget tracking, vendor contracts, grant reporting, and reconciliations \u2013 serving as the primary liaison with the Finance team at EdTrust National to ensure compliance and fiscal integrity Coordinate and implement internal and external events and programs that advance ETNY\u2019s strategic goals May recruit, hire, and manage 1-2 employees and/or interns as appropriate and budget permitting, including delegating tasks, providing coaching and development, and assessing performance Stay abreast of trends and research in relevant content areas to continuously grow and develop, and to make recommendations for process/practice improvements IDEAL SKILLS AND CHARACTERISTICS Shared belief in EdTrust\u2019s mission and a commitment to improving educational equity Dedication in contributing to and maintaining an equitable working environment Strong project management skills, including the ability to design and establish processes, systems, and procedures, ensure adherence, and steward continuous improvement Knowledge and experience with finance-related activities such as reconciliations, vendor payment, budget management, grant reporting, and reimbursements Demonstrated ability to navigate ambiguity and resolve complex operational challenges Strong verbal and written communication skills Ability to plan, multi-task and prioritize, with high attention to detail Teamwork skills and an eagerness for collaboration Willingness to receive and act upon, as well as provide, constructive feedback Model a commitment to continuous learning, self-reflection, and professional growth, demonstrating openness to feedback and evolving practices in alignment with EdTrust\u2019s values Sound judgement REQUIRED QUALIFICATIONS AND EXPERIENCE The ideal candidate will possess the following qualifications and experience: A bachelor\u2019s degree or equivalent combination of education and relevant experience Substantial (e.g., 5+ years) in related work experience in operations or operations-related roles Interest in / knowledge of education policy, especially around issues of equity Experience working with project management tools such as Asana, including the ability to develop and manage robust project plans across multiple functional areas Experience with cloud-based financial management software such as Intacct strongly preferred COMPENSATION This position falls in Level D of our New York salary structure. The new hire salary range for this position is $86,070 - $107,580 with offers rarely made at the top of this range. New hire offers are commensurate with relevant experience, qualifications, skills and internal equity. EdTrust prioritizes the health and well-being of its employees and, to that end, offers a highly competitive benefits package. Medical, dental and vision insurance are covered at 100% for the employee, with significant coverage also offered for spouses, domestic partners, and dependents. We provide sick leave, vacation leave, and personal leave, and we follow the federal government for most holiday closures. To ensure staff have synchronous opportunities for rest and renewal, the office is closed for a week-long summer break and a week-long winter break. Among other offerings, we provide an Employee Assistance Program at no cost to the employee, and a generous 7% contribution opportunity on a 403(b)-retirement plan. APPLY _____________________________________________________________________________________ To apply, please submit a resume and respond to the short answer questions in ADP. Priority will be given to applications received by October 26, 2026. EdTrust is an equal opportunity employer and welcomes candidates from diverse backgrounds.",
+   "salary": "86K-108K Annually",
+   "apply_url": "",
+   "company_meta": {
+    "seniority": "Senior level",
+    "workplace": "On-site",
+    "company_url": "https://builtin.com/company/the-education-trust"
+   },
+   "sources": [
+    "Built In"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 36.6,
+   "reasons": [
+    "AI fit 2/10: Candidate is a P&L/business head with AI transformation focus. This is a mid-level operations coordinator role requiring finance/admin expertise, not strategic business leadership or category ownership.",
+    "abroad, visa unknown",
+    "abroad (New York, NY, USA), JD silent on visa"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "5c6924d05bf28ff1"
+  }
+ ],
+ "rejects": {
+  "wrong_role": [
+   "Branch:Branch Operations Head @ Axis Bank",
+   "Branch:Branch Operations Head @ Axis Bank",
+   "Branch:Branch Head @ Axis Bank",
+   "Territory Execution Head - West (SI - Buildings) @ Siemens",
+   "RA-HL-Service Centre Head @ HDFC Bank",
+   "RB-LS:Business Development Manager-SA @ Axis Bank",
+   "RB-LS:Business Development Manager-SA @ Axis Bank",
+   "Customer Service Executive - UCV Finance - Motor Finance - Sales - Guwahati - Ulubari - CSE @ Tata Capital",
+   "Assistant Manager - Horticulture @ Adani Group",
+   "Factory Medical Officer @ Adani Power",
+   "Assistant Manager - Operations - Operations - CBS - FIN - Controlling-General Accounting - Gurgaon @ EY",
+   "Senior Consultant - PAS WKFA - National - CNS - PC - Workforce Advisory - Gurgaon @ EY",
+   "Plant Supervisor @ PadCare Labs",
+   "Senior Generative AI / Agentic AI Engineer @ eInfochips",
+   "RB-LS:Service RM - Corporate Salary @ Axis Bank",
+   "CBG:Sales Manager - Branch - Business Loans @ Axis Bank",
+   "Head of Marketing @ Plotline",
+   "Assistant Manager @ EXL Service",
+   "Manager - Sales @ EXL Service",
+   "Relationship Manager_NEW CAR FINANCE_0412_0875_1050090_HRR @ Kotak Mahindra Bank",
+   "Assistant Director -\u00a0Product Manager, Conversational Artifical Intelligence @ HSBC",
+   "SeniorAdministrator - IT General Controls (ITGC), SAP S/4HANA Security (182560) @ HCLTech",
+   "SeniorAdministrator - IT General Controls (ITGC), SAP S/4HANA Security (182558) @ HCLTech",
+   "SeniorAdministrator - IT General Controls (ITGC), SAP S/4HANA Security (182552) @ HCLTech",
+   "SeniorAdministrator - IT General Controls (ITGC), SAP S/4HANA Security (182548) @ HCLTech",
+   "Portfolio Manager - Virtual @ Standard Chartered",
+   "General Manager - Business Finance @ Swiggy Instamart",
+   "General Accounting Supervisor @ Omnicom",
+   "General Manager - Engineering @ Schneider Electric",
+   "Hd of Collateral Mgt - India @ HSBC",
+   "Head of Sales @ Botsync",
+   "Head of Revenue, India @ Plotline",
+   "Desktop Support Specialist \u2013 APAC @ Monster Energy",
+   "Service Delivery Manager - Talent Acquisition @ Bureau Veritas",
+   "Service Delivery Manager - Payroll @ Bureau Veritas",
+   "Service Delivery Manager - HR Administration @ Bureau Veritas",
+   "Service Delivery Manager - HR Service Desk @ Bureau Veritas",
+   "Head of Productivity Suite Engineering Lead - AI @ HSBC",
+   "Regional Lead \u2013 Global Real Estate & Corporate Security - Asia Pacific @ Fresenius Medical Care",
+   "Senior Director, Enterprise AI & IT, India Site Lead @ HackerOne",
+   "Transformer Expert \u2013 Smart Manufacturing @ Siemens Energy",
+   "Transformer Expert \u2013 Artificial Intelligence & Digital Engineering @ Siemens Energy",
+   "AI Program Lead-Legal OMAI Transformation-Vice President @ Citi",
+   "3696BR @ EdgeVerve Systems",
+   "Strategic Projects Manager \u2013 Lenovo India Commercial @ Lenovo",
+   "AI/ML Expert @ Bosch Group",
+   "SA&I APAC Data Management (DM) Transformation Leader @ NielsenIQ",
+   "Head / Senior Manager  Tendering & Business Development @ Infranex Strategic Advisors Llp",
+   "Channel Head-BD @ Muthoot FinCorp (MFL)",
+   "Walk-in || Head Business Development @ Krismar",
+   "Head Business Development -Domestic IT Staffing- 12yrs To 25 Yrs @ Mercid Technology Solutions",
+   "Business Development cum Operations Head -Security (Branch Head ) @ Sentinels Security",
+   "Business development Head | Pump/Motor | Delhi @ Super Management",
+   "Business Head - Collections @ BharatHire.Com Private Limited",
+   "Manager Business Development | AWS @ INGRAM MICRO PLATFORM TECHNOLOGY INDIA PVT LTD",
+   "Business Development Manager @ Intelliswift",
+   "Assistant Business Development Manager @ K Raheja Realty Private Limited.",
+   "Business Development Manager @ Rising Next Move India",
+   "Business Development Manager-ERP/Enterprise IT SalesIJapanese Accounts @ NTT DATA BUSINESS SOLUTIONS",
+   "Business Development Manager @ Blueberry Group",
+   "Senior Sales Professional / Business Development Manager - GCC @ OrangeMantra",
+   "Assistant Manager - Business Development, Composites India @ Madura Coats",
+   "Business Development Manager @ Tandem Accounting Services",
+   "Business Development Manager with Solar EPC @ Sukruthi Innovations",
+   "Business Development Engineer - Solar @ Bajaj Electricals",
+   "Regional Business Development Manager - Hubli Hq @ Zorvia Health Care",
+   "Business Development Manager @ Barco",
+   "Business Development Manager - Internships & Final Placements @ Edubridge Learning",
+   "Business Development Manager @ Nisource Technologies",
+   "Business Development Manager @ Manpowergroup Services India",
+   "Business Development Manager @ Proactive Data Systems",
+   "Sr. Manager- Service Sales West @ Eaton Technologies",
+   "Pharmacovigilance Services Assoc Manager @ Accenture",
+   "Customer Service Associate Manager @ Accenture",
+   "Manager - Hotel Finance Services @ IHG Hotels & Resorts",
+   "I&P GN - Song - Senior Manager - Enterprise Advisory -EA @ Accenture",
+   "Senior Manager HSE (Food Safety) @ Sodexo",
+   "Senior Sales Manager- MICE @ Thomas Cook",
+   "Senior Manager, Credit Ratings @ Morningstar",
+   "Manager/Senior Manager - Finance @ K Raheja Corp",
+   "Senior Manager - Finance Operation (OTC/P2P) with WPP SSC!!! @ WPP",
+   "YASH Technologies is Hiring - SAP Professional Services Consultants @ Yash Technologies",
+   "Senior Manager @ PwC",
+   "Senior Manager, Technology Sourcing @ Thomson Reuters",
+   "Mep Engineer - Senior manager @ Delhivery",
+   "Marketing Manager @ Cisco",
+   "Product Manager @ JPMorgan Chase Bank",
+   "Product Manager @ Dr Lal PathLabs",
+   "Senior Manager - Savings Account & Debit Card Portfolio (D2C) @ Kotak Mahindra Bank",
+   "Manager - Professional Services @ Secpod Technologies",
+   "Tax Manager @ Accenture",
+   "Procurement Practice Associate Manager @ Accenture",
+   "Measurement and Report Associate Manager @ Accenture",
+   "Senior Manager, Technical Product Management - Payment Domain @ Optum",
+   "Software Engineering Senior Manager- Data Engineering @ Wells Fargo",
+   "Sr. Manager - Direct Tax Compliance and Litigation @ KSB",
+   "Manager \u2013 General Legal @ Avant Garde",
+   "Deputy General Manager Plant Finance @ Tata Motors Limited",
+   "Assistant General Manager - Engineering (Admin) @ Muthoot Finance",
+   "General Manager (Architecture & Design Management) @ Address Maker Life Spaces",
+   "Dy. General Manager / General Manager - Procurement & Contracts (Eng.) @ Gujarat International Finance Tec City (GIFT)",
+   "General Manager Hotel Operations @ Breezeland Hotels",
+   "Restaurant General Manager @ United Foodbrands",
+   "Assistant General Manager-Leasing @ Mahagun India",
+   "Deputy General Manager Finance - Listed Company - Worli @ Hector And Streak Consulting",
+   "Assistant General Manager Legal @ Truecruit",
+   "Assistant General Manager (AGM) - Plant Commercial @ Forward",
+   "Assistant General Manager @ Healthworld Hospitals",
+   "Restaurant General Manager @ Amogham Foods",
+   "General Manager Hotel @ Seeraj Industries",
+   "General Manager Finance And Planning @ Quanastra",
+   "General Manager Accounts @ Lamba Automobile",
+   "Area Sales Manager - General Trade @ Swiss Beauty",
+   "Manager  :  Ops To Ops & Components Business @ Siemens",
+   "Delivery Operations Associate Manager @ Accenture",
+   "Senior Executive, Business Operations & Administration @ Amneal Pharmaceuticals",
+   "Procure To Pay Operations Assoc Manager @ Accenture",
+   "Walk-in || Branch Operations Manager @ Kotak Mahindra Bank",
+   "Assistant Manager - Operations @ A.P. Moller Maersk",
+   "Delivery Operations Associate Manager @ Accenture",
+   "Delivery Operations Associate Manager @ Accenture",
+   "Delivery Operations Associate Manager @ Accenture",
+   "Delivery Operations Associate Manager - INC @ Accenture",
+   "Manufacturing Shop Operations Team Manager @ Cummins",
+   "Network Operations Manager - Pune @ Wipro",
+   "Assistant Manager - Operations @ Dainik Bhaskar Group",
+   "Finance and Business Operations @ Resourcelink Hr Solutions",
+   "City Manager- Operations @ Stanza Living",
+   "City Business Manager @ NoBroker",
+   "Cluster Operations and Service Manager @ AU Small Finance Bank",
+   "Senior Manager, Partnerships & Operations @ Saturday Art Class",
+   "Site Strategy & Operations Program Manager @ Western Digital",
+   "Manager \u2013 Fabrication & Operations @ Sadhav Offshore Engineering Corporation",
+   "Head of Estimation Fire Protection @ Talent Corner Hr Services",
+   "CNC Machine Head @ Talent Corner Hr Services",
+   "Head - Biotechnology @ Acsen Agriscience",
+   "Head Assurance @ Esprit Stones Ltd.",
+   "Associate Vice President @ Nxtwave Disruptive Technologies",
+   "District Manager @ GVK Emergency Management and Research Institute (GVK EMRI)",
+   "Maintenance Head @ Patil Group",
+   "Product Manager @ TENARAI TECHNOLOGIES PRIVATE LIMITED",
+   "SAP Tax Functional @ Quess IT Solutions",
+   "Lead Employee Retention and Engagement @ Muthoot FinCorp (MFL)",
+   "Performance Marketing Manager @ Targethigh",
+   "Manager - Business HR @ EXL",
+   "Executive Loyalty Program & MIS @ Khyber Industries",
+   "Content & Creative Head  (Content Operations & AI) @ Adecco India",
+   "Senior Sales Manager - Residential Water Solutions - Betterwater @ Doshion Polyscience",
+   "Sales Manager @ Yugrixa Technologies",
+   "R&D HEAD @ Vrinda Global",
+   "Sales Manager @ Decorpot",
+   "Hr Manager 1 @ Isko Engineering",
+   "Cluster Manager Collection @ Vistaar Finance",
+   "Business Expansion Manager @ Crescent Opto",
+   "Deputy Manager - Team Leader Retail @ Jaquar Group",
+   "Human Resource Business Partner @ State Bank Operations Support Services",
+   "Head of Digital & Technology @ Dewan Consultants",
+   "Purchase Manager @ Svnt Infotech",
+   "Human Resource Manager @ Floraison Strategic Consulting",
+   "Opportunity For SRE Drvops Enineer-8-15 Yrs Hyderabad, Bangalore, Chen @ Intellics Global Services",
+   "Recruitment Specialist @ Hdfc Bank",
+   "Sr. Manager - Digital Marketing @ Arvind",
+   "Deputy Manager- SCM @ Tata AutoComp",
+   "Walk-in || Purchase Manager @ ANJALI T.PRECISION",
+   "Branch Manager_Leading Bank_Nagpur/Nashik @ V Konnect",
+   "Chief Staff @ Sycamore Consultancy Services",
+   "Executive Assistant - Founders Office @ Transline Technologies",
+   "Associate Head of Creative Operations @ BOT Vfx",
+   "Operations Head/Manager @ Astika Software Technologies",
+   "Head of Operations/Manufacturing @ Qrata",
+   "Area Head Hot Refining Aluminium Melting   Furnace Operations West @ CMR Green Technologies",
+   "Head of Security Operations -Bengaluru @ Sentinels Security",
+   "Senior Logistics Operations Head @ Mohit Minerals Limited",
+   "Manager - Operations @ ALD Automotive",
+   "Luxury Retail Operations Head / Unit Head /Store Director @ GR Recruitments",
+   "Centre Head - Branch Operations @ Dr Agarwals Eye Hospital",
+   "Head of Network Services & Operations _Gurgaon @ PMS Consulting",
+   "Cluster Head -Network Farming Ops @ Urban Farms",
+   "DP Operations  Manager @ Sheena Consultancy Mumbai",
+   "Branch Manager - Whitefield @ BERKOWITS HAIR & SKIN CLINIC",
+   "Billing - Team Lead @ AECOM",
+   "Core Audit-Senior Professional @ EY",
+   "Professional, Facilities Management @ Jones Lang LaSalle (JLL)",
+   "Customer Service Assistant @ MARKS & SPENCER (M&S)",
+   "Business Process Owner - Order and Service Management @ ABB",
+   "MSSP Partner Development Manager @ Ec-council",
+   "Program Governance Manager - Customer Experience @ Cyncly",
+   "SAP Basis SME & Engineering Manager @ Hindustan Unilever (HUL)",
+   "Stock Management Specialist @ Medecins Sans Frontieres (MSF)",
+   "Business Development / Growth Manager @ Caliber Organisation",
+   "Lead Sourcing, Emerging Growth Opportunities @ Aditya Birla Insulators",
+   "Senior Account Executive - Growth @ Genesys",
+   "Program Manager Growth @ K12 Techno Services",
+   "Manager Company Secretarial @ VISTRA",
+   "Sales Manager ! Automation Solutions @ Novimeq Automation",
+   "Assistant Manager- Polymer Rubber Compound, Plastic, Polymer Process @ Zylog ElastoComp",
+   "Commercial Interior Designer @ Anika Industries",
+   "Relationship Wealth Manager @ Skillventory",
+   "Wealth Manager @ Jarvis Invest",
+   "Assistant Sales Manager @ Manipal Technologies"
+  ],
+  "comp_below_floor": [
+   "Head - Business Development & Strategy @ Herbayu Wellness India [\u20b915-20 LPA]",
+   "Area Business Head-Banca Channel @ Skywings Advisors [\u20b99-12 LPA]",
+   "Business Head @ S V Ceramics [\u20b96-12 LPA]",
+   "Cluster Business Head-Banca Channel @ Skywings Advisors [\u20b98-10 LPA]",
+   "Business Head @ Vishnu Hr Solution [\u20b94-5 LPA]",
+   "General Manager @ Shree Sai Construction Co [\u20b980,000-1.25 LPA]",
+   "General Manager @ V S AUTO INDUSTRIES [\u20b96-7 LPA]",
+   "General Manager Sales and Marketing @ Amit International [\u20b912-14 LPA]",
+   "General Manager Sales @ Ganganagar Vaahan Udyog [\u20b910-18 LPA]",
+   "Asst. General Manager / Deputy General Manager - Bodyshop Service @ KHIVRAJ Motors [\u20b96-7.5 LPA]",
+   "General Manager- CRM @ SRSD INFRASTRUCTURE VENTURE LLP - MUREC [\u20b916-18 LPA]",
+   "Urgent JOB Opening  General Manager  Business Development @ Talentcorp Solutions Pune [\u20b98-14 LPA]",
+   "Training Manager/ Manager Training/BPO General Manager Training @ Selectica International Solutions [\u20b96-11 LPA]",
+   "Operations Manager @ Palepu Kalpana [\u20b93-6 LPA]",
+   "Hiring For an Operations Manager - US Healthcare - 15lpa @ Titanium Consulting Mumbai [\u20b913-15 LPA]",
+   "Operations Manager @ Property solutions India Pvt ltd [\u20b99-13 LPA]",
+   "Head of Growth @ Transline Technologies [\u20b912-22 LPA]",
+   "WiFi Operations Manager @ Transmedia Group [\u20b910-15 LPA]",
+   "Telecom Operations Manager @ Transmedia Group [\u20b910-15 LPA]",
+   "Operations Manager only For Female @ Shining Stars Institution & travels [\u20b99.5-10 LPA]"
+  ],
+  "location_blocked": [
+   "General Manager Logistics @ The Placer Noida [Zambia] -> overseas listing on Naukri (agent spam pattern)",
+   "Head - International Business @ Precision Metal Products [United Arab Emirates (UAE), United States (USA)] -> overseas listing on Instahyre (agent spam pattern)",
+   "Head of Enterprise Business Development @ Vetcove [USA] -> JD blocks: Please note we are unable to sponsor work visas at this",
+   "Manager, Strategy & Operations - Mastercard Economics Institute @ Mastercard [Harrison, NY, USA] -> JD blocks: w and in the future without employer sponsorship. Mastercard is a me",
+   "Manager, Strategy & Operations - Mastercard Economics Institute @ Mastercard [Boston, MA, USA] -> JD blocks: w and in the future without employer sponsorship. Mastercard is a me",
+   "Senior Business Operations & Strategy Manager @ Integral Ad Science [New York, NY, USA] -> remote fenced to a non-India region",
+   "Senior Manager of Strategy & Operations @ Life360 [USA] -> remote fenced to a non-India region",
+   "Chief of Staff, Office of the CTO - Mexico @ JumpCloud [Mexico City, Cuauht\u00e9moc, Mexico City, MEX] -> JD blocks: ntry of Mexico. You must be located in and authorized to w",
+   "Head of Strategic Programs Operations @ Wiz [USA] -> JD blocks: nsorship. This role does not offer visa sponsorship . Wiz is an equal o",
+   "Senior Lead Artificial Intelligence Solutions Consultant \u2013 COO AI COE GenAI & Agentic Transformation Delivery Lead @ Wells Fargo [Charlotte, NC, USA] -> JD blocks: s: This position is NOT eligible for Visa sponsorship . Ability to work o",
+   "Senior Lead Artificial Intelligence Solutions Consultant \u2013 COO AI COE GenAI & Agentic Transformation Delivery Lead @ Wells Fargo [Irving, TX, USA] -> JD blocks: s: This position is NOT eligible for Visa sponsorship . Ability to work o",
+   "Head of Growth Product @ Doodle [Berlin, DE; London, GB] -> JD blocks: based and have the right to work in Germany",
+   "Head of Pilot Operations @ Ultra [New York, United States / Remote (US)] -> remote fenced to a non-India region",
+   "Head of Government Business Development @ General Astronautics [El Segundo, CA] -> JD blocks: e - An active U.S. security clearance ITAR / Citizenship",
+   "Director, Provider Escalations & Education (Strategy & Operations) @ Devoted Health [Remote USA] -> remote fenced to a non-India region",
+   "Federal Growth Lead, Navy @ Kaizen Labs [Washington, D.C. / Washington, DC, Washington, DC, United States] -> JD blocks: Currently hold a US security clearance, Secret or higher.",
+   "Director Corporate Strategy, Ads @ Pinterest [New York, NY, US; Remote, US] -> remote fenced to a non-India region",
+   "General Manager, Venture & Private Equity @ Flex [Remote / USA] -> remote fenced to a non-India region",
+   "Director, Sales Strategy & Operations - Groups @ Engine [Remote - US] -> remote fenced to a non-India region",
+   "Director, Global Field Sales Operations @ 1Password [Remote (United States | Canada)] -> remote fenced to a non-India region"
+  ],
+  "too_junior": [
+   "Operations Manager @ Globiva (2+ yrs)",
+   "Operations Manager @ DocuPro (2+ yrs)",
+   "Business Operations Manager @ Marriott International (3+ yrs)",
+   "Operations Manager - Travel Booking @ Travelsage (4+ yrs)",
+   "Lead, Global Services Strategy & Operations @ Klaviyo (4+ yrs)",
+   "Lead, Global Services Strategy & Operations @ Klaviyo (4+ yrs)",
+   "Lead, Global Services Strategy & Operations @ Klaviyo (4+ yrs)",
+   "Business Strategy and Operations P05 @ AbbVie (3+ yrs)",
+   "Founder's Office - New Initiatives & Execution @ GreyLabs AI (4+ yrs)",
+   "Strategy & Operations, Founder's Office @ Leona Health (3+ yrs)",
+   "Senior AI Transformation Lead @ inventYOU IT Consulting (3+ yrs)",
+   "Lead, Global Services Strategy & Operations @ Klaviyo (4+ yrs)",
+   "Strategy & Operations, Founder's Office @ Leona Health (3+ yrs)",
+   "Senior Product Operations Manager @ Earnin (4+ yrs)",
+   "Strategy & Operations, Founder's Office @ Leona (3+ yrs)",
+   "Operations Manager @ Atoms (3+ yrs)",
+   "Partner Operations Manager @ Lovable (4+ yrs)"
+  ],
+  "ai_ineligible": [
+   "Head of Business Operations @ MarcoPolo Learning -> JD explicitly states: 'This is a US-based position; candidates residing outside the United States will not be considered.' Candidate is India-based.",
+   "Senior Director, Digital Transformation & AI Strategy, Customer Experience & Enablement @ Medtronic -> JD explicitly states visa sponsorship for H-1B/TN/J is 'offered exclusively for Principal-level roles and above'; this Senior Director role requires 'unrestricted U.S. work authorization at the time of hire.' Candidate lacks US work authorization.",
+   "SVP, Technology Strategy & Operations @ Axos Bank -> Role requires on-site presence in San Diego, CA with no remote option. JD states 'must already be authorized to work in' US via E-Verify participation and does not offer visa sponsorship."
+  ]
+ }
+}
