@@ -1,0 +1,685 @@
+{
+ "runlog": {
+  "date": "2026-10-19",
+  "ran_at": "2026-10-19T05:01:53.724490+00:00",
+  "stats": {
+   "fetched": 826,
+   "too_old": 1,
+   "wrong_role": 686,
+   "comp_below_floor": 14,
+   "location_blocked": 12,
+   "too_junior": 13,
+   "cross_portal_dupes": 12,
+   "already_sent": 75,
+   "ai_reviewed": 13,
+   "ai_ineligible": 3,
+   "today": 5,
+   "backlog": 5
+  },
+  "sources": [
+   {
+    "source": "hiring_cafe",
+    "fetched": 13,
+    "error": "",
+    "secs": 61
+   },
+   {
+    "source": "naukri",
+    "fetched": 244,
+    "error": "",
+    "secs": 126
+   },
+   {
+    "source": "iimjobs",
+    "fetched": 20,
+    "error": "",
+    "secs": 21
+   },
+   {
+    "source": "instahyre",
+    "fetched": 282,
+    "error": "",
+    "secs": 1089
+   },
+   {
+    "source": "wellfound",
+    "fetched": 2,
+    "error": "",
+    "secs": 71
+   },
+   {
+    "source": "builtin",
+    "fetched": 93,
+    "error": "",
+    "secs": 394
+   },
+   {
+    "source": "wttj",
+    "fetched": 22,
+    "error": "",
+    "secs": 176
+   },
+   {
+    "source": "yc",
+    "fetched": 7,
+    "error": "",
+    "secs": 26
+   },
+   {
+    "source": "a16z",
+    "fetched": 136,
+    "error": "",
+    "secs": 87
+   },
+   {
+    "source": "remotive",
+    "fetched": 0,
+    "error": "",
+    "secs": 0
+   },
+   {
+    "source": "startup_jobs",
+    "fetched": 0,
+    "error": "",
+    "secs": 32
+   },
+   {
+    "source": "ventureloop",
+    "fetched": 0,
+    "error": "",
+    "secs": 34
+   },
+   {
+    "source": "startups_gallery",
+    "fetched": 6,
+    "error": "",
+    "secs": 6
+   },
+   {
+    "source": "thehub",
+    "fetched": 1,
+    "error": "",
+    "secs": 65
+   }
+  ],
+  "apify_usd": 0.738,
+  "apify_by_actor": {
+   "shahidirfan/Startup-Jobs-Scraper": 0.0006,
+   "valig/naukri-jobs-scraper": 0.0108,
+   "clearpath/welcome-to-the-jungle-jobs-api": 0.0456,
+   "data_daemon/iimjobs-jobs-scraper": 0.08,
+   "blackfalcondata/hiringcafe-scraper": 0.005,
+   "memo23/wellfound-jobs-scraper": 0.0219,
+   "solidcode/builtin-scraper": 0.0931,
+   "getascraper/instahyre-jobs-scraper": 0.4809
+  },
+  "ai_tokens": {
+   "in": 29376,
+   "out": 1354,
+   "calls": 13
+  }
+ },
+ "today": [
+  {
+   "source": "IIMJobs",
+   "title": "State Business Head",
+   "company": "GoldenBridge Search",
+   "url": "https://www.iimjobs.com/j/state-business-head-1740568",
+   "location": "Hyderabad",
+   "remote": false,
+   "posted_at": "2026-10-19T04:00:02.983000+00:00",
+   "description": "Experience: 7-12 Yrs\n1. State Business & Revenue:\n\n- Own the growth of the business in the assigned state.\n\n- Build annual and quarterly business plans covering: Revenue, Transactions, New devotees, Repeat devotees, Average Order Value (AOV), Customer Acquisition Cost (CAC), Return on Ad Spend (ROAS), Retention, Puja portfolio, and Temple network.\n\n- Treat the state as your own business and continuously identify new opportunities for growth.\n\n2. Understand the State's Devotional Ecosystem:\n\n- Develop a deep understanding of major temples, important deities, regional rituals, festivals, auspicious days, local religious traditions, popular vrathams, dosha-related pujas, life-event rituals, local spiritual personalities, and devotee behaviour.\n\n- Translate this understanding into products and campaigns relevant to devotees in that state.\n\n3. Build Temple Partnerships:\n\n- Identify and develop relationships with high-potential temples and religious institutions.\n\n- Responsibilities include: Temple discovery, meeting temple management/trustees/priests, partnership negotiation, puja selection, commercial arrangements, operational readiness, content collection, quality standards, and long-term relationship management.\n\n- Build a strong pipeline of temples rather than depending on only a few partners.\n\n4. Build the State Puja Calendar:\n\n- Create a 365-day devotional calendar for the state identifying opportunities around major festivals, monthly festivals, nakshatras, amavasya, and pournami.\n\n- For every major occasion, decide the puja offering, temple location, pricing, target devotees, and marketing timelines.\n\n5. Puja Product Creation:\n\n- Work with temples, product, content, and operations teams to create compelling puja offerings.\n\n- Own the puja proposition, temple selection, packages, pricing, add-ons, prasadam, sankalp options, customer communication, photos/videos, puja storytelling, and landing-page proposition. Convert religious occasions into compelling and authentic consumer propositions.\n\n6. Campaign Planning & Growth:\n\n- Own the commercial success of every major campaign spanning Meta Ads, Google Ads, performance marketing, CAC, ROAS, CTR, conversion, creative testing, audience segmentation, landing-page conversion, remarketing, and WhatsApp marketing.\n\n- Analyse campaign metrics to optimize propositions, temples, pricing, and creatives.\n\n7. Influencer & Creator Partnerships:\n\n- Build a state-level network of spiritual influencers, astrologers, devotional YouTubers, Instagram creators, regional celebrities, temple-focused creators, and religious speakers.\n\n- Develop performance-linked partnerships that drive transactions rather than mere brand awareness.\n\n8. End-to-End Puja Execution:\n\n- Oversee the complete customer journey from booking, sankalp collection, temple coordination, and puja execution, to proof/video delivery, prasadam, customer communication, and feedback.\n\n9. Retention & Repeat Business:\n\n- Build repeat behaviour by working with CRM and retention teams across WhatsApp, push notifications, email, personalization, festival reminders, previous-puja recommendations, temple recommendations, cross-sells, family occasions, birthdays, anniversaries, and monthly pujas.\n\n10. Consumer Insights:\n\n- Constantly analyse customer feedback, search behaviour, customer support conversations, campaign comments, social media, competitor actions, and temple trends to launch new products and improve existing offerings.\n\nWhat We Are Looking For:\n\nWe want builders rather than administrators. The ideal candidate:\n\n- Has 7 - 12 years of experience.\n\n- Has built or scaled a consumer business, category, city, region, or marketplace.\n\n- Understands digital consumer acquisition and Meta/Google performance marketing.\n\n- Has strong commercial, analytical ability, and experience working with vendors, partners, or distributed supply.\n\n- Can manage complex operations, understand retention/repeat purchase behaviour, and work with ambiguity to build things from zero.\n\n- Possesses very high ownership and operates without waiting for instructions.\n\n- Is comfortable traveling across the assigned state.\n\n- Preferred Background: Experience in D2C, e-commerce, marketplaces, food delivery, travel, matrimony, consumer internet, regional content, religious platforms, or other high-frequency consumer businesses.\n\nCultural Requirement:\n\nDeep cultural understanding of the respective state is mandatory. The candidate must:\n\n- Speak the state's language fluently and read it comfortably.\n\n- Understand regional religious practices, important temples, festivals, and cultural nuances across different districts/regions within the state.\nSkills: Business Head, Sales Head, Retail Sales, Sales",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "domain": "gmail.com",
+    "recruiter": "None (Consultant)",
+    "applicants": 8
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 83.3,
+   "reasons": [
+    "AI fit 8/10: P&L ownership, category scaling from zero, partnership/vendor management, retention, and ops leadership align perfectly. However, lacks deep state-language fluency and regional religious expertise required for this specific devotional platform."
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "70c6a09ea562b3ce"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "Vice President - GenAI Strategy & Business Transformation",
+   "company": "Risk Resources",
+   "url": "https://www.iimjobs.com/j/vice-president-genai-strategy-business-transformation-1740571",
+   "location": "Hyderabad, Bangalore, Gurgaon/Gurugram",
+   "remote": false,
+   "posted_at": "2026-10-19T04:08:14.586000+00:00",
+   "description": "Experience: 15-23 Yrs\nLocations: Hyderabad, Bangalore, Gurgaon\n\nExperience: 15+ Years\n\nIndustry: Financial Services, Banking, Investment Banking, Asset Management, FinTech\n\nJob Summary:\n\nWe are looking for an experienced Vice President - GenAI Strategy & Business Transformation to drive enterprise-wide Generative AI adoption and business transformation initiatives within financial services organizations. The ideal candidate will have strong expertise in AI strategy, business transformation, enterprise technology adoption, and delivering AI-powered solutions that create measurable business value.\n\nThe role involves partnering with senior business leaders, technology teams, and risk and compliance stakeholders to identify AI opportunities, develop implementation roadmaps, and scale GenAI solutions from pilot projects to production environments.\n\nKey Responsibilities:\n\n- GenAI Strategy & Adoption: Define and execute enterprise GenAI strategies aligned with business objectives and organizational priorities.\n\n- Business Transformation: Identify opportunities to leverage Generative AI, Large Language Models (LLMs), and intelligent automation to improve business processes, operational efficiency, and customer experience.\n\n- Enterprise AI Implementation: Drive AI initiatives from proof of concept (PoC) to production, ensuring successful adoption and measurable business outcomes.\n\n- Financial Services Expertise: Partner with banking, investment management, risk, compliance, operations, and other business functions to identify high-impact AI use cases.\n\n- Stakeholder Management: Collaborate with C-suite executives, business heads, technology leaders, and cross-functional teams to drive AI-led transformation.\n\n- AI Product & Platform Strategy: Evaluate and implement enterprise AI platforms, LLM solutions, copilots, and AI-powered business applications.\n\n- Risk, Governance & Compliance: Establish responsible AI practices, data privacy controls, model risk management, and governance frameworks in line with financial industry requirements.\n\n- Change Management: Drive organizational readiness, employee enablement, and adoption of AI-powered tools and workflows.\n\n- Business Value & ROI: Define KPIs, track adoption metrics, measure productivity improvements, and demonstrate return on investment from AI initiatives.\n\n- Innovation & Emerging Technologies: Monitor developments in GenAI, agentic AI, intelligent automation, and enterprise AI architecture to identify opportunities for business transformation.\n\nRequired Skills & Qualifications:\n\n- 15+ years of experience in technology strategy, business transformation, digital transformation, consulting, or enterprise technology leadership.\n\n- Proven experience leading Generative AI strategy, enterprise AI adoption, or large-scale AI transformation initiatives.\n\n- Strong understanding of Generative AI, LLMs, Retrieval-Augmented Generation (RAG), AI agents, and enterprise AI applications.\n\n- Experience taking AI initiatives from experimentation and pilot stages through production deployment and enterprise-wide adoption.\n\n- Strong understanding of financial services business processes, including banking, investment banking, asset management, risk, compliance, or financial operations.\n\n- Experience in AI governance, data privacy, information security, and responsible AI practices within regulated environments.\n\n- Excellent executive communication, stakeholder management, strategic planning, and program leadership skills.\n\n- Demonstrated ability to translate business challenges into scalable AI solutions with measurable business impact.\n\nPreferred Qualifications:\n\n- Experience in global financial institutions, investment banks, asset management firms, FinTech organizations, or leading consulting firms.\n\n- Experience working with enterprise AI platforms and cloud ecosystems such as AWS, Microsoft Azure, or Google Cloud.\n\n- Exposure to AI product management, enterprise architecture, operating model transformation, and large-scale change management.\n\n- Experience managing cross-functional teams and complex transformation programs across multiple business units or geographies.\nSkills: AI Strategy, Digital Transformation, AI Transformation, IT Strategy, Transformation, Generative AI, IT Transformation, Agentic AI, Large Language Model, IT Jobs in BFSI",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "domain": "riskresourcesindia.com",
+    "recruiter": "None (Senior Recruitment Specialist)",
+    "applicants": 5
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 79.9,
+   "reasons": [
+    "AI fit 7/10: Strong AI transformation and ops leadership fit. Candidate builds agentic systems, owns P&Ls, and leads cross-functional teams. Missing 15+ years (has 9+) and deep financial services domain expertise, slightly limiting match."
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "7def213704a76ab3"
+  },
+  {
+   "source": "Built In",
+   "title": "Director, Chief of Staff for Hybrid Cloud COO",
+   "company": "Hewlett Packard Enterprise",
+   "url": "https://builtin.com/job/director-chief-staff-hybrid-cloud-coo/11740757",
+   "location": "Frisco, TX, USA; Houston, TX, USA; Durham, NC, USA; Andover, MA, USA; San Jose, CA, USA; Fort Collins, CO, USA",
+   "remote": false,
+   "posted_at": "2026-10-19T00:00:00+00:00",
+   "description": "Director, Chief of Staff for Hybrid Cloud COO This role has been designed as \u2018\u2019Onsite\u2019 with an expectation that you will primarily work from an HPE office. Who We Are: Hewlett Packard Enterprise is the global edge-to-cloud company advancing the way people live and work. We help companies connect, protect, analyze, and act on their data and applications wherever they live, from edge to cloud, so they can turn insights into outcomes at the speed required to thrive in today\u2019s complex world.\u00a0Our culture thrives on\u00a0finding new and better ways to accelerate what\u2019s next.\u00a0We know varied backgrounds are valued and succeed here. We have the flexibility to manage our work and personal needs.\u00a0We make bold moves, together, and are a force for good. If you are looking to stretch and grow your career our culture will embrace you.\u00a0Open up opportunities with HPE. Job Description: The Office of HPE\u2019s Hybrid Cloud COO is seeking an execution-focused Director, Chief of Staff to serve as a trusted operating partner to the senior leader and stakeholders across the HPE organization. This role will drive cross-functional execution, improve operational visibility, resolve issues, and ensure timely follow-through across engineering, product, operations, and HPE initiatives. Primary Responsibilities Coordinate executive priorities, communications, decisions, and follow-up. Drive execution across cross-functional initiatives, dependencies, risks, and escalations. Establish operating mechanisms for leadership meetings, accountability, and issue resolution. Prepare executive updates, operating reviews, presentations, and decision materials. Track KPIs, milestones, and deliverables; analyze data to identify risks and improvement opportunities. Drive process improvements that increase efficiency, quality, and execution consistency. Represent Hybrid Cloud in cross-functional HPE forums. Lead and develop a high-performing team. Travel approximately 25% Skills and Experience 8+ years in business operations, product or engineering operations, program management, or a related field. Proven ability to drive execution in complex, fast-paced organizations. Strong business acumen and operational judgment. Ability to influence senior stakeholders without direct authority. Experience managing cross-functional dependencies, risks, escalations, and deliverables. Strong analytical, organizational, communication, and problem-solving skills. Technology industry experience, preferably in cloud or enterprise technology. Prior HPE experience or familiarity with HPE processes is highly desirable. People leadership experience preferred. Accessibility HPE is committed to creating an inclusive and accessible workplace and encourages applications from all qualified individuals, including those with disabilities. If you believe you require accommodation during any stage of the application or interview process, please submit your request by completing our secure form linked here. Note: This option is reserved for applicants needing assistance/reasonable accommodation related to a disability. What We Can Offer You: Health & Wellbeing We strive to provide our team members and their loved ones with a comprehensive suite of benefits that supports their physical, financial and emotional wellbeing. Personal & Professional Development We also invest in your career because the better you are, the better we all are. We have specific programs catered to helping you reach any career goals you have \u2014 whether you want to become a knowledge expert in your field or apply your skills to another division. Unconditional Inclusion We are unconditionally inclusive in the way we work and celebrate individual uniqueness. We know varied backgrounds are valued and succeed here. We have the flexibility to manage our work and personal needs. We make bold moves, together, and are a force for good. Let's Stay Connected: Follow @HPECareers on Instagram to see the latest on people, culture and tech at HPE. Job: Business Planning Job Level: Director The expected salary/wage range for this position is provided below. Actual offer may vary from this range based upon geographic location, work experience, education/training, and/or skill level. United States of America: Annual Salary USD 153,500 - 307,500 in Colorado // 166,000 - 332,000 in Massachusetts // 166,000 - 353,500 in California // 146,000 - 353,500 in North Carolina & Texas Information about employee benefits offered in the US can be found at https://myhperewards.com/main/new-hire-enrollment.html The estimated job application period closure is January 4 2027; this timeline is provided for transparency and internal planning purposes. HPE is an Equal Employment Opportunity/ Veterans/Disabled/LGBT employer. We do not discriminate on the basis of race, gender, or any other protected category, and all decisions we make are made on the basis of qualifications, merit, and business need. Our goal is to be one global team that is representative of our customers, in an inclusive environment where we can continue to innovate and grow together. Please click here: Equal Employment Opportunity . Hewlett Packard Enterprise is EEO Protected Veteran/ Individual with Disabilities. HPE will comply with all applicable laws related to employer use of arrest and conviction records, including laws requiring employers to consider for employment qualified applicants with criminal histories. Recruitment Fraud Alert We have become aware of an increase in fraudulent recruitment activities in which individuals impersonate our company or authorized recruitment agencies to offer fake employment opportunities. These scams may occur through false websites, emails, social media, or chat-based applications and often aim to obtain personal information or money. Please note that Hewlett Packard Enterprise (HPE), its direct and indirect subsidiaries and affiliated companies, and its authorized recruitment agencies/vendors will never charge a candidate a registration fee, hiring fee, or any other fee in connection with its recruitment and hiring process. We also never request personal information such as back account details, Social Security numbers, or national IDs via social media or chat applications. All legitimate job opportunities will come through official company channels, and candidates are responsible for verifying the credentials of any third party claiming to represent the company. Any reliance on fraudulent communication is at the individual\u2019s own risk, and HPE disclaims legal liability for any resulting damages. If you suspect recruitment fraud, do not share personal information or make any payments and report the incident to your local authorities immediately.",
+   "salary": "146K-354K Annually",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Artificial Intelligence \u2022 Cloud \u2022 Information Technology \u2022 Consulting",
+    "seniority": "Senior level",
+    "workplace": "Hybrid",
+    "company_url": "https://builtin.com/company/hewlett-packard-enterprise"
+   },
+   "sources": [
+    "Built In"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 56.7,
+   "reasons": [
+    "AI fit 6/10: Chief of Staff/ops leadership to senior executive aligns with candidate's cross-functional team leadership and P&L oversight. However, lacks direct P&L ownership, turnaround track record, and AI transformation focus that define his wedge.",
+    "abroad, visa unknown",
+    "abroad (Frisco, TX, USA; Houston, TX, USA; Durha), JD silent on visa"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "aa16e306cc43128b"
+  },
+  {
+   "source": "Built In",
+   "title": "SVP, Technology Strategy & Operations",
+   "company": "Axos Bank",
+   "url": "https://builtin.com/job/svp-technology-strategy-operations/11732820",
+   "location": "San Diego, CA, USA",
+   "remote": false,
+   "posted_at": "2026-10-16T00:00:00+00:00",
+   "description": "Axos Bank Target Range: $185,000.00 /Yr. - $225,000.00 /Yr. Actual starting pay will vary based on factors including, but not limited to, geographic location, experience, skills, specialty, and education. Eligible for an Annual Discretionary Cash Bonus Target: 15% Eligible for an Annual Discretionary Restricted Stock Units Bonus Target: 15% These discretionary target bonuses may be awarded semi-annually based upon your achievement of performance goals and targets. About This Job This role will report onsite to our HQ in San Diego, CA.  Remote is not available. Axos Bank is seeking an SVP of Technology Strategy & Operations.  This role is the horizontal owner for how technology is delivered across the seven verticals within Consumer Bank, Securities, and Enterprise Technology: Consumer Dev, Securities Dev, COE, Data, ABC Tech, Ops/Delivery, and Axos Universal Core. Each vertical is accountable for its own execution; this role is accountable for connecting them, ensuring every vertical not only reaches its own objectives, but does so aligned with the others from a solution and capability perspective, rather than each building in isolation. It drives that alignment through delivery standards, continuous improvement and transformation, including AI-enabled transformation such as implementing an AI-driven development lifecycle (AIDLC) across all seven verticals, and organizational change management, and by stepping in directly and taking operational ownership when a program anywhere in that portfolio goes off track. This role also oversees execution of strategic initiatives and OKR's across the seven-vertical portfolio, along with budget and resource allocation trade-offs across all seven verticals. It carries a coordination dimension, aligning execution across seven verticals that each operate with their own priorities and cadences, but the primary mode of the role is hands-on: personally leading major cross-vertical initiatives end-to-end, diagnosing problems, making the call, and staying embedded until issues are actually resolved, not just coordinating other people's work. This is a hands-on execution role, not a coordination-only one. Success is measured in programs turned around, standards actually adopted, and decisions made with full cross-vertical visibility, not in how well-run the meeting calendar is. Responsibilities: Continuous Improvement & Transformation Own an ongoing, continuous transformation of how technology is delivered across all seven verticals: planning discipline, quality gates, architecture review, delivery reporting, continuously raising the baseline rather than treating transformation as a single, one-time initiative. Define delivery standards that apply horizontally across verticals, and drive the transformation of how those standards are operationalized, measured, and reinforced over time. Implement an AI-driven development lifecycle (AIDLC) across all seven verticals: embedding AI into planning, coding, testing, and delivery workflows as the standard way of working, transforming how software gets built across the portfolio rather than piloting it in one team. Oversee AI adoption and impact as a tracked outcome, not just a rollout, maximizing usage across the seven verticals, measuring the productivity and quality gains it actually produces, and directly intervening wherever adoption lags or impact isn't materializing. Maintain a working view of execution health across all seven verticals, not as a status report, but to identify where practices are diverging or capability gaps are widening, and drive the transformation needed to close them directly. Organizational Change & Release Management Own the organizational change management function across Consumer Bank, Securities, and Enterprise Technology: turning new standards, delivery practices, and operating changes into habits that actually stick, rather than one-time announcements. Personally drive adoption of new standards and operating changes across seven verticals with different cultures and cadences, working directly with teams until change takes hold, not just communicating that it should. Own change readiness and adoption measurement for major cross-vertical initiatives, and course-correct where adoption is stalling. Lead the release management function for the enterprise, making the release sequencing and go/no-go calls directly so dependencies across the organization don't collide in production. Partner with each vertical's engineering leadership on release readiness and risk sign-off, stepping in directly where cross-vertical conflicts or platform-wide risk require it. Technical Delivery Management Directly manage a standing technical delivery/program management team deployed against cross-vertical priorities, not just held in reserve for emergencies. Provide hands-on delivery leadership on major cross-vertical technical initiatives, working inside the program alongside the team, not overseeing it from a distance. Own project rescue: identify at-risk or failing programs anywhere across the seven verticals (behind schedule, over budget, technically compromised, or losing stakeholder confidence), personally take operational ownership, diagnose root cause (scope, resourcing, technical debt, vendor performance, architecture), and drive it back to green. Build the org's institutional muscle for catching delivery risk earlier, so rescue becomes the exception rather than a recurring pattern. Technology Operations Oversee productivity measurement and effectiveness across the full workforce of Consumer Bank, Securities, and Enterprise Technology (500+ resources across all seven verticals): utilization, capacity, span of control, and org design, and drive measurable improvement wherever it's below benchmark. Build consistent metrics and benchmarks for comparing productivity and delivery throughput across verticals, so resourcing decisions are made on data rather than anecdote. Drive redeployment or rebalancing directly where FTE/contractor mix or skills alignment is misallocated against workload, not just flag it for the vertical to act on. Own coordination of technology-owned vendor relationships across all seven verticals (renewals, negotiations, and performance management), partnering closely with the procurement function rather than duplicating it. Prepare formal reporting for management and board-level audiences, consolidating delivery, resourcing, and vendor status into materials that hold up at that level. Own key delivery and engineering metrics, such as DORA metrics, and guide the BI team's performance reporting so what's measured and reported actually reflects portfolio priorities. Strategic Portfolio Execution For major cross-vertical strategic initiatives, personally lead execution end-to-end. For the rest of the portfolio, translate SVP-level strategy into a shared cross-vertical plan, hold each vertical accountable for delivering against it, and get personally involved wherever execution stalls. Lead the OKR alignment and management across all seven verticals: setting cascading objectives and key results, tracking progress, and directly intervening where a vertical's OKRs are off track or disconnected from portfolio priorities. Triage cross-vertical escalations and resource conflicts; resolve what doesn't require senior management directly, and bring forward what does with options and a recommendation attached. Success Measures (first 12 months ) AIDLC adopted as the standard delivery workflow across a majority of the seven verticals, with measurable adoption rates and demonstrated 10X delivery impact. A measurable reduction in the number and duration of at-risk programs across the seven verticals, with a track record of programs returned to green. Assess and improvement the release management function to increase impact and improve successful releases. Delivery standards adopted (with evidence of use, not just sign-off) by a majority of the seven verticals. Demonstrable improvement in workforce productivity and utilization metrics across Consumer Bank, Securities, and Enterprise Technology, with a methodology leadership can trust. Cross-vertical OKRs that are coherent, tracked, and delivered against, not just published each cycle. A single, trusted cross-vertical view of budget, resourcing, and delivery status that holds up in board and executive settings without re-verification. Requirements: 10+ years in technology leadership roles with direct, hands-on program/delivery management experience, including personally running or turning around technical programs. Demonstrated track record of program rescue or delivery turnaround: diagnosing why a technical initiative is failing and directly fixing it, not just reporting on it. Experience running a formal organizational change management practice (e.g., ADKAR, Prosci, or equivalent) at scale within a large technology organization. Experience managing workforce productivity and effectiveness for a large and complex technology organization: capacity planning, utilization analysis, and org design. Experience owning strategic portfolio execution and OKRs across multiple technology teams, with the standing to hold peer-level leaders accountable without direct line authority. Direct experience implementing AI-driven development practices (e.g., AI-assisted coding, testing, or delivery tooling) at scale, with demonstrated adoption and measurable productivity or quality impact, not just tool procurement. Experience managing technology vendor relationships (renewals, negotiations, performance) in partnership with a procurement function, and preparing materials for senior management or board-level reporting. Financial services or other highly regulated industry experience strongly preferred, given the compliance and audit obligations layered on top of standard delivery governance. Preferred : Prior experience in banking or capital-markets technology, particularly where core banking, securities/clearing, and data platforms coexist under one technology organization. Experience leading delivery recovery or program rescue specifically within a regulated environment. Experience designing or rolling out an AI-driven development lifecycle (AIDLC) across multiple engineering teams. Formal certification or equivalent depth in organizational change management and/or workforce/organizational effectiveness. Axos Employee Benefits May Include: Medical, Dental, Vision, and Life Insurance Paid Sick Leave, 3 weeks\u2019 Vacation, and Holidays (about 11 a year) HSA or FSA account and other voluntary benefits 401(k) Retirement Saving Plan with Employer Match Program and 529 Savings Plan Employee Mortgage Loan Program and free access to an Axos Bank Account with Self-Directed Trading About Axos Born digital-first, Axos delivers financial tools and services that allow individuals, small businesses, and companies to access and manage their money how, when, and where they want. We\u2019re a diverse team of dynamic, insightful, and independent innovators who are excited to provide technology-driven solutions that offer unbeatable value to our customers. Axos Financial is our holding company and is publicly traded on the New York Stock Exchange under the symbol \"AX\" (NYSE: AX). Learn more about working at Axos Pre-Employment Background Check and Drug Test: All offers are contingent upon the candidate successfully passing a credit check, criminal background check, and pre-employment drug screening, which includes screening for marijuana. Axos Bank is a federally regulated banking institution. At the federal level, marijuana is an illegal schedule 1 drug; therefore, we will not employ any person who tests positive for marijuana, regardless of state legalization. Equal Employment Opportunity: Axos is an Equal Opportunity employer. We are committed to providing equal employment opportunities to all employees and applicants without regard to race, religious creed, color, sex (including pregnancy, breast feeding and related medical conditions), gender, gender identity, gender expression, sexual orientation, national origin, ancestry, citizenship status, military and veteran status, marital status, age, protected medical condition, genetic information, physical disability, mental disability, or any other protected status in accordance with all applicable federal, state, and local laws. Job Functions and Work Environment: While performing the duties of this position, the employee is required to sit for extended periods of time. Manual dexterity and coordination are required while operating standard office equipment such as computer keyboard and mouse, calculator, telephone, copiers, etc. The work environment characteristics described here are representative of those an employee may encounter while performing the essential functions of this position. Reasonable accommodations may be made to enable individuals with disabilities to perform the essential functions of this position. E-Verify and Right to Work Notices Axos participates in the U.S. Department of Homeland Security E-Verify program in all facilities located in the United States. The E-Verify program is an internet-based employment eligibility verification system operated by the U.S. Citizenship and Immigration Services. IER Right to Work Poster (English/Spanish) E-Verify Participation Poster (English/Spanish)",
+   "salary": "185K-225K Annually",
+   "apply_url": "",
+   "company_meta": {
+    "seniority": "Expert/Leader",
+    "workplace": "On-site",
+    "company_url": "https://builtin.com/company/axos-bank"
+   },
+   "sources": [
+    "Built In"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 48.4,
+   "reasons": [
+    "AI fit 7/10: Candidate matches: P&L/category turnaround, cross-functional ops leadership, AI-enabled efficiency, strategic portfolio ownership. Gap: limited hands-on tech delivery/program management and regulated-industry experience versus SVP depth required.",
+    "abroad, visa unknown",
+    "abroad (San Diego, CA, USA), JD silent on visa"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "768b1faeb179b511"
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "title": "Principal Program Manager (Global Broadcast Strategy & Operations, 12 Month Contract)",
+   "company": "Riot Games",
+   "url": "https://www.welcometothejungle.com/en/companies/riot-games/jobs/principal-program-manager-global-broadcast-strategy-operations-12-month-contract_ie_s742t24n",
+   "location": "IE",
+   "remote": null,
+   "posted_at": "2026-10-19T00:15:46+00:00",
+   "description": "Join Riot Games as a Principal Program Manager for a 12-month contract based in Dublin. In this senior individual contributor role, you will lead strategic initiatives, develop long-term plans, and improve global production operations. You will work closely with RBC leadership and cross-functional teams to solve complex business challenges and drive strategic change. Benefits include healthcare, open paid time off, retirement matching, and more.\n\nRiot Games is looking for a Principal Program Manager to lead strategic, high-impact initiatives across our RBC global broadcast and remote production capabilities. This is a 12-month contract based in Dublin, supporting leadership in both the Dublin and Seattle Remote Broadcast Centers (RBCs)\n You will work closely with RBC Leadership to solve complex business challenges, develop long-term plans, and help improve how our global production network operates\n This is a senior individual contributor role where you will help set priorities, bring teams together, and turn strategy into action, this role will be based onsite in the Remote Broadcast Center (RBC) in Swords, Dublin, Ireland\n Lead strategic programs and initiatives from initial planning through implementation, ensuring clear priorities, ownership, and measurable outcomes\n Develop business and financial models to help leaders assess opportunities, investment decisions, capacity needs, and long-term plans\n Shape the future of Riot\u2019s broadcast capabilities, partnering across production, technology, finance, facilities, and other teams to improve operating models and ways of working\n Lead capacity and resource planning across the Remote Broadcast Center network, connecting demand with staffing, facilities, technology, cost, and service needs\n Partner with senior leaders and cross-functional teams to solve complex business challenges, provide clear recommendations, and drive strategic change across the organization\n Benefits\n Healthcare: Medical, dental, and vision plans that cover you as well as your spouse/domestic partner and children.\n Family Care: Life insurance, parental leave, plus short and long-term disability.\n Open Paid Time Off: In addition to holidays, a 2-week end of year break, and a 1-week mid-year break, Rioters are trusted to take the time they need throughout the year.\n Retirement: Riot matches retirement contributions so you can continue to play games long after you retire.\n Play Fund: Riot\u2019s annual play fund allows Rioters to broaden their knowledge of the games that matter to players and the community.\n Donation Matching: Riot matches donations of time and money to nonprofits to double down on support.\n\nExperience leading strategic work across multiple regions or teams, turning business priorities into clear plans and measurable outcomes\n For this role, you\u2019ll find success through craft expertise, a collaborative spirit, and decision-making that prioritizes your fellow Rioters, who are the customers of your work. Being a dedicated fan of games is not necessary for this position!\n Proven ability to work through ambiguity, defining problems, identifying stakeholders, and creating a clear path forward\n Strong strategic planning and analytical skills, with experience developing business cases, financial models, forecasts, scenarios, or strategic roadmaps\n Experience partnering with and influencing senior leaders, including presenting recommendations and driving decisions without direct authority\n 8+ years of relevant experience, including 6+ years in strategy, business operations, financial planning, transformation, management consulting, or a related field\n Strong stakeholder management and communication skills, with experience working across global, distributed, and cross-functional teams\n Experience in global broadcast production, live production, media, entertainment, advertising, digital consumer businesses, technology, facilities, infrastructure, consulting, or another complex operating environment\n Experience designing or evolving production operations, service models, facilities strategies, workforce models, capacity planning, or technology-enabled services\n MBA or another relevant advanced degree\n Familiarity with program management and collaboration tools such as Google Workspace, Jira, Airtable, or similar platforms\n Gaming, sports, or esports experience is a plus, but is not required",
+   "salary": "",
+   "apply_url": "https://www.riotgames.com/en/work-with-us/job/8233725?gh_jid=8233725",
+   "company_meta": {
+    "industry": "Software",
+    "size": 7393,
+    "contract_type": "temporary",
+    "experience": 5,
+    "language": "en",
+    "remote_policy": "unknown",
+    "hq_country": "US",
+    "company_website": "https://www.riotgames.com/en"
+   },
+   "sources": [
+    "Welcome to the Jungle"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 48.1,
+   "reasons": [
+    "AI fit 6/10: Candidate excels at P&L turnarounds, ops leadership, and strategic planning across teams. However, this is program management in broadcast/media\u2014adjacent but not core wedge. Entertainment ops differs from edtech/commerce background.",
+    "manager-level title",
+    "abroad, visa unknown",
+    "abroad (IE), JD silent on visa"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "a945bfee9b4ac06d"
+  }
+ ],
+ "backlog": [
+  {
+   "source": "IIMJobs",
+   "title": "Head - Brand Marketing - D2C Business",
+   "company": "Futureleap Search Partners",
+   "url": "https://www.iimjobs.com/j/head-brand-marketing-d2c-business-1740565",
+   "location": "Mumbai",
+   "remote": false,
+   "posted_at": "2026-10-19T03:45:51.398000+00:00",
+   "description": "Experience: 7-15 Yrs\nROLE SUMMARY\n\nA D2C brand into luxury self-care, beauty, fragrance, gifting and hospitality-amenities category is looking for a Head - Brand Marketing with 7+ years of relevant experience in premium or luxury brands to own the brand marketing agenda across seasonal and BAU initiatives. The role will drive the marketing calendar, 360 degree campaign planning, omnichannel communication, marketing budgets, brand guidelines and end-to-end campaign execution, ensuring a consistent and premium brand experience across consumer touchpoints.\n\nKEY RESPONSIBILITIES\n\n1. Marketing Calendar & Campaign Planning:\n\n- Own the annual marketing calendar across seasonal, festive, gifting, product launches and BAU campaigns.\n\n- Build campaign plans around key consumer, cultural and business moments.\n\n- Manage campaign briefs, timelines, deliverables and execution.\n\n2. 360 Degree Campaign Management:\n\n- Plan and manage 360 degree integrated campaigns across digital, social, retail, CRM, influencer, PR, partnerships and relevant channels.\n\n- Develop campaign briefs, manage approvals and ensure timely execution.\n\n- Drive multiple campaigns while maintaining premium brand standards.\n\n3. Omnichannel Brand Communication:\n\n- Drive consistent communication across D2C, retail, e-commerce, social media, CRM, packaging and offline touchpoints.\n\n- Partner with Creative, Digital, Retail, Product and E-commerce teams for integrated communication.\n\n- Ensure all consumer-facing communication aligns with the brand positioning.\n\n4. Brand Custodianship:\n\n- Own and maintain brand guidelines, communication frameworks and brand playbooks.\n\n- Ensure consistency in brand identity, tone of voice, visual language and consumer communication.\n\n- Review campaigns and key brand assets for adherence to brand standards.\n\n5. Marketing Budgets & Performance:\n\n- Own marketing budgets, campaign spends and allocation across initiatives.\n\n- Track spends and campaign effectiveness and optimise investments where required.\n\n- Work with Finance and stakeholders on budget planning, approvals and utilisation.\n\n6. Campaign Project Management:\n\n- Manage campaigns end-to-end from briefing and planning through approvals, production, launch and post-campaign reviews.\n\n- Coordinate internal teams, creative agencies, media partners and vendors.\n\n- Ensure timely delivery of campaign requirements and maintain execution trackers.\n\nKEY SKILLS & COMPETENCIES\n\nBrand Marketing & Management - 360 degree Campaign Planning - Marketing Calendar - Omnichannel Communication - Brand Guidelines & Playbooks - Campaign Project Management - Creative Briefing - Marketing Budget Management - Agency Management - Premium Brand Building - Consumer Insights - Cross-functional Stakeholder Management\n\nQUALIFICATIONS\n\n- Bachelor's degree in Marketing, Business, Communications or a related field; MBA/PGDM in Marketing preferred.\n\n- 7+ years of relevant experience in brand marketing, with a strong track record in premium or luxury brands.\n\n- Experience managing seasonal, festive and BAU marketing calendars from planning through execution.\n\n- Strong experience in 360 degree campaigns, omnichannel communication, marketing budgets and brand governance.\n\n- Candidates from premium/luxury beauty, fragrance, personal care, fashion, lifestyle, hospitality or other premium consumer brands preferred.\n\n- Strong understanding of consumer behaviour, brand communication and premium brand positioning.\n\nKPIs\n\nMarketing Calendar & Campaign Delivery - 360 degree Campaign Effectiveness - Omnichannel Brand Consistency - Marketing Budget Utilisation - Campaign Execution & Timelines - Brand Guideline Compliance - Consumer Engagement - Campaign Performance & ROI\nSkills: Brand Marketing, Marketing, Brand Management, Marketing Head, Consumer Marketing, Retail Marketing, D2C",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "domain": "futureleap.co.in",
+    "recruiter": "None (Consultant)",
+    "applicants": 8
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 57.4,
+   "reasons": [
+    "AI fit 2/10: Role is specialized brand/performance marketing in luxury D2C. Candidate is a P&L/ops/AI turnaround leader, not a brand-marketing specialist. Wrong functional fit."
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "276eadb5e3267b1d"
+  },
+  {
+   "source": "Naukri",
+   "title": "Head  of International Business (Pharmaceuticals Export Division)",
+   "company": "Om Sai Group Consultancy",
+   "url": "https://www.naukri.com/job-listings-head-of-international-business-pharmaceuticals-export-division-om-sai-group-consultancy-new-delhi-delhi-ncr-10-to-20-years-181026003221",
+   "location": "New Delhi, Delhi / NCR",
+   "remote": false,
+   "posted_at": "2026-10-18T06:11:19.308000+00:00",
+   "description": "Experience: 10-20 Yrs\nHiring of Head of International Business (Pharmaceuticals Export Division) with 10-15 years exp in pharma in international business at Delhi \n Job Title: Head International Business (Pharmaceuticals Export Division) \n Work Location: New Delhi (divisional office to be established) \n Qualification: MBA (International Business / Marketing) with a preferred background in B.Pharm / M.Pharm (or equivalent life-science degree) \n Experience: 10 to 15+ years in pharma formulations with international business as the core of the career \n Gender Preference: No preference \n Requirements & Preferences: \n Core Experience: 10- 15+ years in pharma formulations with international business. \n Preferred Background / Nice-to-Haves: \n Personally owned export business in at least 2 regions (Africa, LatAm, Middle East/GCC, CIS/Central Asia, SE Asia, Oceania). \n African market experience (especially francophone West Africa); working knowledge of French. \n Latin America experience; Spanish/Portuguese proficiency. \n Proven track record of opening new markets from scratch and managing regional/country managers. \n Familiarity with IQVIA/IMS and import trade data. \n Hands-on registration experience with at least 2 regulatory authorities outside India (CTD/ACTD, COPP/CPP, GMP, stability). \n Contract manufacturing/loan-licence experience with full pricing literacy. \n Behavioral Traits: Strong integrity (ensuring claims match licenses and approvals held), evidence-led decision-making, comfort starting from a blank sheet, and willingness to travel and be based in New Delhi. \n Interview Process: After resume shortlisting Virtual followed by Face-to-Face.\n Warm regards,\n Varun | Talent Acquisition \n +91 9718983381 | varun.osg777@gmail.com\nMBA in International Business/Marketing with 10-15+ years pharma international business experience, expertise in African/LatAm markets, regulatory registration, and contract manufacturing\nLead international pharma export division, open new markets, manage regional teams, handle registrations and pricing, travel as needed\nSkills: International business, International sales head, export sales, Export Marketing, Overseas Marketing, International Marketing, Global Sales, International Business Development, International Sales, Global Business Development, International Market",
+   "salary": "\u20b935-50 LPA",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Iron & Steel",
+    "posted_by": "consultant",
+    "hiring_for": "Steel Tube Manufacturing / CDW / CDS Tubes) "
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 56.8,
+   "reasons": [
+    "AI fit 1/10: Candidate lacks pharma credentials, regulatory expertise, and deep export-market domain knowledge. Wrong industry vertical despite business leadership experience.",
+    "pay \u20b935-50 LPA"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "eb9c7d062f1fa491"
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "title": "Vice President of Strategy & Operations",
+   "company": "Mastercard",
+   "url": "https://www.welcometothejungle.com/en/companies/mastercard/jobs/vice-president-of-strategy-operations_new-york_ixi22jij",
+   "location": "New York, US",
+   "remote": null,
+   "posted_at": "2026-10-19T00:08:42+00:00",
+   "description": "Join Mastercard as the Vice President of Strategy & Operations for the NAM region. In this multi-dimensional role, you will drive growth across the Digital Partnerships and Fintech Sales teams, manage high-priority strategic initiatives, and lead a team of sales analysts. You will possess a solid understanding of the payments industry and have a passion for driving results in a fast-paced sales environment.\n\nThe NAM Strategy & Operations team leads key strategic initiatives for the NAM region, providing analytics and insights to drive business results, monitoring risks, assisting with the articulation of market strategy and progress against it, supporting the Presidents of the US and CAN markets\n The Vice President of Strategy & Operations is a multi-dimensional position focused on driving growth across the NAM Digital Partnerships and Fintech (DP&F) Sales teams, reporting to the Senior Vice President of Strategy & Operations for NAM\n The role is responsible for driving growth by creating, assessing, and managing business opportunities and will have oversight of Strategy Execution, as well as manage high priority strategic initiatives for the DP&F segment\n Additional responsibilities include leading a team of 3 high performing sales analysts, working across the NAM Executive team with other relevant functional leads on developing and assessing the region\u2019s key DP&F strategic priorities\n The role will focus on driving rigor around go-to-market strategies, analytic insights, acceptance deal strategies, and long-term regional strategies to capture opportunities and mitigate risks, and extend these best practices across the team\n The Vice President of Strategy & Operations, DP&F will possess a solid understanding of the payments industry, digital partnership & fintech landscape, Mastercard\u2019s analytic capabilities, and how to weave opportunities into the segment\u2019s already ambitious objectives\n Lead DP&F analytical and strategic insights, as well as thought leadership to drive priority initiatives with quantitative and qualitative analysis and recommendations to support NAM DP&F and US Executive Leadership\n Manage NAM DP&F performance across payment trends, regulatory changes and tracking to team targets\n Drive Acceptance modeling for net new DP&F opportunities alongside the account teams and BD Finance teams\n Engage cross-functional teams and be an analytical resource to other teams across NAM\n Manage a team of high performing sales analysts in the US, focused on DP&F accounts. Support team with development, sharing best practices and identifying opportunities to drive value to the NAM organization\n\nSelf-directed \u2013 can manage his/her own work in a fast-changing environment\n Problem solver \u2013 can structure, break down, and solve complex business issues\n Undergraduate degree with a focus in Finance, Accounting, Engineering, Economics is preferred; attainment of a MBA, CFA, and/or CPA, is desirable\n Analytical \u2013 can analyze and draw conclusions from large and/or complex data sources (both qualitative and quantitative data sets)\n Action-oriented \u2013 enjoys translating recommendations into actions\n Communicator \u2013 can synthesize ideas and thinking for sharing with others\n Collaborative \u2013 able to partner with other functions/business leaders on complex problems and business issues\n Strategic \u2013 can understand \u2018the big picture\u2019 and exercise good business judgment\n Intellectually curious \u2013 has a passion for business and enjoys solving problems\n Passion for Mastercard and working in a fast-paced sales environment to drive results. Experience in leading teams (either direct or cross-functional) to drive data-backed recommendations, insights, and the creation and execution of strategies\n Proven ability to analyze, evaluate and make recommendations on strategic questions",
+   "salary": "USD 245000-391000 yearly",
+   "apply_url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/New-York-City-New-York/Vice-President--Strategy---Operations_R-293467",
+   "company_meta": {
+    "industry": "Finance",
+    "size": 35558,
+    "contract_type": "full_time",
+    "experience": 5,
+    "language": "en",
+    "remote_policy": "unknown",
+    "hq_country": "US",
+    "company_website": "https://www.mastercard.co.uk/en-gb.html"
+   },
+   "sources": [
+    "Welcome to the Jungle"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 48.5,
+   "reasons": [
+    "AI fit 4/10: Candidate is a P&L/business ops leader, not a payments/fintech strategist. Lacks deep payments industry expertise and sales-analyst management experience required. Finance credentials (MBA/CFA/CPA) not mentioned in profile.",
+    "abroad, visa unknown",
+    "abroad (New York, US), JD silent on visa"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "3f560c21cca09237"
+  },
+  {
+   "source": "Built In",
+   "title": "Sales Strategy & Operations Manager, APAC",
+   "company": "Notion",
+   "url": "https://builtin.com/job/sales-strategy-operations-manager-apac/11740852",
+   "location": "Tokyo, JPN",
+   "remote": false,
+   "posted_at": "2026-10-19T00:00:00+00:00",
+   "description": "Who We Are Notion is the collaborative AI workspace where teams and agents think together. We're building one place where your knowledge, projects, meetings, and AI tools live side by side, so work is faster, clearer, and less fragmented. Millions of individuals, small teams, and large companies run their work on Notion. Notinos (our employees) are customer zero in bringing this future of work to life. We care about craft, building things that last, and the belief that great work is still fundamentally human. Our goal isn\u2019t to ship the next feature. Each and every team of Notinos is working to set the standard for how humans work together in the AI era. From building a business\u2019s system of record to making and managing AI agents to automating away the busy work, we care deeply about giving our customers more time for their life\u2019s work. About The Role: In this position, you'll play a crucial role in shaping our go-to-market strategy and driving data-informed decision-making within the Japan/APAC region. This position sits at the intersection of sales, strategy, and operations, offering the opportunity to significantly impact Notion's growth trajectory. You'll work closely with sales leadership and cross-functional teams to optimize processes, deliver actionable insights, and support key strategic initiatives. You will report directly to the Head of Field Strategy & Operations. What You'll Achieve: Partner with Japan leadership team to define and drive strategy (e.g. territory mapping, long-term account planning, geographic expansion) and results for the region by conducting insightful analysis on local Japan markets and customers while providing support for other APAC priorities as needed. Support regional sales leaders and sales teams in achieving their goals by providing actionable insights and visibility to sales performance metrics Build reporting and presentations for Japan/APAC sales leadership to update on the state of the business, both up and across the organization Act as a partner to the Japan/APAC sales team, providing hands-on operational support to drive deals forward and advising with decision-making Enable smooth, efficient deal execution by supporting day-to-day deal operations, including opportunity hygiene, quote preparation, and coordination of approvals and internal handoffs, helping sellers navigate processes and remove friction throughout the deal lifecycle Partner with the GTM Systems team to continuously enhance our sales technology stack to provide both a best-in-class experience for our sellers and a robust sales data environment Work with cross-functional teams including Legal, Finance, Product, Marketing, etc. as the primary operational counterpart on behalf of the Japan/APAC sales org Maintain and embed global sales policies, processes, and procedures, driving discipline with regards to strategy execution Support global planning process locally, including target setting, capacity modeling, territory carving, etc. Surface on-the-ground observations and insights to global sales and RevOps leadership Skills You'll Need to Bring: 5+ years of strategy, operations, and analytics experience with a track record of driving growth - working in sales operations, preferably in a high-growth SaaS environment Expertise to quickly drill down into the business funnel for outbound and inbound sales motions, and how that connects to revenue Excellent analytical and quantitative modeling skills; ability to analyze and interpret data, provide actionable insights, and deliver measurable results Expert proficiency with core sales tools (e.g. Salesforce, Gong, Outreach, etc.) and best practices for sales data management Ability to apply AI-powered tools to accelerate analysis, uncover trends, and translate complex sales data into actionable business insights. Comfortable framing analytical questions, iterating on prompts, and validating AI-generated outputs with sound business judgment and rigorous data checks, while handling sensitive information responsibly Strong collaborator, works well with stakeholders, gains trust, enjoys working with people Demonstrates a senior presence and can convey complex information to executives clearly and concisely; can resolve tradeoffs. Effective communicator across levels and audiences Hands on and proactive, with a builders mentality. Maintaining high ownership mentality, demonstrated by developing projects of >6-12 months length Notion power user or desire to learn -- prior Notion experience is not required, but you have the ability and desire to become a pro #LI-Onsite A Note on AI You don\u2019t need deep AI expertise for every role, but we do expect every Notino to be intellectually curious, drawn to tinkering and discovery, and excited to use AI as a real collaborator in their work. For some roles, AI fluency is a core requirement \u2014 when that\u2019s the case, we'll say so explicitly in the qualifications. People who thrive here don\u2019t treat AI as a novelty. They use it to think better, and make their work easier for others to build on. Equal Opportunity & Accommodations We hire talented people from a wide range of backgrounds. If you\u2019re excited about this role but don\u2019t meet every bullet, we still encourage you to apply. Notion is an equal opportunity employer and does not discriminate on the basis of any legally protected characteristic. Consistent with applicable law, we will consider for employment qualified applicants with arrest and conviction records. Notion provides reasonable accommodations during the application process; if you need one, please let your recruiter know. Notion is proud to be an equal opportunity employer. We do not discriminate in hiring or any employment decision based on race, color, religion, national origin, age, sex (including pregnancy, childbirth, or related medical conditions), marital status, ancestry, physical or mental disability, genetic information, veteran status, gender identity or expression, sexual orientation, or other applicable legally protected characteristic. Notion considers qualified applicants with criminal histories, consistent with applicable federal, state and local law. Notion is also committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If you need assistance or an accommodation due to a disability, please let your recruiter know.",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Artificial Intelligence \u2022 Productivity \u2022 Software",
+    "seniority": "Senior level",
+    "workplace": "Hybrid",
+    "company_url": "https://builtin.com/company/notion"
+   },
+   "sources": [
+    "Built In"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 43.6,
+   "reasons": [
+    "AI fit 5/10: Candidate has P&L ownership and ops leadership experience, but this is a specialized SaaS RevOps role requiring deep sales-tech stack expertise (Salesforce, Gong, Outreach) and sales funnel analytics\u2014not his core wedge.",
+    "manager-level title",
+    "sales/BD-led role",
+    "abroad, visa unknown",
+    "abroad (Tokyo, JPN), JD silent on visa"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "30ceb3c0a59421f8"
+  },
+  {
+   "source": "Naukri",
+   "title": "Operations Manager",
+   "company": "Speshally Nhs",
+   "url": "https://www.naukri.com/job-listings-operations-manager-speshally-nhs-indore-9-to-14-years-161026501566",
+   "location": "Indore",
+   "remote": false,
+   "posted_at": "2026-10-16T09:47:24+00:00",
+   "description": "Experience: 9-14 Yrs\nExperience in lighting,interior,or showroom operations will be preferred\n Good communication,customer-handling,and coordination skills\nExperience in lighting,interior,or showroom operations will be preferred\n Good communication,customer-handling,and coordination skills\nSkills: Operations Manager, Workflow, Customer handling, Management, UPS",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Medical Services / Hospital"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 37.7,
+   "reasons": [
+    "AI fit 2/10: Medical/lighting/showroom ops role misaligned with candidate's P&L, category, and AI-transformation focus. Wrong domain and function.",
+    "manager-level title"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "09bf9c13e654d5a9"
+  }
+ ],
+ "rejects": {
+  "wrong_role": [
+   "Branch:Branch Operations Head @ Axis Bank",
+   "Head of Engineering \u2013 Technology, Delivery & Business Growth @ Abel Techsoft Pvt. Ltd.",
+   "Gas Services Generator Technical Solutions Mechanical Engineer @ Siemens Energy",
+   "Gas Services Generator Technical Solutions Electrical Engineer @ Siemens Energy",
+   "Sales Manager - NCV Finance - Other OEM - Motor Finance - Sales - Jodhpur - Panchmukhi Tower - (M1 - M3) @ Tata Capital",
+   "Customer Service Executive - UCV Finance - Motor Finance - Sales - Guwahati - Ulubari - CSE @ Tata Capital",
+   "RB-LS:Business Development Manager-SA @ Axis Bank",
+   "Manager - E Gen @ Hykon India Limited",
+   "Channel Sales Manager - HOM @ Tata AIG General Insurance",
+   "AVP - Collections Strategy and Analytics - DSMG - Gold Loan Operations - Mumbai - Lodha (I-Think Techno Campus) - MM* @ Tata Capital",
+   "Personal Assistant to Founder @ Spifix",
+   "Head of Engineering - Blade Production @ Nordex Group",
+   "Hd of Collateral Mgt - India @ HSBC",
+   "Head / Senior Manager  Tendering & Business Development @ Infranex Strategic Advisors Llp",
+   "Walk-in || Head Business Development @ Krismar",
+   "Sales or Business Development Manager @ Brunel",
+   "Business Development Head-Investment Banking @ Attarix Talent Solutions Mumbai",
+   "Business Head - Collections @ BharatHire.Com Private Limited",
+   "Business development Head | Pump/Motor | Delhi @ Super Management",
+   "Associate Business Development Manager @ Nykaa",
+   "Assistant Business Development Manager @ K Raheja Realty Private Limited.",
+   "Manager Business Development | AWS @ INGRAM MICRO PLATFORM TECHNOLOGY INDIA PVT LTD",
+   "Business Development Manager @ Intelliswift",
+   "Hiring KAM - International Business For Delhi Head Office (SAARC exp.) @ Orient Electric",
+   "Business Development Manager @ Blueberry Group",
+   "Business Development Manager LATAM @ Navlakha Management Services",
+   "Senior Sales Professional / Business Development Manager - GCC @ OrangeMantra",
+   "Executive To Senior Manager - Business Development @ Indev Infra",
+   "Business Development / Growth Manager @ Caliber Organisation",
+   "Assistant Manager - Business Development, Composites India @ Madura Coats",
+   "Business Development Manager @ Credencesoft",
+   "Business Development Manager-Remote @ IPI Technolab",
+   "Job Opening For Business Development Manager @ Aforeserve",
+   "Business Development Manager Healthcare Services @ Onealphamed",
+   "Business Development Manager @ Alaric Securities",
+   "Business Development Manager @ Tandem Accounting Services",
+   "Business Development Manager with Solar EPC @ Sukruthi Innovations",
+   "Business Development Manager @ White Force Outsourcing Services",
+   "Regional Business Development Manager - Hubli Hq @ Zorvia Health Care",
+   "Pharmacovigilance Services Assoc Manager @ Accenture",
+   "Customer Service Associate Manager @ Accenture",
+   "Manager - Hotel Finance Services @ IHG Hotels & Resorts",
+   "Group Brand Manager @ Reliance Industries (RIL)",
+   "I&P GN - Song - Senior Manager - Enterprise Advisory -EA @ Accenture",
+   "Senior Manager HSE (Food Safety) @ Sodexo",
+   "Senior Sales Manager- MICE @ Thomas Cook",
+   "YASH Technologies is Hiring - SAP Professional Services Consultants @ Yash Technologies",
+   "Senior Manager @ PwC",
+   "Senior Manager, Technology Sourcing @ Thomson Reuters",
+   "Mep Engineer - Senior manager @ Delhivery",
+   "Marketing Manager @ Cisco",
+   "Product Manager @ Dr Lal PathLabs",
+   "Sr. Manager - Direct Tax Compliance and Litigation @ KSB",
+   "Senior Manager - Savings Account & Debit Card Portfolio (D2C) @ Kotak Mahindra Bank",
+   "Manager/ Sr. Manager - Business Development - Railways/Metro @ Dilip Buildcon",
+   "Tax Manager @ Accenture",
+   "Procurement Practice Associate Manager @ Accenture",
+   "Measurement and Report Associate Manager @ Accenture",
+   "Walk-in || Store Manager @ Schneider Electric",
+   "Manager / Senior Manager - Human Resources @ Sahajanand Medical Technologies",
+   "Sr Manager- MEP Design @ Delhivery",
+   "Software Engineering Senior Manager @ Wells Fargo",
+   "Risk Consulting - Internal Audit - Senior Manager @ EY",
+   "Senior Manager - Support Operations @ Highradius",
+   "Assistant General Manager - Engineering (Admin) @ Muthoot Finance",
+   "General Manager (Architecture & Design Management) @ Address Maker Life Spaces",
+   "Dy. General Manager / General Manager - Procurement & Contracts (Eng.) @ Gujarat International Finance Tec City (GIFT)",
+   "General Manager Hotel Operations @ Breezeland Hotels",
+   "Assistant General Manager @ Healthworld Hospitals",
+   "Restaurant General Manager @ Amogham Foods",
+   "General Manager Hotel @ Seeraj Industries",
+   "Area Sales Manager - General Trade @ Swiss Beauty",
+   "General / Divisional Manager-Admissions (Enrolment Management) @ Global Indian International School (GIIS)",
+   "Walk-in || Strategic Sourcing Manager - Manager/SM/DGM @ Schneider Electric",
+   "Hotel Manager @ Indie Stays",
+   "Senior Human Resource Manager @ Plus Max Foundation",
+   "Senior Safety Manager @ Oberoi Realty",
+   "Sales Manager - AGM/ DGM @ Discovery Motors",
+   "Production / Operations Manager Printing Congo (Africa) @ Instaprint Congo",
+   "Food And Beverage Manager @ Synergy Systems Management Consultancy",
+   "Planning Manager @ Naypra Buildtech",
+   "Production Manager @ Job Search",
+   "New Accountant Accounts Manager - Kinshasa DR Congo @ Instaprint Congo",
+   "Senior Sustainability Sales Representative II @ Schneider Electric",
+   "Manager \u2013 General Legal @ Avant Garde",
+   "Walk-in || Electronics Production Lead @ Schneider Electric",
+   "Delivery Operations Associate Manager @ Accenture",
+   "Senior Executive, Business Operations & Administration @ Amneal Pharmaceuticals",
+   "Walk-in || Branch Operations Manager @ Kotak Mahindra Bank",
+   "Procure To Pay Operations Assoc Manager @ Accenture",
+   "Manager - Business Process Audit (Special Pricing) @ Sun Pharma",
+   "City Manager- Operations @ Stanza Living",
+   "Delivery Operations Associate Manager @ Accenture",
+   "Delivery Operations Associate Manager @ Accenture",
+   "Delivery Operations Associate Manager @ Accenture",
+   "Delivery Operations Associate Manager - INC @ Accenture",
+   "Manufacturing Shop Operations Team Manager @ Cummins",
+   "Network Operations Manager - Pune @ Wipro",
+   "Assistant Manager - Operations @ Dainik Bhaskar Group",
+   "Finance and Business Operations @ Resourcelink Hr Solutions",
+   "City Business Manager @ NoBroker",
+   "Cluster Operations and Service Manager @ AU Small Finance Bank",
+   "Senior Manager, Partnerships & Operations @ Saturday Art Class",
+   "Technology Business Systems Consultant @ Wells Fargo",
+   "Assistant Manager - Operations -New York Payments @ Mashreq Global Services",
+   "Operation Manager @ Camel Valley Resort & Spa, Igatpuri",
+   "Area Manager Operations Kuwait @ Jai Hr Management Consultancy Services",
+   "HNI Desk Head @ AnandRathi",
+   "Head of Estimation Fire Protection @ Talent Corner Hr Services",
+   "Head - Biotechnology @ Acsen Agriscience",
+   "Marketing Specialist @ Eilisys",
+   "Associate Vice President @ Nxtwave Disruptive Technologies",
+   "Senior AI/ML Engineer @ Optum",
+   "Talent Acquisition Manager @ Jyoti CNC Automation",
+   "Strategic Sourcing Lead @ Archean Chemical Industries",
+   "Product Manager @ Archean Chemical Industries",
+   "Cyber Security Lead / Architect_STG @ Infosys",
+   "SAP Cloud ALM Consultant @ CGI",
+   "Spare Parts Manager / Maintenance Inventory Manager @ Hirschvogel Components",
+   "Head of Revenue Operations (RevOps) @ Think People Solutions",
+   "Cyber Security Lead @ G R Infraprojects",
+   "Project Sales Head @ Anika Industries",
+   "Assistant Manager/Manager Sales (Precision Air conditioners) @ Chase Management And Financial Consultants Mumbai",
+   "IT Security @ National Peroxide",
+   "Performance Marketing Manager @ Targethigh",
+   "Manager - Business HR @ EXL",
+   "Executive Loyalty Program & MIS @ Khyber Industries",
+   "Content & Creative Head  (Content Operations & AI) @ Adecco India",
+   "Senior Sales Manager - Residential Water Solutions - Betterwater @ Doshion Polyscience",
+   "Sales Manager @ Yugrixa Technologies",
+   "R&D HEAD @ Vrinda Global",
+   "Sales Manager @ Decorpot",
+   "Hr Manager 1 @ Isko Engineering",
+   "Cluster Manager Collection @ Vistaar Finance",
+   "Business Expansion Manager @ Crescent Opto",
+   "Deputy Manager - Team Leader Retail @ Jaquar Group",
+   "Human Resource Business Partner @ State Bank Operations Support Services",
+   "Head of Digital & Technology @ Dewan Consultants",
+   "Purchase Manager @ Svnt Infotech",
+   "Chief Staff @ Sycamore Consultancy Services",
+   "Operations Head/Manager @ Astika Software Technologies",
+   "Senior Logistics Operations Head @ Mohit Minerals Limited",
+   "Head of Network Services & Operations _Gurgaon @ PMS Consulting",
+   "Head of Operations/Manufacturing @ Qrata",
+   "Luxury Retail Operations Head / Unit Head /Store Director @ GR Recruitments",
+   "Job Opening For Reserche Operation Manager-WFO @ SunTec India",
+   "Plant Head / Factory Manager - From PVC / PU Coating ONLY Ahmedabad @ Delta Consultants",
+   "Lead / Senior Software Engineer - Zuora @ Epam Systems",
+   "Lead / Senior Software Engineer - Zuora @ Epam Systems",
+   "Assistant Sales Manager @ Manipal Technologies",
+   "Guidewire Technical Lead Developer @ Valuemomentum",
+   "Lead Project Engineer @ Cyient",
+   "Hiring Guidewire CC Integration Lead @ Valuemomentum",
+   "Sales Accounts Manager @ Tata Electronics (TEPL)",
+   "Experienced Software Quality Engineer @ Boeing",
+   "Senior Python Developer @ Capgemini",
+   "Sales Manager, AI Co-worker GTM @ DATAEKO.AI Technologies",
+   "AVP/VP Fundraising & Institutional Partnerships @ Buddy4study",
+   "SAP BW4HANA, BPC Embedded - Consultant @ Trigent Software",
+   "Implementation Manager, Publisher @ Taboola",
+   "Senior Bench Sales Manager  US IT Staffing @ Prowess Publishing",
+   "Team Lead - Finance @Medmetrix @ Med-metrix",
+   "Head of Accounts and Finance @ Aditya Vinod Abrol",
+   "Key Accounts Manager @ Eleprof Karnataka",
+   "Key Accounts Manager @ Eleprof Karnataka",
+   "Sourcing Manager @ Tata Nexarc",
+   "IT Infrastructure Lead @ Tata Nexarc",
+   "B2B Branding & Marketing Lead (EXP: 8 Yrs To 12 Yrs) @ Bilvantis",
+   "Class A Surface Modeler Engineer @ BMW Techworks India",
+   "Business Development Manager IT Services & Infrastructure @ Singlax Consulting Services Thane",
+   "Senior Multimedia Content Strategist and Architect (Sports & Culture) @ Encycdata",
+   "Chief Technology Officer (CTO)  Fractional CTO @ Encycdata",
+   "Branch Manager | Business Development & Wealth Management @ Enrich Money",
+   "Manager Sr Manager Business Development @ Coverfox Group",
+   "Business Development Manager (UK & Europe Region) @ Sunbrilo Technology",
+   "Manager \u2013 Sales & Business Development, Battery Module & Pack @ Empower Resources",
+   "Enterprise Sales and Business Development Manager @ Nimbuspost",
+   "International Business Development Manager @ Premier Consultants",
+   "Sr. Business Development Manager @ A-paul Instruments",
+   "Business Development Manager @ Manektech",
+   "Business Development Manager @ Artasia",
+   "Business Development Manager (PMS & AIF) Leading AMC ON Role Karnataka @ Avani Consulting",
+   "Manager Business Development - O&M @ Thejo Engineering Ltd, Chennai",
+   "Business Development Manager - Sales @ Suri Engineers",
+   "Business Development Manager @ Hidden Brains Infotech",
+   "Senior Business Development Manager @ Avalamb Services",
+   "Manager - Digital Transformation, IT & AI @ The Bhor Chemicals And Plastics",
+   "Principal AI Engineer - Enterprise Transformation @ QAD",
+   "Finance Digitalization (Transformation/Project Management) @ Puma Energy",
+   "Technical Program Manager @ HCLTech",
+   "I&P GN - Talent -HR Reinvention - Manager - Process Excellence-PE @ Accenture",
+   "I&P GN - Talent -HR Reinvention - Consultant - Process Excellence-PE @ Accenture",
+   "Delivery Operations Team Lead @ Accenture",
+   "Senior UX/CX Designer @ Optum",
+   "Senior Business Execution Consultant @ Wells Fargo",
+   "Business Transformation Specialist @ Accenture",
+   "Test Lead - Automation Testing @ Yash Technologies",
+   "Field CTO - APAC Region @ Atlassian",
+   "Business Transformation Project Manager - Logistics & Supply Chain @ Sii Polska",
+   "Staff Inbound Product Manager - AI Evaluation Tools @ Armis"
+  ],
+  "comp_below_floor": [
+   "Head - Business Development & Strategy @ Herbayu Wellness India [\u20b915-20 LPA]",
+   "Area Business Head-Banca Channel @ Skywings Advisors [\u20b99-12 LPA]",
+   "Urgent JOB Opening  General Manager  Business Development @ Talentcorp Solutions Pune [\u20b98-14 LPA]",
+   "General Manager @ V S AUTO INDUSTRIES [\u20b96-7 LPA]",
+   "General Manager @ Shree Sai Construction Co [\u20b980,000-1.25 LPA]",
+   "General Manager Corporate @ Tarakki Career Solutions New Delhi [\u20b97-10 LPA]",
+   "General Manager Sales and Marketing @ Amit International [\u20b912-14 LPA]",
+   "General Manager- CRM @ SRSD INFRASTRUCTURE VENTURE LLP - MUREC [\u20b916-18 LPA]",
+   "Training Manager/ Manager Training/BPO General Manager Training @ Selectica International Solutions [\u20b96-11 LPA]",
+   "Operations Manager @ Palepu Kalpana [\u20b93-6 LPA]",
+   "Operations Manager only For Female @ Shining Stars Institution & travels [\u20b99.5-10 LPA]",
+   "WiFi Operations Manager @ Transmedia Group [\u20b910-15 LPA]",
+   "Telecom Operations Manager @ Transmedia Group [\u20b910-15 LPA]",
+   "Head of Growth @ Transline Technologies [\u20b912-22 LPA]"
+  ],
+  "location_blocked": [
+   "General Manager Logistics @ The Placer Noida [Zambia] -> overseas listing on Naukri (agent spam pattern)",
+   "Deputy Operations Manager @ Jai Hr Management Consultancy Services [Kuwait] -> overseas listing on Naukri (agent spam pattern)",
+   "Business Head - New Ventures - Energy/Infrastructure @ Grassik Search [Overseas/International, Dubai, Anywhere in India/Multiple Locations] -> overseas listing on IIMJobs (agent spam pattern)",
+   "Head - International Business @ Precision Metal Products [United Arab Emirates (UAE), United States (USA)] -> overseas listing on Instahyre (agent spam pattern)",
+   "Head of Enterprise Business Development @ Vetcove [USA] -> JD blocks: Please note we are unable to sponsor work visas at this",
+   "Manager, Strategy & Operations - Mastercard Economics Institute @ Mastercard [Harrison, NY, USA] -> JD blocks: w and in the future without employer sponsorship. Mastercard is a me",
+   "Manager, Strategy & Operations - Mastercard Economics Institute @ Mastercard [Boston, MA, USA] -> JD blocks: w and in the future without employer sponsorship. Mastercard is a me",
+   "Senior Business Operations & Strategy Manager @ Integral Ad Science [New York, NY, USA] -> remote fenced to a non-India region",
+   "Senior Manager of Strategy & Operations @ Life360 [USA] -> remote fenced to a non-India region",
+   "Head of Strategic Programs Operations @ Wiz [USA] -> JD blocks: nsorship. This role does not offer visa sponsorship . Wiz is an equal o",
+   "Head of Growth Product @ Doodle [Berlin, DE; London, GB] -> JD blocks: based and have the right to work in Germany",
+   "Director, Provider Escalations & Education (Strategy & Operations) @ Devoted Health [Remote USA] -> remote fenced to a non-India region"
+  ],
+  "too_junior": [
+   "Operations Manager @ Globiva (2+ yrs)",
+   "Operations Manager @ RRD Global Outsourcing (3+ yrs)",
+   "Operations Manager @ DocuPro (2+ yrs)",
+   "Business Operations Manager @ Marriott International (3+ yrs)",
+   "Operations Manager - Travel Booking @ Travelsage (4+ yrs)",
+   "Lead, Global Services Strategy & Operations @ Klaviyo (4+ yrs)",
+   "Lead, Global Services Strategy & Operations @ Klaviyo (4+ yrs)",
+   "Lead, Global Services Strategy & Operations @ Klaviyo (4+ yrs)",
+   "Business Strategy and Operations P05 @ AbbVie (3+ yrs)",
+   "Founder's Office - New Initiatives & Execution @ GreyLabs AI (4+ yrs)",
+   "Strategy & Operations, Founder's Office @ Leona Health (3+ yrs)",
+   "Strategy & Operations, Founder's Office @ Leona Health (3+ yrs)",
+   "Senior Product Operations Manager @ Earnin (4+ yrs)"
+  ],
+  "ai_ineligible": [
+   "Founding Growth Lead @ Autumn -> JD explicitly states 'US citizen/visa only'\u2014the candidate is India-based and requires sponsorship, which the role excludes.",
+   "Head of Pilot Operations @ Ultra -> JD states 'US citizen/visa only'\u2014no sponsorship offered. Candidate is India-based without US work authorization.",
+   "Head of Business Operations @ MarcoPolo Learning -> JD explicitly states 'candidates residing outside the United States will not be considered.' Candidate is India-based."
+  ]
+ }
+}
