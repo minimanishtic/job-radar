@@ -1,0 +1,879 @@
+{
+ "runlog": {
+  "date": "2026-11-21",
+  "ran_at": "2026-11-21T07:31:16.827413+00:00",
+  "stats": {
+   "fetched": 453,
+   "wrong_role": 379,
+   "location_blocked": 11,
+   "too_junior": 9,
+   "cross_portal_dupes": 2,
+   "already_sent": 35,
+   "ai_reviewed": 0,
+   "today": 8,
+   "backlog": 9
+  },
+  "sources": [
+   {
+    "source": "hiring_cafe",
+    "fetched": 0,
+    "error": "ApifyError: memo23/apify-hiring-cafe-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor r",
+    "secs": 1
+   },
+   {
+    "source": "naukri",
+    "fetched": 0,
+    "error": "ApifyError: valig/naukri-jobs-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor runs. Pl",
+    "secs": 0
+   },
+   {
+    "source": "iimjobs",
+    "fetched": 86,
+    "error": "",
+    "secs": 31
+   },
+   {
+    "source": "instahyre",
+    "fetched": 0,
+    "error": "ApifyError: getascraper/instahyre-jobs-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor",
+    "secs": 0
+   },
+   {
+    "source": "wellfound",
+    "fetched": 3,
+    "error": "",
+    "secs": 51
+   },
+   {
+    "source": "builtin",
+    "fetched": 0,
+    "error": "ApifyError: solidcode/builtin-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor runs. Pl",
+    "secs": 0
+   },
+   {
+    "source": "wttj",
+    "fetched": 42,
+    "error": "",
+    "secs": 129
+   },
+   {
+    "source": "yc",
+    "fetched": 18,
+    "error": "",
+    "secs": 37
+   },
+   {
+    "source": "a16z",
+    "fetched": 200,
+    "error": "",
+    "secs": 118
+   },
+   {
+    "source": "remotive",
+    "fetched": 1,
+    "error": "",
+    "secs": 0
+   },
+   {
+    "source": "startup_jobs",
+    "fetched": 0,
+    "error": "RuntimeError: startup_jobs: all actor runs failed: shahidirfan/Startup-Jobs-Scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"mes | shahidirfan/Startup-Jobs-Scraper: run 3d",
+    "secs": 11
+   },
+   {
+    "source": "ventureloop",
+    "fetched": 0,
+    "error": "RuntimeError: ventureloop: every request failed",
+    "secs": 15
+   },
+   {
+    "source": "startups_gallery",
+    "fetched": 85,
+    "error": "",
+    "secs": 54
+   },
+   {
+    "source": "thehub",
+    "fetched": 18,
+    "error": "",
+    "secs": 81
+   }
+  ],
+  "apify_usd": 0.304,
+  "apify_by_actor": {
+   "shahidirfan/Startup-Jobs-Scraper": 0.0001,
+   "clearpath/welcome-to-the-jungle-jobs-api": 0.1052,
+   "data_daemon/iimjobs-jobs-scraper": 0.173,
+   "memo23/wellfound-jobs-scraper": 0.026
+  },
+  "ai_tokens": {
+   "in": 0,
+   "out": 0,
+   "calls": 0
+  }
+ },
+ "today": [
+  {
+   "source": "IIMJobs",
+   "title": "Business Head - Education Sector",
+   "company": "The Career Destination",
+   "url": "https://www.iimjobs.com/j/business-head-education-sector-1747176",
+   "location": "Navi Mumbai, Mumbai, Pune, Maharashtra",
+   "remote": false,
+   "posted_at": "2026-11-21T06:45:42.788000+00:00",
+   "description": "Experience: 10-20 Yrs\nRole Overview:\n\nWe are seeking a seasoned Business Head to spearhead our operations within the education sector. In this high-impact leadership role, you will be responsible for the entire P&L, driving aggressive revenue growth, and defining the strategic roadmap for our educational offerings. You will work closely with the executive leadership team, product heads, and marketing leads to ensure our solutions resonate with the evolving needs of the market. By overseeing the end-to-end business lifecycle - from customer acquisition and sales strategy to operational excellence and strategic alliances - you will play a pivotal role in scaling our footprint and delivering measurable value to our learners and institutional partners.\n\nKey Responsibilities:\n\n- Own the complete P&L for the education vertical, ensuring profitability and sustainable revenue growth through rigorous financial planning and resource allocation.\n\n- Lead high-performance sales and business development teams to penetrate new markets and exceed quarterly revenue targets.\n\n- Architect and execute comprehensive growth marketing strategies to optimize customer acquisition costs and maximize lifetime value.\n\n- Forge and manage high-level business alliances with academic institutions, industry bodies, and technology partners to expand our ecosystem reach.\n\n- Streamline business operations by implementing scalable processes that enhance service delivery and improve overall customer satisfaction.\n\n- Mentor cross-functional teams, fostering a culture of high performance, data-driven decision-making, and innovation.\n\nRequired Skillset:\n\n- Demonstrated expertise in managing large-scale P&L responsibilities, with a proven track record of scaling business units within the EdTech or education services landscape.\n\n- Exceptional ability to translate market insights into actionable sales strategies, backed by a deep understanding of B2B and B2C education sales cycles.\n\n- Strong proficiency in growth marketing, with the ability to leverage data analytics to drive user acquisition and retention.\n\n- Superior communication and negotiation skills, essential for building long-term strategic alliances with senior stakeholders and institutional decision-makers.\n\n- Proven leadership capability in managing diverse, multi-disciplinary teams and navigating complex organizational structures to achieve aggressive business goals.\n\n- A postgraduate degree from a premier institute is highly preferred, reflecting a strong academic foundation to complement extensive professional experience.\n\n- Ability to thrive in a fast-paced, high-growth environment, demonstrating agility and a hands-on approach to problem-solving.\nSkills: Business Head, P&L, P&L Head, Education Sales, Sales Head, Sales, Business Alliances",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "domain": "thecareerdestination.com",
+    "recruiter": "None (Director)",
+    "applicants": 34
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 70.4,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "a292734407218d57"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "Fraganote - Business & Growth Head",
+   "company": "FRAGANOTE FRAGRANCES PRIVATE LIMITED",
+   "url": "https://www.iimjobs.com/j/fraganote-business-growth-head-8-12-yrs-1747020",
+   "location": "Any Location",
+   "remote": false,
+   "posted_at": "2026-11-20T07:55:21.660000+00:00",
+   "description": "Experience: 8-12 Yrs\nRole Overview :\n\nAs the Business & Growth Head, you will own the P&L and end-to-end growth engine at Fraganotespanning revenue, margins, customer acquisition, and retention across D2C, marketplaces, quick-commerce, and offline channels. This is a founders office-level leadership role requiring a blend of strategy and execution.\n\nP&L Ownership & Growth Strategy :\n\n- Own revenue, contribution margins, and growth targets\n\n- Build multi-channel growth roadmap\n\n- Drive forecasting, budgeting, and demand planning\n\n- Optimize LTV/CAC and payback periods\n\nPerformance Marketing & Acquisition :\n\n- Scale paid acquisition across Meta and Google\n\n- Optimize CAC, ROAS, and blended costs\n\n- Build new acquisition channels (affiliate, partnerships, creators)\n\n- Collaborate on high-performing ad creatives\n\nRetention & Lifecycle (Email + WhatsApp) :\n\n- Own repeat revenue and retention metrics\n\n- Build email and WhatsApp marketing engines\n\n- Create lifecycle journeys : onboarding, upsell, winback\n\n- Improve LTV and cohort performance\n\nE-commerce & D2C Optimization :\n\n- Improve CVR, AOV, and revenue per session\n\n- Optimize funnels and checkout experience\n\n- Drive merchandising and pricing strategies\n\nQuick Commerce Growth :\n\n- Scale Blinkit, Zepto, Instamart presence\n\n- Manage pricing, promotions, and assortment\n\n- Drive discoverability and platform growth\n\nOffline & Distribution :\n\n- Build retail and experiential channels\n\n- Expand distribution aligned with premium positioning\n\nData & Analytics :\n\n- Build dashboards and reporting systems\n\n- Track revenue, LTV, CAC, repeat %, margins\n\nTeam Leadership :\n\n- Build and lead growth team\n\n- Drive execution and cross-functional alignment\n\nKey KRAs :\n\n- Revenue growth and contribution margin\n\n- CAC and LTV improvement\n\n- Repeat purchase rate and retention\n\n- Email + WhatsApp revenue contribution\n\n- Website CVR and AOV\n\nWhat Were Looking For :\n\n- 8-12 years in growth/business roles\n\n- Strong performance marketing experience\n\n- Proven revenue ownership\n\n- Expertise in retention and lifecycle marketing\n\n- Analytical and execution-driven\nSkills: Sales, Marketing, Performance Marketing, Sales Head, Marketing Head",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "domain": "fraganote.com",
+    "recruiter": "None (Assistant Manager - Talent Acquisition)",
+    "applicants": 534
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 62.4,
+   "reasons": [],
+   "family": "Growth",
+   "extra_links": {},
+   "key": "1ba6418826e89b03"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "Head - Sales - US Business",
+   "company": "Verified Company",
+   "url": "https://www.iimjobs.com/j/head-sales-us-business-1747083",
+   "location": "Chennai",
+   "remote": false,
+   "posted_at": "2026-11-20T09:51:19.551000+00:00",
+   "description": "Experience: 10-18 Yrs\nPosition details:\n\nPosition: Sales Head - US Business\n\nLocation: Chennai, India, with travel to the US as required\n\nReporting to: President & CEO\n\nDirect reports: US Inside Sales team (Chennai)\n\nWorking hours: Aligned to US Eastern business hours for prospect and team interaction\n\nPurpose of the role:\n\nThe Sales Head - US Business owns the annual US sales target. They are accountable for growing revenue from new customers at agreed prices and for increasing market share in each US market segment allocated to them.\n\nThe role leads a Chennai-based inside sales team, which runs prospecting, qualification and remote selling. It also directs the US onsite salesperson for field meetings, events and partner relationships, and works with Marketing in Chennai to build brand visibility and a healthy pipeline in the US.\n\nKey responsibilities:\n\n- Achieve the annual US sales revenue target from new customers at agreed prices, and deliver the desired growth in market share in each allocated market segment.\n\n- Break the annual target into quarterly and monthly targets by segment, product/service and team member, and track delivery weekly.\n\n- Own the US sales forecast and keep forecast accuracy within +/- 10% of actual each quarter.\n\n- Maintain pipeline coverage of at least 3x the next two quarters' target.\n\n- Develop and implement the annual US sales and marketing plan, approved by the President.\n\n- Lead, coach and manage the inside sales team through prospecting, qualification, discovery, demos and closing of smaller-ticket deals.\n\n- Set joint account plans, territory priorities and targets with the US onsite salesperson.\n\n- Agree the US marketing calendar, campaigns, content and budget priorities with Marketing.\n\n- Secure and put in place the resources needed to achieve objectives.\n\n- Retain and grow newly hunted business until it is handed over to Client Retention.\n\n- Track US regulatory developments and turn them into sales opportunities.\n\nQualifications and experience:\n\n- Graduate degree; an MBA or professional qualification in finance or accounting is preferred.\n\n- 12 - 18 years of B2B sales experience, including at least 5 years selling to US customers and at least 4 years leading inside sales or SDR teams.\n\n- Proven record of meeting or exceeding annual sales targets, with verifiable attainment for the last three years.\n\n- Experience of high-velocity selling of smaller-ticket deals (around $10K - $100K) with many new logos a year.\n\n- Experience selling into the US from an offshore (India) base, using a US-front, offshore-delivery model.\n\n- Hands-on use of a CRM (Zoho CRM preferred) and sales engagement tools; strong pipeline and forecast discipline.\n\nSkills and attributes:\n\n- Strategic selling: segments the market, builds a plan and commits to measurable targets.\n\n- Team leadership: coaches a young inside sales team, sets clear standards and holds people accountable.\n\n- Commercial judgment on pricing, deal structure and credit terms.\n\n- Excellent spoken and written English, with confidence presenting to senior US finance and compliance executives.\n\n- Data-driven: runs the business from funnel metrics, not anecdote.\n\n- Collaborates well across Marketing, Delivery, Product and the US onsite team.\n\n- Willing to work US hours and travel to the US as needed.\nSkills: IT Sales, IT Sales Head, IT Services Sales, Inside Sales, Sales Strategy, International Sales",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "confidential": true,
+    "applicants": 17
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 61.6,
+   "reasons": [
+    "sales/BD-led role"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "5cfad458224847af"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "KKD Studio - Head - Business Development & Client Acquisition",
+   "company": "KKD Studio",
+   "url": "https://www.iimjobs.com/j/kkd-studio-head-business-development-client-acquisition-1747064",
+   "location": "Mumbai",
+   "remote": false,
+   "posted_at": "2026-11-20T09:28:39.475000+00:00",
+   "description": "Experience: 8-12 Yrs\nHead of Business Development & Client Acquisition\n\nKKD Studio | Luxury Residential Interiors\n\nLocation: Mumbai, with regular meetings across Mumbai/MMR and travel as required\n\nReports to: Founder\n\nExperience: 8 - 12 years in luxury residential real estate sales, business development or related client acquisition\n\nAbout KKD Studio:\n\nKKD Studio designs and delivers bespoke luxury residences for HNI and UHNW families across India and internationally. We bring together design and turnkey execution to create homes tailored to how our clients live.\n\nWe are looking for a senior business development professional to build a consistent pipeline of luxury homeowners and convert those opportunities into signed projects.\n\nYour mandate:\n\nBuild relationships with the people selling Mumbai's finest homes - and make KKD Studio their trusted introduction when a buyer needs an interior design and execution partner.\n\nYou will personally develop these relationships, meet prospective clients and manage the commercial journey through to a signed agreement and initial payment. Regular meetings outside the office are central to this role.\n\nMumbai is the immediate priority, with opportunities to expand into other markets as the business grows.\n\nWhat you will do:\n\n- Build developer relationships. Establish and maintain direct relationships with sales heads, project sales teams, relationship managers and leadership at established and boutique luxury developers. Visit their offices, sales galleries and projects regularly.\n\n- Secure homeowner introductions. Create a dependable referral channel to buyers purchasing homes for their own or their family's use, including NRI homeowners. Build relationships that generate introductions at purchase, during construction and ahead of possession.\n\n- Identify the right opportunities. Track relevant luxury projects, sales activity and possession schedules across South Mumbai, Worli, BKC and other priority locations. Understand which buyers have an upcoming interiors requirement.\n\n- Qualify prospective clients. Establish the property's status, scope of work, indicative budget, timeline and decision-makers before progressing the opportunity.\n\n- Lead client acquisition. Arrange and lead introductory meetings, studio visits, site visits and presentations. Understand the family's requirements and communicate KKD's capabilities clearly.\n\n- Own conversion. Coordinate with the Founder, design and execution teams to develop proposals, resolve commercial questions, negotiate within agreed parameters and secure signed contracts and initial payments.\n\n- Develop referral partners. Build productive relationships with luxury property consultants and other relevant introducers who have direct access to prospective homeowners.\n\n- Maintain sales discipline. Keep an accurate CRM, follow up consistently and review pipeline, next steps and expected closures with the Founder each week.\n\nWho we are looking for:\n\n- An established network within Mumbai's luxury residential property market, including direct access to developer sales heads and senior sales teams.\n\n- A strong record of personally originating and closing business with HNI/UHNW clients, ideally involving homes valued at 20 crore - 50 crore and above.\n\n- Experience with a luxury developer, premium property consultancy or relevant luxury interiors business.\n\n- The initiative to generate opportunities independently and the persistence to take them through to closure.\n\n- Commercial judgment, strong negotiation skills and the discretion to work with prominent families and their representatives.\n\n- Comfort with regular travel within Mumbai and occasional domestic or international travel.\n\n- An MBA/PGP from an IIM or IIT school of management is preferred. Relevant relationships and demonstrated commercial performance are essential.\n\nHow success will be measured:\n\n- Developer and referral relationships producing qualified introductions.\n\n- Qualified homeowner meetings and proposal opportunities.\n\n- Pipeline value, conversion rate and time to closure.\n\n- Signed project value, collections and adherence to agreed commercial terms.\n\nWhat we offer:\n\n- Direct access to the Founder and ownership of a core growth function.\n\n- A luxury residential portfolio and experienced design and execution teams to support conversion.\n\n- A competitive fixed salary.\n\n- Performance incentives linked to business won and payments collected, subject to agreed margin criteria.\n\nHow to apply:\n\nPlease explain how you sourced each opportunity and your role in securing the business.\nSkills: Sales, Real Estate Sales, Key Account Management, Sales Head",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "domain": "kkd.studio",
+    "recruiter": "None (V P Admin)",
+    "applicants": 14
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 61.6,
+   "reasons": [
+    "sales/BD-led role"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "f44e98c82d952a1a"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "Business Head - Commodity Sales - Chemicals",
+   "company": "Perfect Placer",
+   "url": "https://www.iimjobs.com/j/business-head-commodity-sales-chemicals-1747111",
+   "location": "Mumbai, Delhi NCR",
+   "remote": false,
+   "posted_at": "2026-11-20T11:20:09.924000+00:00",
+   "description": "Experience: 15-20 Yrs\nAbout the Role:\n\nBusiness Head - Commodity Sales Chemicals:\n\n- Leads commercial growth, market expansion, and P&L accountability for industrial and bulk chemical product lines.\n\n- Driving top-line revenue growth, margin optimization, key account management, and strategic distribution networks across domestic and international markets for commodity/industrial chemicals.\n\nKey Responsibilities:\n\nSales Strategy & Business Development:\n\n- Design and execute 3-year strategic roadmaps and Annual Business Plans aligned with organizational revenue and profitability targets.\n\n- Identify and scale new business opportunities across domestic and export markets, targeting manufacturers, traders, and industrial end-users.\n\n- Lead end-to-end sales cycles from lead generation and volume allocation to order execution and payment realization.\n\nProduct and Market Leadership:\n\n- Lead product management for Specialty Chemicals, Derivatives, and Performance Chemicals on a global basis.\n\n- Build and strengthen market intelligence to support strategic decisions.\n\n- Work closely with domestic and international customers to understand technical requirements and align with R&D for product development.\n\n- Support commercialization of new product development initiatives.\n\n- Oversee technical service activities for all product segments.\n\n- Drive value-based selling across customer engagements.\n\nCommercial Negotiation & Pricing:\n\n- Oversee complex contract terms, dynamic pricing structures, and volume allocations to mitigate risks from global commodity price fluctuations.\n\n- Negotiate bulk supply agreements, annual rate contracts, and credit terms with major industrial buyers.\n\n- Travel extensively to meet customers and distributors across India and overseas markets.\n\nCross-Functional Alignment:\n\n- Collaborate closely with procurement, supply chain, logistics, and finance teams to sync sales forecasts with inventory availability and working capital limits.\n\nTeam Leadership & Governance:\n\n- Build, coach, and manage regional and national sales teams to hit volumetric and financial targets.\n\n- Monitor market intelligence, competitor pricing, and regulatory/compliance trends in the chemical sector.\n\nQualification And Experience:\n\n- Bachelor's degree in chemical engineering or chemistry; master's degree or MBA in Marketing or International Business preferred with 15 - 20+ years of progressive experience within the commodity sales chemical.\n\n- Deep familiarity with bulk/commodity chemical applications, global supply-demand dynamics, and import/export channels.\n\n- Strong analytical capability, P&L management, enterprise CRM proficiency, high-stakes negotiation skills, and established stakeholder/vendor networks.\n\n- Excellent communication and negotiation skills.\n\n- Customer-focused and ability to build strong relationships.\n\n- Proficient in MS Office and CRM related software.\n\n- Can bring database of customer and vendor information for various types of chemicals/products.\n\nRemuneration:\n\nAn outstanding remuneration package that rewards professionalism and diligence will be on offer for the successful applicant as well as a well-defined career path. An excellent package will be on offer for the right candidate, including an above-mentioned industry base salary for the right person as well as the most complete employee benefit scheme. Don't miss out on this opportunity to join the market leader.\n\nContact: P.G. Ganesh, 8368469496\nSkills: Business Head, Sales, P&L, P&L Head, Sales Head, Chemical Product Sales",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "domain": "perfectplacer.in",
+    "recruiter": "None (Partner)",
+    "applicants": 39
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 61.6,
+   "reasons": [
+    "sales/BD-led role"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "c672cb1251df6d1e"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "Manager/General Manager - Business Development - Real Estate",
+   "company": "WEN WOMENTECH PRIVATE LIMITED",
+   "url": "https://www.iimjobs.com/j/managergeneral-manager-business-development-real-estate-8-15-yrs-1747047",
+   "location": "Delhi NCR, Rajasthan, Punjab",
+   "remote": false,
+   "posted_at": "2026-11-20T09:00:09.912000+00:00",
+   "description": "Experience: 8-15 Yrs\nJob Description :\n\nPosition : Business Development Manager / General Manager - Business Development\n\nLocation : National Capital Region , Rajasthan, Punjab\n\nDepartment: Business Development\n\nReports To: Director\n\nJob Summary :\n\nThe Business Development (BD) professional will be responsible for identifying and securing new business opportunities in the NCR, UP and Rajasthan market, building relationships with landowners, investors, developers, and corporate clients. The role involves market research, deal sourcing, partnership development, and revenue growth for the organization.\n\nKey Responsibilities :\n\n1. Business Opportunity Identification :\n\n- Identify new project opportunities, land acquisitions, and joint development deals in NCR, Rajasthan and Punjab- 10 acres and above. JV preferred\n\n- Build relationships with landowners, brokers, developers, and investors.\n\n- Source commercial, residential, and mixed-use development opportunities.\n\n2. Market Intelligence :\n\n- Conduct market research and feasibility analysis for potential projects.\n\n- Track real estate trends, competitor activities, and regulatory changes in NCR, Rajasthan and Punjab\n\n- Identify emerging development corridors in NCR, Rajasthan and Punjab\n\n3. Deal Origination & Structuring :\n\n- Lead land acquisition, joint ventures, and development partnerships.\n\n- Negotiate commercial terms with stakeholders.\n\n- Coordinate with legal and finance teams for due diligence and transaction closure.\n\n4. Client Relationship Management :\n\n- Develop and maintain relationships with :\n\n- Developers\n\n- Institutional investors\n\n- Corporate clients\n\n- Land aggregators and brokers\n\n- Represent the company in industry events and networking platforms.\n\n5. Proposal Development :\n\n- Prepare project proposals, financial models, and presentations.\n\n- Present business opportunities to senior management.\n\n- Support decision-making through financial and strategic analysis.\n\n6. Coordination with Internal Teams\n\n- Work closely with projects, finance, legal, and marketing teams.\n\n- Ensure smooth transition from business development to project execution.\n\nQualifications :\n\n- MBA in Marketing / Finance / Real Estate preferred\n\n- Bachelor's degree in Business, Engineering, or related field\n\nExperience :\n\n- 8-15 years of experience in Business Development\n\n- Experience in real estate, construction, infrastructure, or project development\n\n- Strong network in the North India real estate ecosystem\n\nKey Skills :\n\n- Deal sourcing and negotiations\n\n- Land acquisition and joint ventures\n\n- Financial analysis and feasibility studies\n\n- Relationship management and networking\n\n- Market research and strategic planning\n\n- Strong presentation and communication skills\nSkills: Sales, Real Estate Sales, Corporate Sales, B2B Sales, Project Sales",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "domain": "horizonsnxt.com",
+    "recruiter": "None (Co-Founder)",
+    "applicants": 125
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 61.6,
+   "reasons": [
+    "sales/BD-led role"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "d3e43531ac0cd1f7"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "Chief of Staff - Strategy & Operations - Agritech",
+   "company": "Growing Product based Fintech - B2B",
+   "url": "https://www.iimjobs.com/j/chief-of-staff-strategy-operations-agritech-1747062",
+   "location": "Bangalore",
+   "remote": false,
+   "posted_at": "2026-11-20T11:30:44.816000+00:00",
+   "description": "Experience: 4-8 Yrs\nRole overview:\n\nWe are hiring a Chief of Staff to work directly with the Founder/CEO as a strategic partner, owning high-priority initiatives across finance, strategy, fundraising and operations.\n\nRole: Chief of Staff to the Founder/CEO\n\nLocation: Bengaluru, Karnataka (on-site)\n\nReports to: Founder/CEO\n\nExperience: Minimum 4 years as Chief of Staff (or equivalent role in a startup or consulting setting)\n\nEmployment type: Full-time\n\nAbout the company:\n\nWe are hiring for a Bengaluru-based agritech company building technology and market linkages for farmers, agri-businesses and the wider food supply chain. We are a fast-growing, venture-backed team working to make Indian agriculture more productive, transparent and profitable.\n\nKey responsibilities:\n\nStrategy and business planning:\n\n- Partner with the CEO to shape and track the company's annual and long-term strategy, OKRs and growth priorities.\n\n- Identify new revenue streams, partnerships, geographies and business models, and build the business case for each.\n\n- Lead special projects and cross-functional initiatives from scoping through execution, working with the leadership team.\n\nFinancial modelling and analysis:\n\n- Build and maintain financial models: unit economics, P&L, cash flow, budgets and multi-year forecasts.\n\n- Run scenario and sensitivity analysis to support pricing, expansion and investment decisions.\n\n- Track business performance against plan, flag variances early and recommend corrective action.\n\nFundraising, investor and board communication:\n\n- Create and own investor pitch decks, board decks, data rooms and financial narratives.\n\n- Support fundraising end to end: investor research, outreach, diligence responses and follow-ups.\n\n- Prepare monthly or quarterly investor updates and board materials, and coordinate the board meeting cycle.\n\nMarket and competitor intelligence:\n\n- Analyse the agritech and agri-value-chain landscape: market sizing, farmer and buyer trends, regulation and policy shifts.\n\n- Maintain a living view of competitors, including their pricing, funding, positioning and moves, and turn it into clear recommendations.\n\nOperating rhythm and execution:\n\n- Run the CEO's operating cadence: leadership reviews, weekly business reviews, planning cycles and follow-through on decisions.\n\n- Act as the CEO's thought partner and force multiplier, handling priority issues and escalations, and representing the CEO in internal and external forums.\n\n- Build dashboards and MIS so leadership always has one reliable view of the numbers.\n\nRequirements:\n\n- At least 4 years of experience as a Chief of Staff, or in a closely equivalent role such as founder's office, strategy or business finance at a startup or a consulting firm.\n\n- Strong financial acumen, with hands-on experience building financial models (P&L, cash flow, unit economics, forecasting) in Excel or Google Sheets.\n\n- Proven experience creating investor and board pitch decks and communicating a financial story clearly.\n\n- Solid grounding in business strategy, including market sizing, competitor benchmarking and go-to-market thinking.\n\n- Strong analytical and problem-solving skills; able to turn messy data into clear insights and decisions.\n\n- Excellent written and verbal communication, and the confidence to work with founders, investors and senior leaders.\n\n- Proficiency with Excel/Google Sheets and PowerPoint/Google Slides; familiarity with BI or dashboard tools is a plus.\n\nGood to have:\n\n- MBA from a reputed institute, or CA/CFA, or a background in consulting, investment banking or venture capital.\n\n- Exposure to agriculture, agritech, food, climate or rural markets.\n\n- Experience supporting a venture-backed fundraise, from Series A onwards.\n\n- Familiarity with Indian agri supply chains, FPOs, mandis, input retail or agri-fintech.\n\n- Ability to read and speak Kannada or Hindi.\n\nWho you are:\n\n- A go-getter with high energy, who takes initiative and drives work to completion without waiting to be told.\n\n- Comfortable with ambiguity and speed; you thrive in a fast-paced startup where priorities shift and the playbook is still being written.\n\n- An owner who takes responsibility for outcomes, not just tasks.\n\n- Discreet and trustworthy, with the judgement to handle confidential information and sensitive conversations.\n\n- Both detail-oriented and big-picture: you can build a model cell by cell and then explain it in two minutes to a board.\n\n- Curious about agriculture and motivated by the chance to make a real difference for farmers.\n\nWhat we offer:\n\n- Direct, daily access to the founder and leadership team, with real influence on company strategy.\n\n- A high-ownership role with a fast path to a larger leadership position.\n\n- Competitive compensation.\n\n- A mission-driven team working on problems that matter to Indian farmers.\nSkills: Chief of Staff, Corporate Strategy, Financial Modeling, Financial Analysis",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "domain": "zigme.in",
+    "recruiter": "None (Business Head)",
+    "applicants": 46
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 56.3,
+   "reasons": [
+    "junior band (4+ yrs)"
+   ],
+   "family": "Chief of Staff",
+   "extra_links": {},
+   "key": "78978f86b0f11878"
+  },
+  {
+   "source": "a16z Jobs",
+   "title": "Mexico Country Manager",
+   "company": "Felix Pago",
+   "url": "https://jobs.a16z.com/jobs/felix/am9icG9zdDpqjlpS9scP3WWb6E4gWbFU--mexico-country-manager",
+   "location": "Mexico",
+   "remote": null,
+   "posted_at": "2026-11-20T16:21:23.474000+00:00",
+   "description": "About Us \n At F\u00e9lix , we are building the indispensable financial companion for Latinos in the US. We combine an AI-powered, conversational-first interface with real-time financial infrastructure to make cross-border money movement as easy as sending a text. Starting with fast, affordable remittances powered by AI and crypto rails, we are expanding into credit, savings, and wallet services to support the complete immigrant financial journey. Our ambition is to deliver a white-glove financial experience with the simplicity of a conversation to a community the traditional financial system has historically overlooked. \n We are a hyper-growth Series C company, backed by over $300 million in funding from top-tier global investors, including Andreessen Horowitz, QED, Castle Island, Switch Ventures, HTwenty, Monashees, General Catalyst Customer Value Fund. This isn't just about the numbers; it's a testament to the trust our investors have in our vision and our team. Additionally, F\u00e9lix was selected as an \u201cEndeavor Entrepreneur\u201d and was a recipient of the CrossTech Fintech Startups Award.\u00a0 \n Joining F\u00e9lix means you will be part of a team building a legacy, a company that will outlive us all. This is a rare opportunity to apply your skills to a deeply meaningful mission\u2014serving a community that has been underserved for too long because we are obsessed with our customers . We get things done with urgency and focus , driven by extreme ownership over our impact. We collaborate without ego , fostering radical transparency and fierce loyalty so we can grow together. Because we aim for insanely great rather than just good enough, we stay insatiably curious \u2014always experimenting, building the future today, and delivering a product that truly makes our users' lives better. \n About the Role \n The US \u2192 Mexico corridor is the largest remittance corridor in the world, and we are looking for a strong regional leader to own it and continue scaling it aggressively. As Country Manager for Mexico, you will be responsible for the P&L, and the end-to-end performance of the corridor. Equally important, you will play a relevant role in F\u00e9lix\u2019s multi-product expansion with the US-MX diaspora. You will report directly to the GM of North LATAM and collaborate cross-functionally with F\u00e9lix\u2019s global teams (Marketing, Consumer Payments, Consumer Lending, Operations, Fraud, Compliance, Partnerships, and MPX (Multi-Product Experience)) to make sure the Mexico F\u00e9lix Machine performs at its best and the multi-product expansion scales successfully. This role will put your influencing skills to the test. It starts as an individual contributor position and could eventually grow into leading a small team once the necessary milestones are reached. The ideal candidate must have extensive experience in Mexico and, ideally, a strong background in fintech, remittances, and/or digital banking. \n Responsibilities \n Market Strategy & Execution Develop and execute growth and partnership plans and strategies focused on user acquisition and market penetration. \n Identify and prioritize growth opportunities based on customer behavior, market dynamics, competition, and the regulatory context. \n Cross-Functional Leadership & Stakeholder Management Act as the regional owner and point of contact across internal teams and stakeholders, building strong relationships and serving as the connective tissue of the Mexico business. \n Serve as F\u00e9lix's local spokesperson and ambassador in Mexico. \n Operational Excellence Ensure smooth day-to-day operations of the remittance service in the US-Mexico corridor, including issue resolution, compliance coordination, and support processes. \n Own KPIs for market share, conversion, retention, service uptime, customer satisfaction, disbursement completion, and delivery times. \n Financial Oversight Own the US-MX P&L. \n Manage budgets, control expenses, and ensure the financial health of the Mexico operation. \n Achieve revenue and margin targets and optimize profitability. \n Regulatory Compliance Ensure the operation complies with local regulatory requirements. \n Stay up to date on industry trends, regulations, and best practices. \n Requirements \n 10+ years of professional experience in consumer-facing, tech-enabled businesses, ideally in fintech, remittances, or financial services, with deep familiarity with the Mexican ecosystem: user behavior, competition, and payment infrastructure. \n Strong track record of launching or scaling consumer-facing products or services in the region. \n Demonstrated ability to lead cross-functional initiatives and influence global teams. \n Strong analytical skills, including a deep understanding of LTV/CAC dynamics and full-funnel metrics, plus financial management skills such as budgeting, forecasting, and financial analysis. \n Comfort working cross-functionally in a fast-paced, high-stakes environment. \n Proven ability to develop and implement successful business strategies that drive growth and profitability. \n Excellent verbal and written communication skills in Spanish and English. \n Nice to Haves \n Experience in a high-growth startup or multinational fintech. \n A strong network of contacts in Mexican financial institutions, regulators, and payment providers. \n Background in business development, strategy, or regional operations leadership. \n What We Offer \n Competitive salary \n Initial stock options grant \n Annual performance bonus \n Unlimited PTO \n Paid parental leave \n Work model: hybrid set up \n Health, dental, and vision plans\u00a0 \n Continuous learning opportunities\u00a0 \n Empowering opportunities for growth in a dynamic entrepreneurial environment \n Equal Opportunity Employer \n At F\u00e9lix, we are committed to providing equal employment opportunities to all qualified employees and applicants without regard to race, religion, nationality, sex, sexual orientation, gender identity, age, or disability. This policy applies to all terms and conditions of employment, including recruitment, hiring, placement, promotion, training, compensation, benefits, and termination. \n Want to learn more about our privacy practices? Check out our Privacy Policy . \n Explore what\u2019s next at Felix Pago .\n Apply for this role",
+   "salary": "",
+   "apply_url": "https://jobs.gem.com/felix/am9icG9zdDpqjlpS9scP3WWb6E4gWbFU",
+   "company_meta": {
+    "investors": "Andreessen Horowitz (a16z)",
+    "industry": "Frontier",
+    "department": "Business Development & Strategy",
+    "workplace": "Hybrid",
+    "employment_type": "FullTime"
+   },
+   "sources": [
+    "a16z Jobs"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 47.4,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (Mexico), JD silent on visa"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "99c54ae4c9b68d3c"
+  }
+ ],
+ "backlog": [
+  {
+   "source": "Welcome to the Jungle",
+   "title": "Stage - Chief of Staff, Bureau du CEO (Services Financiers)",
+   "company": "Sopra Steria",
+   "url": "https://www.welcometothejungle.com/en/companies/sopra-steria/jobs/stage-chief-of-staff-bureau-du-ceo-services-financiers_paris",
+   "location": "Paris, FR",
+   "remote": false,
+   "posted_at": "2026-11-20T22:05:32+00:00",
+   "description": "Rejoignez Sopra Steria, un leader europ\u00e9en de la transformation num\u00e9rique. En tant que stagiaire Chief of Staff au sein du Bureau du CEO, vous serez au c\u0153ur de la strat\u00e9gie et de la gouvernance de notre vertical Services Financiers. Vous travaillerez en \u00e9troite collaboration avec le CEO et son Chief of Staff, et aurez l'opportunit\u00e9 de construire une vision transverse de l'activit\u00e9 europ\u00e9enne.\n\nRattach\u00e9(e) au Chief of Staff du CEO du Vertical Services Financiers , vous travaillez au c\u0153ur du pilotage du vertical : l\u00e0 o\u00f9 se pr\u00e9parent les d\u00e9cisions , se construisent les messages strat\u00e9giques et se suit le plan de transformation .\n NOTRE MISSION \n Le Vertical Services Financiers accompagne les banques et assurances europ\u00e9ennes dans leurs transformations, en mobilisant toutes les entit\u00e9s du Groupe (conseil, int\u00e9gration) et tous les pays . Le bureau du CEO en orchestre la strat\u00e9gie , la gouvernance et le plan de transformation .\n VOS MISSIONS \n Construire les pr\u00e9sentations strat\u00e9giques : comit\u00e9s de direction, revues Groupe, interventions du CEO, de la structuration du message \u00e0 la slide finale ;\n Faire avancer le plan de transformation : suivre les chantiers, consolider les indicateurs, rep\u00e9rer les points de blocage et pr\u00e9parer les arbitrages ;\n Pr\u00e9parer et animer la gouvernance : ordres du jour, supports, comptes rendus et suivi des actions des instances de direction ;\n Produire des analyses ad hoc : march\u00e9, concurrence, performance, benchmarks, pour \u00e9clairer les d\u00e9cisions du CEO ;\n Coordonner les sujets transverses : faire le lien entre pays, entit\u00e9s et \u00e9quipes, et porter les projets jusqu'\u00e0 leur aboutissement ;\n Contribuer \u00e0 la communication interne : messages du CEO, \u00e9v\u00e9nements et animation des \u00e9quipes.\n POURQUOI NOUS REJOINDRE \n Vous voyez de l'int\u00e9rieur comment se d\u00e9cide et se pilote la strat\u00e9gie d'une activit\u00e9 europ\u00e9enne, vous travaillez en direct avec le CEO et son Chief of Staff , et vous construisez en six mois une vision transverse que peu de stages offrent. Un tremplin id\u00e9al pour un stage.\n Informations suppl\u00e9mentaires Un accord t\u00e9l\u00e9travail pour t\u00e9l\u00e9travailler jusqu\u2019\u00e0 2 jours par semaine selon vos missions.\u00a0\n Un package avantages int\u00e9ressants : des titres restaurants, acc\u00e8s aux subventions des activit\u00e9s sociales & culturelles.\n Plusieurs centaines de formations accessibles en toute autonomie depuis l'app mobile avec Sopra Steria Academy\n La possibilit\u00e9 de s\u2019engager aupr\u00e8s d\u2019une association gr\u00e2ce \u00e0 notre plateforme d\u2019engagement citoyen.\n De nombreuses opportunit\u00e9s en CDI peuvent vous attendre \u00e0 l\u2019issue de votre stage\n Employeur inclusif et engag\u00e9, notre soci\u00e9t\u00e9 \u0153uvre chaque jour pour lutter contre toute forme de discrimination et favoriser un environnement de travail respectueux. C\u2019est pourquoi, attach\u00e9s \u00e0 la mixit\u00e9 et \u00e0 la diversit\u00e9, nous encourageons toutes les candidatures et tous les profils.\n https://www.soprasteria.fr/nous-connaitre/nos-engagements\n\n\u00c9tudiant(e) en \u00e9cole de commerce (Bac+5), stage de fin d'\u00e9tudes ou c\u00e9sure ; une premi\u00e8re exp\u00e9rience en conseil en strat\u00e9gie, transformation ou corporate est un plus ;\n Esprit de synth\u00e8se et sens du storytelling : vous savez transformer une masse d'informations en un message clair et percutant ;\n Excellente ma\u00eetrise de PowerPoint et d' Excel , aisance r\u00e9dactionnelle ;\n Rigueur, discr\u00e9tion et sens des priorit\u00e9s : vous travaillez sur des sujets confidentiels et \u00e0 fort enjeu ;\n Anglais courant, dans un environnement europ\u00e9en ;\n Plus : int\u00e9r\u00eat pour les services financiers, la strat\u00e9gie d'entreprise ou l'IA.",
+   "salary": "",
+   "apply_url": "https://jobs.smartrecruiters.com/SopraSteria1/744000162670219-stage-chief-of-staff-bureau-du-ceo-services-financiers-?oga=true&sid=9fa97eed-f39f-400a-9fc4-128b3ed356c4",
+   "company_meta": {
+    "industry": "IT / Digital, Organization / Management",
+    "size": 51000,
+    "revenue": "5,6 Mds",
+    "founded": 1968,
+    "contract_type": "internship",
+    "language": "fr",
+    "remote_policy": "partial",
+    "hq_country": "FR",
+    "company_website": "https://www.soprasteria.com/fr"
+   },
+   "sources": [
+    "Welcome to the Jungle"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 40.8,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (Paris, FR), JD silent on visa"
+   ],
+   "family": "Chief of Staff",
+   "extra_links": {},
+   "key": "24d33d43c19115c4"
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "title": "Stagiaire Chief of Staff (F/H) - Paris",
+   "company": "Vertone",
+   "url": "https://www.welcometothejungle.com/en/companies/vertone/jobs/stagiaire-bras-droit-du-directeur-general-chief-of-staff-f-h_paris",
+   "location": "Paris, FR",
+   "remote": false,
+   "posted_at": "2026-11-20T15:02:48+00:00",
+   "description": "Rejoignez La Compagnie des Talents, une filiale de Vertone d\u00e9di\u00e9e au placement de consultants freelances seniors. En tant que stagiaire Chief of Staff, vous contribuerez au d\u00e9veloppement de l'activit\u00e9 en intervenant sur divers sujets strat\u00e9giques et op\u00e9rationnels. Vous aurez un r\u00f4le op\u00e9rationnel, une exposition directe aux enjeux strat\u00e9giques, commerciaux, op\u00e9rationnels et financiers, et des \u00e9changes quotidiens avec des freelances seniors, des clients grands comptes et les managers Vertone.\n\nLa Compagnie des Talents est la filiale de Vertone d\u00e9di\u00e9e au placement de consultants freelances seniors aupr\u00e8s de grands comptes. Apr\u00e8s une premi\u00e8re phase de lancement, l\u2019activit\u00e9 dispose aujourd\u2019hui d\u2019un vivier de plusieurs centaines de freelances qualifi\u00e9s, d\u2019outils de pilotage en place et d\u2019un flux r\u00e9gulier de besoins clients. L\u2019enjeu est d\u00e9sormais de passer \u00e0 l\u2019\u00e9chelle : \u00e9largir le vivier, diversifier les sources de missions et industrialiser les process.\n Nous cherchons un(e) stagiaire en fin d\u2019\u00e9tudes ou en c\u00e9sure afin d\u2019accompagner l\u2019\u00e9quipe dans cette nouvelle phase de croissance \u00e0 partir de janvier 2027 .\n Un r\u00f4le hybride et tr\u00e8s expos\u00e9, au c\u0153ur des d\u00e9cisions strat\u00e9giques et op\u00e9rationnelles avec un pied dans le sourcing de talents et un dans le d\u00e9veloppement commercial.\n Votre mission\n Aux c\u00f4t\u00e9s de l\u2019\u00e9quipe de La Compagnie des Talents, vous contribuerez directement au d\u00e9veloppement de l\u2019activit\u00e9 en intervenant sur un large \u00e9ventail de sujets strat\u00e9giques et op\u00e9rationnels \u00e0 fort impact :\n Sourcing & gestion du vivier : qualifier les besoins clients, identifier et approcher des freelances, mener les premiers \u00e9changes et pr\u00e9senter les profils.\n D\u00e9veloppement commercial : contribuer aux r\u00e9ponses aux appels d\u2019offres aux c\u00f4t\u00e9s des \u00e9quipes Vertone, animer le r\u00e9seau des managers Vertone apporteurs de missions et participer \u00e0 la prospection directe de nouveaux clients.\n Marketing & animation de la communaut\u00e9 : piloter le site et la page LinkedIn de La Compagnie des Talents, ainsi que l\u2019organisation de webinars et d\u2019\u00e9v\u00e9nements pour les freelances.\n Pilotage & strat\u00e9gie : suivre les indicateurs cl\u00e9s (vivier, pipeline commercial, chiffre d\u2019affaires, marge), pr\u00e9parer les supports des comit\u00e9s op\u00e9rationnels et contribuer aux r\u00e9flexions sur l\u2019offre et la strat\u00e9gie de croissance.\n Ce que vous allez vivre\n Un v\u00e9ritable r\u00f4le op\u00e9rationnel , proche des d\u00e9cisions.\n Une activit\u00e9 d\u00e9j\u00e0 lanc\u00e9e avec des process et des outils \u00e0 faire \u00e9voluer pour passer \u00e0 l\u2019\u00e9chelle .\n Une exposition directe aux enjeux strat\u00e9giques, commerciaux, op\u00e9rationnels et financiers. \n Des \u00e9changes quotidiens avec des freelances seniors, des clients grands comptes et les managers Vertone.\n Un environnement exigeant o\u00f9 l\u2019autonomie, l\u2019initiative et la prise de responsabilit\u00e9 sont encourag\u00e9es.\n\n\u00c9tudiant(e) en grande \u00e9cole de commerce, d\u2019ing\u00e9nieur, IEP ou universit\u00e9, en stage de fin d\u2019\u00e9tudes ou en c\u00e9sure.\n Esprit entrepreneurial avec l\u2019envie de construire et d\u2019avoir un impact concret.\n Forte capacit\u00e9 d\u2019initiative, autonomie, rigueur, curiosit\u00e9 et solides capacit\u00e9s d\u2019analyse.\n Aisance relationnelle et go\u00fbt du contact : vous \u00e9changerez chaque semaine avec des freelances et des clients.\n Une premi\u00e8re exp\u00e9rience en conseil, recrutement ou business development est un plus, tout comme une app\u00e9tence pour les outils no-code.",
+   "salary": "",
+   "apply_url": "https://vertone.com/insights/offre-demploi/stagiaire-chief-of-staff-f-h-paris-2/",
+   "company_meta": {
+    "industry": "Organization / Management, Strategy, Change Management",
+    "size": 180,
+    "revenue": "30 M\u20ac",
+    "founded": 1999,
+    "contract_type": "internship",
+    "experience": 0.5,
+    "language": "fr",
+    "remote_policy": "punctual",
+    "hq_country": "FR",
+    "company_website": "http://vertone.com/"
+   },
+   "sources": [
+    "Welcome to the Jungle"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 40.8,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (Paris, FR), JD silent on visa"
+   ],
+   "family": "Chief of Staff",
+   "extra_links": {},
+   "key": "9283b753d1d64fc3"
+  },
+  {
+   "source": "a16z Jobs",
+   "title": "AI Enablement & Learning and Development Partner",
+   "company": "Astranis",
+   "url": "https://jobs.a16z.com/jobs/astranis/4731296006--ai-enablement-learning-and-development-partner",
+   "location": "San Francisco",
+   "remote": false,
+   "posted_at": "2026-11-20T19:02:13+00:00",
+   "description": "Astranis builds advanced satellites for high orbits, expanding humanity\u2019s reach into the solar system. Today Astranis satellites provide dedicated, secure networks to highly-sophisticated customers across the globe \u2013 large enterprises, sovereign governments, and the US military.\u00a0\n With five satellites on orbit and many more set to launch soon, the company is servicing a backlog of more than $1 billion of commercial contracts. Astranis is the preferred satellite communications partner for buyers with stringent requirements for uptime, data security, network visibility, and customization.\n Astranis has raised over $1.2 billion from some of the world\u2019s best investors, including Andreessen Horowitz, Baillie Gifford, Blackrock, Fidelity, Franklin Templeton, and Snowpoint, and employs a team of 500 engineers and entrepreneurs. Astranis designs, builds, and operates its satellites out of its 153,000 sq. ft. headquarters in Northern California, USA.\n AI Enablement & Learning and Development Partner \n Astranis is a fast-growing company where hardware, software, and operations teams ship on a tight schedule. The tools to work faster, especially AI tools, are already here. What we need now is someone to help every team use them well.\n As our AI Enablement & Learning and Development Lead, you will own how Astranis learns. For your first three quarters, your focus is AI enablement: getting real, measurable adoption of the tools we already have. From there, you will broaden into a full learning and development function, including team-level onboarding, on-demand skills training, and a manager academy. You will be a hands-on individual contributor who designs, builds, and runs programs yourself, with room to grow the function and, over time, scale into a leadership role.\n You will report to the Director of Employee Success and sit on our AI Steering Committee.\n Role \n Execute on our AI Enablement Strategy (this is the focus for the first three quarters)\n 4 Pillars to this strategy:\n Turn our existing AI training content (101 through 103) into a polished, formal curriculum with clear learning paths for different roles and skill levels.\n Design and launch an AI for Managers course that gets team leads using these tools themselves and coaching their teams to do the same.\n Coordinate company-wide hackathons twice a year, owning logistics, communications, judging, and follow-through so winning ideas turn into real workflow improvements.\n Elevate our superuser community. Our best AI practitioners are already spread across the company and active in Slack; your job is to showcase their work through lunch and learns, workshops, and internal spotlights, and to make it easy for others to learn from them.\n Monitor key metrics like weekly average logins by team to evaluate progress and identify hotspots.\u00a0\n Provide feedback to the AI Steering Committee, bringing usage data and employee feedback to inform decisions on tools and policy.\n Formalize our learning and development function\n Partner with team leads to identify skill gaps and design team-level onboarding that gets new hires productive faster.\n Create targeted training on demand where teams need more support. (For example, a proposal writing workshop for teams responding to customer RFPs.)\n Build and launch a leadership academy program scoped for director-level leaders.\n Establish simple, repeatable ways to measure whether training works, and use what you learn to improve every program.\n Create lightweight systems, templates, and a knowledge base so learning scales beyond live sessions.\n Develop a framework to assess the feasibility and business case for an engineering rotational program, define program requirements and structure, and lead the design, development, and implementation of the program if approved.\n Requirements \n 5+ years of experience in learning and development, enablement, change management, or internal training, ideally at a fast-growing technology or engineering company.\n A track record of running adoption or enablement programs end to end and being able to show the results with data.\n Hands-on fluency with AI tools. You use them regularly and can teach others to use them well, from complete beginners to power users.\n Strong instructional design and facilitation skills, in live workshops and in self-serve formats.\n Experience building or running internal communities, events, or hackathons.\n Comfort earning trust with highly technical employees and managers who are very busy.\n Clear, concise communication and the ability to work independently, prioritize across many requests, and move quickly with limited process.\n Bonus \n Experience launching a manager or leadership development program.\n Background supporting engineering, aerospace, or other deeply technical teams.\n Familiarity with learning platforms or LMS tools, and with analytics for tracking usage and engagement.\n Experience partnering with executives or a steering committee on technology rollouts.\n What we offer:\u00a0\n All our positions offer a compensation package that includes equity and robust benefits.\nBase pay is just one component of Astranis\u2019s total rewards package. Your compensation also includes a significant equity package via incentive stock options, high-quality company-subsidized healthcare, disability and life insurance, 401(k) retirement planning, flexible PTO, and free on-site catered meals.\n Astranis pay ranges are informed and defined through professional-grade salary surveys and compensation data sources. The actual base salary offered to a successful candidate will additionally be influenced by a variety of factors including experience, credentials & certifications, educational attainment, skill level requirements, and the level and scope of the position.\n Base Salary Level I $105,000 \u2014 $135,000 USD Base Salary Level II $135,000 \u2014 $175,000 USD U.S. Citizenship, Lawful Permanent Residency, or Refugee/Asylee Status Required \n (To comply with U.S. Government space technology export regulations, applicant must be a U.S. citizen, lawful permanent resident of the United States, or other protected individual as defined by 8 U.S.C. 1324b(a)(3)) \n Our mission and products are built for everyone, regardless of gender, race, creed, or background. We believe in a diverse and inclusive workplace, and we invite all people to join our team and bring their unique perspectives to make us stronger. \n Astranis SMS Terms of Service \n Recruiting Updates: By opting in, you agree to receive SMS updates, interview coordination, and recruiting communications from Astranis Space Technologies Corp. \n Opt-Out: You can cancel this service at any time by replying STOP . We will send one final text confirming your unsubscription. \n Opt-In Again: To resume receiving messages, reply START or YES . \n Support & Rates: For assistance, reply HELP or contact us at +16504498097. Message and data rates may apply. Message frequency varies; carriers are not liable for delayed or undelivered messages. \n Privacy: For details on how we protect your data, view our Privacy Policy . \n Explore what\u2019s next at Astranis .\n Apply for this role",
+   "salary": "USD 105,000\u2013135,000 (Base Salary Level I); USD 135,000\u2013175,000 (Base Salary Level II)",
+   "apply_url": "https://job-boards.greenhouse.io/astranis/jobs/4731296006",
+   "company_meta": {
+    "investors": "Andreessen Horowitz (a16z)",
+    "stage": "Series E",
+    "funding_stage": "Growth",
+    "size": "501-1K",
+    "industry": "American Dynamism, Infra"
+   },
+   "sources": [
+    "a16z Jobs"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 40.2,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (San Francisco), JD silent on visa"
+   ],
+   "family": "AI Ops",
+   "extra_links": {},
+   "key": "358e51c806260bc0"
+  },
+  {
+   "source": "The Hub",
+   "title": "Founding Growth Lead (London)",
+   "company": "Sumary",
+   "url": "https://thehub.io/jobs/6aff526e5d235286de94fc3a",
+   "location": "London, UK",
+   "remote": false,
+   "posted_at": "2026-11-20T10:06:08.275000+00:00",
+   "description": "About the role\n Accounting firms are deciding right now how they will use AI, and the category is still being defined. As our Founding Growth Lead, you will make Sumary the company firms turn to for how AI is changing accounting, and the first name partners think of when they are ready to act.\n You will build our thought leadership, content and events, and turn that attention into pipeline by running account-based campaigns with sales. You will set the strategy and do the work yourself, from our London office.\n What you'll do\n Shape the category narrative: how Sumary, and the market, talk about AI in accounting\n Build our thought leadership engine, from founder and research content to reports and speaking, and own its distribution\n Make Sumary the home for accounting firms implementing AI, through events, community and partnerships\n Partner with sales on account-based campaigns against our priority target firms\n Run targeted paid and lifecycle campaigns, from LinkedIn ads against our target firms to email nurture, and own the website as a conversion channel\n Own the demand generation numbers: pipeline sourced, cost per meeting and conversion by channel\n What we're looking for\n A proven track record running account-based marketing closely with a sales team\n Experience leading growth, brand or demand generation at a B2B startup, ideally one that defined its category\n Thought leadership and content that senior professionals actually read\n Hands-on demand generation experience, especially paid LinkedIn and account-based targeting\n Strong writing and taste: you can make a technical product clear and credible\n A builder who sets the strategy and executes it yourself\n Nice to have\n Experience marketing to accounting firms, professional services or finance leaders\n Experience running events, community programmes or industry reports\n Experience working with founders on their voice and personal brand",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "size": "11-50",
+    "founded": "2025",
+    "website": "https://sumary.com/",
+    "about": "At Sumary, we are rebuilding finance from first principles. In short, we are creating the AI operating system for accounting work. Founded in 2025, Sumary is already used by some of the largest accounting firms in the world, including Deloitte, Grant Thornton and Baker Tilly, and the products we ship will define how finance teams work in the coming decade.\n\nWe have raised $29m, including the largest seed round ever in the Nordics, from Singular, byFounders, Partech and Tenity, and angels includi",
+    "hub_url": "https://thehub.io/startups/sumary-aps",
+    "market": "EU",
+    "equity": "negotiated",
+    "expires": "2027-01-04",
+    "featured": true
+   },
+   "sources": [
+    "The Hub"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 40.2,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (London, UK), JD silent on visa"
+   ],
+   "family": "Growth",
+   "extra_links": {},
+   "key": "6d0600b7fc5647da"
+  },
+  {
+   "source": "Y Combinator",
+   "title": "Senior Operations Manager",
+   "company": "Ooak Data",
+   "url": "https://www.ycombinator.com/companies/ooak-data/jobs/tEBs3tV-senior-operations-manager",
+   "location": "Paris, IDF, FR / Paris, \u00cele-de-France, FR",
+   "remote": null,
+   "posted_at": "2026-11-20T19:08:06+00:00",
+   "description": "We're Ooak Data\n\nOoak Data turns company data into training data for AI agents.\n\nFrontier labs can train models to reason. They cannot train them to work: navigating a real company's Slack threads, half-finished Notion docs, contradictory Jira tickets, and permission boundaries. That requires real enterprise data, and you cannot synthesize it. You have to source it.\n\nWe plug into enterprise tools, anonymize everything into a structurally identical digital twin, and generate reinforcement-learning environments with expert-level tasks calibrated against frontier models.\n\nWe are a Y Combinator company with 8 figures contracts signed with frontier AI labs, and we are scaling delivery aggressively over the next months.\n\n\ud83e\udd1d Our values\n\n* Trust, the foundation of every relationship, internal and external. We extend it by default and value the ownership that comes with it.\n* Ambition, we commit, we move fast, with tenacity and efficiency.\n* Collective, team first, low ego.\n* Kindness, at the heart of every interaction.\n\nThe offer\n\n\ud83d\udccd Location: Paris (city center), on-site with 1 to 2 days WFH\n\n\ud83d\udd50 Start: as soon as you are available\n\n\ud83d\udcbc Contract: full-time (CDI)\n\n\ud83d\udcb0 Compensation: 60-80k fixed salary (based on experience) + equity (BSPCE)\n\n\u2705 Your missions\n\nAs Senior Operations Manager, you run our most complex deliveries and help build the Ops team that runs the rest: taking a partner's full data ecosystem and turning it into a dataset shipped to a frontier AI lab. You will report to Florent Julien (Head of Ops).\n\nThe chain you work on: evaluation \u2192 ingestion \u2192 anonymization \u2192 enrichment \u2192 delivery.\n\n* Own the hardest deliveries end to end. The largest partners, the messiest ecosystems, the tightest deadlines. Timelines, quality, coordination with the partner and with our eng team. They are yours.\n* Hold the quality bar for the team. What we ship is checked by frontier labs. You define what \"good\" looks like, and you make sure every delivery meets it, not just yours.\n* Lead and grow the Ops Managers. You coach, review and unblock the team. You help us hire and onboard the next ones.\n* Design the operating system. You turn what works into processes, playbooks and metrics the whole team uses, and you rebuild them as volume multiplies.\n* Make the manual work disappear. You identify where the chain breaks at scale and drive the automation, tools and AI workflows that remove it, hand in hand with eng and product.\n\n\ud83d\udd0d Who we're looking for\n\nYou have 5+ years of experience in operations, project management, consulting, or a fast-moving startup, including time owning complex, high-stakes projects end to end. Experience coaching or managing others is a strong plus.\n\n\ud83e\udde0 Soft skills\n\n* Curiosity - you want to understand how things really work, in depth, including the technical parts.\n* Attention to detail - you catch what others miss, and you care that things are right, not just done.\n* Leadership - people around you get better and faster. You give clear direction and honest feedback.\n* Initiative - you propose, you try, you are not afraid to fail.\n* Tenacity - long or hard tasks do not discourage you; you see them through.\n\n\ud83d\udee0\ufe0f Hard skills\n\n* Process design - you have built processes that scaled, and you know when to throw one away.\n* Automation mindset - you instinctively spot repetitive work and turn it into a reliable pipeline.\n* Building with AI - you use LLMs and AI tools to automate workflows and solve problems end to end, not just to chat.\n* Coding / scripting - you can write or vibe-code to automate tasks and ship internal tools.\n* AI literacy - genuine interest in where the field is going: agents, RL, training data.\n* Fluent English - mandatory (working language with our partners and the labs).\n\n\ud83c\udf81 Why join us\n\n* Shape the Ops team - the team is being built right now. You set how it works and help decide who joins it.\n* Real ownership from day one - your deliveries, your processes, your decisions. You work directly with the founders.\n* Entrepreneurial adventure - live the early days of an ambitious company at the front line of the AI revolution.\n* Backed by Y Combinator, join just as we accelerate.\n* Offices in central Paris.\n* Perks: Alan health insurance (mutuelle), 50% Navigo covered.\n\n\u270f\ufe0f Recruitment process\n\nWe move fast.\n\n* A 30 min intro call with Florent (Head of Ops)\n* A practical case study: async preparation, then a 1h debrief with Gr\u00e9goire (COO &amp; co-founder) and Ops team member\n* A final fit interview with Gr\u00e9goire and Thomas (CTO &amp; co-founder)",
+   "salary": "\u20ac60K - \u20ac80K EUR",
+   "apply_url": "https://www.workatastartup.com/jobs/124028",
+   "company_meta": {
+    "investors": "Y Combinator",
+    "batch": "S26",
+    "one_liner": "We turn company data into training data",
+    "size": 27,
+    "industry": "Reinforcement Learning, AI",
+    "visa": "US citizen/visa only",
+    "min_experience": "6+ years",
+    "job_type": "Full-time",
+    "role": "Operations"
+   },
+   "sources": [
+    "Y Combinator"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 39.1,
+   "reasons": [
+    "manager-level title",
+    "pay \u20ac60K - \u20ac80K EUR",
+    "abroad, visa unknown",
+    "abroad (Paris, IDF, FR / Paris, \u00cele-de-France, F), JD silent on visa"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "acb788927f16b3f3"
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "title": "AI Transformation Manager",
+   "company": "NTT DATA",
+   "url": "https://www.welcometothejungle.com/en/companies/ntt-ltd/jobs/ai-transformation-manager_milan",
+   "location": "Milan, IT",
+   "remote": false,
+   "posted_at": "2026-11-21T05:01:07+00:00",
+   "description": "Unisciti a NTT DATA, un'azienda globale leader nei servizi di business e tecnologici. Stiamo cercando un AI Transformation Manager che guider\u00e0 l'adozione dell'AI e contribuir\u00e0 alla definizione e realizzazione di iniziative di alto valore. Il candidato ideale avr\u00e0 esperienza pluriennale in ruoli di leadership nella consulenza tecnologica, innovazione o trasformazione digitale, e una conoscenza approfondita delle principali tecnologie AI. Le sedi di assunzione sono Milano, Pisa e Roma.\n\nNell'ambito della crescita della nostra practice AI Transformation, siamo alla ricerca di un AI Transformation Manager che contribuisca a guidare il percorso di adozione dell\u2019AI e che sappia coniugare visione strategica, competenze tecnologiche e capacit\u00e0 manageriali; la persona affiancher\u00e0 l\u2019azienda e i clienti nella definizione e nella realizzazione di iniziative di alto valore. Il tuo contributo in questo ruolo Ti occuperai di: Definire e guidare programmi di trasformazione basati su AI, Generative AI e LLM; Supportare la definizione di roadmap strategiche per l'adozione dell'AI, collaborando con stakeholder executive e C-level; Disegnare e promuovere nuove offerte e soluzioni innovative in ambito AI, Data & Digital Transformation; Guidare attivit\u00e0 di business development, presales e solutioning, contribuendo alla crescita del portafoglio clienti; Affiancare i clienti nella definizione di modelli operativi, processi di governance e strategie di adozione dell'Intelligenza Artificiale; Coordinare e sviluppare team multidisciplinari favorendo collaborazione, engagement e crescita professionale; Promuovere una cultura orientata all'innovazione, alla sperimentazione e al miglioramento continuo; Supportare la trasformazione delle organizzazioni attraverso l'introduzione di nuovi modelli di lavoro, metodologie e tecnologie AI-driven. Il profilo ideale Required skills: Esperienza pluriennale in ruoli di leadership nell'ambito della consulenza tecnologica, dell'innovazione o della trasformazione digitale; Consolidata esperienza nella gestione e nella crescita di team complessi e distribuiti; Conoscenza approfondita delle principali tecnologie AI, Machine Learning, Generative AI e Large Language Models; Esperienza nella definizione di strategie di AI Adoption e AI Governance; Esperienza in attivit\u00e0 di solution architecture, presales e gestione di stakeholder executive; Capacit\u00e0 di sviluppare relazioni di fiducia con clienti, partner e stakeholder interni; Forte orientamento ai risultati, accompagnato da attenzione allo sviluppo delle persone e alla creazione di ambienti di lavoro inclusivi e collaborativi. Sedi di assunzione: Milano, Pisa, Roma. Costruisci il tuo futuro con NTT DATA. Entra a far parte di un\u2019azienda globale, leader nei servizi di business e tecnologici, che ascolta la tua voce e riconosce il valore del tuo lavoro. Collaborerai con clienti, partner e colleghi di tutto il mondo per creare soluzioni innovative capaci di avere un impatto reale sulla societ\u00e0. Qui potrai sviluppare nuove competenze e ampliare il tuo network. Siamo presenti in Italia con oltre 6000 dipendenti a Milano, Roma, Torino, Genova, Bologna, Treviso, Pisa, Padova, Napoli, Cosenza, Bari e Salerno. Make this the place where you grow. Unisciti a noi!",
+   "salary": "",
+   "apply_url": "https://careers.nttdata.com/global/en/job/NTT1GLOBALFB8D987061C7800EXTERNALENGLOBAL/AI-Transformation-Manager?utm_source=welcometothejungle&utm_medium=phenom-feeds",
+   "company_meta": {
+    "industry": "IT / Digital, SaaS / Cloud Services, Cyber Security",
+    "size": 190000,
+    "revenue": "$30B+\u200b",
+    "founded": 1988,
+    "contract_type": "other",
+    "language": "it",
+    "remote_policy": "partial",
+    "hq_country": "GB",
+    "company_website": "https://careers.services.global.ntt/global/en"
+   },
+   "sources": [
+    "Welcome to the Jungle"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 34.1,
+   "reasons": [
+    "manager-level title",
+    "abroad, visa unknown",
+    "abroad (Milan, IT), JD silent on visa"
+   ],
+   "family": "AI Ops",
+   "extra_links": {},
+   "key": "911b14b2d34b7d20"
+  },
+  {
+   "source": "Startup Gallery",
+   "title": "Director of Client Growth - EMEA",
+   "company": "Conveo",
+   "url": "https://jobs.ashbyhq.com/conveo/0f6a0f25-9d62-4419-b259-c0c8a6b7b4f3",
+   "location": "London",
+   "remote": null,
+   "posted_at": "2026-11-19T00:00:00+00:00",
+   "description": "",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "funding": "$50M",
+    "industry": "Productivity",
+    "founded": "2024",
+    "website": "https://conveo.ai/",
+    "tagline": "AI-moderated research interviews.",
+    "gallery_url": "https://startups.gallery/companies/conveo"
+   },
+   "sources": [
+    "Startup Gallery"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 33.0,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (London), JD silent on visa"
+   ],
+   "family": "Growth",
+   "extra_links": {
+    "Startup Gallery": "https://jobs.ashbyhq.com/conveo/dc512276-ef7f-48d5-a5bd-dce7ad22bf99"
+   },
+   "key": "9fa5356c281ab72e"
+  },
+  {
+   "source": "a16z Jobs",
+   "title": "Business Operations Manager, Revenue",
+   "company": "Komodo Health",
+   "url": "https://jobs.a16z.com/jobs/komodo-health/8950363002--business-operations-manager-revenue",
+   "location": "United States",
+   "remote": false,
+   "posted_at": "2026-11-20T23:26:57+00:00",
+   "description": "We Breathe Life Into Data \n At Komodo Health, our mission is to reduce the global burden of disease. And we believe that smarter use of data is essential to this mission. That\u2019s why we built the Healthcare Map \u2014 the industry\u2019s largest, most complete, precise view of the U.S. healthcare system \u2014 by combining de-identified, real-world patient data with innovative algorithms and decades of clinical experience. The Healthcare Map serves as our foundation for a powerful suite of software applications, helping us answer healthcare\u2019s most complex questions for our partners. Across the healthcare ecosystem, we\u2019re helping our clients unlock critical insights to track detailed patient behaviors and treatment patterns, identify gaps in care, address unmet patient needs, and reduce the global burden of disease.\u00a0 \n As we pursue these goals, it remains essential to us that we stay grounded in our values: be awesome, seek growth, deliver \u201cwow,\u201d and enjoy the ride. At Komodo, you will be joining a team of ambitious, supportive Dragons with diverse backgrounds but a shared passion to deliver on our mission to reduce the burden of disease \u2014\u00a0and enjoy the journey along the way. \n The Opportunity at Komodo Health: \n The Business Operations Manager at Komodo Health is a true partner to senior revenue leadership in a fast-paced, high-growth company. You\u2019ll act as an operational extension of the leadership team, owning key programs, calendars, travel, and meetings. You\u2019ll work across internal teams and with external partners, bringing structure, speed, and AI tools to the job. You\u2019ll help the revenue leaders behind one of healthcare\u2019s most powerful data platforms spend their time on what matters most.\n Looking back on your first 12 months at Komodo Health, you will have accomplished\u2026 \n Taken full ownership of key revenue programs, including kickoffs, executive sponsorship, and board meetings, with each one running on time and on plan\n Became a trusted partner to revenue leadership, anticipating needs and keeping priorities on track\n Planned and ran leadership offsites and all-hands end to end, with agendas, materials, and follow-ups landing on time\n Owned the logistics and follow-through for Dragon Camps, the Executive Sponsor Program, and CAB engagements\n Built systems to track action items and deliverables across executive programs, keeping senior stakeholders aligned and accountable\n Brought AI tools into daily workflows to speed up meeting prep, follow-ups, and executive communication\n These are the essential job duties you will be responsible for \u2026 \n Design, manage, and execute key programs end to end, including sales and revenue kickoffs, board meetings, leadership offsites, all-hands, and staff meetings\n Support Dragon Camps, the Executive Sponsor Program, and CAB engagements end to end\n Coordinate across many senior stakeholders to track deliverables, follow up on open items and blockers, and keep programs on track\n Build and refine presentations in PowerPoint and Google Slides for internal and customer meetings, grounded in a strong understanding of the business\n Manage a complex, high-volume Google Calendar across time zones while resolving conflicts early and protecting priorities\n Coordinate multi-leg domestic travel, including documentation and real-time rebooking when plans change, plus manage expense reimbursement process\n Partner with internal teams, project groups, and external partners to drive executive outreach and keep work moving\n What you bring to Komodo Health (required): \n 5+ years in Business Operations, Chief of Staff, or Executive Business Partner roles supporting Revenue executives in a fast-paced, high-growth SaaS environment\n Proven track record of owning complex, cross-functional programs and budgets from conception to execution with minimal oversight.\n Comfortable coordinating and holding senior stakeholders accountable, with clear, professional communication at every level\n Strong understanding of how the business runs, so you can anticipate needs and build materials without much direction\n Comfortable working independently and driving projects to completion with minimal direction\n Sound judgment and discretion with sensitive information, sharp attention to detail, and calm when priorities shift fast\n Strong skills in Google Workspace, Slack, Zoom, slide tools, and travel and expense platforms\n Expectations of AI Use in this role (required): \n Use tools like Gemini or Claude to draft agendas, briefing docs, and follow-up notes\n Summarize long threads and meeting notes into clear action items for leaders\n Spot repeat tasks in the role and find ways to automate or speed them up\n Additional skills and experience we\u2019d prioritize (nice to have)\u2026 \n Experience supporting customer advisory boards or executive sponsor programs\n Hands-on experience with Workday\n #LI-Remote\n The pay range for each job posting reflects a minimum and maximum range of annual base pay that we reasonably expect to pay for this position within the US. We carefully consider multiple business-related factors when determining compensation, including job-related skills, work experience, geographic work location, relevant training and certifications, business needs and market demands.\n The starting annual base pay for this role is listed below. This position may be eligible for performance-based bonuses as determined in the Company\u2019s sole discretion and in accordance with a written agreement or plan. This role may also be eligible for equity awards. In addition, this role is eligible for benefits including, but not limited to, comprehensive health, dental, and vision insurance; flexible time off and holidays; 401(k) with company match; disability insurance and life insurance; and leaves of absence in accordance with applicable state and local laws and regulations and company policy.\u00a0\n San Francisco Bay Area and New York City: $145,000 \u2014 $170,000 USD All Other US Locations: $125,000 \u2014 $155,000 USD Komodo's AI Standard\n At Komodo, we're not just witnessing the AI revolution \u2013 we're leading it. This is a pivotal moment in time, where being first to market with AI transforms industries and sets the bar. We've already established industry leadership in leveraging AI to revolutionize healthcare, and we expect every team member to contribute.\u00a0AI here isn't optional; it's foundational. We expect you to integrate AI into your daily work \u2013 from summarizing documents to automating workflows and uncovering insights. This isn't just about efficiency; it's about making every moment more meaningful, building on trust in AI, and driving our collective success.\n Join us in shaping the future of healthcare intelligence. \nWhere You\u2019ll Work \n Komodo Health has a hybrid work model with hubs in San Francisco, New York City, and Chicago. Roles vary \u2014 some can be performed from anywhere in the country, others are scoped to a specific region, and some are based near one of our hubs. For hub-based Dragons, we're building intentional in-office rhythms alongside the flexibility that's core to how we work. Whatever your setup, expectations will always be clear before you join.\n Equal Opportunity Statement \n Komodo Health provides equal employment opportunities to all applicants and employees. We prohibit discrimination and harassment of any type with regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state, or local laws.\u00a0 \n By submitting your application, you acknowledge that you have read and understand Komodo Health\u2019s\u00a0 Privacy Notice for Employees and Contractors .\n This notice explains how we collect, use, and retain applicant data. \n Explore what\u2019s next at Komodo Health .\n Apply for this role",
+   "salary": "USD 145,000\u2013170,000 (San Francisco Bay Area and New York City:); USD 125,000\u2013155,000 (All Other US Locations:)",
+   "apply_url": "https://job-boards.greenhouse.io/komodohealth/jobs/8950363002",
+   "company_meta": {
+    "investors": "Andreessen Horowitz (a16z)",
+    "stage": "Series F",
+    "funding_stage": "Growth",
+    "size": "501-1K",
+    "industry": "Bio + Health, CLF"
+   },
+   "sources": [
+    "a16z Jobs"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 32.6,
+   "reasons": [
+    "manager-level title",
+    "abroad, visa unknown",
+    "abroad (United States), JD silent on visa"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "08c6ead55aa98e94"
+  },
+  {
+   "source": "The Hub",
+   "title": "Operations Manager - solar & battery",
+   "company": "Sunday Power",
+   "url": "https://thehub.io/jobs/6aff8e30c0b7b1e5e0d26725",
+   "location": "Oslo, Norway",
+   "remote": false,
+   "posted_at": "2026-11-20T08:35:32.826000+00:00",
+   "description": "Om Sunday Power \n Sunday Power er Norges ledende selskap innen sol og batterier for n\u00e6ringsbygg. Vi finansierer, eier og drifter solcelleanlegg og batterier, slik at g\u00e5rdeiere og leietakere f\u00e5r gr\u00f8nnere og mer verdifulle bygg uten investering eller driftsansvar.\n Vi utvikler ogs\u00e5 v\u00e5r egen teknologi. SundayOS er v\u00e5r plattform for overv\u00e5king og brukes bla. til \u00e5 drifte Norges st\u00f8rste portef\u00f8lje av solcelleanlegg. Blant kundene v\u00e5re er NTE, Ragde, Eiendomsspar, KLP, NIAM, ORO, Logistea, Storebrand, REMA 1000 og Coop.\n Hvorfor vi trenger deg \n Portef\u00f8ljen vokser med flere prosjekter og flere megawatt hvert \u00e5r. Batterier gir b\u00e5de flere anlegg og mer komplekse anlegg \u00e5 drifte, og vi ser ogs\u00e5 mot nye markeder i Norden.\n SundayOS hjelper oss \u00e5 finne feil effektivt. \u00c5 f\u00e5 dem l\u00f8st krever fortsatt folk som f\u00f8lger opp med servicepartnerne og holder kunden oppdatert underveis. Det er den jobben vi trenger deg til.\n Du blir en del av Deployment & Operations teamet, som realiserer og drifter anleggene v\u00e5re, og rapporterer til COO. Teamet skal fortsatt v\u00e6re lite og effektivt, s\u00e5 vi ser etter en som hele tiden s\u00f8ker etter \u00e5 forbedre m\u00e5ten vi jobber p\u00e5.\n Dette blir du ansvarlig for \n Daglig oppf\u00f8lging av anleggene i portef\u00f8ljen, ogs\u00e5 p\u00e5 tvers av markeder\n F\u00f8rstelinje for kundene: driftsettelse, henvendelser, fakturasp\u00f8rsm\u00e5l, avvik og sp\u00f8rsm\u00e5l om SundayOS\n Oppf\u00f8lging av feil og avvik med kunder og leverand\u00f8rer til de er l\u00f8st\n Fast kontaktpunkt for servicepartnerne v\u00e5re, en rolle du f\u00e5r v\u00e6re med p\u00e5 \u00e5 bygge opp\n \u00c5rlige inspeksjoner: innhente tilbud, bestille og koordinere, g\u00e5 gjennom rapportene og s\u00f8rge for at avvikene blir utbedret\n Onboarding av nye kunder og anlegg, med kvalitetssikring av oppsett og fakturering\n Daglig oppf\u00f8lging av driftsavtalene vi har med anleggseiere\n Demo og gjennomgang av SundayOS for kundene\n Avlastning for Deployment n\u00e5r det trengs\n I tillegg vil du spille en viktig rolle i videreutviklingen av SundayOS, den ledende teknologiplattformen for styring og drift av solcelleanlegg, i tett samarbeid med utviklerteamet v\u00e5rt. Du m\u00e5les p\u00e5 det kundene merker: hvor forn\u00f8yde de er, hvor raskt feil blir l\u00f8st og hvor h\u00f8y oppetid anleggene har.\n Hvem vi ser etter \n Vi ser for oss at du har noen \u00e5rs erfaring fra drift eller service av tekniske anlegg, gjerne innen sol og/eller elektro. Du er vant til \u00e5 f\u00f8lge opp kunder og leverand\u00f8rer samtidig, og du gir deg ikke f\u00f8r en sak er lukket.\n Teknisk utdanning eller fagbrev, gjerne innen elektro\n God forst\u00e5else av hvordan et solcelleanlegg er bygget opp\n Erfaring med kundeoppf\u00f8lging og leverand\u00f8rstyring\n Strukturert, med oversikt over mange saker samtidig\n Trygg p\u00e5 digitale verkt\u00f8y og data, og interessert i \u00e5 gj\u00f8re dem bedre\n Godt norsk og engelsk, muntlig og skriftlig\n Erfaring med batterianlegg er et pluss.\n Vi tilbyr \n Stort ansvar fra f\u00f8rste dag og reell innflytelse p\u00e5 hvordan vi drifter anleggene\n Kort vei til teamet som utvikler SundayOS, slik at det du l\u00e6rer i driften blir til forbedringer i produktet\n Arbeidssted: Oslo\n \u00c5 bli en del av Sunday Power p\u00e5 dette tidspunktet er en fantastisk mulighet til \u00e5 v\u00e6re med p\u00e5 noe st\u00f8rre, sammen med et team av engasjerte mennesker. Rollen rapporterer til COO.",
+   "salary": "",
+   "apply_url": "https://sundaypower.teamtailor.com/jobs/8770434",
+   "company_meta": {
+    "size": "11-50",
+    "founded": "2021",
+    "website": "https://sundaypower.no/",
+    "about": "Sunday Power\u2019s mission is to accelerate solar power growth, put more renewable energy into the mix, and help the world decarbonize. The real estate industry stands for 40% of global CO2 emissions, and pressure is increasing on the industry to become greener and more sustainable. \r\n\r\nOur strategy is to offer property owners the easiest and most profitable way to greener buildings, and our business model enables us to give our customers all benefits of solar power \u2013 for free. We are developing tec",
+    "hub_url": "https://thehub.io/startups/sunday-power",
+    "market": "NO",
+    "expires": "2027-05-21"
+   },
+   "sources": [
+    "The Hub"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 30.7,
+   "reasons": [
+    "manager-level title",
+    "abroad, visa unknown",
+    "abroad (Oslo, Norway), JD silent on visa"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "b13da7e59260a52b"
+  }
+ ],
+ "rejects": {
+  "wrong_role": [
+   "Business Unit Head - US Accounting/Tax & Compliance - CA @ Perfect Placer",
+   "Brand Head - D2C Fashion @ HiringBlaze",
+   "QA Automation Head - Trade Finance Solutions @ Hy: Tech & Consulting",
+   "Head - Data Science - Machine Learning & Neural Networks @ HiringBlaze",
+   "International Trade & Business Development Manager - Agricultural Commodities @ Talentrendz",
+   "Head - Strategic Alliances - Supply Chain Tech/Digital Logistics @ HiringBlaze",
+   "Business Manager/Chief of Staff - AI Projects - Manufacturing @ Antrors HR Solutions",
+   "Head - Affiliate Marketing - Internet/Online @ Youth4 Talent Solutions",
+   "Head - Strategic & Partnership Alliances - XLRI/IIM/IIT @ Youth4 Talent Solutions",
+   "Head - Sales - General Trade @ Tyche Jobs Executive Search Consultants",
+   "Head - SEO - Internet/Online @ Youth4 Talent Solutions",
+   "HR Head - HR Leadership @ Hy: Tech & Consulting",
+   "Head - EHS - Industrial Conglomerate @ Perfect Placer",
+   "Business Development Manager - Renewable Energy & Infrastructure @ Consult Shekhar Pandey",
+   "Manager - Business Development - Government Sales - Water Treatment @ eHireo",
+   "Category Marketing Head - Electrical Products @ Symbiosis Management Consultants",
+   "Head - Commercial Finance @ Search Unicorn",
+   "State Head - HR @ Sudero",
+   "Head - Commercial - Steel/Construction/Manufacturing - CA @ Mantras2Success Consultants",
+   "Head - Industrial Relations - Manufacturing @ B2N Management Consulting (P)",
+   "Head - Legal & Compliance - BFSI @ Yugn",
+   "Head - Digital Marketing - Internet/Online @ Youth4 Talent Solutions",
+   "National Head - Litigation - Housing Finance @ GAP UP Consultants",
+   "Head - Corporate Interior Design @ TGP GROWTH PARTNERS LLP",
+   "Delivery Head - Data Science - Retail/Healthcare/Lifesciences @ JOBNOC",
+   "Group Head - Information Security & GRC @ Willware Technologies",
+   "Head - Talent Management & Leadership Development - Conglomerate @ Zallery",
+   "Unit Head - US Accounting Outsourcing Services - CA/CPA @ Perfect Placer",
+   "Regional Sales Head/Manager - IT Services & IT Solutions Firm - West Region @ Antrors HR Solutions",
+   "Flipspaces - General Manager/Assistant Vice President - Business Excellence - US Market - IIM/ISB/FMS/MDI @ Flipspaces",
+   "Deputy General Manager - Sales - IT Staffing @ Adecco Group",
+   "Godrej Industries - Senior Manager/Deputy General Manager - Strategic Sourcing @ Godrej Industries",
+   "JSW Global Business Solutions - Deputy General Manager - Indirect Taxation - CA @ JSW Steel",
+   "JSW Global Business Solutions - Senior Manager/Assistant General Manager - Payroll & Compliances @ JSW Steel",
+   "DP World - Deputy General Manager - Finance - Freight Forwarding @ Hindustan Ports",
+   "Welspun - Manager - General Ledger/Finance & Accounts - CA @ Welspun World",
+   "AGM/DGM - HR Business Partner - EdTech @ SJ RECRUITERS LENS LLP",
+   "General Manager - People & Culture - Real Estate/Construction @ WEN WOMENTECH PRIVATE LIMITED",
+   "Deputy General Manager - Human Resources - Manufacturing @ B2N Management Consulting (P)",
+   "National Sales Manager - General Trade - FMCG @ Search Unicorn",
+   "Assistant General Manager - Finance & Accounts - CA @ Antal International",
+   "General Manager - Financial Planning & Analysis - Airports @ Zallery",
+   "Senior Manager/Assistant General Manager - Payroll & Compliances @ Zallery",
+   "Assistant General Manager - Financial Planning & Analysis - Energy @ Zallery",
+   "Senior Manager/Manager - Procurement & Supply Chain - Textile/Home Furnishings @ Antrors HR Solutions",
+   "Digital Marketing Manager - US Market @ HiringBlaze",
+   "US Individual Tax Manager @ Continental HR Services",
+   "Senior Manager - Performance Marketing @ HiringBlaze",
+   "Senior Manager - Culture & People Operations @ TGP GROWTH PARTNERS LLP",
+   "Senior Manager - Corporate HR/M&A/Payroll Operations & Compliance @ Perfect Placer",
+   "Business Development Manager - Real Estate Finance - Builder Channel & DSA @ Skillventory",
+   "HR Business Partner - Domestic Sales  Vertical - Consumer Goods - IIM/XLRI/TISS/SPJain @ Yugn",
+   "Associate Director - HR Business Partnering & Learning and Development - Wealth Management Firm @ Wave HR Advisory",
+   "Manager - Performance Marketing - D2C Business @ Hirepedia",
+   "SaaS Sales Lead - Digital & Consumer Business @ Talent North",
+   "Engineering Manager - Life Sciences - Pharma @ HiringBlaze",
+   "Project Manager - Enterprise Software - Banking & Financial Services @ Hy: Tech & Consulting",
+   "Product Manager - AI Automation - Internet/Online/eCommerce @ The Talent Keepers",
+   "Product Manager - Payments & Core Ledger Systems - FinTech @ HiringBlaze",
+   "Manager - Key Accounts Management - IT Services @ Antrors HR Solutions",
+   "GTM Manager - Channel Partnerships & Outbound Sales - B2B SaaS @ HiringBlaze",
+   "Manager/Senior Manager - Civil Procurement Project - Construction/Real Estate @ MyndCrest Business Solutions",
+   "Manager - Costing @ Fact Personnel",
+   "Wealth Manager - NBFC @ Synergy HR Consultancy",
+   "Manager - Architect - Real Estate/Construction @ Zallery",
+   "Brand Manager - FMCG @ Tyche Jobs Executive Search Consultants",
+   "Manager - Internal Audit @ Skyleaf Consultants",
+   "Project Manager - IT Projects - Government/PSU @ Willware Technologies",
+   "Equity Advisory Manager - Broking @ Serving Skill",
+   "Manager - Strategic Partnerships - Healthcare @ Client of RIVR",
+   "HNI Relationship Manager - Wealth Management @ InnoQuest Consulting",
+   "Financial Reporting Manager - NBFC - CA @ Promaynov Advisory Services",
+   "Finance Manager - Direct & Indirect Tax - CA @ Kiya.ai",
+   "Operational Risk Manager - Banking & Financial Services @ GetHyr",
+   "National Credit Manager - Affordable Housing & LAP @ Allnet Business Solutions",
+   "AI Product Owner @ Bulwark Software Research",
+   "Solutions Architect - Data Engineering & AI - IT Services @ NS Global Corporation",
+   "Senior PLM Consultant - Digital Transformation & Digital Twin @ Nasugroup",
+   "Founding Engineer (DreamLever) - NY @ Scope Labs",
+   "Client Engagement & Solutions Lead @ Rightfoot",
+   "Head of HR Business Partner @ Mistral Ai",
+   "Head of EMEA HR and Strategic HR Business Partner @ Stoxx",
+   "Manager du p\u00f4le installation g\u00e9n\u00e9rale F/H @ EDF",
+   "Accounting Manager (General Ledger & Accounting Operations) @ Snorkel AI",
+   "General Ledger Accounting Manager @ Patreon",
+   "Head of Consumer Protection & Strategy @ Flex",
+   "Strategy & Operations Associate @ Apptronik",
+   "Stage de fin d'\u00e9tudes / Alternance - Sujet de stage : Industrie 5.0 et performance des op\u00e9rations, au c\u0153ur des strat\u00e9gies et des transformations des acteurs industriels. @ Wavestone",
+   "Strategy & Operations Associate (GTM) @ Setpoint",
+   "Internship Founders Associate to the Chief of Staff @ traide",
+   "Founding Account Executive (Founder's Office) @ Nooks",
+   "Founding Account Executive (Founder's Office) @ Nooks",
+   "Executive & Personal Assistant (Founders\u2019 Office) @ Cloudflare",
+   "Head of Revenue Operations @ Tome",
+   "Head of Finance Data Operations @ Lloyds",
+   "Head of Product Led Growth @ Re:Build Manufacturing",
+   "Stage Data Analyst / Transformation Digitale F/H @ EDF",
+   "STAGE - Assistant Transformation Environnementale des Fili\u00e8res (H/F) @ Herm\u00e8s",
+   "Principal of FP&A and Finance Transformation @ Elixirr",
+   "ETR - Responsable de la transformation num\u00e9rique @ Civils de la D\u00e9fense - Minist\u00e8re des Arm\u00e9es et des Anciens combattants",
+   "Head of Product @ Klarify",
+   "Operations @ ProvenMetal",
+   "General Interest @ FluxCap",
+   "Program Chief Engineer @ Quindar",
+   "Head of GTM @ David AI",
+   "Strategic Account Lead @ David AI",
+   "Business Development Representative @ Pirros",
+   "Product Strategy & Development Lead, New Verticals @ Clipboard",
+   "Strategic Fixer @ Clipboard",
+   "Strategic Fixer @ Clipboard",
+   "Strategic WFM Analyst @ Clipboard",
+   "Account Manager - East @ Curri",
+   "Strategy & Planning Manager @ Curri",
+   "Founder's Associate: Sales & Trading @ Selfin",
+   "Founding Product Marketing Manager @ Alex",
+   "Founding GTM @ Harbor",
+   "Industry Executive, Intel Community (AI Transformation) @ Databricks",
+   "Staff Defense Growth and Capture Manager @ Arc",
+   "Operations Support Specialist @ Anduril",
+   "Lead Analyst, Pricing Operations @ Anduril",
+   "Legal Operations Associate @ Anduril",
+   "Legal Operations Associate @ Anduril",
+   "Business Intelligence Manager II @ Instacart",
+   "Business Intelligence Manager II @ Instacart",
+   "People Operations Generalist (HR) @ Spruce Systems",
+   "Medical Director, Palliative Care @ Thyme Care",
+   "Program Operations Analyst @ Saronic",
+   "Manufacturing Operations Manager @ Anduril",
+   "GTM Operations & Agentic Workflows @ OpenAI",
+   "Growth Associate - MUC - FT - Lisa @ Lio",
+   "Lauch Producer, Business Marketing @ OpenAI",
+   "Senior Business Development Representative (BDR) - USA @ Rasa",
+   "Business Development Representative @ Protege",
+   "Business Development Rep, Enterprise, DACH @ Fivetran",
+   "Director of Supply Chain @ Anduril",
+   "Director of Supply Chain @ Anduril",
+   "Director, People Business Partner \u2013 AMER Field Sales @ Okta",
+   "B2B Partnerships, Business Development @ OpenAI",
+   "Enterprise Business Development @ Black Ore Technologies",
+   "Head of Mission Readiness, Connected Warfare @ Anduril",
+   "Head of AML/CTF - Ireland @ Stripe",
+   "Senior Manager, Commercial Market Strategy @ Saronic",
+   "Manager, Creative Strategy @ Reddit",
+   "Manager, Creative Strategy @ Reddit",
+   "Manager, Creative Strategy @ Reddit",
+   "Manager, Creative Strategy @ Reddit",
+   "Divison Operations, Business Associate @ Anduril",
+   "Divison Operations, Business Associate @ Anduril",
+   "Order Operations Associate (On-site - warehouse) @ Deel",
+   "Lead COMSEC Manager @ Anduril",
+   "Director of Supply Chain @ Podium Automation",
+   "People Operations Specialist (Payroll & Compensation ) @ Okta",
+   "Head of HR Business Partner @ Mistral",
+   "Program Manager, Manufacturing Operations @ Anduril",
+   "SMB New Business Account Executive @ Okta",
+   "Security Operations Center Analyst (Top Secret Clearance) @ Apex Space",
+   "Director of Cybersecurity @ Apex Space",
+   "Growth Analytics @ Base Power",
+   "Deployment Specialist (Field Operations) @ Base Power",
+   "Lead Partnerships & Insights Manager @ Reddit",
+   "People Business Partner @ Lyft",
+   "Growth Business Systems and Tooling Manager @ Saronic",
+   "Tax Operations Specialist @ Deel",
+   "Senior Growth & Strategy Operations Analyst @ Saronic",
+   "Strategy & Planning Lead @ Zipline",
+   "Certification Operations and Policy Program Manager @ OpenAI",
+   "Shipyard Facilities Operations & Asset Manager @ Saronic",
+   "Solutions Architect (Growth Accounts - All sectors) x 2 New Roles @ Databricks",
+   "Senior Solutions Architect (Growth Accounts - All sectors) x 2 New Roles @ Databricks",
+   "Growth Marketing @ Petual",
+   "Account Executive, Amer Platform (Growth Velocity) @ Stripe",
+   "Senior Medical Director, Oncology @ Thyme Care",
+   "Client Partner, New Business - Ads Solutions @ OpenAI",
+   "Director of Coding @ AKASA",
+   "Senior Business Administrative Associate @ Ultima Genomics",
+   "Manager, Revenue Enablement & Strategy [M3] @ Sourcegraph",
+   "Business Development, VIP Acquisition Lead @ Phantom",
+   "Director, International Growth @ Northwood Space",
+   "Senior SMB New Business Account Executive (West) @ Okta",
+   "Workplace Operations Coordinator @ Navan",
+   "US Tax Compliance and Operations Manager @ Volta",
+   "Senior Manager Tax Compliance Operations @ Volta",
+   "Ocean Operations Associate @ Flexport",
+   "Head of People @ BigHat Biosciences",
+   "Head of Content & Communities, US @ Jeeves",
+   "Enterprise New Business Account Executive @ Asana",
+   "Technical Enablement Business Partner @ Okta",
+   "Technical Enablement Business Partner @ Okta",
+   "Senior SMB New Business Account Executive (East/Central) @ Okta",
+   "Operations & Logistics Associate, Connected Warfare @ Anduril",
+   "Operations Associate, Milwaukee @ Lime",
+   "Product Manager, ChatGPT Business Growth @ OpenAI",
+   "Manufacturing Security Operations Manager @ Anduril",
+   "People Business Partner @ Senra Systems",
+   "Senior Program Manager, People Operations @ Anduril",
+   "Business Development Representative @ Databricks",
+   "Member Experience Operations, Training & Quality @ Base Power",
+   "Growth Product Manager (Shopping & Marketplace) @ Truemed",
+   "Director of Treasury @ Avalanche",
+   "Director of Marketing @ Labelbox"
+  ],
+  "location_blocked": [
+   "Head - Strategy & Operations - Banking @ Fynehand Consultants [Mumbai, Africa, Overseas/International] -> overseas listing on IIMJobs (agent spam pattern)",
+   "General Manager (KYC) @ Ontra [US] -> JD blocks: b, we are currently only hiring candidates based in the New York City m",
+   "AI Transformation Lead, Marketing @ Stripe [San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US] -> remote fenced to a non-India region",
+   "Provider Strategy and Operations Manager/Director @ Turquoise Health [Remote / San Diego, California, United States] -> JD blocks: d States. Turquoise does not sponsor employment visas (H",
+   "Regional Vice President, Payer Growth @ Omada Health [Remote, USA] -> remote fenced to a non-India region",
+   "Growth Strategy & Operations Manager @ Saronic [Austin, TX / Austin, Texas, United States] -> JD blocks: t residents (a.k.a. green card holders), and (3) c",
+   "Marketing Strategy & Operations Lead, Global Demand, Campaigns, Field Marketing @ Stripe [San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US] -> remote fenced to a non-India region",
+   "Associate Director, Business Development - Maneuver Dominance (International) @ Anduril [Washington, District of Columbia, United States] -> JD blocks: d DCS transactions, ITAR/EAR export licensin",
+   "Director, Commercial Growth @ Northwood Space [Torrance, CA / Los Angeles, CA, California, USA / Washington D.C. / Washington D.C., Washington D.C., USA] -> JD blocks: n Arms Regulations (ITAR) you must be a U.S.",
+   "Director, Strategic Growth @ Savvy Wealth [Remote - US] -> remote fenced to a non-India region",
+   "Director, Commercial Growth @ Northwood [Torrance, CA, Washington D.C.] -> JD blocks: n Arms Regulations (ITAR) you must be a U.S."
+  ],
+  "too_junior": [
+   "Sales Strategy & Operations @ Basis AI (4+ yrs)",
+   "Senior Growth Strategy & Operations Manager @ Talkiatry (2+ yrs)",
+   "Country Manager Belgium @ VoltaBack (2+ yrs)",
+   "Lifecycle Growth Lead @ Base Power (3+ yrs)",
+   "Strategy & Operations Manager - Brokerage @ Savvy Wealth (3+ yrs)",
+   "Strategy & Operations Manager - AI @ Savvy Wealth (2+ yrs)",
+   "Revenue Strategy & Operations Manager (Solutions Architects) @ Baseten (3+ yrs)",
+   "Revenue Strategy & Operations (AI Natives, AI Strategics, Labs) @ Baseten (3+ yrs)",
+   "Sales Strategy & Operations @ Basis (4+ yrs)"
+  ]
+ }
+}
