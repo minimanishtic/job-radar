@@ -1,0 +1,884 @@
+{
+ "runlog": {
+  "date": "2026-11-22",
+  "ran_at": "2026-11-22T07:12:12.546467+00:00",
+  "stats": {
+   "fetched": 577,
+   "too_old": 1,
+   "wrong_role": 481,
+   "location_blocked": 11,
+   "comp_below_floor": 18,
+   "too_junior": 5,
+   "cross_portal_dupes": 2,
+   "already_sent": 40,
+   "ai_reviewed": 0,
+   "today": 18,
+   "backlog": 1
+  },
+  "sources": [
+   {
+    "source": "hiring_cafe",
+    "fetched": 0,
+    "error": "ApifyError: memo23/apify-hiring-cafe-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor r",
+    "secs": 1
+   },
+   {
+    "source": "naukri",
+    "fetched": 268,
+    "error": "",
+    "secs": 131
+   },
+   {
+    "source": "iimjobs",
+    "fetched": 39,
+    "error": "",
+    "secs": 21
+   },
+   {
+    "source": "instahyre",
+    "fetched": 0,
+    "error": "ApifyError: getascraper/instahyre-jobs-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor",
+    "secs": 0
+   },
+   {
+    "source": "wellfound",
+    "fetched": 0,
+    "error": "ApifyError: memo23/wellfound-jobs-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor runs",
+    "secs": 0
+   },
+   {
+    "source": "builtin",
+    "fetched": 0,
+    "error": "ApifyError: solidcode/builtin-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor runs. Pl",
+    "secs": 0
+   },
+   {
+    "source": "wttj",
+    "fetched": 11,
+    "error": "",
+    "secs": 56
+   },
+   {
+    "source": "yc",
+    "fetched": 16,
+    "error": "",
+    "secs": 31
+   },
+   {
+    "source": "a16z",
+    "fetched": 196,
+    "error": "",
+    "secs": 117
+   },
+   {
+    "source": "remotive",
+    "fetched": 1,
+    "error": "",
+    "secs": 0
+   },
+   {
+    "source": "startup_jobs",
+    "fetched": 0,
+    "error": "RuntimeError: startup_jobs: all actor runs failed: shahidirfan/Startup-Jobs-Scraper: run 4AJ3MEbdwkzlT8cU2 ended FAILED | shahidirfan/Startup-Jobs-Scraper: run RbK4uYKHMhVBgNiJb ended FAILED | shahidirfan/Startup-J",
+    "secs": 11
+   },
+   {
+    "source": "ventureloop",
+    "fetched": 0,
+    "error": "RuntimeError: ventureloop: every request failed",
+    "secs": 16
+   },
+   {
+    "source": "startups_gallery",
+    "fetched": 34,
+    "error": "",
+    "secs": 25
+   },
+   {
+    "source": "thehub",
+    "fetched": 12,
+    "error": "",
+    "secs": 82
+   }
+  ],
+  "apify_usd": 0.165,
+  "apify_by_actor": {
+   "valig/naukri-jobs-scraper": 0.068,
+   "shahidirfan/Startup-Jobs-Scraper": 0.0002,
+   "clearpath/welcome-to-the-jungle-jobs-api": 0.0183,
+   "data_daemon/iimjobs-jobs-scraper": 0.079
+  },
+  "ai_tokens": {
+   "in": 0,
+   "out": 0,
+   "calls": 0
+  }
+ },
+ "today": [
+  {
+   "source": "Naukri",
+   "title": "Category Head",
+   "company": "Essence Hr Services",
+   "url": "https://www.naukri.com/job-listings-category-head-essence-hr-services-kolkata-10-to-20-years-211126015846",
+   "location": "Kolkata",
+   "remote": false,
+   "posted_at": "2026-11-21T12:12:05.527000+00:00",
+   "description": "Experience: 10-20 Yrs\nDevelop and implement comprehensive category management strategies to drive brand awareness, customer engagement, and revenue growth.\nAnalyze market trends, consumer insights and competitor's activities\nManage marketing budgets\nOversee P & L\nExperience in category management and brand development with strong skills in consumer insights and P&L management\nDevelop and implement category strategies, analyze market trends, manage marketing budgets, and oversee P&L\nSkills: Brand Management, Consumer Insights, Market Research, Category Management, Category Marketing, Brand Positioning, Brand Development, Brand Campaigns, PNL",
+   "salary": "\u20b930-35 LPA",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "FMCG",
+    "posted_by": "consultant",
+    "hiring_for": "A reputed packaged tea manufacturing company"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 77.6,
+   "reasons": [
+    "pay \u20b930-35 LPA"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "a5a9cbdcd6eb2293"
+  },
+  {
+   "source": "Naukri",
+   "title": "Business Head - FMCG",
+   "company": "Smartagro Farm Solutions",
+   "url": "https://www.naukri.com/job-listings-business-head-fmcg-smartagro-farm-solutions-madakasira-bangalore-rural-10-to-15-years-211126015436",
+   "location": "Madakasira, Bangalore Rural",
+   "remote": false,
+   "posted_at": "2026-11-21T11:41:24.963000+00:00",
+   "description": "Experience: 10-15 Yrs\nBusiness Head RootsDesi \n Milk, dairy products and wood-pressed oils \u2022 India and abroad \n Company: SmartAgro Farm Solutions Pvt. Ltd. (RootsDesi brand)\n Reports to: Chief Executive Officer\n Base: Bengaluru, with travel to our farm\n Experience: 10\u201315 years, 5+ in dairy or D2C food\n Markets: India: all products. Abroad: ghee and oils\n Type: Full-time, leadership\n Compensation: Industry standard, plus variable pay\n About RootsDesi \n Vision: Bringing pure, desi dairy and daily essentials, grown on our farms and made the way Grandma did, to every Indian home.\n Mission: We are on a mission to bring back the goodness our grandparents trusted. On our own farms we raise native Gir cows and feed them natural fodder grown with their own manure. This natural ecosystem gives us A2 milk, ghee, paneer and everyday desi groceries, made the way our grandparents made them, and delivered farm-fresh to Indian homes.\n Tagline: Just Pure Desi \u2014 made the way Grandma did.\n Today our customers are families who have visited the farm and the people they recommend. This role takes RootsDesi from there to homes across India and to Indian families abroad.\n What you will sell: A2 milk (daily delivery); bilona ghee, curd, buttermilk, lassi, paneer, colostrum milk, butter, khoa and sweets; groundnut, coconut, sesame and other wood-pressed oils. Ghee and oils are sold in India and abroad; fresh products in India only. More products will be added based on what customers ask for.\n Role summary \n Sell our milk, dairy products and wood-pressed oils across India, and our ghee and oils abroad, profitably, and build the team to run it. You report directly to the CEO.\n Your contribution \u2014 nine areas you own \n Area \n What you deliver \n Measured by \n Sales in India \n D2C (website, WhatsApp, subscriptions), quick-commerce, marketplaces, modern trade, and business customers: hotels, restaurants, caterers, institutions, retailers.\n Revenue growth, active customers, business customers, and the mix of direct and business sales.\n Sales abroad \n Ghee and oils: first export markets chosen with the CEO; export licences, labelling and lab certificates; importers, distributors or global e-commerce partners.\n Export markets opened, export orders and export margin.\n Profit, plan and cash \n Cost every product from milk to doorstep and set prices by product, channel and market; annual sales and profit plan agreed with the CEO and a monthly business review; credit limits for business customers, on-time collections and safe export payment terms.\n Margin by product and channel, plan versus actual, days to collect payment and overdue amount. A product scales only once it is profitable.\n Brand and marketing \n Content, performance marketing and community; our real farm, cows and team; new products added on customer demand, and those that do not sell paused.\n Cost to win a customer, new products live on schedule, reviews and rating.\n Customers and CRM \n Every customer and subscription in the CRM; service complaints (delivery, billing, subscriptions) resolved fast; customers asked what they want.\n Repeat purchase rate, subscription retention, service complaint resolution time.\n Delivery \n Daily cold-chain delivery for fresh dairy; dense routes that pay for themselves; ghee and oils shipped across India and abroad through partners.\n On-time delivery, cost per order, damage in transit.\n Milk supply and stock \n Demand planned with the farm and processing teams; outside A2 milk sourced and tested when needed; stock kept lean; no wastage of perishables \u2014 fresh products made only to confirmed orders.\n Milk available to plan, every lot tested, zero wastage of perishables, forecast accuracy.\n Quality and compliance \n Every batch tracked from milk to customer and a recall plan ready; product quality complaints acted on fast; an SOP for every activity; launch only with an FSSAI-checked label, shelf-life test and lab report; every claim within ASCI norms.\n Quality complaints per 1,000 orders, every batch traceable, SOP adherence in audits. Any compliance breach fails the quarter.\n Build the team \n Lead the existing milk delivery and sales staff; hire for sales, marketing, delivery, export and customer care; weekly reviews; every person accountable for full, on-time delivery.\n Key roles filled on time, team results against targets, retention.\n Critical: bring proof with numbers \n Speed and 100% execution \u2014 A plan delivered in full and on time\n People management \u2014 A team you built, and an under-performer you turned around\n Scalable sales and marketing channels in dairy or D2C food \u2014 Customers at start and at exit, and how you scaled\n P&L and pricing \u2014 A product or channel moved from loss to profit\n Repeat customers and subscriptions \u2014 Your retention rate, and what moved it\n Also required \n Cold-chain last-mile delivery \u2014 How you lowered cost per delivery\n Food export, ideally ghee or oils \u2014 Markets you opened\n FSSAI labelling and ASCI advertising norms \n Good to have \n Quick-commerce, marketplaces or global e-commerce.\n Business customers: hotels, restaurants, caterers, institutions, retail.\n Basics \n Graduate; MBA preferred.\n English and Hindi required; Kannada, Telugu or Tamil a plus.\n First 90 days \u2014 outcomes we expect \n Days \n Outcomes \n 1\u201330 Take charge \n Milk delivery and existing staff handed over; cost and margin known for every product; hiring plan agreed with the CEO; annual sales and profit plan agreed\n 31\u201360 Open channels \n Ghee and oils selling online in India; first business customers signed; CRM tracking every customer; first key hires made; credit limits and collections tracking live\n 61\u201390 Prove and plan \n Repeat orders growing; an SOP for every activity; batch tracking and complaint log live; fresh-dairy plan ready; export plan ready: first markets, licences, partners\n Detailed targets are shared with shortlisted candidates. \n Why join \n Own the P&L: run RootsDesi as your business, reporting directly to the CEO.\n Grow with the brand: help us bring pure desi food to every Indian home. Your role grows as we do.\n Rewarded for results: variable pay linked to business performance.\n10\u201315 years experience with 5+ in dairy or D2C food, expertise in cold-chain last-mile delivery, food export (ghee/oils), FSSAI labelling and ASCI norms, Graduate (MBA preferred)\nLead sales of milk, dairy products and oils across India and abroad, manage P&L and pricing, build and lead sales, marketing, delivery and export teams, ensure quality, compliance, and efficient cold-chain delivery\nIndustry standard compensation plus variable pay linked to performance\nSkills: Distribution Channel Sales, Channel Sales Management, Delivery Management, Logistics Operations, FMCG Operations, Dairy Sales, Supply Chain Operations, Logistics Management",
+   "salary": "\u20b920-25 LPA",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Food Processing (Dairy)"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 70.4,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "89f1e7942433e912"
+  },
+  {
+   "source": "Naukri",
+   "title": "Head of Business Development / BDM",
+   "company": "Talent Corner Hr Services",
+   "url": "https://www.naukri.com/job-listings-head-of-business-development-bdm-talent-corner-hr-services-bengaluru-india-united-arab-emirates-8-to-13-years-211126013999",
+   "location": "India, Bengaluru, United Arab Emirates",
+   "remote": null,
+   "posted_at": "2026-11-21T10:11:49.186000+00:00",
+   "description": "Experience: 8-13 Yrs\nPreferred candidate profile . - 5 to 10+ years of relevant experience* in business development,sales,client acquisition or growth within the AEC industry\n - *Prior work experience in an Architecture / AEC firm is mandatory\n5-10+ years in AEC business development with prior Architecture/AEC firm experience and strong BIM, VDC knowledge\nGenerate and manage new business targeting architects, developers, and design firms in India and international markets; build pipelines, prepare proposals, negotiate deals, and lead BD team\nSkills: BIM Modeler, Design Architecture, Business Development, International Projects",
+   "salary": "\u20b915-30 LPA",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Architecture / Interior Design",
+    "posted_by": "consultant"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 68.8,
+   "reasons": [
+    "sales/BD-led role",
+    "pay \u20b915-30 LPA"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "130b5049a1ec0c89"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "Head - Operations - Student Housing",
+   "company": "Ethiqual",
+   "url": "https://www.iimjobs.com/j/head-operations-student-housing-1747266",
+   "location": "Pune",
+   "remote": false,
+   "posted_at": "2026-11-21T12:10:35.733000+00:00",
+   "description": "Experience: 10-15 Yrs\nAbout the role:\n\nWe are looking for an experienced and dynamic Head - Operations to lead and manage end-to-end operations across its growing student housing portfolio. The role will be responsible for driving operational excellence, improving service quality, enhancing resident experience, managing large teams, controlling costs, and implementing scalable processes. The ideal candidate should have strong multi-property operations experience, excellent leadership skills, and a hands-on, execution-driven approach.\n\nKey Responsibilities:\n\n- Lead end-to-end operations across multiple properties.\n\n- Drive operational efficiency, service quality, and resident satisfaction.\n\n- Develop and implement SOPs, KPIs, and performance dashboards.\n\n- Lead and manage multi-location operations teams.\n\n- Monitor operational budgets and drive cost optimization.\n\n- Ensure compliance with safety, hygiene, and service standards.\n\n- Manage vendors and ensure timely service delivery.\n\n- Identify operational gaps and implement corrective actions.\n\n- Drive process improvements and technology-enabled automation.\n\n- Collaborate with Sales, Finance, HR, Technology, and Leadership teams.\n\n- Present operational performance reports and insights to management.\n\nCandidate Profile:\n\n- 10+ years of experience in Operations Management or a similar leadership role.\n\n- Experience in Student Housing, Co-Living, Hospitality, Hotels, Facilities Management, or Property Management.\n\n- Proven experience handling multiple properties or locations.\n\n- Strong team management and leadership capabilities.\n\n- Good understanding of SOPs, operational controls, and cost management.\n\n- Data-driven decision-making and problem-solving skills.\n\n- Excellent communication and stakeholder management abilities.\n\n- Strong execution orientation and ability to work in a fast-paced environment.\n\nKey Skills:\n\n- Operations Management - Multi-Property Operations - Team Leadership - SOP Development - Cost Optimization - Vendor Management - Resident Experience - Performance Management - Process Improvement - Stakeholder Management\nSkills: Operations, Operations Head, Facilities Management, Vendor Management",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "rating": 2.9,
+    "domain": "ethiqual.co.in",
+    "recruiter": "None (Recruitment Executive)",
+    "applicants": 11
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 67.2,
+   "reasons": [],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "9d52135d1c787aaf"
+  },
+  {
+   "source": "Naukri",
+   "title": "Regional Business Head",
+   "company": "DTDC Express",
+   "url": "https://www.naukri.com/job-listings-regional-business-head-dtdc-express-indore-10-to-12-years-201126023788",
+   "location": "Indore",
+   "remote": false,
+   "posted_at": "2026-11-20T10:55:15.161000+00:00",
+   "description": "Experience: 10-12 Yrs\nManage regional budgets,forecasts,and financial targets. . *Control operating expenses and ensure profitability for the region. . *Provide regular reports on financial performance to senior management. . *Analyze P&L statements and implement corrective actions as required. \nPreferred candidate profile\nBachelors in Business/Admin with 8-10 years in regional business management and sales leadership\nDevelop and execute regional strategies, lead sales operations, manage budgets, and oversee team performance\nSkills: Revenue Generation, Business Development, Business Growth, Business Operations, Sales Operations",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Courier / Logistics",
+    "rating": "3.7",
+    "reviews": "4033"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 66.4,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "637cdf750c91d55f"
+  },
+  {
+   "source": "Naukri",
+   "title": "Head Strategic Business Unit",
+   "company": "Eureka Forbes",
+   "url": "https://www.naukri.com/job-listings-head-strategic-business-unit-eureka-forbes-guwahati-10-to-12-years-201126021409",
+   "location": "Guwahati",
+   "remote": false,
+   "posted_at": "2026-11-20T09:47:38.338000+00:00",
+   "description": "Experience: 10-12 Yrs\nPreferred candidate profile . \nMinimum 10+ years of experience in B2C Sales / Direct Sales\nExperience in the Water Purifier industry or Consumer Durables sector will be preferred\nStrong experience in revenue management,business development and sales operations\n10+ years in B2C/direct sales with experience managing 60+ sales staff, preferably in Water Purifier or Consumer Durables\nLead large field sales teams, drive B2C revenue growth, manage sales operations, collections, training, and customer satisfaction\nSkills: Team Handling, FMCD, Distribution, Consumer Goods, Channel, Channel Distribution, Secondary, Primary Sales",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Consumer Electronics & Appliances",
+    "rating": "3.6",
+    "reviews": "2559"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 66.4,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "71e8da93067fca12"
+  },
+  {
+   "source": "Naukri",
+   "title": "Asst General Manager - Marketing",
+   "company": "HCT Sun India",
+   "url": "https://www.naukri.com/job-listings-asst-general-manager-marketing-hct-sun-india-navi-mumbai-5-to-10-years-201126026308",
+   "location": "Navi Mumbai",
+   "remote": false,
+   "posted_at": "2026-11-20T12:13:33.465000+00:00",
+   "description": "Experience: 5-10 Yrs\nLead marketing strategy, branding, digital campaigns, events, and team management. Drive lead generation, customer engagement, budget planning, agency coordination, and marketing ROI to strengthen brand presence in the Solar/Renewable Energy sector\nExperience in B2B marketing and Solar/Renewable Energy sector\nLead marketing strategy, branding, digital campaigns, events, team management, and budget planning\nSkills: Solar Project, Marketing Planning, Budget Management, Marketing Communication, B2B Marketing, Business Development and Marketing, Vendor Management, Customer Engagement, strongly execution-oriented, Marketing Management",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Power (Solar)",
+    "rating": "2.7",
+    "reviews": "21"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 66.4,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "6f3e0d31b9f9b708"
+  },
+  {
+   "source": "Naukri",
+   "title": "Sr Manager/ Asst  General Manager- Travel Desk",
+   "company": "Destinationhr",
+   "url": "https://www.naukri.com/job-listings-sr-manager-asst-general-manager-travel-desk-destinationhr-mumbai-mumbai-suburban-mumbai-all-areas-8-to-13-years-201126028444",
+   "location": "Mumbai, Mumbai Suburban, Mumbai (All Areas)",
+   "remote": false,
+   "posted_at": "2026-11-20T13:18:14.804000+00:00",
+   "description": "Experience: 8-13 Yrs\n* Male candidate preferred for operational flexibility and extended travel support requirements\n * Graduate in any discipline\n Exposure to pharma / manufacturing / corporate environment preferred\n 8-12 years of experience in corporate travel desk / travel management in a large organization\n8-12 years in corporate travel management with expertise in domestic/international travel coordination, visa processing, and vendor negotiation\nManage end-to-end corporate travel operations, ensure policy compliance, coordinate vendors, handle travel disruptions, and prepare travel MIS reports\nSkills: Travel Desk, Corporate Travel Management, vendor & Cost Management, MIS & Reporting, Travel Management, domestic & international travel coordination, Travel Arrangements",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Recruitment / Staffing"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 64.8,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "5d38e14b4cde75df"
+  },
+  {
+   "source": "Naukri",
+   "title": "EA To Chief Operating Officer",
+   "company": "Sun Pharma",
+   "url": "https://www.naukri.com/job-listings-ea-to-chief-operating-officer-sun-pharmaceutical-industries-ltd-mumbai-10-to-15-years-201126024635",
+   "location": "Mumbai",
+   "remote": false,
+   "posted_at": "2026-11-20T11:22:06.304000+00:00",
+   "description": "Experience: 10-15 Yrs\nNothing herein shall preclude the employer from changing these duties from time to time and assigning comparable duties or other duties commensurate with the experience and background of incumbent(s)\nIt is not designed to contain or be interpreted as a comprehensive inventory of all duties,responsibilities,and qualifications required of employees as assigned to this job\nGraduate with MBA preferred and 5+ years in consulting or general management\nSupport COO in strategic initiatives, planning, budgeting, business transformation, and lead special projects\nSkills: Pharmaceutical, Coo, Project Management, Operations Management, Analytical, Heading, GSP, Consulting, PNL Management, General Management, Business Strategy, Direct, Business Development, Budgeting, Strategic Planning, P, Marketing, Country Management, Operations, Management, VP, Operating, Gav",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Pharmaceutical & Life Sciences",
+    "rating": "4.0",
+    "reviews": "8676"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 63.2,
+   "reasons": [],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "c1547b70c4882a87"
+  },
+  {
+   "source": "Naukri",
+   "title": "Cluster Business Head LAP Sales- Jaipur",
+   "company": "Viksit Capital Pvt Ltd",
+   "url": "https://www.naukri.com/job-listings-cluster-business-head-lap-sales-jaipur-viksit-capital-pvt-ltd-jaipur-8-to-12-years-270426003669",
+   "location": "Jaipur",
+   "remote": false,
+   "posted_at": "2026-11-20T12:35:54.833000+00:00",
+   "description": "Experience: 8-12 Yrs\nPosition : Cluster Business Head \n Job Description : \n Responsible for overall Sales target achievement for the assigned area and branches \n Monitoring team's performance and motivating them to reach targets.\n Expertise in day-to- day operational work like loan disbursement & recovery mechanism\n Must be open to travelling. Regular branch visits to understand the ground pulse of both customers and employees. \n Maintain Overall portfolio and deliquency for assigned branches \n Maintain collection efficiency for the area \n Team Management & Productivity \n PDD management and document retrieval management \n Physical verification of customer business and property.\n Setting sales targets for individual reps and team as a whole.\n Coordinating with local advocate for property related reports.\n Coordinating with staff members for smooth flow of loan process.\n Reach the set targets by motivating staff in a right manner.\n Will be responsible for TAT for Customer Service /staff request closures and retention of the existing portfolio.\n Good knowledge of the local area\n Work Experience: \n Minimum experience of 8-12 years in LAP . Preferably from NBFC/ MSME sector \n Must have prior experience of managing a large team \n Educational Qualification: Any Graduate (10+2+3) & or Postgraduate.\n Desired Candidate Profile: \n Language Proficiency: Local Language + Hindi & Or English \n Ability to work in a fast-paced and dynamic environment. \n Good Communication skills with clarity of speech and thought \n Must have knowledge of local area, competitor knowledge/ updates\n Good at stakeholder management and engagement \n Must have a can do attitude and the willingness to learn and grow \n Position Type: Full time on rolls opportunity.\n8-12 years experience in LAP with NBFC/MSME background, graduate or postgraduate, expertise in loan disbursement and recovery, knowledge of local area and stakeholder management\nLead sales target achievement, monitor and motivate team, manage loan disbursement and recovery, conduct branch visits, maintain portfolio and delinquency, ensure collection efficiency, handle PDD and document retrieval, coordinate with advocates and staff, ensure TAT for customer service and retention\nSkills: NBFC, Microfinance, Secured Loan",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "NBFC (Micro Finance)",
+    "rating": "3.8",
+    "reviews": "205"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 57.6,
+   "reasons": [
+    "sales/BD-led role"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "c48b4719d68dae1a"
+  },
+  {
+   "source": "Naukri",
+   "title": "TechOps-CloudOps-AI-ML Platform Operations Manager",
+   "company": "EY",
+   "url": "https://www.naukri.com/job-listings-techops-cloudops-ai-ml-platform-operations-manager-ernst-young-kochi-10-to-14-years-211126502932",
+   "location": "Kochi",
+   "remote": false,
+   "posted_at": "2026-11-21T13:10:14+00:00",
+   "description": "Experience: 10-14 Yrs\nManage team capacity,shifts and on-call coverage,work allocation,cross-training,succession planning,demand forecasting,and operational readiness for new AI use cases.\nManage team capacity,shifts and on-call coverage,work allocation,cross-training,succession planning,demand forecasting,and operational readiness for new AI use cases.\nSkills: Development Manager, Troubleshooting, Analytics, Procurement, Consulting, microsoft, Risk management, Staffing, Operational risk, Service management",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Accounting / Auditing",
+    "rating": "3.3",
+    "reviews": "17299"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 52.2,
+   "reasons": [
+    "manager-level title"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "d5c3f065bb05af73"
+  },
+  {
+   "source": "Naukri",
+   "title": "Category Manager",
+   "company": "Hariom Mobile",
+   "url": "https://www.naukri.com/job-listings-category-manager-hariom-mobile-ahmedabad-rajkot-10-to-17-years-211126013480",
+   "location": "Ahmedabad, Rajkot",
+   "remote": false,
+   "posted_at": "2026-11-21T09:37:24.845000+00:00",
+   "description": "Experience: 10-17 Yrs\nRole & responsibilities \n Develop category strategies to achieve sales, revenue and profitability targets.\n Lead category planning, product assortment, pricing and margin management.\n Manage vendor relationships, brand partnerships and commercial negotiations.\n Monitor inventory, stock movement and overall category performance.\n Analyse market trends, competitor activities and business opportunities.\n Drive category growth through strategic planning and effective execution.\nExperience in category management with skills in product assortment and pricing strategy\nDevelop category strategies, manage vendor relationships, monitor inventory, and drive category growth\nSkills: Sales, Category Management",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Telecom / ISP",
+    "rating": "3.4",
+    "reviews": "47"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 50.6,
+   "reasons": [
+    "manager-level title"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "dce644a5ef4c8c67"
+  },
+  {
+   "source": "Naukri",
+   "title": "Retail Operations Manager",
+   "company": "Vijit Creations",
+   "url": "https://www.naukri.com/job-listings-retail-operations-manager-vijit-creations-agra-10-to-15-years-211126014128",
+   "location": "Agra",
+   "remote": null,
+   "posted_at": "2026-11-21T10:19:59.850000+00:00",
+   "description": "Experience: 10-15 Yrs\nMonitor key retail KPIs including Conversion,ATV,UPT,ASP,productivity,sell-through and store profitability,and drive corrective actions wherever required\nStrong experience in managing large multi-store retail operations,preferably 25+ stores\nExperience with leading EBO / multi-brand retail businesses preferred\nInterested candidates may apply with their updated CV\n10-15+ years in fashion/apparel retail managing 25+ stores, expertise in retail P&L and inventory management\nDrive sales targets, monitor retail KPIs, lead Cluster and Store Managers, implement action plans, coordinate cross-functional teams, and support new store openings\nSkills: Sales Operations, Retail Operations, Business Operations",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Textile & Apparel (Fashion)",
+    "rating": "3.7",
+    "reviews": "5"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 50.6,
+   "reasons": [
+    "manager-level title"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "b2b1c1e530470d5d"
+  },
+  {
+   "source": "Naukri",
+   "title": "Zonal Operations Manager",
+   "company": "Indira IVF",
+   "url": "https://www.naukri.com/job-listings-zonal-operations-manager-indira-ivf-hospital-pvt-ltd-udaipur-5-to-14-years-211126502004",
+   "location": "Udaipur",
+   "remote": false,
+   "posted_at": "2026-11-21T13:08:59+00:00",
+   "description": "Experience: 5-14 Yrs\nManage and oversee daily operations of multiple branches within a zone.\n Develop and implement strategies to improve operational efficiency and customer satisfaction.\n Lead and motivate teams to achieve business objectives and goals.\n Analyze performance metrics and provide feedback to improve operational excellence.\n Collaborate with cross-functional teams to drive business growth and expansion.\n Ensure compliance with company policies and procedures.\nDisclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.\nSkills: communication and interpersonal skills, compliance, customer satisfaction, daily operations, hospital, operations, operations management, operations manager, strategic thinking, team management",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Medical Services / Hospital",
+    "rating": "3.9",
+    "reviews": "1372"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 50.6,
+   "reasons": [
+    "manager-level title"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "d3807e9712e79ead"
+  },
+  {
+   "source": "Naukri",
+   "title": "Operations Manager",
+   "company": "Equafusion",
+   "url": "https://www.naukri.com/job-listings-operations-manager-equafusion-kanpur-8-to-12-years-211126502834",
+   "location": "Kanpur",
+   "remote": false,
+   "posted_at": "2026-11-21T13:10:04+00:00",
+   "description": "Experience: 8-12 Yrs\nProven leadership and management experience. Strong strategic planning and decision-making skills.\nProven leadership and management experience. Strong strategic planning and decision-making skills.\nSkills: Strategic planning, Digital marketing, Operations, Web development, Management, Sales",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "IT Services & Consulting"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 50.6,
+   "reasons": [
+    "manager-level title"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "69b1e609f0442df6"
+  },
+  {
+   "source": "Naukri",
+   "title": "Operations Manager",
+   "company": "Ecomex Infotech",
+   "url": "https://www.naukri.com/job-listings-operations-manager-ecomex-infotech-surat-5-to-10-years-031026006187",
+   "location": "Surat",
+   "remote": false,
+   "posted_at": "2026-11-20T08:50:56.010000+00:00",
+   "description": "Experience: 5-10 Yrs\nExperience: 5+ Years. Industry: Courier / Logistics / Logistics Tech / E-commerce / Fulfillment / Supply Chain. Department: Operations / Service & Operations. Employment Type: Full Time,Permanent. Role Category: Operations. Education: UG Any Graduate. \nTravel to operational locations,hubs,warehouses,and partner locations as required. \nRequired Skills & Experience\n5+ years in Operations/Logistics/E-commerce with expertise in pickup, transportation, sorting, last-mile delivery, RTO, NDR, and reverse logistics\nManage day-to-day logistics and operational activities, monitor KPIs, lead teams, coordinate with partners and internal teams, and improve service quality\nSkills: Operations, Logistics, E-commerce, Courier, Supply Chain",
+   "salary": "50,000",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Courier / Logistics"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 48.2,
+   "reasons": [
+    "manager-level title"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "b34867f23f15ac6f"
+  },
+  {
+   "source": "Naukri",
+   "title": "Senior Operations Manager",
+   "company": "NoBroker",
+   "url": "https://www.naukri.com/job-listings-senior-operations-manager-nobroker-bengaluru-7-to-12-years-201126024533",
+   "location": "Bengaluru",
+   "remote": false,
+   "posted_at": "2026-11-20T11:19:13.218000+00:00",
+   "description": "Experience: 7-12 Yrs\nDesired Candidate Profile. Bachelors degree in Engineering,Interior Design,Construction Management,Operations,or a related field. . 8 12 years of experience in project operations,residential interiors,turnkey execution,or construction management. \nExperience using project management tools,MIS dashboards,and operational reporting systems\nBachelor's degree in Engineering, Interior Design, or related field with 8-12 years managing large-scale residential interior projects and teams of 15-20\nManage end-to-end execution of 150-200 interior projects, lead operations team, ensure quality, cost control, timely delivery, and customer satisfaction\nSkills: Operations Management, Project Planning, Interior Execution, Project Management, Vendor Management, Service Delivery Management",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Real Estate",
+    "rating": "3.0",
+    "reviews": "3029"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 46.6,
+   "reasons": [
+    "manager-level title"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "7ecbb51f0a4b15e7"
+  },
+  {
+   "source": "Naukri",
+   "title": "Operations Manager",
+   "company": "Ibis Styles",
+   "url": "https://www.naukri.com/job-listings-operations-manager-accor-navi-mumbai-10-to-15-years-201126501984",
+   "location": "Navi Mumbai",
+   "remote": false,
+   "posted_at": "2026-11-20T10:21:49+00:00",
+   "description": "Experience: 10-15 Yrs\n. Graduate in Hotel Management or a relevant discipline from a recognised institute. . \nMinimum 10 years of experience in hotel operations,preferably in a branded hotel environment. . .\n. Graduate in Hotel Management or a relevant discipline from a recognised institute. . \nMinimum 10 years of experience in hotel operations,preferably in a branded hotel environment. . .\nSkills: communication and interpersonal skills, compliance, employee engagement, employee retention, fire safety, guest experience, guest feedback, guest satisfaction, guest service, hotel management, hotel operations, operating systems, operations",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Hotels & Restaurants",
+    "rating": "4.1",
+    "reviews": "15"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 46.6,
+   "reasons": [
+    "manager-level title"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "66d401dd3a462b0f"
+  }
+ ],
+ "backlog": [
+  {
+   "source": "Y Combinator",
+   "title": "Head of Growth",
+   "company": "Conviction",
+   "url": "https://www.ycombinator.com/companies/conviction/jobs/ukFOL1r-head-of-growth",
+   "location": "San Francisco, CA, US / Remote",
+   "remote": true,
+   "posted_at": "2026-11-20T20:10:56+00:00",
+   "description": "As Head of Growth, you will work directly with the founders to drive user acquisition, build our brand, and scale our growth strategy. You\u2019ll own influencer partnerships, content creation, paid campaigns, events, and community growth, turning creative ideas into measurable results.\n\nWhat You\u2019ll Do\n\n* Influencer &amp; Creator Partnerships \u2013 Source, recruit, and manage influencers across finance, technology, and AI; develop creative campaigns, negotiate partnerships, and track performance\n* UGC &amp; Content Creation \u2013 Develop viral video concepts, hooks, and scripts for TikTok, Instagram, YouTube Shorts, and X; manage UGC creators and produce original in-house content\n* Paid Social &amp; Growth Campaigns \u2013 Launch and optimize paid advertising campaigns across Meta, TikTok, Google, and other platforms, managing budgets, creative testing, and acquisition costs\n* Events &amp; Community Growth \u2013 Organize in-person and virtual hackathons, trading competitions, and community events; build partnerships with universities, trading communities, and creators\n* Growth Strategy &amp; Analytics \u2013 Own growth experiments from ideation to execution, track signups, activation, paid conversions, and acquisition costs, and scale high-performing channels\n\nQualifications &amp; Experience\n\n* Experience in growth marketing, user acquisition, social media, or influencer marketing\n* Strong understanding of TikTok, Instagram Reels, YouTube Shorts, X, and emerging social platforms\n* Experience sourcing influencers, negotiating partnerships, and managing UGC creators\n* Ability to develop compelling content ideas, viral hooks, and creative campaigns\n* Experience running paid advertising campaigns across Meta, TikTok, or Google\n* Strong analytical skills with experience tracking acquisition costs, conversion rates, and campaign performance\n* Experience organizing events, hackathons, or community-driven growth initiatives\n* Ability to independently execute multiple growth experiments and move quickly in a fast-paced startup environment\n* Creative, resourceful, and results-driven, with a focus on acquiring engaged users rather than vanity metrics\n\nPrevious experience growing a consumer fintech, AI, or technology startup, an existing network of influencers or creators, or familiarity with financial markets and retail trading communities is a plus, but not required.",
+   "salary": "$90K - $130K",
+   "apply_url": "https://www.workatastartup.com/jobs/124062",
+   "company_meta": {
+    "investors": "Y Combinator",
+    "batch": "S25",
+    "one_liner": "Agentic Trading Desk in Your Pocket",
+    "size": 3,
+    "industry": "Fintech, Crypto / Web3, Consumer Finance, AI, Stocks",
+    "visa": "Will sponsor",
+    "min_experience": "Any (new grads ok)",
+    "job_type": "Full-time",
+    "role": "Operations"
+   },
+   "sources": [
+    "Y Combinator"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 43.8,
+   "reasons": [
+    "pay $90K - $130K",
+    "abroad, visa unknown",
+    "abroad (San Francisco, CA, US / Remote), JD silent on visa"
+   ],
+   "family": "Growth",
+   "extra_links": {},
+   "key": "cfb4a113d70044b2"
+  }
+ ],
+ "rejects": {
+  "wrong_role": [
+   "Walk-in || Business Head @ BHUMIQ AI",
+   "Assistant Regional Business Head @ DTDC Express",
+   "Executive Assistant To Business Head @ The Indian Hume Pipe Co (IHP)",
+   "New Business Development Manager - Bangalore @ Delhivery",
+   "Business Unit Head (US Accounting, Tax & Compliance) @ Perfect Placers",
+   "Business Unit Head (US Accounting, Tax & Compliance) @ Perfect Placers",
+   "New Business Development Manager - Kolkata @ Delhivery",
+   "Business Development Manager @ MAX-HR-SOLUTIONS",
+   "Business Development Manager - Retail Stores @ Nilkamal",
+   "New Business Development Manager - Ahmedabad @ Delhivery",
+   "New Business Development Manager - Delhi NCR @ Delhivery",
+   "Business Development Manager- IT Staffing @ Intellics Global Services",
+   "Business Development Manager/ Client Success Partner @ APL Apollo Tubes",
+   "Business Development Manager @ NoBroker",
+   "Manager - Business Development @ JioHotstar",
+   "Business Development Manager @ Crisil",
+   "Business Development Manager @ AllHome Bharat Platform",
+   "Business Development Manager @ Essar Oil and Gas Limited",
+   "Business Development Manager @ Crisil",
+   "Sr Manager - Learning Services @ Schneider Electric",
+   "Sr Project Manager, Client Services AP @ Lighthouse",
+   "Senior Manager - Vulnerability Management Services - Workstation @ Pepsico",
+   "Category Buyer @ Thales",
+   "Manager/Senior Manager - Sales @ G4S",
+   "Senior Manager - Service Sales @ Schneider Electric",
+   "Sr Manager - Policy Owner Service @ Axis Max Life Insurance",
+   "Marketing and Omnichannel Excellence Manager @ Pfizer",
+   "Senior Manager- Commercial Clearance @ Tata Motors Global Services Limited",
+   "Sr. Manager/DGM - Strategic Sourcing @ Godrej Chemicals",
+   "Brand Marketing Manager at Andheri MIDC @ MALABAR GOLD & DIAMONDS",
+   "Professional Services Program Manager @ Palo Alto Networks",
+   "Resource Management Operations Support Professional @ Iqvia Biotech",
+   "Customer Service Associate Manager @ Accenture",
+   "Manager-Marketing, Zee TV @ Zee Entertainment Enterprises",
+   "Sr Manager - Business Consulting Risk - TMT - CNS - Risk @ EY",
+   "Sr Manager - TAX - National - TAX - ITTS - Advisory @ EY",
+   "Sr Manager - TAX - National - TAX - ITTS - Advisory @ EY",
+   "Sr Events Manager, New Verticals & Growth @ Thomson Reuters",
+   "Sr. Manager - Human Resources @ ArcelorMittal Nippon Steel (AM/NS)",
+   "Accounts Head  (Manager / Sr. Manager Cadre ) @ Vali Recruiters Ahmedabad",
+   "Gift Cards - Sr Manager - Brand EMI & Subvention @ Paytm",
+   "Senior Manager (HR Business Partner  HRBP) @ 2coms",
+   "Sr Manager Medical Affairs @ Baxter",
+   "Sr Manager, Human Resources @ Baxter",
+   "Senior Manager - Sales @ Schneider Electric",
+   "ADN-Senior Manager @ EY",
+   "Business Execution Senior Manager @ Wells Fargo",
+   "Senior Manager-Transportation Risk & Compliance - Bangalore @ Amazon",
+   "Marketing Capabilities Manager, India @ Pepsico",
+   "Assistant General Manager - Sales @ NoBroker",
+   "Assistant General Manager @ C&S Electric",
+   "Assistant General Manager/Senior Manager - Business Development @ Dusters Total Solutions Services (DTSS)",
+   "Manager/ Deputy General Manager - R&D @ Job Excel",
+   "Manager/ Deputy General Manager - R&D @ Job Excel",
+   "Manager/ Deputy General Manager - R&D @ Job Excel",
+   "Manager/ Deputy General Manager - R&D @ Job Excel",
+   "Manager/ Deputy General Manager - R&D @ Job Excel",
+   "Assistant General Manager- Solar PV Design & Execution @ Greeshma Solar Energy",
+   "General Manager - Accounts & Finance @ S and P Feeds Pvt. Ltd.",
+   "Assistant General Manager @ Convate Consultancy Services",
+   "Assistant General Manager @ VTrust Group of Companies",
+   "Senior Manager/ Assistant General Manager - Technical BD @ Rane Group",
+   "Walk-in || Assistant General Manager - NHAI Projects @ Kousic  Co",
+   "Assistant General Manager Finance @ Crown Hr Services",
+   "Senior Manager / General Manager (Internal Audit) @ Nirala Infratech",
+   "General Manager - Finance & Accounts - Pharma Co. - Mumbai @ HRD House",
+   "Finance Head-General Manager @ Decorpot",
+   "Assistant General Manager Projects - Bangalore @ F&F Consulting Services",
+   "Sr Analyst I Business Operations / RR-0409796 @ DXC Technology",
+   "Regional Air Fleet & Network Manager (Operations) @ DHL Supply Chain",
+   "Deputy Manager - OFR Export Operations @ DHL Supply Chain",
+   "Procure To Pay Operations Assoc Manager @ Accenture",
+   "Delivery Operations Associate Manager @ Accenture",
+   "Manager- Last Mile Operations (Bangalore) @ Delhivery",
+   "Assistant Manager - Sell Out Operations @ Voltas",
+   "Delivery Operations Associate Manager @ Accenture",
+   "Delivery Operations Associate Manager @ Accenture",
+   "Delivery Operations Associate Manager @ Accenture",
+   "Delivery Operations Associate Manager @ Accenture",
+   "Urgent Hiring For Assistant Manager US Healthcare RCM Operations @ QL Infotech",
+   "Cluster Business Manager Business Banking @ AU Small Finance Bank",
+   "Branch Operations and Service Manager Branch Banking @ AU Small Finance Bank",
+   "Plant Head And Operations Manager/Sonipat Rai @ Dabs India",
+   "Manager/ Sr Manager-Operations @ Arinna Lifesciences (a subsidiary of Rubicon Research Limited, NSE/BSE listed)",
+   "Manager - FP&A (US Business Finance) @ Bahwan CyberTek",
+   "Business Controlling - Financial reporting - Revenue Management @ Siemens",
+   "National Sales Manager Chiller Rental Business Pan India @ Sudhir Power",
+   "Head Psychology @ Tpc Hr Advisory Services",
+   "Public Relation Head @ Axis Placement Consulting",
+   "NPD Engineer-Machining | CNC, VMC, Grinding ,Sliding Head - Shivane @ Shriniwas Placement Consultants",
+   "Head - Personal Loans @ Finkurve",
+   "Sr Deal Strategy & Operations Analyst @ Seismic Technologies",
+   "Accounts Officer @ Geotech Infoservices",
+   "Area Sales Manager @ Euro India Fresh Foods",
+   "Business Analyst - Parameter Set up @ Mizuho Global Services",
+   "DevOps Engineer with LoanIQ @ Luxoft",
+   "ICON Payments Professional @ CGI",
+   "ML Optimization Engineer @ Optum",
+   "Product Manager - Compliance & Risk @ Kotak Mahindra Bank",
+   "CRM Techno-functional Lead @ Deepak Nitrite",
+   "Manager/Assistant Manager - Cytogenetics (6 days Working from Office) @ Revvity Healthcare",
+   "Internal Auditor @ Man Industries",
+   "Devops Architect @ Gravitas Technology",
+   "Cloud Architect @ Gravitas Technology",
+   "City Head Sales @ NoBroker",
+   "Area Collection Manager ACM Ahmedabad @ Manba Finance",
+   "Technical Product Manager @ Optum",
+   "Unit Manager - Tech Transformation/Senior Unit Manager @ Bajaj Finance",
+   "Senior Project Consultant - Business Consulting PI - TMT - CNS - BC @ EY",
+   "Senior Project Consultant - Business Consulting PI - FINANCE @ EY",
+   "CS Data Foundations and Operations Data Analyst and Architect @ Hoffmann La Roche",
+   "ASM Professional @ IIFL Home Finance",
+   "Senior - Presales Professional @ LeadSquared",
+   "Deputy Manager - Diagnostic Partnership || Gurgaon @ TATA 1 MG",
+   "Shift Superintendent - Potline, Commissioning, BALCO @ Vedanta",
+   "Manager @ EY",
+   "Operations Lead (Premium Property management client) @ Jones Lang LaSalle (JLL)",
+   "Senior Staff Consultant (Ecommerce Product Manager) @ Nagarro",
+   "Technical Sales Manager @ Ideas Design Solutions (p) Ltd",
+   "Engineer - Digitalization @ Renesas",
+   "Software Asset Management-Senior Associate Procurement @ Carelon Global Solutions",
+   "Java -Team Lead II-BF-40523-75590-2-JR210191 @ Carelon Global Solutions",
+   "Senior Executive Assistant- CEO Office @ Amba Panel India",
+   "Operation Head @ Shri Lakshmi Steel Suppliers",
+   "Operations Head and Manager - New Delhi @ Lifenity Health Ltd.",
+   "Branch Operations Head - Chennai, Vellore & Cuddalore @ Axis Bank",
+   "Head of Operation - Digital Lending @ Think People Solutions",
+   "Manager Operations @ BCD Travel",
+   "Manager ? CHA Operations @ Ryan Logitech",
+   "Operations Head Overseas Education/Study Abroad - Australia Market @ Logicunlock Solutions",
+   "Manager-Order Operations @ Mappy Global Resources",
+   "Area Sales Manager @ MYK LATICRETE",
+   "Consultant, PACS - Digital and Internal Communications @ Hindustan Coca Cola Beverages (HCCB)",
+   "Senior Field Sales Executive @ NASIB GROUP OF INDUSTRIES LTD",
+   "Branch Manager (Location: Patna) @ Nilkamal",
+   "SALES OFFICER - Ballia @ Himalaya Wellness",
+   "AVP, EQ @ Barclays",
+   "Human Resource Recruiter @ Acaipl Investment & Financial Services",
+   "Manager - Executive Presentations & Communications - Andheri (Marol) @ DC Forte India",
+   "Head of Ecommerce & Growth @ Big Brand Theory",
+   "Business Development Manager - B2B Sales @ Growth Heist",
+   "Sales Manager Product & Channel Growth Manager @ Techextensor",
+   "Manager - Growth & Excellence @ Bata",
+   "Career Growth Consultant - Work from Home @ IPI Technolab",
+   "EdTech marketing and growth officer (Part-time, Equity only) @ PD Consulting",
+   "Sr Manager, Growth Marketing @ Sarvam",
+   "Growth Marketing Lead (AI-First) @ Marcopolo Learning",
+   "Marketplace Growth Manager B2B Ecommerce Platform Mobility German MNC @ Valuable Consulting And Technologies",
+   "Growth Marketing Manager : Demand Generation @ Artizent",
+   "JD For Controller (IT Services / MSP Clients) @ Dg Growth Ventures",
+   "Primary English Teacher @ K12 Techno Services",
+   "Primary Mathematics Teacher @ K12 Techno Services",
+   "Sales Manager @ F+ Healthcare",
+   "Planning Manager @ Sadbhav Futuretech",
+   "Sr Program Manager, Tech - Program Management (Tech) @ Uber",
+   "Oracle Fusion Finance Consultant @ Infosys",
+   "Oracle Risk Management Cloud Consultant @ Infosys",
+   "Senior SCM Data Excellence Specialist @ Hitachi Energy",
+   "MTS Project Manager @ Hitachi Energy",
+   "Business Development Manager @ Vrata Tech Solutions",
+   "Business Development Manager/ Client Success Partner @ APL Apollo Tubes",
+   "Sr Manager - Business Development @ Schneider Electric",
+   "Country Development Manager @ Sofomation Energy",
+   "Business Development Manager- Quantitive Market Research-PL @ Iassess Consultants",
+   "Senior Manager - Business Development - Treasury, Risk & Compliance @ Acies Consulting",
+   "Business Development Manager - IT Staffing @ Habilelabs",
+   "VS01777 - Business Development Manager @ E4 Software Services",
+   "Business Development Manager @ Palm Grove Beach Hotels",
+   "Business Development Manager @ E4 Software Services",
+   "Business Development Manager @ Babaji Shivram Clearing & Carriers",
+   "Retail Business Development Manager @ Bean Hr Consulting",
+   "Sr Business Development Manager @ Elsevier",
+   "Business Development Manager @ Befree Business",
+   "Business Development Manager @ Hireginie Talent Cloud",
+   "Business Development Manager @ Careervitablr",
+   "Business Development Manager @ Bharat IT Services",
+   "Business Development Manager @ CIEL HR",
+   "Fullstack Developer AI Transformation @ Novotree Minds Consulting",
+   "Commercial Hub Manager @ Probe Information Services",
+   "HR transformation with AI Adoption @ Iitjobs Inc.",
+   "Senior Procurement Executive @ Jones Lang LaSalle (JLL)",
+   "Data Analytics & Ai Architect @ Sandvik Coromant",
+   "Leader, Marketing Production and Operations @ Principal Financial Group",
+   "Shift engineer @ Jones Lang LaSalle (JLL)",
+   "IT Analyst Technical Infrastructure @ Caterpillar Inc",
+   "Media Measurement Sr Product Owner @ Hindustan Unilever (HUL)",
+   "Expert Manager, Platform Engineering @ Bain",
+   "Expert Manager, Platform Engineering @ Bain",
+   "Expert Manager, Platform Engineering @ Bain",
+   "HR Data Analyst @ Segula Technologies",
+   "IT Analyst Technical Infrastructure @ Caterpillar Inc",
+   "Platform Architect - ServiceNow @ Kone",
+   "Senior UiPath Test Automation Developer @ Luxoft",
+   "Senior QA Engineer Automation (Java/Selenium) @ Luxoft",
+   "SAP Data Management Consultant @ Hitachi Energy",
+   "Lead Program Manager, Finance Transformation @ Veeam Software",
+   "I&P - GN - SONG - AI & Data - Marketing - MMM GCP - Consultant @ Accenture",
+   "Data Implementation Manager @ Kyndryl",
+   "RC - REGULATORY COMPLIANCE - CSV - SAP Validation - Sr Professional @ EY",
+   "Service Management Platform Transformation Lead @ Hogarth Worldwide"
+  ],
+  "location_blocked": [
+   "Head Business Development @ Talent Corner Hr Services [India, United States (USA), Bengaluru] -> overseas listing on Naukri (agent spam pattern)",
+   "AI Transformation Lead, Marketing @ Stripe [San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US] -> remote fenced to a non-India region",
+   "Provider Strategy and Operations Manager/Director @ Turquoise Health [Remote / San Diego, California, United States] -> JD blocks: d States. Turquoise does not sponsor employment visas (H",
+   "Regional Vice President, Payer Growth @ Omada Health [Remote, USA] -> remote fenced to a non-India region",
+   "Growth Strategy & Operations Manager @ Saronic [Austin, TX / Austin, Texas, United States] -> JD blocks: t residents (a.k.a. green card holders), and (3) c",
+   "Marketing Strategy & Operations Lead, Global Demand, Campaigns, Field Marketing @ Stripe [San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US] -> remote fenced to a non-India region",
+   "Associate Director, Business Development - Maneuver Dominance (International) @ Anduril [Washington, District of Columbia, United States] -> JD blocks: d DCS transactions, ITAR/EAR export licensin",
+   "Director, Commercial Growth @ Northwood Space [Torrance, CA / Los Angeles, CA, California, USA / Washington D.C. / Washington D.C., Washington D.C., USA] -> JD blocks: n Arms Regulations (ITAR) you must be a U.S.",
+   "Chief of Staff @ Sunrise Robotics [CET +/- 3] -> remote fenced to a non-India region",
+   "Head of Operations @ Ngrok [San Francisco, CA] -> JD blocks: sorship Candidates must be based in the US and authoriz",
+   "Director, Strategic Growth @ Savvy Wealth [Remote - US] -> remote fenced to a non-India region"
+  ],
+  "comp_below_floor": [
+   "Sales & Business Head- (FMCG & Telecom) @ R.K Associates & Hoteliers [\u20b911-15 LPA]",
+   "Head Business Development @ Motm Technologies [\u20b99.5-13 LPA]",
+   "Sales Business Head (FMCG & Telecom) @ R.K Associates & Hoteliers [\u20b913-18 LPA]",
+   "Business Head @ VM Placement Solutions [\u20b912-18 LPA]",
+   "Business HEAD - SDLG @ Rajat Equipments [\u20b96.5-12 LPA]",
+   "General Manager @ Shree Sai Construction Co [\u20b960,000-1.25 LPA]",
+   "General Manager Sales @ G4S [\u20b914-18 LPA]",
+   "General Manager Service @ Sodexo [\u20b97-9 LPA]",
+   "General Manager Operations - HVAC @ Azure Systems [\u20b99-14 LPA]",
+   "Cinema General Manager @ Miraj Group [\u20b910-12 LPA]",
+   "Chief General Manager Sales - Nexa @ Premsons Motor Udyog [\u20b915-20 LPA]",
+   "General Manager Sales @ Unique Builders [\u20b99-14 LPA]",
+   "Head Operations @ GVK Emergency Management and Research Institute (GVK EMRI) [\u20b96-12 LPA]",
+   "Head Operations @ Hycoat Systems Pvt Ltd,Sawardari ,Chakan Pune. [\u20b97-9 LPA]",
+   "Operations Manager @ V4U Hr Solutions Bangalore [\u20b94-5 LPA]",
+   "Operations Manager @ Machine House [\u20b93-6 LPA]",
+   "Operations Manager @ Crown Veterinary Services [\u20b98-12 LPA]",
+   "Operations Manager @ Mcube Placements [\u20b93-5 LPA]"
+  ],
+  "too_junior": [
+   "Securities Operations Manager @ Wells Fargo (2+ yrs)",
+   "Operations Manager @ Adecco India (3+ yrs)",
+   "Growth Lead - Retention & LTV @ HR LOBBY (4+ yrs)",
+   "Strategy & Operations Manager - Brokerage @ Savvy Wealth (3+ yrs)",
+   "Strategy & Operations Manager - AI @ Savvy Wealth (2+ yrs)"
+  ]
+ }
+}
