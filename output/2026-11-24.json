@@ -1,0 +1,1199 @@
+{
+ "runlog": {
+  "date": "2026-11-24",
+  "ran_at": "2026-11-24T10:12:12.673192+00:00",
+  "stats": {
+   "fetched": 413,
+   "too_old": 2,
+   "comp_below_floor": 21,
+   "wrong_role": 326,
+   "too_junior": 7,
+   "location_blocked": 1,
+   "cross_portal_dupes": 4,
+   "already_sent": 22,
+   "ai_reviewed": 0,
+   "today": 28,
+   "backlog": 2
+  },
+  "sources": [
+   {
+    "source": "hiring_cafe",
+    "fetched": 0,
+    "error": "ApifyError: memo23/apify-hiring-cafe-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor r",
+    "secs": 0
+   },
+   {
+    "source": "naukri",
+    "fetched": 265,
+    "error": "",
+    "secs": 128
+   },
+   {
+    "source": "iimjobs",
+    "fetched": 0,
+    "error": "ApifyError: data_daemon/iimjobs-jobs-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor r",
+    "secs": 0
+   },
+   {
+    "source": "instahyre",
+    "fetched": 0,
+    "error": "ApifyError: getascraper/instahyre-jobs-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor",
+    "secs": 0
+   },
+   {
+    "source": "wellfound",
+    "fetched": 0,
+    "error": "",
+    "secs": 41
+   },
+   {
+    "source": "builtin",
+    "fetched": 0,
+    "error": "ApifyError: solidcode/builtin-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor runs. Pl",
+    "secs": 0
+   },
+   {
+    "source": "wttj",
+    "fetched": 5,
+    "error": "",
+    "secs": 23
+   },
+   {
+    "source": "yc",
+    "fetched": 6,
+    "error": "",
+    "secs": 23
+   },
+   {
+    "source": "a16z",
+    "fetched": 116,
+    "error": "",
+    "secs": 75
+   },
+   {
+    "source": "remotive",
+    "fetched": 0,
+    "error": "",
+    "secs": 0
+   },
+   {
+    "source": "startup_jobs",
+    "fetched": 0,
+    "error": "RuntimeError: startup_jobs: all actor runs failed: shahidirfan/Startup-Jobs-Scraper: start failed 502 <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center> | shahidirfan/Startup-Jobs-Scraper: run od",
+    "secs": 21
+   },
+   {
+    "source": "ventureloop",
+    "fetched": 0,
+    "error": "RuntimeError: ventureloop: every request failed",
+    "secs": 16
+   },
+   {
+    "source": "startups_gallery",
+    "fetched": 21,
+    "error": "",
+    "secs": 14
+   },
+   {
+    "source": "thehub",
+    "fetched": 0,
+    "error": "",
+    "secs": 74
+   }
+  ],
+  "apify_usd": 0.032,
+  "apify_by_actor": {
+   "shahidirfan/Startup-Jobs-Scraper": 0.0003,
+   "valig/naukri-jobs-scraper": 0.012,
+   "clearpath/welcome-to-the-jungle-jobs-api": 0.0001,
+   "memo23/wellfound-jobs-scraper": 0.02
+  },
+  "ai_tokens": {
+   "in": 0,
+   "out": 0,
+   "calls": 0
+  }
+ },
+ "today": [
+  {
+   "source": "Naukri",
+   "title": "Deputy General Manager",
+   "company": "Paytm",
+   "url": "https://www.naukri.com/job-listings-deputy-general-manager-paytm-noida-8-to-10-years-241126015635",
+   "location": "Noida",
+   "remote": false,
+   "posted_at": "2026-11-24T07:01:44.285000+00:00",
+   "description": "Experience: 8-10 Yrs\n8+ years of experience in end-to-end contract management having experience in an in-house legal team (preferably with a fintech,IT/ ITES or similar sector company)\n Proficient with MS Word / MS Office\nAttention to detail,good drafting and analytical skills\n8+ years in end-to-end contract management, fintech/ITES experience preferred, strong legal acumen and drafting skills\nDraft, review, negotiate contracts; resolve contractual issues; provide legal support on business models and compliance; collaborate with cross-functional teams\nSkills: Legal Contract, Contract Drafting, Contract Negotiations",
+   "salary": "\u20b935-40 LPA",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Financial Services",
+    "rating": "3.2",
+    "reviews": "10646"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 77.6,
+   "reasons": [
+    "pay \u20b935-40 LPA"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "6afd1edbea5f0af0"
+  },
+  {
+   "source": "Naukri",
+   "title": "Business Head IFA Distribution",
+   "company": "Intellectual Capital Hr Consulting",
+   "url": "https://www.naukri.com/job-listings-business-head-ifa-distribution-intellectual-capital-hr-consulting-mumbai-all-areas-10-to-20-years-241126014967",
+   "location": "Mumbai (All Areas)",
+   "remote": false,
+   "posted_at": "2026-11-24T06:44:28.812000+00:00",
+   "description": "Experience: 10-20 Yrs\nCandidate Profile: . 15+ years of experience in financial services,wealth management or mutual fund distribution\nProven experience in building and scaling IFA / MFD distribution businesses\nExperience managing large teams and senior industry relationships\n15+ years in financial services with expertise in IFA/MFD distribution and P&L ownership\nLead business strategy, grow IFA/MFD network, drive AUM and revenue, manage teams and operations\nSkills: Ifa Sales, Ifa Channel",
+   "salary": "\u20b930-40 LPA",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Miscellaneous",
+    "posted_by": "consultant",
+    "hiring_for": "Intellectual capital HR consulting Pvt Ltd"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 76.0,
+   "reasons": [
+    "pay \u20b930-40 LPA"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "4cfcb75973da2cf9"
+  },
+  {
+   "source": "Naukri",
+   "title": "Head Operations",
+   "company": "Bejobbed Incorporation",
+   "url": "https://www.naukri.com/job-listings-head-operations-bejobbed-incorporation-tumakuru-10-to-20-years-231126022440",
+   "location": "Tumakuru",
+   "remote": false,
+   "posted_at": "2026-11-23T12:46:51.958000+00:00",
+   "description": "Experience: 10-20 Yrs\nVP \u2013 Operations & Engineering will take end-to-end ownership of multi-plant manufacturing across our 4 FIBC and 1 Container Liner plants in Tumakuru, Karnatka\u2022Education (Mandatory): B.E. / B.Tech in Engineering (Polymer, Plastics, Textile, Chemical, Mechanical, or Production) AND a full-time MBA \n\u2022Experience: ~15\u201320 years\nB.E./B.Tech in Polymer, Plastics, Textile, Chemical, Mechanical, or Production Engineering with full-time MBA and 15\u201320 years experience\nEnd-to-end ownership of multi-plant manufacturing across 4 FIBC and 1 Container Liner plants in Tumakuru, Karnataka\nSkills: Factory Operations, Plant Operations",
+   "salary": "\u20b950-60 LPA",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Packaging & Containers",
+    "posted_by": "consultant",
+    "hiring_for": "Fast-growing global manufacturer of Flexible Intermediate Bulk Containers"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 76.0,
+   "reasons": [
+    "pay \u20b950-60 LPA"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "d95a0c07f6a5bf1f"
+  },
+  {
+   "source": "Naukri",
+   "title": "Category Head",
+   "company": "Dainik Bhaskar Group",
+   "url": "https://www.naukri.com/job-listings-category-head-dainik-bhaskar-group-raipur-7-to-12-years-120826023735",
+   "location": "Raipur",
+   "remote": false,
+   "posted_at": "2026-11-24T09:39:58.601000+00:00",
+   "description": "Experience: 7-12 Yrs\nGraduate in any discipline / MBA in Marketing / Sales / Business Development preferred.\nGraduate or MBA in Marketing/Sales with expertise in print and digital advertising sales\nLead and manage sales team, achieve revenue targets, develop client relationships, and drive category growth through market intelligence and integrated media solutions\nSkills: Space Selling, B2B, Category Management",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Printing & Publishing",
+    "rating": "4.0",
+    "reviews": "1683"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 70.4,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "92c2eec5282bb9de"
+  },
+  {
+   "source": "Naukri",
+   "title": "Category Head-Energy Drinks-(Africa)",
+   "company": "Experia Services",
+   "url": "https://www.naukri.com/job-listings-category-head-energy-drinks-africa-experia-services-central-african-republic-8-to-12-years-231126026135",
+   "location": "Central African Republic",
+   "remote": false,
+   "posted_at": "2026-11-23T17:05:59.763000+00:00",
+   "description": "Experience: 8-12 Yrs\n8 12 years FMCG experience,preferably Energy Drinks / CSDs\n8\u201312 years FMCG experience with expertise in Category/Brand Management, P&L, innovation, pricing, and marketing\nOwn category P&L, drive brand strategy and innovation, lead consumer insights and portfolio growth, align sales and cross-functional teams, track competition and profitability\nSkills: Energy Drinks, Category Management, PNL Management, Brand Management, 7Ps, Route to Market, Growth Strategy, Consumer Insights, Product Innovation",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "FMCG",
+    "posted_by": "consultant",
+    "hiring_for": "CONFIDENTIAL"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 70.4,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "a1b9c768e2cc7abd"
+  },
+  {
+   "source": "Naukri",
+   "title": "Category Head-Juices and Cordials",
+   "company": "Experia Services",
+   "url": "https://www.naukri.com/job-listings-category-head-juices-and-cordials-experia-services-central-african-republic-8-to-12-years-231126026084",
+   "location": "Central African Republic",
+   "remote": false,
+   "posted_at": "2026-11-23T16:58:49.179000+00:00",
+   "description": "Experience: 8-12 Yrs\n8 12 years Juices & Cordials experience\n8\u201312 years Juices & Cordials experience with expertise in Category/Brand Management, P&L, innovation, pricing\nOwn category P&L, drive brand strategy, innovation, pricing and 7Ps, lead consumer insights and portfolio growth, align Sales, R&D, Finance and Operations, monitor competition and profitability\nSkills: Brand Management, Brand Strategy, Category Management, P&L Management, Juices, Cordials, Portfolio Management, Route to Market, Pricing Strategy, Product Innovation",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "FMCG",
+    "posted_by": "consultant",
+    "hiring_for": "CONFIDENTIAL"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 70.4,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "5ff711abeca4afb7"
+  },
+  {
+   "source": "Naukri",
+   "title": "Senior/Deputy General Manager-Product Planning",
+   "company": "Tata Motors Global Services Limited",
+   "url": "https://www.naukri.com/job-listings-senior-deputy-general-manager-product-planning-tata-motors-global-services-limited-pune-5-to-10-years-241126010464",
+   "location": "Pune",
+   "remote": false,
+   "posted_at": "2026-11-24T04:21:26.913000+00:00",
+   "description": "Experience: 5-10 Yrs\nMarket Uncertainty: Rapid shifts in consumer preferences,regulatory changes,and competitive dynamics affecting product planning\nLimited Travel to Conduct Product and Consumer Research required\nExperience Required- 5 to 15 Years\nBE/BTech with 5-15 years experience in product strategy, data analytics, and design thinking\nManage future vehicle lineup by analyzing market trends, defining product strategies, collaborating with cross-functional teams, and conducting product and consumer research\nSkills: Product Planning, Product Strategy, Automotive Product Planning, Data Analytics, Market Research, Product Launch",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Automobile",
+    "rating": "3.7",
+    "reviews": "36"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 70.4,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "ed975a6c5e8853d4"
+  },
+  {
+   "source": "Naukri",
+   "title": "Business Head - Angola",
+   "company": "Tulip Consulting Services",
+   "url": "https://www.naukri.com/job-listings-business-head-angola-tulip-consulting-services-angola-10-to-15-years-231126916405",
+   "location": "Angola",
+   "remote": false,
+   "posted_at": "2026-11-23T10:21:06.883000+00:00",
+   "description": "Experience: 10-15 Yrs\nMBA with 15 20 years of experience in FMCG and retail\nMBA with 15\u201320 years FMCG and retail experience including India and African markets\nLead business operations, manage P&L, develop growth strategies, identify new opportunities\nSkills: Growth Strategy, Business Expansion, Business Operations, Business Growth, Profit and Loss, Budgeting, Forecasting, Commercial, Hyermarket, Supermarket, Grocery, Operations, HR, Supply Chain, Balance Sheet, Financial Skills, Revenue, Profitability, Revenue Planning, PNL",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Retail",
+    "posted_by": "consultant",
+    "hiring_for": "Tulip Consulting Services"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 68.8,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "fc7da22249ee3dee"
+  },
+  {
+   "source": "Naukri",
+   "title": "Cluster General Manager -Europe",
+   "company": "OYO",
+   "url": "https://www.naukri.com/job-listings-cluster-general-manager-europe-oyo-gurugram-5-to-10-years-231126022386",
+   "location": "Gurugram",
+   "remote": false,
+   "posted_at": "2026-11-23T12:44:47.610000+00:00",
+   "description": "Experience: 5-10 Yrs\nLocation - Gurgaon. Europe Shift - 2Pm IST to 11 PM IST\nGUEST EXPERIENCE & REPUTATION WITH GSRS. \nEnsure consistent guest-experience standards across all properties. . Monitor review scores (Google,OTA,internal surveys),complaint-resolution time,and repeat-guest ratio. . Use GSR insights to surface experience gaps and recurring issues\nExperience in full P&L ownership for multiple properties with expertise in revenue optimization, operational efficiency, and cost control\nOwn cluster P&L, drive profitability, enforce pricing strategy, ensure guest experience standards, control maintenance and expenses, lead property GMs with KPIs\nSkills: PNL Management, Revenue Expansion, Business Strategy, Profit and Loss, Business Growth, Market Expansion, Profit Centre Management, Heading Profit Centre, General Management, Leadership Management, Strategic Business Planning, Business Acumen, Business Process Improvement",
+   "salary": "\u20b915-25 LPA",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Travel & Tourism",
+    "rating": "2.9",
+    "reviews": "4201"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 68.8,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "3e5d9523dac5d48f"
+  },
+  {
+   "source": "Naukri",
+   "title": "General Manager Anubhav Kendra - Gunayatan, Sammed Shikharji",
+   "company": "Guanyatan",
+   "url": "https://www.naukri.com/job-listings-general-manager-anubhav-kendra-gunayatan-sammed-shikharji-guanyatan-giridih-10-to-15-years-241126006979",
+   "location": "Giridih",
+   "remote": false,
+   "posted_at": "2026-11-24T02:37:16.896000+00:00",
+   "description": "Experience: 10-15 Yrs\nJob Title \n General Manager Anubhav Kendra \n (Overall In-charge, Anubhav Kendra, Gunayatan, Sammed Shikharji) \n Location \n Madhuban, Sammed Shikharji, District Giridih, Jharkhand (On-site) \n Reporting To \n Chief Operating Officer / Executive Director, Gunayatan \n Role Purpose \n Lead the Anubhav Kendra Gunayatans technology-enabled spiritual experience centre to \n deliver world-class guest experience, safety, operational excellence, and financial \n performance, fully aligned with Gunayatans Jain dharmic vision. \n Key Responsibilities \n \u00a2\n \u00a2\n Team: Build and lead a multi-disciplinary team (operations, guest services, technical, \n housekeeping) from scratch leveraging his/her industry connects; own manpower \n planning, training, SOPs, and performance management. \n Operations: Own daily operations of rides/attractions (including Soaring Ride), \n ticketing, crowd management, guest services, housekeeping, and coordination with \n Engineering/Maintenance for uptime. \n Financials: Prepare and manage the annual operating budget; drive revenue \n optimization (pricing, upsells, groups); monitor KPIs (footfall, revenue/guest, uptime, \n cost control). \n Technology & Content: Ensure high uptime of rides, simulators, AV, and control \n systems; collaborate on content accuracy and impact; evaluate new technologies \n (AR/VR, digital interpretation). \n \u00a2\n \u00a2\n Guest Experience: Design and refine the end-to-end guest journey; set service \n standards; manage feedback, NPS, and service recovery. \n Safety & Compliance: Be accountable for safety (rides, AV, electrical, fire, crowd); \n ensure statutory compliance; maintain and test emergency response and evacuation \n plans. \n \u00a2\n \u00a2\n Stakeholders: Act as primary liaison with internal functions (temple, F&B, retail, \n marketing, HR, finance, security) and external stakeholders (vendors, authorities, \n tourism bodies, local community). \n Governance: Implement dashboards and regular reviews; conduct audits and drills; \n drive continuous improvement in efficiency, wait times, and guest satisfaction. \n Qualifications & Experience \n \u00a2\n Bachelors degree required; MBA/PGDM in Operations, Hospitality, Tourism, or General \n Management preferred. \n 1015+ years overall experience, with 57+ years in a senior operations leadership role \n in theme parks, experiential attractions, large museums/edutainment, integrated \n resorts, or major spiritual/tourism complexes. \n \u00a2\n \u00a2\n \u00a2\n Proven track record managing technology-heavy, high-footfall experience centres, \n with strong safety, service, and P&L performance. \n Pre-opening/ramp-up experience of new attractions is a strong plus. \n Competencies & Skills \n \u00a2\n \u00a2\n \u00a2\n \u00a2\n \u00a2\n Strategic thinker with strong operational grounding. \n Guest-centric mindset with excellent service design sense. \n Solid P&L, budgeting, and data-driven decision-making skills. \n Strong leadership, people management, and training capabilities. \n High safety orientation; comfortable with ride/technical operations and emergency \n protocols. \n Excellent communication and stakeholder management; able to interact with Jain \n Munis, senior members of the Jain community, government officials, Gunayatan \n members and frontline staff. \n \u00a2\n \u00a2\n \u00a2\n Cultural and dharmic sensitivity; respect for Jain values and the spiritual nature of \n Gunayatan. \n Fluency in English and Hindi; additional regional languages are a plus. \n Key KPIs \n \u00a2\n \u00a2\n \u00a2\n \u00a2\n \u00a2\n \u00a2\n Guest satisfaction / NPS and repeat visitation \n Safety performance (incidents, audit scores, drill compliance) \n Revenue vs budget, cost control, revenue per guest \n Attraction uptime, wait times, throughput, SOP adherence \n Team engagement, attrition, training completion \n Number and impact of experience/innovation initiatives implemented \n Compensation for the right candidate will be as per Industry standards with attractive perks and \n target linked incentives.\nBachelor's degree with 10-15+ years in senior operations leadership of technology-heavy experience centres; expertise in ride/technical operations and safety protocols\nLead daily operations, manage multi-disciplinary teams, ensure guest experience excellence, oversee financials and technology uptime, maintain safety and compliance, and liaise with stakeholders\nIndustry-standard compensation with attractive perks and target-linked incentives\nSkills: Experience Center Management, Operations Management, Guest Service Management, Financial Management",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "NGO / Social Services / Industry Associations"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 68.8,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "d8ba7aa4a81a13a1"
+  },
+  {
+   "source": "Naukri",
+   "title": "Director- Mega Gateway Operations (Bhiwandi)",
+   "company": "Delhivery",
+   "url": "https://www.naukri.com/job-listings-director-mega-gateway-operations-bhiwandi-delhivery-bhiwandi-5-to-10-years-241126015492",
+   "location": "Bhiwandi",
+   "remote": false,
+   "posted_at": "2026-11-24T06:57:55.647000+00:00",
+   "description": "Experience: 5-10 Yrs\nEducational Background Bachelors Degree (is a \nMUST. )\npreferably engineering \n MBA preferred\nBehavioral Skills - Good communication and analytical skills\nBachelor's degree (preferably engineering), MBA preferred; expertise in operations and stakeholder management\nPlan, execute, and monitor first and middle mile logistics operations; develop SOPs; lead continuous improvement projects; train and mentor managers and team leads; collaborate with cross-functional teams\nSkills: Logistics Operations, Warehouse Operations, Supply Chain",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Courier / Logistics",
+    "rating": "3.7",
+    "reviews": "9443"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 68.8,
+   "reasons": [],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "a72793b46b65784f"
+  },
+  {
+   "source": "Naukri",
+   "title": "Head Strategy - Angola",
+   "company": "Tulip Consulting Services",
+   "url": "https://www.naukri.com/job-listings-head-strategy-angola-tulip-consulting-services-angola-10-to-15-years-231126916656",
+   "location": "Angola",
+   "remote": false,
+   "posted_at": "2026-11-23T10:22:46.986000+00:00",
+   "description": "Experience: 10-15 Yrs\nMonitor competitive activities and macroeconomic trends to anticipate economic shifts and changing consumer trends\nStrong experience with M&A MBA with 10-15 yrs of exp in retail,wholesale,grocery supermarket,with at least 5 years in mid-senior strategic roles\nMBA with 10-15 years in retail/wholesale/grocery and 5+ years in mid-senior strategic roles, strong M&A experience\nDrive strategic plan implementation, monitor market trends, develop and execute corporate strategy in emerging markets\nSkills: Strategic Planning, Market Analysis, M&A, Retail, Grocery, Strategic Implementation, Operational Efficiency, Financial Performance, Leadership, Governance and Reporting, Strategy Development, Corporate Strategy, Strategy Formulation, Mergers and Acquisitions, P&L",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Retail",
+    "posted_by": "consultant",
+    "hiring_for": "Tulip Consulting Services"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 68.8,
+   "reasons": [],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "702a4130e220be63"
+  },
+  {
+   "source": "Naukri",
+   "title": "COO/CEO/ Operation Head - FANS",
+   "company": "MACOM",
+   "url": "https://www.naukri.com/job-listings-coo-ceo-operation-head-fans-amcc-new-delhi-10-to-14-years-231126915597",
+   "location": "New Delhi",
+   "remote": false,
+   "posted_at": "2026-11-23T10:12:51.364000+00:00",
+   "description": "Experience: 10-14 Yrs\nProficient in designing & developing new products and components in conformance to pre-defined specifications\nA competent professional having more than 5 years experience of FAN indistry in handling Manufacturing Operations,Quality Management systems,New Product Design & Development,Project Management,Plant Maintenance and Strategic Planning\n5+ years in FAN industry with expertise in New Product Design, Manufacturing Operations, Project Management, and Plant Maintenance\nManage manufacturing operations, quality systems, product design & development, cost optimization, and strategic planning\nSkills: Plant Operations, Project Management, New Product Design, New Product Development, Plant Maintenance, Strategic Planning, product development",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Consumer Electronics & Appliances",
+    "rating": "4.2",
+    "reviews": "4"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 68.8,
+   "reasons": [],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "278e5cb8a89a1413"
+  },
+  {
+   "source": "Naukri",
+   "title": "Head of Global Growth & Marketing",
+   "company": "Jugl Technology Solutions",
+   "url": "https://www.naukri.com/job-listings-head-of-global-growth-marketing-jugl-technology-solutions-chennai-10-to-12-years-231126024233",
+   "location": "Chennai",
+   "remote": false,
+   "posted_at": "2026-11-23T13:50:39.019000+00:00",
+   "description": "Experience: 10-12 Yrs\nHead of Global Growth & Marketing \n Chennai(Hybrid) \nIt is a role for switching new lights on in new markets. Real ownership, enjoy building teams and markets from the ground up, and are ready to define &deliver Worklys growth\nExperience in leadership, business development, and brand strategy\nLead global growth initiatives, build teams and new markets from the ground up\nSkills: Business Development Strategy, Leadership Management, Brand Strategy, Partnerships, English",
+   "salary": "\u20b924-30 LPA",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "IT Services & Consulting",
+    "rating": "3.5",
+    "reviews": "20"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 68.0,
+   "reasons": [
+    "pay \u20b924-30 LPA"
+   ],
+   "family": "Growth",
+   "extra_links": {},
+   "key": "9381a593e2fb7eb3"
+  },
+  {
+   "source": "Naukri",
+   "title": "Business Head",
+   "company": "Shashwath Solution",
+   "url": "https://www.naukri.com/job-listings-business-head-shashwath-solution-noida-10-to-15-years-231126914746",
+   "location": "Noida",
+   "remote": false,
+   "posted_at": "2026-11-23T10:02:59.873000+00:00",
+   "description": "Experience: 10-15 Yrs\nRoles and Responsibilities:\n1. Identify prospective customers, EPC contractors, architects, industrial consultants, solar rooftop project developers, builders, and Government bodies/agencies. \n2. Attend all enquiries with promotion materials and information necessary to convert them into sales orders.\n3. Coordinate with prospective customers through various modes of communication and position product, Projects & services.\n4. Will be responsible for profitability of the solar vertical. Must meet both turnover and profit target set by the management.\n5. Schedule meetings with prospective customers and make necessary presentations to impact the decision patterns of moving to solar products and services. \n6. Follow up periodically with prospective clients and ensures conversion of sales orders.\n7. Expand the extended network of solar EPC contractors, architects, consultants to improve the sales order pipeline.\n8. Identify and nominate strong dealers in consultation with Management for appointments.\n9. Ensure the dealers are continuously engaged and aligned with our products as brand ambassadors.\n10. Understand client requirements and coordinate with Tech team for feasibility of executing specific requirements. Also, coordinate with project teams for any queries and direct client specific queries on execution.\n11. Monitor sales & collection of assigned area/regions by reviewing the sales teams targets & performance.\n12. Must Present simple yet comprehensive data to management in the form of MIS on a monthly basis.\n13. Implements credit policy of the company, analyses outstanding payments, and follows-up with concerned dealers/customers for early realization of payments. Fixation of credit limits to each customer based on potential and actual sale movements. Exercise necessary controls for cases exceeding the credit limits.\n14. Plan for Transportation and optimal logistics plans for primary and secondary freight and ensure cost savings.\n15. Coordinate with project teams for after sales service activities and ensure seamless communication among stakeholders aimed at improving the satisfaction levels of customers.\n16. Support branding activities by collaborating on various initiatives such as web and print media designs, stall designs and other marketing communication materialsactivities.\n17. Coordinate with branding team for promotional campaigns.\n18. Maintain the database of market players/competition landscape and gather intelligence of customers/industry.\n19. Ensure timely coordination for collections, payments, promotional activities with the established dealer/ extended partner networks.\n20. Attend review meetings and provide necessary information on sales pipeline/orders/conversionsissues/receipts/payments, updates, etc., to top management.\n21. Scout for various empanelment opportunities with government agencies/industry bodies/association to improve the visibility of products and services.\n22. Scan for various RFP & bidding requirements in the market for solar roofing and coordinate with EPC Project teams for preparation of quotations and technical documentation of productsservices offered by us.\n Required Skills:\n1. Should have worked in the solar industry for minimum 5 years.\n2. Must possess high logical thinking ability.\n3. Must be a team leader and capable to lead the team.\n4. Good people skills to manage both ends of work. i.e., Customers and Dealers.\n5. Should have collaborative & flexible style of working.\n6. Robust risk management, Compliance & Governance skills.\n7. Independent decision-making ability within defined policy framework.\n8. Experience in using Advanced Excel, MS Power Point, MS Word.\n9. Strong communication and negotiation skills.\n10. Experience in SAP/ERP is an added advantage.\nMandatory Key Skills\nmarketing communication,print media,project,after sales service,mis,branding,promotional campaigns,Sales*\n Mandatory Key Skills\nafter sales service,mis,branding,promotional campaigns,marketing communication,Sales*\nMinimum 5 years in solar industry with expertise in marketing communication, after sales service, MIS, branding, and promotional campaigns\nIdentify and engage prospective customers and dealers, manage sales pipeline, coordinate with technical and project teams, oversee credit and logistics, support branding and promotional activities, and report sales performance to management\nSkills: sales, branding, promotional campaigns, marketing communication, after sales service, print media, mis, data management, erp, advanced excel, sales service, sap, risk management, marketing, campaigns, epc contractors, bidding, solar, freight, people skills, rfp",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "IT Services & Consulting"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 64.8,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {
+    "Naukri": "https://www.naukri.com/job-listings-business-head-shashwath-solution-noida-10-to-15-years-231126914746"
+   },
+   "key": "09be9bdddac20e2b"
+  },
+  {
+   "source": "Naukri",
+   "title": "Manager / Associate General Manager | Sales & Marketing",
+   "company": "Wonder Cement",
+   "url": "https://www.naukri.com/job-listings-manager-associate-general-manager-sales-marketing-wonder-cement-new-delhi-7-to-11-years-241126015146",
+   "location": "New Delhi",
+   "remote": false,
+   "posted_at": "2026-11-24T06:49:57.668000+00:00",
+   "description": "Experience: 7-11 Yrs\nRoles & Responsibilities\n1. Drive regional business growth.\n2. Achieve sales targets.\n3. Develop sales strategies.\n4. Monitor market performance.\n5. Strengthen dealer networks.\n6. Ensure credit & collection control.\n7. Lead & motivate sales teams.\nExperience in sales strategy development and dealer network management\nDrive regional business growth, achieve sales targets, monitor market performance, and lead sales teams\nSkills: Trade Marketing, Sales Coordination, Sales Report, Sales Analytics",
+   "salary": "\u20b916-25 LPA",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Building Material (Cement)",
+    "rating": "4.2",
+    "reviews": "1194"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 61.6,
+   "reasons": [
+    "sales/BD-led role"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "0e8683d5ef061253"
+  },
+  {
+   "source": "a16z Jobs",
+   "title": "GTM Strategy & Operations, Enterprise",
+   "company": "OpenAI",
+   "url": "https://jobs.a16z.com/jobs/openai/490c443e-d555-4fd0-a5c8-d754f6ba6d23--gtm-strategy-operations-enterprise",
+   "location": "New York City / New York, New York, United States",
+   "remote": null,
+   "posted_at": "2026-11-23T20:46:46.969000+00:00",
+   "description": "About the Team \n The GTM Strategy & Operations team drives the systems, insights, and operating rhythms that help scale Enterprise revenue growth. We partner closely with Sales, Finance, Enablement, Data, Growth Strategy, and Systems teams to improve business execution, accelerate growth, and operationalize key go-to-market initiatives across the Enterprise organization.\n About the Role \n You will partner closely with Enterprise Sales leadership and the GTM Strategy & Operations, Enterprise Lead to support strategic planning, improve business execution, and help operationalize key GTM initiatives across the Enterprise organization.\n You\u2019ll help manage core sales cadences, analyze business performance, and drive cross-functional initiatives that improve efficiency and accelerate growth. This is a highly collaborative role that requires strong analytical skills, operational rigor, and the ability to navigate ambiguity while influencing stakeholders across multiple functions.\n We\u2019re looking for people who enjoy solving complex business problems, using data to drive decision-making, and building scalable processes that help teams operate more effectively and grow faster.\n This role is based in New York City, NY. We use a hybrid work model of 3 days in the office per week and offer relocation assistance to new employees.\n In this role, you will: \n Partner closely with Enterprise Sales leadership to support strategic planning, territory and coverage models, growth initiatives, and GTM priorities.\n Analyze business performance, pipeline health, customer trends, and sales funnel metrics to identify opportunities and inform recommendations.\n Support forecasting, pipeline reviews, business reviews, and executive reporting to improve visibility and execution across the Enterprise business.\n Develop and operationalize GTM growth strategies and strategic bets for new products, customer motions, capabilities, and market opportunities across Enterprise subsegments.\n Build and improve scalable processes, reporting frameworks, dashboards, and operating cadences that increase efficiency and drive accountability.\n Partner cross-functionally with Sales, Finance, Enablement, Data, Product, Growth Strategy, and Systems teams to execute high-impact initiatives and improve sales productivity.\n Translate complex data into clear business insights, executive-ready materials, and actionable recommendations for leadership stakeholders.\n Communicate risks, opportunities, project updates, and key business insights while supporting ad hoc analyses and reporting requests.\n You might thrive in this role if you: \n Have 8+ years of experience in Strategy & Operations, Revenue Operations, Business Operations, Management Consulting, Investment Banking, Finance, or a related analytical role.\n Are highly analytical and comfortable working with large datasets to generate insights, identify trends, and inform business decisions.\n Have experience supporting forecasting, pipeline management, business reviews, performance reporting, or other GTM operating rhythms.\n Excel at structuring ambiguous problems, developing practical solutions, and driving execution in fast-paced environments.\n Are an effective cross-functional partner who can build relationships and influence stakeholders across Sales, Finance, Product, Data, and Operations teams.\n Have strong communication and presentation skills, with the ability to create executive-ready materials and clearly articulate recommendations.\n Are detail-oriented, organized, and able to manage multiple priorities while maintaining a high bar for quality and execution.\n Thrive in collaborative environments and are motivated by helping teams scale, operate more effectively, and achieve ambitious growth goals.\n About OpenAI \n OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.\u00a0\n We are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic. \n For additional information, please see OpenAI\u2019s Affirmative Action and Equal Employment Opportunity Policy Statement .\n Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.\n To notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form . No response will be provided to inquiries unrelated to job posting compliance.\n We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link .\n OpenAI Global Applicant Privacy Policy \n At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.\n Explore what\u2019s next at OpenAI .\n Apply for this role",
+   "salary": "$239K \u2013 $265K \u2022 Offers Equity",
+   "apply_url": "https://jobs.ashbyhq.com/openai/490c443e-d555-4fd0-a5c8-d754f6ba6d23/application",
+   "company_meta": {
+    "investors": "Andreessen Horowitz (a16z)",
+    "stage": "Series D",
+    "funding_stage": "Growth",
+    "size": "1K-5K",
+    "industry": "Enterprise, Infra",
+    "department": "Go To Market",
+    "workplace": "Hybrid",
+    "employment_type": "FullTime"
+   },
+   "sources": [
+    "a16z Jobs"
+   ],
+   "loc_tag": "Visa/Relocation",
+   "score": 60.8,
+   "reasons": [
+    "pay $239K \u2013 $265K \u2022 Offers Equity",
+    "office per week and offer relocation assistance to new employees."
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "a942229325f19837"
+  },
+  {
+   "source": "Naukri",
+   "title": "General Manager",
+   "company": "Shivara Innovations",
+   "url": "https://www.naukri.com/job-listings-general-manager-shivara-innovations-jalandhar-10-to-20-years-231126023032",
+   "location": "Jalandhar",
+   "remote": false,
+   "posted_at": "2026-11-23T13:02:37.530000+00:00",
+   "description": "Experience: 10-20 Yrs\nGM for new sports shoe plant, Jalandhar. 12+ yrs in footwear manufacturing required, incl. 4+ yrs heading a plant. Footwear industry experience preferred over all other backgrounds. Lead setup, production, quality, cost & team.\n12+ years in footwear manufacturing with 4+ years plant head experience\nLead plant setup, production, quality, cost control, and team management\nSkills: Footwear, Manufacturing, Shoes",
+   "salary": "\u20b92.4-24 LPA",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Leather / Footwear"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 59.2,
+   "reasons": [
+    "junior band (4+ yrs)"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "8e448ab55f0db40a"
+  },
+  {
+   "source": "a16z Jobs",
+   "title": "Director, Commercial Strategy & Operations",
+   "company": "Freenome",
+   "url": "https://jobs.a16z.com/jobs/freenome/8950520002--director-commercial-strategy-operations",
+   "location": "Remote",
+   "remote": true,
+   "posted_at": "2026-11-23T16:02:50+00:00",
+   "description": "About this opportunity: \n The Director, Commercial Strategy & Operations will serve as a strategic and operating partner to the Chief Commercial Officer and Commercial Leadership Team, leading commercial planning, insights, and execution infrastructure. This role will lead the Commercial Operations team and partner across Commercial to improve execution, insights, and organizational effectiveness. This leader will bring a forward-looking, integrated view of performance by translating sales, customer, market, and financial data into actions; aligning teams around priorities, resources, and accountable delivery; and ensuring the Commercial organization scales the business. The role will own commercial forecasting, annual planning, sales operations, and the Commercial operating rhythm, while leading cross-functional priorities and executive and Board decision support. This position reports to the Chief Commercial Officer and works closely with the Commercial Leadership Team. This is a remote or hybrid/onsite role; travel expectations will be determined based on business needs.\n What you\u2019ll do: \n Commercial Strategy and Operating Cadence: Translate commercial priorities into annual and quarterly plans, objectives, metrics, and execution reviews; drive the Commercial Leadership Team rhythm, including agendas, pre-reads, decisions, and action follow-through. Prepare clear executive and Board materials that synthesize performance, pipeline, customer learnings, risks, and outlook into recommendations, coordinating input with Commercial and Finance. \n Commercial Insights and Performance Management: Own the commercial forecast model, assumptions, scenarios, data sources, and governance; coordinate bottom-up inputs across functions and FP&A. Integrate indicators such as pipeline progression, contracting, eligible lives, product and channel mix, orders, adoption, and productivity into performance reviews. Align annual plans, budgets, headcount, and resource needs with Finance, and recommend actions and investment trade-offs based on the data. \n Sales Operations, Systems, and Productivity: Lead pipeline and opportunity management, account planning, territory and lead assignment, incentive and commission processes, and sales reporting. Set standards and develop the roadmap for Salesforce, Gong, dashboards, and related data; improve data quality, integrations, adoption, governance, and reporting, and use automation and AI responsibly to reduce manual effort and increase sales productivity. \n Sales Effectiveness and Organizational Productivity: Partner with Sales, Marketing, Medical Affairs, and Market Access to identify execution bottlenecks and deliver practical tools, playbooks, workflows, and processes. Use performance and field feedback to improve account execution, operational efficiency, and commercial effectiveness. \n Cross-Functional Initiative and Team Leadership: Lead the Commercial Operations team, setting priorities, resources, and performance expectations while developing team members. Lead cross-functional initiatives with clear outcomes, owners, milestones, dependencies, and decisions; manage relevant vendors and budgets. \n Must haves: \n Bachelor\u2019s degree in business, finance, economics, life sciences, healthcare administration, or a related field; MBA, MS, or MPH preferred.\n Experience: 8+ years of experience in commercial operations, sales operations, business operations, strategy and operations, finance, or a related function, including 3+ years leading teams or complex cross-functional programs.\n Commercial Planning: Demonstrated success building commercial plans, forecasts, performance reporting, and operating processes in a complex, scaling organization.\n Analytical and Financial Skills: Strong financial and analytical skills, including forecasting, scenario modeling, business cases, budget and headcount planning, and performance metrics; able to turn analysis into clear recommendations.\n Sales Operations and Systems: Experience designing and improving CRM, sales operations, analytics, and planning processes. Salesforce experience preferred.\n AI Capabilities: Experience vetting, selecting, and deploying AI technology stacks and agentic workflows to optimize efficiency while maintaining data privacy, security, and governance guardrails.\n Executive Communication: Excellent executive communication skills, including the ability to develop clear leadership and Board materials from complex information.\n Cross-Functional Leadership: Demonstrated ability to lead and develop direct reports, set clear expectations, coach performance, and influence cross-functional teams without relying on direct authority.\n Operating Judgment: Strong judgment, integrity, organization, and follow-through; able to balance strategic perspective with operational detail in a fast-moving, highly matrixed environment.\n Industry Experience: Experience in diagnostics, biotechnology, life sciences, healthcare technology, medical devices, or another regulated healthcare environment preferred.\n Benefits and additional information: \n The US target range of our base salary rate for new hires is $188,275.00 - $265,125.00. You will also be eligible to receive equity, cash bonuses, and a full range of medical, financial, and other benefits depending on the position offered. Please note that individual total compensation for this position will be determined at the Company\u2019s sole discretion and may vary based on several factors, including but not limited to, location, skill level, years and depth of relevant experience, and education. We invite you to check out our career page @ freenome.com/job-openings/ \u00a0for additional company information.\u00a0\u00a0 \n Freenome is proud to be an equal-opportunity employer, and we value diversity. Freenome does not discriminate on the basis of race, color, religion, marital status, age, national origin, ancestry, physical or mental disability, medical condition, pregnancy, genetic information, gender, sexual orientation, gender identity or expression, veteran status, or any other status protected under federal, state, or local law. \n Applicants have rights under Federal Employment Laws.\u00a0\u00a0 \n Family & Medical Leave Act (FMLA) \n Equal Employment Opportunity (EEO) \n Employee Polygraph Protection Act (EPPA) \n California applicants please review the CCPA Notice at Collection here: \n California Consumer Privacy Act (CCPA) \n #LI-REMOTE \n Explore what\u2019s next at Freenome .\n Apply for this role",
+   "salary": "",
+   "apply_url": "https://job-boards.greenhouse.io/freenome/jobs/8950520002",
+   "company_meta": {
+    "investors": "Andreessen Horowitz (a16z)",
+    "stage": "SPAC",
+    "funding_stage": "Growth",
+    "size": "201-500",
+    "industry": "Bio + Health, CLF",
+    "workplace": "Remote"
+   },
+   "sources": [
+    "a16z Jobs"
+   ],
+   "loc_tag": "Remote",
+   "score": 58.2,
+   "reasons": [
+    "junior band (3+ yrs)",
+    "remote, no region fence found"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "7f44801e41a94a01"
+  },
+  {
+   "source": "Naukri",
+   "title": "Operations Manager",
+   "company": "Flipkart",
+   "url": "https://www.naukri.com/job-listings-operations-manager-flipkart-nagpur-5-to-10-years-231126021245",
+   "location": "Nagpur",
+   "remote": false,
+   "posted_at": "2026-11-23T12:16:05.305000+00:00",
+   "description": "Experience: 5-10 Yrs\nShould have managed a large team and 24 / 7 Shift\nReady to work in rotational Shifts \n Graduate \nUp to 5 years+ of experience in Supply Chain / Manufacturing/Warehousing / Logistics Operations\nGraduate with 5+ years in Supply Chain/Warehousing managing large teams and 24/7 shifts\nLead regional fulfillment centers, manage inventory, drive continuous improvement, implement new technologies, and ensure cost-effective operations with PNL accountability\nSkills: Supply Chain, Logistics Management, Fulfillment Center, Operations",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Courier / Logistics (Logistics Tech)",
+    "rating": "3.9",
+    "reviews": "15000"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 56.2,
+   "reasons": [
+    "warm path company",
+    "manager-level title"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "3237ce408b211da4"
+  },
+  {
+   "source": "Naukri",
+   "title": "Head  International Staffing  & Business Operations",
+   "company": "NH Consulting",
+   "url": "https://www.naukri.com/job-listings-head-international-staffing-business-operations-nh-consulting-new-delhi-10-to-15-years-241126020713",
+   "location": "New Delhi",
+   "remote": false,
+   "posted_at": "2026-11-24T09:42:51.504000+00:00",
+   "description": "Experience: 10-15 Yrs\nPreferred candidate profile\n8-15 years in international staffing with expertise in client acquisition and vendor management\nDevelop international business, acquire overseas clients, manage recruitment partners, and oversee end-to-end staffing operations\nSkills: International Recruitment, Lead Generation, end to end staffing, Manpower Sourcing, Business Operations, Client Acquisition, Staffing Services, Client Relationship Management, Talent Acquisition, Human Resource Management, Recruitment Operations",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Recruitment / Staffing",
+    "posted_by": "consultant",
+    "hiring_for": "NH CONSULTANCY"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 56.0,
+   "reasons": [],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "bbe8535cf993ad9c"
+  },
+  {
+   "source": "Naukri",
+   "title": "Manager- Founder's Office",
+   "company": "Namdev Finvest",
+   "url": "https://www.naukri.com/job-listings-manager-founder-s-office-namdev-finvest-jaipur-5-to-10-years-231126022521",
+   "location": "Jaipur",
+   "remote": false,
+   "posted_at": "2026-11-23T12:48:59.005000+00:00",
+   "description": "Experience: 5-10 Yrs\nWork closely with the MD on strategic planning and business execution.\n Monitor overall business performance, AUM, disbursements, revenue, profitability and portfolio quality.\n Drive cross-functional initiatives across Business, Credit, Risk, Finance, Collections, Operations and Compliance.\n Prepare and analyse MIS, dashboards, business reports and management presentations.\n Identify business improvement opportunities and drive execution of strategic projects.\n Support budgeting, forecasting, business planning and financial analysis.\n Coordinate with lenders, investors, financial institutions and strategic partners.\n Support fundraising activities, investor presentations and board-level reviews.\n Ensure timely execution of key decisions and action points taken by the MD.\n Conduct market research, competitor analysis and identify new business opportunities.\nExperience in strategic business planning and execution with strong skills in MIS analysis and cross-functional coordination\nWork closely with MD on strategic planning, monitor business performance, drive cross-functional initiatives, prepare reports, support budgeting and fundraising, and conduct market research\nSkills: Strategy Development, Strategic Initiatives, Strategic Business Planning",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "NBFC",
+    "rating": "3.7",
+    "reviews": "361"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 55.4,
+   "reasons": [
+    "manager-level title"
+   ],
+   "family": "Chief of Staff",
+   "extra_links": {},
+   "key": "37aa6ebddb41135a"
+  },
+  {
+   "source": "Naukri",
+   "title": "Operations Manager",
+   "company": "Total Group",
+   "url": "https://www.naukri.com/job-listings-operations-manager-total-group-visakhapatnam-10-to-12-years-241126013834",
+   "location": "Visakhapatnam",
+   "remote": false,
+   "posted_at": "2026-11-24T06:13:59.578000+00:00",
+   "description": "Experience: 10-12 Yrs\nRole & responsibilities \n oversees end-to-end import, export, and cross-trade shipping across air, ocean, and road, ensuring on-time delivery, regulatory compliance, cost control, and strong team performance \n Preferred candidate profile \n hr.shipping@totalgroup.in\nExperience in import, export, and cross-trade shipping across air, ocean, and road\nOversee end-to-end shipping operations ensuring on-time delivery, compliance, and cost control\nSkills: Freight Forwarding, SEA Freight, Import Export",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Courier / Logistics",
+    "rating": "2.7",
+    "reviews": "147"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 52.2,
+   "reasons": [
+    "manager-level title"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "00f853ac7ce15f21"
+  },
+  {
+   "source": "Naukri",
+   "title": "Operations Manager",
+   "company": "Oriental Metals",
+   "url": "https://www.naukri.com/job-listings-operations-manager-oriental-metals-ernakulam-5-to-10-years-241126018506",
+   "location": "Ernakulam",
+   "remote": false,
+   "posted_at": "2026-11-24T08:27:50.006000+00:00",
+   "description": "Experience: 5-10 Yrs\nExperience: 5 10 Years. Job Summary. We are looking for an experienced Operations Manager to oversee the end-to-end operations of our aluminium doors and windows business\nRequired Skills & Experience\n 5 10 years of relevant experience in operations management,preferably in aluminium doors and windows,aluminium fabrication,or the construction industry\nB.E./B.Tech or Diploma in Civil Engineering with 5\u201310 years in aluminium fabrication and installation operations\nOversee fabrication, production, installation, and project execution; manage teams and resources; ensure quality and timely completion\nSkills: Operations Management, Civil, Civil Engineering, Civil Project Management, Project Engineering, Site Operations, Project Execution",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Building Material",
+    "rating": "4.4",
+    "reviews": "35"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 50.6,
+   "reasons": [
+    "manager-level title"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "5e64aaa69a3e935c"
+  },
+  {
+   "source": "Naukri",
+   "title": "Operations Manager",
+   "company": "ASG Eye Hospital",
+   "url": "https://www.naukri.com/job-listings-operations-manager-asg-eye-hospital-indore-5-to-10-years-241126017754",
+   "location": "Indore",
+   "remote": false,
+   "posted_at": "2026-11-24T07:59:45.646000+00:00",
+   "description": "Experience: 5-10 Yrs\nManage staff rosters,daily huddles and shift handovers with clinical and support teams\nPreferred candidate profile \nCandidate with min 5 to 7 years of experience working as Operation Manager\n5 to 7 years experience as Operations Manager\nManage branch administration, staff rosters, patient care coordination, procurement, billing accuracy, compliance, and reporting\nSkills: Hospital Operations, Healthcare Operations, Profit and Loss, Center Management",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Medical Services / Hospital",
+    "rating": "3.5",
+    "reviews": "870"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 50.6,
+   "reasons": [
+    "manager-level title"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "6fcadd91515cf58d"
+  },
+  {
+   "source": "a16z Jobs",
+   "title": "Global Events Strategy & Operations Lead",
+   "company": "OpenAI",
+   "url": "https://jobs.a16z.com/jobs/openai/811d3085-41fb-4e6d-8003-617fbde96818--global-events-strategy-operations-lead",
+   "location": "San Francisco / San Francisco, California, United States",
+   "remote": null,
+   "posted_at": "2026-11-23T15:10:21.115000+00:00",
+   "description": "About the Team \n The Global Events & Experiences team brings customers, developers, and other communities together to experience OpenAI\u2019s technology firsthand. Our portfolio spans flagship events, developer programs, and executive gatherings that help people understand what they can do with our products. \n About the Role \n We\u2019re looking for a Global Events Strategy & Operations Lead to serve as a strategic and operational partner to the Global Head of Events. You\u2019ll turn OpenAI\u2019s event strategy into a global portfolio plan, helping the team decide where to invest, how to allocate resources, and how to measure the impact of its work.\n You\u2019ll also lead priority initiatives across the team and own critical workstreams for flagship events and executive experiences, from early scoping through onsite delivery. \n In this role, you will: \n Lead portfolio planning. Partner with the Global Head of Events on annual and quarterly planning. Forecast spend and team capacity, surface trade-offs, and recommend which events to invest in, sequence, or defer.\n Build how the team operates. Develop clear processes and reusable playbooks for evaluating requests, approving investments, and delivering events globally. Use AI and automation to reduce manual work.\n Drive strategic initiatives. Lead priority projects on behalf of the Global Head of Events. Bring the right partners together, clarify who owns each decision, and resolve dependencies that could delay delivery.\n Deliver flagship events. Own critical workstreams for flagship events and executive experiences, from defining scope and negotiating with agencies through onsite execution. Partner closely with event leads and creative and technical production teams.\n Lead performance and business reviews. Give leadership a clear view of spend, outcomes, and decisions that need attention. Use audience feedback and post-event results to recommend changes for the next planning cycle.\n You might thrive in this role if you have: \n 8+ years of experience in event strategy, event operations, experiential marketing, or related roles, with experience delivering complex live events.\n Experience planning across a portfolio of programs, forecasting budgets and capacity, and making recommendations when priorities compete.\n A track record of building processes and tools that help cross-functional teams make decisions and deliver work consistently.\n Hands-on experience scoping event work, negotiating with agencies or vendors, and making sound decisions onsite as plans change.\n Strong written and verbal communication skills, including the ability to turn budget, performance, and audience data into clear recommendations for senior leaders.\n Workplace and Location \n This role is based hybrid in San Francisco. Occasional travel will be required.\n About OpenAI \n OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.\u00a0\n We are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic. \n For additional information, please see OpenAI\u2019s Affirmative Action and Equal Employment Opportunity Policy Statement .\n Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.\n To notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form . No response will be provided to inquiries unrelated to job posting compliance.\n We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link .\n OpenAI Global Applicant Privacy Policy \n At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.\n Explore what\u2019s next at OpenAI .\n Apply for this role",
+   "salary": "$272K \u2013 $302K \u2022 Offers Equity",
+   "apply_url": "https://jobs.ashbyhq.com/openai/811d3085-41fb-4e6d-8003-617fbde96818/application",
+   "company_meta": {
+    "investors": "Andreessen Horowitz (a16z)",
+    "stage": "Series D",
+    "funding_stage": "Growth",
+    "size": "1K-5K",
+    "industry": "Enterprise, Infra",
+    "department": "Marketing",
+    "workplace": "Hybrid",
+    "employment_type": "FullTime"
+   },
+   "sources": [
+    "a16z Jobs"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 50.4,
+   "reasons": [
+    "pay $272K \u2013 $302K \u2022 Offers Equity",
+    "abroad, visa unknown",
+    "abroad (San Francisco / San Francisco, Californi), JD silent on visa"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "0d2d2e2f1ce43b83"
+  },
+  {
+   "source": "Naukri",
+   "title": "Category Manager - Apparel",
+   "company": "Bling Brands",
+   "url": "https://www.naukri.com/job-listings-category-manager-apparel-bling-brands-bengaluru-8-to-12-years-231126010699",
+   "location": "Bengaluru",
+   "remote": false,
+   "posted_at": "2026-11-23T08:34:45.037000+00:00",
+   "description": "Experience: 8-12 Yrs\nAnalyze sales data and market trends to inform category planning decisions. Job Requirements : . 8-12 years of experience in category management or a related field E-commerce\n8-12 years in category management with expertise in apparel market dynamics and P&L management\nDevelop growth strategies, manage P&L, collaborate on product launches, analyze sales and market trends\nSkills: PNL Management, Category Management, Growth Strategy",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Fitness & Wellness",
+    "rating": "3.1",
+    "reviews": "3"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 48.2,
+   "reasons": [
+    "manager-level title"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "6c86f3b5ccdec7f1"
+  },
+  {
+   "source": "Naukri",
+   "title": "Operations Manager - QSR / Cafe / Casual Dining",
+   "company": "Belhem Hospitality",
+   "url": "https://www.naukri.com/job-listings-operations-manager-qsr-cafe-casual-dining-belhem-hospitality-pvt-ltd-mumbai-chennai-8-to-12-years-231126915451",
+   "location": "Mumbai, Chennai",
+   "remote": false,
+   "posted_at": "2026-11-23T10:10:52.669000+00:00",
+   "description": "Experience: 8-12 Yrs\nCandidates must have experience in Dine In Restaurants \nDriving customer Experience\nExperience in Dine In Restaurants\nAchieve revenue targets, manage operations and budgets, recruit and train team, develop marketing plans, launch new stores, oversee city-wide responsibilities\nSkills: Operations Manager, qsr, operations, budgeting, marketing, customer experience, advertising",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Hotels & Restaurants",
+    "posted_by": "consultant",
+    "hiring_for": "Leading Client"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 46.6,
+   "reasons": [
+    "manager-level title"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "b538f6456bf27d03"
+  }
+ ],
+ "backlog": [
+  {
+   "source": "Naukri",
+   "title": "Category Manager (Fruits & Vegetables & Dairy ) - Angola",
+   "company": "Tulip Consulting Services",
+   "url": "https://www.naukri.com/job-listings-category-manager-fruits-vegetables-dairy-angola-tulip-consulting-services-angola-10-to-15-years-231126916740",
+   "location": "Angola",
+   "remote": false,
+   "posted_at": "2026-11-23T10:23:19.317000+00:00",
+   "description": "Experience: 10-15 Yrs\nStrong experience in supplier sourcing,negotiations,and vendor performance management\nMBA with 10\u201315 years in Category Management for F&V, Dairy, or Fresh/Perishables\nDevelop category strategies, build assortments, plan promotions, manage supplier sourcing and negotiations\nSkills: Category Management, Vegetables, Dairy, Fruit, Grocery, Frozen Food, Hypermarket, Supermarket, Modern Retail, Modern Trade, Sourcing, Buying, Procurement, Supply Chain, Purchase, Buyer Activities, Vendor Development, Strategic Sourcing, Procurement Planning, Material Procurement",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "FMCG",
+    "posted_by": "consultant"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 50.6,
+   "reasons": [
+    "manager-level title"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "1ce0eacf84a14101"
+  },
+  {
+   "source": "Startup Gallery",
+   "title": "Chief of Staff to the CEO",
+   "company": "Taktile",
+   "url": "https://jobs.ashbyhq.com/taktile/138cae5e-1d24-485e-9c18-a4d09fe9f53b",
+   "location": "New York Office",
+   "remote": false,
+   "posted_at": "2026-11-23T00:00:00+00:00",
+   "description": "Taktile empowers financial institutions to transform into truly AI-native organizations. We\u2019re growing rapidly with enterprise customers across banks and insurance companies, and we\u2019re looking for a Chief of Staff to our CEO : someone who can take the most important open problems on the CEO's desk and drive them to resolution, so that leadership time goes to the decisions that matter most.\n You will work directly with our co-founder and CEO and the executive team. The role is a mix of operational and commercial work. On the operational side, you will run the operating rhythm of the company and own cross-functional initiatives that do not sit cleanly with any one team. On the commercial side, you will help us open doors into the enterprise banks and insurers we want to win, work our network of advisors, investors and partners, and support the CEO on key customer and partner relationships. You will see how the whole company runs, and you will be expected to make it run better.\n This is a senior, high-trust role with broad scope and no fixed playbook. It suits someone who wants an operator's view of a scaling company and is comfortable switching between strategy, deals and execution several times a day.\n What You'll Do as Chief of Staff\n Act as a thought partner to the CEO: help set priorities, prepare for key decisions and make sure the CEO's time is spent where it has the most impact\n Run our top-down enterprise motion: work our advisors, investors, strategy consultancies and system integrators to open doors into target banks and insurers, and get executive sponsors involved in live deals\n Support the CEO on high-stakes external work, including key customer and partner relationships, fundraising and senior hiring processes\n Own investor and advisor relations day to day: regular updates, concrete asks and onboarding new advisors\n Drive strategic partnerships end to end, from first conversation to joint go-to-market\n Own strategic and cross-functional projects end to end, such as entering a new market or segment, organizational design or improvements to how we plan and allocate resources\n Support on board and investor materials, and the metrics and business reviews leadership needs to run the business\n Act as a link between the CEO, the executive team and the wider company: surface issues early, resolve ambiguity between teams and represent the CEO's view when needed\n Draft and refine internal and external communications for the CEO, including all-hands content, company updates and strategy documents\n Handle sensitive and confidential matters with discretion and good judgment\n About You\n 3 to 8 years of experience in strategy consulting, investment banking, private equity or venture, or in a strategy, operations or chief of staff role at a high-growth technology company\n Experience in fintech or financial services\n Some commercial or deal exposure: you have sold, or you have sat on the buy side of enterprise decisions\n Comfortable in front of senior executives at banks and insurers, as well as board members and investors, and able to push back when something is not right\n A track record of owning complex, cross-functional work and delivering results, not only recommendations\n Strong analytical and problem-structuring skills: you can break down an ambiguous question, build the model behind it and turn it into a clear recommendation\n Excellent written and verbal communication; you can write a board memo, a company-wide update and a difficult email with equal care\n A builder mindset with AI tools: you automate your own work rather than doing it by hand twice\n Highly organized and reliable, with the judgment to know what needs attention now and what can wait\n Discreet and trustworthy with confidential information\n Low ego and high ownership: you are happy to do the unglamorous work that keeps the company moving\n Based in New York and able to work from our Chelsea office, with travel to our other offices and clients\n Ideal Qualifications (but not required)\n Exposure to enterprise sales or partnerships\n Experience in B2B SaaS or AI\n Prior experience as a Chief of Staff or in a founder's office\n Exposure to board processes, fundraising or M&A\n What We Offer\n Work with colleagues that lift you up, challenge you, celebrate you and help you grow. We come from many different backgrounds, but what we have in common is the desire to operate at the very top of our fields. If you are similarly capable, caring, and driven, you'll find yourself at home here.\n Make an impact and meaningfully shape a scaling company.\n Experience a truly flat hierarchy and communicate directly with founding team members. Having an opinion and voicing your ideas is not only welcome but encouraged, especially when they challenge the status quo.\n Learn from experienced mentors and achieve tremendous personal and professional growth. Get to know and leverage our network of leading tech investors and advisors around the globe.\n Receive a top-of-market equity and cash compensation package.\n Get access to a self-development budget you can use to e.g. attend conferences, buy books or take classes.\n Use the equipment of your choice including meaningful home office set-up.\n Our Stance\n We're eager to meet talented and driven candidates regardless of whether they tick all the boxes. We're looking for someone who will add to our culture, not just fit within it. We strongly encourage individuals from groups traditionally underestimated and underrepresented in tech to apply.\n We seek to actively recognize and combat racism, sexism, ableism and ageism. We embrace and support all gender identities and expressions, and celebrate love in its many forms. We won't inquire about how you identify or if you've experienced discrimination, but if you want to tell your story, we are all ears.\n About Us\n Taktile enables financial institutions to transform into AI-native organizations that are increasingly powered by autonomous agents. With our modular Agentic Decision Platform, customers combine AI agents, rules, relevant context, and human oversight to safely automate and optimize their decisions\u2014approving more customers, reimbursing claims instantly, stopping fraud before it spreads, and financing every business worth funding. Founded in 2020, Taktile powers millions of decisions daily for institutions including Mercury, Monzo, Faire, and Pleo. With offices in New York, Berlin, London, S\u00e3o Paulo, and Ia\u0219i, the company has raised $184M from Growth Equity at Goldman Sachs Alternatives, Index Ventures, Tiger Global, Balderton Capital, and Y Combinator. Learn more at taktile.com .\n About Your Employment. Taktile operates through regional entities worldwide. Depending on the location of this role, your employment or engagement will be with Taktile LLC (US), Taktile GmbH (Germany), Taktile Ltd (UK), or Taktile SRL (Romania). The applicable entity will be confirmed during the offer process.\n Your Privacy. Taktile (\u201cwe\u201d or \u201cus\u201d) is the controller of the personal data you provide during this application process. We collect and process your name, contact details, resume/CV, work history, education, and any other information you submit or that we obtain from publicly available sources or references.\n How we use your data: We process your personal data to evaluate your candidacy, communicate with you about the recruitment process, comply with legal obligations (such as right-to-work verification), and, with your consent, to consider you for future opportunities.\n Legal basis (EU/UK applicants): We rely on (i) pre-contractual steps at your request (GDPR/UK GDPR Art. 6(1)(b)), (ii) legal obligations (Art. 6(1)(c)), and (iii) our legitimate interest in evaluating candidates (Art. 6(1)(f)).\n Retention: If your application is unsuccessful, we retain your data for 12 months after the recruitment process concludes, unless you consent to longer retention. Successful candidates\u2019 data becomes part of their employment records.\n Your rights: Depending on your location, you may have the right to access, correct, delete, or restrict the processing of your personal data, to data portability, and to withdraw consent. California residents have additional rights under the CCPA, including the right to know, delete, and correct personal information.\n Automated decision-making: We use automated tools to assist in screening applications. No hiring decision is made solely by automated means without human review.\n International transfers: Your data may be transferred to and processed in the United States, Germany, the United Kingdom, or Romania. Where required, transfers are protected by Standard Contractual Clauses or other approved mechanisms.\n By submitting your application, you acknowledge that you have read and understood Taktile\u2019s Applicant Privacy Policy . To exercise your rights or ask questions, contact privacy@taktile.com .",
+   "salary": "$150K - $225K",
+   "apply_url": "https://jobs.ashbyhq.com/taktile/138cae5e-1d24-485e-9c18-a4d09fe9f53b/application",
+   "company_meta": {
+    "funding": "$110M",
+    "industry": "Fintech",
+    "founded": "2020",
+    "website": "https://www.taktile.com/",
+    "tagline": "The risk platform you\u2019ll love using.",
+    "gallery_url": "https://startups.gallery/companies/taktile",
+    "department": "Business Operations & Strategy",
+    "employment_type": "FullTime",
+    "workplace": "Hybrid",
+    "ats": "ashby"
+   },
+   "sources": [
+    "Startup Gallery"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 38.6,
+   "reasons": [
+    "junior band (3+ yrs)",
+    "pay $150K - $225K",
+    "abroad, visa unknown",
+    "abroad (New York Office), JD silent on visa"
+   ],
+   "family": "Chief of Staff",
+   "extra_links": {},
+   "key": "dd2d298bf38edb2a"
+  }
+ ],
+ "rejects": {
+  "comp_below_floor": [
+   "Business Head @ Allied Resource Management Servicesindia [\u20b915-20 LPA]",
+   "Business Head @ Triveni Rasayan [\u20b912-15 LPA]",
+   "State Head Business Development @ Usekiwi Infolabs [\u20b915-20 LPA]",
+   "Cluster Business Head @ Neeb Hr Consultancy [\u20b98.4-9.6 LPA]",
+   "Business Head @ VM Placement Solutions [\u20b912-18 LPA]",
+   "General Manager @ Suchirindia Constructions [\u20b910-12 LPA]",
+   "General Manager @ Golden Aero Logistics And Concierge Services Priva Te [\u20b99.5-11 LPA]",
+   "General Manager Operations and Sales @ Chromosome Labs [\u20b915-18 LPA]",
+   "Associate General Manager @ NoBroker [\u20b912-16 LPA]",
+   "General Manager Supply chain and Operations @ Hospilab Technology [\u20b93.5-8.5 LPA]",
+   "General Manager Real Estate-Sales & Marketing @ Mittal Group of Companies [\u20b911-12 LPA]",
+   "General Manager Operations - HVAC @ Azure Systems [\u20b99-14 LPA]",
+   "Chief General Manager Sales - Nexa @ Premsons Motor Udyog [\u20b915-20 LPA]",
+   "Operations Head/ Operations Manager (Manpower Supply) @ Winext Polytech [\u20b96-9 LPA]",
+   "Regional Sales & Operations Manager @ Eagle Security & Personnel Service [\u20b912-18 LPA]",
+   "Chief of Staff @ Ushakiron Movies [\u20b915-22.5 LPA]",
+   "Head Operations @ Prince Cuisines [\u20b99-18 LPA]",
+   "Head Operations @ Manav Management Group Faridabad [\u20b97-12 LPA]",
+   "Operations Manager @ Chemin Enviro Systems [\u20b94.25-8.5 LPA]",
+   "Operations Manager @ Golden Aero Logistics And Concierge Services Priva Te [\u20b95-6 LPA]",
+   "Operations Manager @ Gratitude India [\u20b916-17 LPA]"
+  ],
+  "wrong_role": [
+   "Walk-in || Business Head @ BHUMIQ AI",
+   "Regional Head-Sales&BD - 7..5LPA @ Jobs N Ta Hr Services",
+   "Regional Business Head- Bancasurance- Branch Banking Channel- Life Ins @ Prodigy Recruitment & Consulting",
+   "International Business Development  & Export Head @ Premier Consultants",
+   "GM/Business Head - Operation - Hospital Business @ Benovymed Healthcare Private Limited",
+   "Business Development Manager @ HCLTech",
+   "Business Development Manager/Deputy Manager Automotive Seating Systems @ Tata AutoComp",
+   "Walk-in || Business Development Manager @ Ecomex Infotech",
+   "Business Development Manager  - D2C @ Barista",
+   "Business Development Manager || On - Site || Bhiwadi @ Sunrise Job Consultancy Dehradun",
+   "Senior Business Development Manager - Defence, Aerospace & Space @ Coreel Technologies",
+   "Business Development Manager- IT Staffing @ Intellics Global Services",
+   "Business Development Manager/ Client Success Partner @ APL Apollo Tubes",
+   "Business Development Manager @ Kotak Life Insurance",
+   "Area Sales Manager/Business Development Manager (Project Sales) @ Action TESA",
+   "International Business Development Manager @ Vaka Hr Syndicate",
+   "Category Planning & Brand Experience Manager - C1 @ Capgemini",
+   "Sr. Manager -Strategic Sourcing & Category Management - US Shift @ HCLTech",
+   "Category & Brand Planner @ Capgemini",
+   "Manager  / Senior Manager  - SOC / Threat Hunting @ KPMG Assurance and Consulting Services LLP",
+   "Lead -Strategic Sourcing & Category Management - US Shift - Hybrid @ HCLTech",
+   "Senior Manager - Fleet Ops - Gurgaon / Mumbai @ Delhivery",
+   "Manager Branding @ Max Healthcare",
+   "Manager @ Tech Mahindra",
+   "Senior Manager - Technical Product Owner- Treasury @ Johnson & Johnson",
+   "Senior Manager Quality @ Fortis",
+   "Resource Management Operations Support Professional @ Iqvia Biotech",
+   "Brand Manager - FMCG (Snacks Category) @ Tulip Consulting Services",
+   "Manager-Marketing, Zee TV @ Zee Entertainment Enterprises",
+   "Senior Manager - OAP @ Zee Entertainment Enterprises",
+   "Senior Manager (Zscaler, Proxy & Micro segmentation Security) @ Hdfc Securities",
+   "Sales Manager @ Nilkamal",
+   "Strategic Account Manager @ G4S",
+   "Senior Manager (HR Business Partner  HRBP) @ 2coms",
+   "Sr Manager Medical Affairs @ Baxter",
+   "Senior Manager - Sales @ Schneider Electric",
+   "ADN-Senior Manager @ EY",
+   "Senior Manager - Consumables & Services @ Swan Corp",
+   "Associate Director - Accounting Advisory Services - Mumbai @ BDO India",
+   "E Commerce Manager - Mumbai @ Swift Placements",
+   "Walk-in || General Manager @ Rosemerry Solvent Pvt Ltd",
+   "Assistant General Manager Sales @ JAIN HOUSING & CONSTRUCTION",
+   "Deputy General Manager - Finance IT Transformation PMO @ Tata Motors Global Services Limited",
+   "Assistant General Manager-seed Production @ RJ Bio Seeds",
+   "Assistant General Manager - Architect @ K Raheja Corp",
+   "Assistant General Manager - Seed Processing @ RJ Bio Seeds Pvt Ltd",
+   "Assistant General Manager -Sales - Bangalore. @ Shri Lakshmi Steel Suppliers",
+   "Deputy General Manager Purchase @ Addverb Technologies",
+   "Assistant General Manager (AGM) / Deputy General Manager (DGM) @ Teknodome",
+   "Deputy General Manager Finance @ Opeka Serve",
+   "Deputy General Manager - Finance & Credit Control @ Finpeople Analytics",
+   "Walk-in || General Manager Sales @ OM Ventures",
+   "Assistant Vice President/General Manager - Chief Financial Officer @ Benovymed Healthcare Private Limited",
+   "Assistant General Manager @ Nextcore Hr Solutions Delhi",
+   "Assistant General Manager/Senior Manager  - Planning @ T And T Infrazone",
+   "Deputy General Manager Manufacturing - Dubai @ Tulip Consulting Services",
+   "Assistant General Manager - Presales @ Hire Best Recruitment Company",
+   "Assistant General Manager- Solar PV Design & Execution @ Greeshma Solar Energy",
+   "Head of Business Finance operations, process and Governance : Navi Mum @ Qualitykiosk Technologies",
+   "Assistant Vice President / Manager - Medical Business Operation @ Benovymed Healthcare Private Limited",
+   "Sr Analyst I Business Operations / RR-0409796 @ DXC Technology",
+   "Business Intelligence Manager @ Aditya Birla Education Trust",
+   "Regional Air Fleet & Network Manager (Operations) @ DHL Supply Chain",
+   "Hiring For Manager Portfolio Operations - Bang/Hyd @ Grant Thornton",
+   "Manager - Operations @ Total Group",
+   "Lab Operations - Director @ Qualcomm",
+   "City Manager- Operations @ Stanza Living",
+   "Manager- Last Mile Operations (Bangalore) @ Delhivery",
+   "Cluster Business Manager Business Banking @ AU Small Finance Bank",
+   "Cluster Business Manager Business Banking @ AU Small Finance Bank",
+   "Branch Operations and Service Manager Branch Banking @ AU Small Finance Bank",
+   "Sr. Manager International Business - Animal Healthcre co - Mumbai @ HRD House",
+   "Senior Manager - Business Finance @ Mobikwik",
+   "Director/Senior Consultant -  Medical Operation/Medical Affairs @ Benovymed Healthcare Private Limited",
+   "Founding Leadership Member/Director/Sr Consultant - Medical Operation @ Benovymed Healthcare Private Limited",
+   "Head- ECM Syndication @ Intellectual Capital Hr Consulting",
+   "Head Reinsurance @ Intellectual Capital Hr Consulting",
+   "Head  D2C (Direct-to-Consumer) @ Prime Talent Partners",
+   "Head Psychology @ Tpc Hr Advisory Services",
+   "Public Relation Head @ Axis Placement Consulting",
+   "Sr. GTM Strategy & Commercial Ops, Consultant @ Blink Health",
+   "Executive Assistant To Managing Director @ Vahini Consulting Services",
+   "HOD - Procurement (Mining Operations) @ Nirupama Mining And Trasporting",
+   "Senior Account Manager @ Lumina Datamatics",
+   "Back End Developer @ Swazei Tech",
+   "Apigee Architect @ Sidgs Digisol",
+   "Head of IT @ Red Envelope Consultants",
+   "Senior Manager- Human Resource @ NDX Financial Services",
+   "Sr Manager - Business Development (UP) @ Delhivery",
+   "HRBP @ White Gold",
+   "Lead Policy & Portfolio Management - Powai @ Hiranandani Financial Services",
+   "Client Service Lead @ Cognisure",
+   "Sourcing Head | Casagrand - Pune @ Casagrand",
+   "Senior Manager - Enterprise Transformation @ Osfin.ai",
+   "Senior Consultant - Software Engineering @ Principal Financial Group",
+   "Freelancing: Solution Architect / Senior Architect-Openshift @ Inoptra Digital",
+   "Sales Director @ Pride Group of Hotels",
+   "Manager, Legal and Compliance, ACG Group @ ACG",
+   "Team Lead - Outbound Sales Operation @ Regalix",
+   "Area Sales Manager @ Ece Industries Limited",
+   "Teradata Developer @ EXL",
+   "Finance Head @ Profound Human Resource Development Advisors",
+   "Sales Head @ Tempo Instruments",
+   "D365 Finance & Operations (F&O) Developer @ Miracle Software Systems",
+   "Regional Lead HR @ Godrej Agrovet",
+   "Sales Support Specialist @ ABB",
+   "Planning Lead @ MYK LATICRETE",
+   "Walk-in || Head Human Resource @ Starshine Manufacturing Co",
+   "Sales Head -Corporate Gifting(FMCG General Trade) @ Essvee Services",
+   "Utility - Section Head @ USV",
+   "Chief of Staff ( Hospital ) @ Quadrangle",
+   "SoC Emulation, FPGA Design & Prototyping Engineer (Lead/Staff) @ Qualcomm",
+   "Lead-Staff Data Engineer | Hybrid | Chennai & Pune @ Hiresquad",
+   "Operation Head @ Shri Lakshmi Steel Suppliers",
+   "Branch Operations Head @ Axis Bank",
+   "Head of Operation - Digital Lending @ Think People Solutions",
+   "Associate Head of Creative Operations @ BOT Vfx",
+   "Operation Head - IT @ Z Ventures",
+   "Franchise Operations-Lead @ Aakash Educational Services (AESL)",
+   "Head ECM Origination @ Intellectual Capital Hr Consulting",
+   "Growth Marketing Manager @ Icare Lift System",
+   "Growth Manager (Performance Marketing) @ Heycoach",
+   "Partnerships and Growth Manager @ Super Scholar",
+   "Growth Product Manager B2B Cloud Marketplace & Data Platform Germn MNC @ Valuable Consulting And Technologies",
+   "Business Growth Manager @ Eagle Security & Personnel Service",
+   "Growth Marketing Manager @ Katyayani Organics",
+   "Chief Growth officer Account Manager/ Director @ YRSK",
+   "Sales Engineer/ Area Sales manager @ Winoa Abrasives India",
+   "Territory Sales Manager :: Admixture JSW Green Cement Pvt Ltd @ JSW Steel",
+   "Manager - Air Supply @ Goibibo",
+   "Group Product Manager- CIS @ Navlakha Management Services",
+   "Manager - Marketing and Communications @ Krsv Innovative Auto Solutions",
+   "Sr. Specialist Consumer Technical Insights, AMEA @ Mars Incorporated",
+   "Primary English Teacher @ K12 Techno Services",
+   "Business Development Manager @ Viable Search Consultants",
+   "HOTEL Business Development Manager @ Viable Search Consultants",
+   "Talent Management Specialist @ NIIT",
+   "Walk-in || HCL Walkin For Hardware Design Engineer on 28th November in Bangalore @ HCLTech",
+   "Regional Sales Manager @ Instawork Services India",
+   "Head Project Relation -Hubli-( Key Accounts Sales) @ UltraTech Cement",
+   "Cluster Manager @ Xpheno",
+   "Assistant Vice President Sales - Youtube @ Information Tv",
+   "Business Development Manager/ Client Success Partner @ APL Apollo Tubes",
+   "Sr. Manager International Business Development CRO Business @ Best Fit Recruitment Rider",
+   "Manager - Business Development, Global Engg. & EPC Solutions Provider @ Best Fit Recruitment Rider",
+   "Business Development Manager @ IPI Technolab",
+   "Business Development Manager @ Precisio Technologies",
+   "Business Development Manager @ Binary Global",
+   "Business Development Manager @ Winfort",
+   "Business Development Manager @ NIIT",
+   "Sr. Manager/Manager - Business Development @ TVS Industrial & Logistics Parks",
+   "Business Development Manager- Quantitive Market Research-PL @ Iassess Consultants",
+   "Senior Manager - Business Development - Treasury, Risk & Compliance @ Acies Consulting",
+   "Business Development Manager - IT Staffing @ Habilelabs",
+   "Business Development Manager @ Palm Grove Beach Hotels",
+   "Business Development Manager-Recruitment @ Wisecor Services",
+   "Business Development Manager @ The Digital Group Infotech",
+   "Business Development Manager ( Turnkey Projects ) @ APT Hr",
+   "Business Development Manager- Flat Steel @ AMS",
+   "Business Development Manager( SAAS) @ Shashwath Solution",
+   "Sr. Manager International Business Development CRO Business @ Best Fit Recruitment Rider",
+   "Manager - Business Development, Global Engg. & EPC Solutions Provider @ Best Fit Recruitment Rider",
+   "Senior Enterprise Sales Manager  AI, SaaS & Digital Transformation @ ADG Online Solutions",
+   "Manager/Sr.Manag-Artificial Intelligence (AI) & Digital Transformation @ India Coke And Power",
+   "AI Solution Architect \u2013 Agentic AI & Engineering Transformation @ Ness Digital Engineering",
+   "Staff Engineer - AISW @ Qualcomm",
+   "SoC Physical Design CAD Engineer (Staff/Sr Staff) @ Qualcomm",
+   "Data Implementation Manager @ Kyndryl",
+   "Sr Automation Engineer - Power Platform & RPA (UiPath / PL-500) @ Kyndryl",
+   "Enterprise Solution Architect @ Wipro",
+   "Senior Consultant: Business Analyst, Project Manager @ Centre For Recruitment & Selection",
+   "Principal AI Engineering Architect @ Search Advisers Services Guj",
+   "Urgent Hiring For Technology Strategy GCC Advisory With TOP MNC @ Sigma Allied Services",
+   "Solutioning Architect - Insurance Domain @ Coforge",
+   "Java Developer with AI @ ZapCom",
+   "Generative AI, Rag, Python @ Infosys",
+   "Salesforce Apex Developer @ Anlage Infotech",
+   "Gen AI Lead @ Good co India",
+   "Senior Power Platform Developer @ Eice Technology",
+   "IBM MQ Administrator @ Careernet",
+   "Gen AI Python Lead developer @ Happiest Minds Technologies",
+   "Business Value Architect @ Careernet",
+   "AIML Engineer / Data Scientist @ Altimetrik",
+   "Sr Wireless Engineer(L3) @ Inoptra Digital",
+   "Fullstack Developer Lead @ Nisum",
+   "Walk-in || Generative AI Developer @ HCLTech",
+   "Senior Security Engineer @ Iitjobs Inc.",
+   "AI Architect @ Infovision Labs",
+   "GCP AI/ML Engineer - Vertex AI @ Deloitte Shared Services India",
+   "Walk-in || Generative AI Developer @ HCLTech",
+   "Python full-stack cloud- Manager @ Enrich And Enlight Business Consulting",
+   "Python Agentic AI Lead @ Tredence",
+   "GEN AI Professional @ Capgemini",
+   "Qa Engineer @ Zenith Consultants Software",
+   "Directeur-trice Transformation Cloud/On premise F/H @ Safran",
+   "Consultant(e), Digital Marketing, Experience & Transformation  (3+ ann\u00e9es d'exp\u00e9rience) @ Okuden.",
+   "Manager Transformation Finance Assurance H/F @ RSM",
+   "Consultant Transformation Finance - Banque H/F @ RSM",
+   "Consultant Senior en Transformation Finance - Assurance H/F @ RSM",
+   "Founding GTM @ Nessie"
+  ],
+  "too_junior": [
+   "Senior Operations Manager @ Taskus (3+ yrs)",
+   "Operations Manager, Customer Service @ Pinkerton Corporate Risk Management India (3+ yrs)",
+   "Operations Manager @ Dusters Total Solutions Services (DTSS) (3+ yrs)",
+   "Operations Manager @ Fusionled Resources (2+ yrs)",
+   "Strategic Operations Manager @ Saronic (2+ yrs)",
+   "Field Operations Manager, Americas @ Exa (3+ yrs)",
+   "Field Operations Manager, Americas @ Exa (3+ yrs)"
+  ],
+  "location_blocked": [
+   "Director of Growth Innovation @ Saronic [San Diego, CA / San Diego, California, United States / Austin, TX / Austin, Texas, United States / Arlington, VA / Arlington, Virginia, United States] -> JD blocks: t residents (a.k.a. green card holders), and (3) c"
+  ]
+ }
+}
