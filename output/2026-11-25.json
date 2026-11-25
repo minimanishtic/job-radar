@@ -1,0 +1,707 @@
+{
+ "runlog": {
+  "date": "2026-11-25",
+  "ran_at": "2026-11-25T08:56:51.421272+00:00",
+  "stats": {
+   "fetched": 548,
+   "comp_below_floor": 23,
+   "wrong_role": 454,
+   "too_junior": 13,
+   "location_blocked": 6,
+   "cross_portal_dupes": 2,
+   "already_sent": 39,
+   "ai_reviewed": 0,
+   "today": 9,
+   "backlog": 2
+  },
+  "sources": [
+   {
+    "source": "hiring_cafe",
+    "fetched": 0,
+    "error": "ApifyError: memo23/apify-hiring-cafe-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor r",
+    "secs": 0
+   },
+   {
+    "source": "naukri",
+    "fetched": 263,
+    "error": "",
+    "secs": 124
+   },
+   {
+    "source": "iimjobs",
+    "fetched": 0,
+    "error": "ApifyError: data_daemon/iimjobs-jobs-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor r",
+    "secs": 0
+   },
+   {
+    "source": "instahyre",
+    "fetched": 0,
+    "error": "ApifyError: getascraper/instahyre-jobs-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor",
+    "secs": 0
+   },
+   {
+    "source": "wellfound",
+    "fetched": 0,
+    "error": "ApifyError: memo23/wellfound-jobs-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor runs",
+    "secs": 0
+   },
+   {
+    "source": "builtin",
+    "fetched": 0,
+    "error": "ApifyError: solidcode/builtin-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor runs. Pl",
+    "secs": 0
+   },
+   {
+    "source": "wttj",
+    "fetched": 0,
+    "error": "",
+    "secs": 1
+   },
+   {
+    "source": "yc",
+    "fetched": 5,
+    "error": "",
+    "secs": 24
+   },
+   {
+    "source": "a16z",
+    "fetched": 200,
+    "error": "",
+    "secs": 119
+   },
+   {
+    "source": "remotive",
+    "fetched": 0,
+    "error": "",
+    "secs": 0
+   },
+   {
+    "source": "startup_jobs",
+    "fetched": 0,
+    "error": "RuntimeError: startup_jobs: all actor runs failed: shahidirfan/Startup-Jobs-Scraper: run gHXbXyOQ8OiaTC33G ended FAILED | shahidirfan/Startup-Jobs-Scraper: run xRyCIZmAKIQ7yVp7c ended FAILED | shahidirfan/Startup-J",
+    "secs": 31
+   },
+   {
+    "source": "ventureloop",
+    "fetched": 0,
+    "error": "RuntimeError: ventureloop: every request failed",
+    "secs": 16
+   },
+   {
+    "source": "startups_gallery",
+    "fetched": 74,
+    "error": "",
+    "secs": 40
+   },
+   {
+    "source": "thehub",
+    "fetched": 6,
+    "error": "",
+    "secs": 72
+   }
+  ],
+  "apify_usd": 0.014,
+  "apify_by_actor": {
+   "shahidirfan/Startup-Jobs-Scraper": 0.0006,
+   "valig/naukri-jobs-scraper": 0.0136
+  },
+  "ai_tokens": {
+   "in": 0,
+   "out": 0,
+   "calls": 0
+  }
+ },
+ "today": [
+  {
+   "source": "Naukri",
+   "title": "GM - Strategy (Founder's Office) | National Consumer Brand",
+   "company": "WOW Softech",
+   "url": "https://www.naukri.com/job-listings-gm-strategy-founder-s-office-national-consumer-brand-wow-softech-indore-10-to-20-years-241126021728",
+   "location": "Indore",
+   "remote": false,
+   "posted_at": "2026-11-24T10:15:14.095000+00:00",
+   "description": "Experience: 10-20 Yrs\n. Management Graduate\nPreferred candidate profile \n1215 years of experience in business strategy,sales strategy,business operations,consulting or corporate planning\nExperience in business performance improvement and execution of cross-functional projects\nManagement Graduate with 12-15 years in business strategy, sales strategy, operations, consulting, or corporate planning\nAnalyze business performance, identify growth opportunities, develop solutions, and implement improvements with business leaders\nSkills: business strategy, sales, revenue",
+   "salary": "\u20b955-65 LPA",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "FMCG",
+    "posted_by": "consultant"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 76.0,
+   "reasons": [
+    "pay \u20b955-65 LPA"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "6338a80ff605859b"
+  },
+  {
+   "source": "Naukri",
+   "title": "General Manager - Sales & Marketing",
+   "company": "G.R.CORPORATION",
+   "url": "https://www.naukri.com/job-listings-general-manager-sales-marketing-g-r-corporation-kanpur-10-to-20-years-241126028782",
+   "location": "Kanpur",
+   "remote": false,
+   "posted_at": "2026-11-24T14:48:11.052000+00:00",
+   "description": "Experience: 10-20 Yrs\nLead domestic & export sales and marketing for a narrow fabrics maker (elastics, webbings, tapes). https://grcorporation.com/\n * Grow key business and win new B2B customers\n * Guide the merchandising and sales team as a leader\nExperience in B2B sales and marketing in textiles, with leadership skills\nLead domestic and export sales, grow key business, win new B2B customers, guide merchandising and sales team\nSkills: Key Account Management, B2B Sales, Business Development, Team Leadership, Marketing, Textile, Hindi, English",
+   "salary": "\u20b918-30 LPA",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Textile & Apparel",
+    "rating": "2.2",
+    "reviews": "29"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 70.4,
+   "reasons": [
+    "sales/BD-led role",
+    "pay \u20b918-30 LPA"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "5330cd8822db1de0"
+  },
+  {
+   "source": "Naukri",
+   "title": "Head Business Development",
+   "company": "Talent Corner Hr Services",
+   "url": "https://www.naukri.com/job-listings-head-business-development-talent-corner-hr-services-thane-navi-mumbai-mumbai-all-areas-10-to-20-years-251126009206",
+   "location": "Thane, Navi Mumbai, Mumbai (All Areas)",
+   "remote": false,
+   "posted_at": "2026-11-25T03:19:05.617000+00:00",
+   "description": "Experience: 10-20 Yrs\nFreight Forwarding | Build & Lead a New Business Division\n Develop import/export, air & sea freight business \n Build a customer base and generate new business \n Develop agent/network relationships in India and overseas \n Handle pricing, quotations and negotiations \n Set up SOPs and operational processes \n Recruit and build the forwarding team \n Manage documentation and compliance \n Develop CHA/customs/airline/shipping-line relationships \n Take ownership of revenue and profitability\nExperience in freight forwarding with expertise in import/export, air and sea freight\nBuild and lead new business division, develop customer base and agent networks, manage pricing and negotiations, set SOPs, recruit team, handle documentation and compliance, and drive revenue and profitability\nSkills: Sales, Business Development, Freight Forwarding, Import Export, Air Freight, Ocean Freight, Cha, 3Pl, Contract Logistics, Freight",
+   "salary": "\u20b915-25 LPA",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "IT Services & Consulting",
+    "posted_by": "consultant"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 63.2,
+   "reasons": [
+    "sales/BD-led role"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "9e025c8bb6aa0f0d"
+  },
+  {
+   "source": "Naukri",
+   "title": "Head Marketing & Growth Enablement",
+   "company": "Counselect",
+   "url": "https://www.naukri.com/job-listings-head-marketing-growth-enablement-counselect-mumbai-bengaluru-10-to-15-years-241126029978",
+   "location": "Mumbai, Bengaluru",
+   "remote": null,
+   "posted_at": "2026-11-24T17:36:48.004000+00:00",
+   "description": "Experience: 10-15 Yrs\nMust be hands-on,commercially numerate,skilled at agency management and comfortable operating with minimal headcount\nAI fluency must include workflow design,verification and responsible use not merely prompting\n10-15 years in B2B professional services or complex solutions marketing with AI workflow design expertise\nBuild and operate AI-first B2B marketing function, own brand positioning, design demand-generation programs, manage partnerships and marketing operations\nSkills: Marketing, B2B, Demand Generation, Advertising, Marketing Strategy, Digital Marketing",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Legal",
+    "posted_by": "consultant",
+    "hiring_for": "Counselect"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 62.4,
+   "reasons": [],
+   "family": "Growth",
+   "extra_links": {},
+   "key": "25cbc7ca5394bf74"
+  },
+  {
+   "source": "Startup Gallery",
+   "title": "Chief of Staff to the CEO",
+   "company": "GC AI",
+   "url": "https://jobs.ashbyhq.com/gc-ai/309f86d0-8dbc-485d-84be-6984f875d181",
+   "location": "San Mateo, California",
+   "remote": false,
+   "posted_at": "2026-11-23T00:00:00+00:00",
+   "description": "GC AI is the legal intelligence platform built for in-house legal teams and companies. Your decisions shape the product, your impact is immediate, and you own your work from day one.\n More than 2,100 companies run their legal work on GC AI, including 300+ public companies, 75+ unicorns, and teams at Nestl\u00e9, Hitachi Digital, Lockheed Martin, Miro, Bass Pro Shops, Riot Games, SKIMS, Liquid Death, Vercel, TIME, and Post Holdings. The platform holds an 80 NPS, more than double the B2B SaaS industry average, reinforcing GC AI as the leading legal AI platform for companies of all sizes.\n GC AI has doubled ARR in six months. We won #1 Highest Customer Satisfaction at the 2026 SaaS Awards. Our investors include Scale Venture Partners, Northzone, Sound Ventures, and Guillermo Rauch, CEO of Vercel.\n You\u2019ll define how things get built, not follow someone else\u2019s playbook. Six principles guide how the team works:\n \ud83d\udcc8 1% Better Every Day: small, compounding improvements across everything you ship.\n \u2764\ufe0f\u200d\ud83d\udd25 Customer Obsession: start with the customer and work backward.\n \ud83d\ude80 Ship Today: bias toward action and iteration over perfection.\n \ud83e\uddd7 Find a Way: resourcefulness and ambition over constraint.\n \ud83e\udd1d Care: be direct, like an honest friend, even when it\u2019s uncomfortable.\n \ud83c\udfaf Own It: full accountability, proactive communication, and attention to detail.\n About The Role \n GC AI is experiencing high growth and is at a key moment in its history and in legal AI. Like most fast-growing startups, our biggest constraint is the CEO's time and attention, and that's where you come in.\n As Chief of Staff, you'll be the CEO's right hand. Your job is to multiply their impact: extending their reach, sharpening their decisions, and helping them get stuff done. You'll bring strong strategic and financial judgment, including experience raising capital and working with investors, and you'll put it to work across a much broader set of responsibilities.\n You won't sit in one corner of the org chart. You'll follow the CEO's agenda and work closely with every member of our executive team, connecting their work to the CEO's priorities and helping decisions move across the company.\n What You'll Do \n Executive leverage. You'll shadow the CEO day to day and learn how they think and decide. You'll help decide what reaches the CEO's desk, keep track of their commitments and open decisions, and help bring them to a close, so the CEO can stay focused on the highest-impact work. You'll also manage the CEO's inbox: keeping it organized, responding to inquiries, and making sure the important messages rise to the top.\n Special projects. This is the heart of the job. You'll take on ambiguous, high-stakes work that doesn't have a natural owner, like a new initiative, a sensitive partner question, or a time-sensitive opportunity, and see it through to the finish. Along the way, you'll support key initiatives with research, data analysis, and progress tracking.\n Fundraising and investor relations. You'll partner with the CEO on fundraising, from the investor pipeline, pitch deck, and data room to the financial model, round scenarios, and diligence. You'll also help keep our investors in the loop with regular updates.\n Strategy and planning. You'll help turn scattered thinking into clear, decision-ready memos and pressure-test plans before they launch. You'll also run our planning rhythm, including goals, the operating plan, and board meeting preparation, so we make strategy on purpose rather than by default.\n Meeting preparation and follow-through. You'll make sure the CEO walks into important meetings with investors, board members, customers, partners, and press fully prepared, and you'll take care of everything that needs to happen afterward.\n Internal alignment. You'll help the team understand what leadership is thinking and why. As we grow, you'll keep communication flowing across the company through all-hands, cross-team coordination, and regular check-ins with each team on updates and project status.\n External coordination. You'll coordinate with vendors, partners, and other outside stakeholders, and keep important contracts, reports, and presentations organized and easy to find.\n PR and founder brand. You'll work with our marketing team and outside agencies on PR and the CEO's public presence.\n Standing in. When the CEO can't be in the room, you'll represent them, with the judgment to know which calls to make on the spot and which to bring back.\n What You'll Bring: \n You've worked directly for a principal. Maybe you've been a chief of staff, an early employee supporting a founder, or a banker, investor, or consultant working closely with senior leaders.\n You bring MBA-level strategic and financial depth. You have an MBA or equivalent experience, and you've played a central role in at least one equity raise or capital transaction. You're comfortable building a financial model, reading a term sheet, and walking a CEO through the trade-offs.\n You're an exceptional project manager. You can juggle many priorities at once, adapt quickly when plans change, and happily roll up your sleeves to get things done.\n You're high-agency and low-ego. You love making the people around you more effective, and you don't need your name on the work to feel proud of it.\n You have excellent judgment, integrity, and total discretion. You'll see everything, from personnel and fundraising to strategy, and we'll trust you with all of it.\n You write extremely well and quickly. So much of this job is turning a half-formed conversation into a document someone can act on, and you enjoy doing it.\n You're AI-native. You use AI every day and are always looking for new ways to make your work better with it.\n You're atypically versatile. You can jump into many different roles and do them well, and you thrive when things move fast and the path isn't fully mapped out.\n You care about what we're building. You're excited about how AI is changing in-house legal work and want to help GC AI lead the way. You're nerdy, intellectually curious, and up for a fun ride building this thing.\n You're energized by the work. You're happy to keep pace with the CEO, and you want to grow and learn firsthand how a great business gets built.\n Nice To Have \n None of these are required, but they'd be a bonus:\n Prior experience at an early-stage, venture-backed startup, ideally during a period of fast growth.\n Experience setting up a company's planning rhythm, such as goals, leadership meetings, or board preparation.\n Experience in legal tech or AI, or selling to in-house legal teams.\n Existing relationships with venture investors, particularly those active in legal tech and AI.\n Exposure to M&A or strategic partnerships.\n A Note On Pace \n We\u2019re building something new in a once-in-a-generation shift in technology and the legal industry, so we move at a relentless pace. We expect urgency, ownership, and good judgment even when things aren\u2019t perfectly clear. If you need structure and consensus to do your best work, this isn\u2019t the right place for you. If you thrive in ambiguity and growth, work with intensity, and want real responsibility, keep reading. We\u2019re excited to meet you.\n How We Work Together \n GC AI is a distributed company with team members across North America, and soon Europe. We believe that because our business is AI, human connection matters more, not less. We invest in bringing people together through our hub model: regular coworking sessions, customer dinners, team and company offsites. If you\u2019re in a location without an office, expect up to 10% travel (and more for customer-facing roles).\n Team members in the San Francisco Bay Area and Provo, UT (within 50 miles of the office) work together on Tuesdays, Wednesdays, and Thursdays. As we grow, we plan to establish permanent offices in more hub cities , and we will look to our team members to help build that in-person culture. We currently hire across the United States and Canada. \n Perks & Benefits\n We proudly offer the following benefits for our full-time employees:\n \ud83c\udfe5 Medical, Dental & Vision \u2014 Comprehensive coverage for you and your family\n\u2764\ufe0f Life & Disability Insurance \u2014 Added protection when you need it most\n\ud83d\udcb0 Retirement Plan \u2014 Plan and save for your future\n\ud83d\udc76 Parental Leave \u2014 Time to focus on what matters most\n\ud83d\udcda Continuous Development \u2014 Up to $3,000/year for job-related learning & development\n\ud83c\udf7d\ufe0f In-Office Meals \u2014 DoorDash credits for breakfast, lunch & dinner \n\ud83c\udf34 Paid Time Off \u2014 15 PTO days + 5 sick days , with opportunities to accrue more\n\ud83c\udf89 Company Holidays \u2014 15 company holidays + 3 additional \u201cMe Days\u201d\n\ud83d\udcbb Home Office Setup \u2014 $500 for new hires to build out their workspace\n\ud83d\udcf1 Cell Phone Reimbursement \u2014 $50/month toward your phone bill\n\ud83d\ude9a Relocation Support \u2014 Assistance to help make your move easier\n Equal Opportunity Employment \n GC AI is an equal opportunity employer that supports workplace diversity and does not discriminate on the basis of race, color, religion, gender identity/expression, national origin, age, military service eligibility, veteran status, sexual orientation, marital status, physical or mental disability, or any other protected class. GC AI is committed to working with and providing reasonable accommodation to applicants with physical and mental disabilities. #LI-GCAI\n \u00a0 Fraud Notice to GC AI Applicants \n To protect yourself against phishing and recruitment fraud, please note that GC AI only accepts job applications through our official careers page at https://gc.ai/careers and through sponsored jobs on LinkedIn. All legitimate communication from our team regarding job opportunities will come from a GC AI team member with a @ gc.ai or @ getgc.ai email address.\n \u00a0 GC AI will never:\n Refer you to external websites to apply\n Conduct interviews over email, chat platforms, or messaging apps\n Ask you to provide payment or purchase equipment\n Request personal or financial information such as your mailing address, social security number, credit card numbers, or banking information during the application process\n Examples of fraudulent email addresses:\n info.gcai.careers.com@gmail.com\n info.gc.aicareers.online.com@gmail.com\n Any email address ending in @ gmail.com , @ yahoo.com , or other free email services\n If you are contacted by someone claiming to be from GC AI via an unofficial channel or from a suspicious email address, please do not share any information. Mark the communication as \"phishing\" or \"spam\" and do not respond.",
+   "salary": "$200K - $250K",
+   "apply_url": "https://jobs.ashbyhq.com/gc-ai/309f86d0-8dbc-485d-84be-6984f875d181/application",
+   "company_meta": {
+    "funding": "$60M",
+    "industry": "Productivity",
+    "founded": "2023",
+    "website": "https://gc.ai/",
+    "tagline": "AI that gets in-house legal.",
+    "gallery_url": "https://startups.gallery/companies/gc-ai",
+    "department": "Executive",
+    "employment_type": "FullTime",
+    "workplace": "Hybrid",
+    "ats": "ashby"
+   },
+   "sources": [
+    "Startup Gallery"
+   ],
+   "loc_tag": "Visa/Relocation",
+   "score": 60.8,
+   "reasons": [
+    "pay $200K - $250K",
+    "d your phone bill \ud83d\ude9a Relocation Support \u2014 Assistance to hel"
+   ],
+   "family": "Chief of Staff",
+   "extra_links": {},
+   "key": "4700d3727c483367"
+  },
+  {
+   "source": "Naukri",
+   "title": "Urgent Opening For Group Business Head/ Business Head-Mumbai",
+   "company": "Umano Healthcare",
+   "url": "https://www.naukri.com/job-listings-urgent-opening-for-group-business-head-business-head-mumbai-umano-healthcare-mumbai-all-areas-10-to-17-years-210526019695",
+   "location": "Mumbai (All Areas)",
+   "remote": false,
+   "posted_at": "2026-11-25T05:28:24.263000+00:00",
+   "description": "Experience: 10-17 Yrs\nNote: Candidates having Gyne & Ortho division Products experience will be preferred\n Only Pharma Candidate can apply for this Post- Minimum-2-3 Year experience require as 2nd line /3rd Line Manager /Zonal Sales Manager for the same area .\nPharma candidate with 2-3 years as 2nd/3rd line or Zonal Sales Manager, experience in Gyne & Ortho division preferred\nLead sales team, conduct review meetings, ensure distribution network, implement company strategies, improve market share and product performance\nNegotiable compensation\nSkills: zonal sales manager, Sales, Marketing, Zsm, Zonal Sales, Business Development, Pharmaceutical Sales, Pharma, Pharmaceuticals, pharmaceutical, NSM, National Sales",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Pharmaceutical & Life Sciences",
+    "rating": "4.4",
+    "reviews": "116"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 59.2,
+   "reasons": [
+    "junior band (2+ yrs)"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "dca8c417f1984987"
+  },
+  {
+   "source": "a16z Jobs",
+   "title": "Global Privacy Operations Manager",
+   "company": "Pinterest",
+   "url": "https://jobs.a16z.com/jobs/pinterest/8401528--global-privacy-operations-manager",
+   "location": "Dublin, IE",
+   "remote": false,
+   "posted_at": "2026-11-24T17:03:23+00:00",
+   "description": "About Pinterest: \n Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we\u2019re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product.\n Discover a career where you ignite innovation for millions, transform passion into growth opportunities, celebrate each other\u2019s unique experiences and embrace the\u00a0 flexibility to do your best work. Creating a career you love? It\u2019s Possible.\n At Pinterest, AI isn't just a feature, it's a powerful partner that augments our creativity and amplifies our impact, and we\u2019re looking for candidates who are excited to be a part of that. To get a complete picture of your experience and abilities, we\u2019ll explore your foundational skills and how you collaborate with AI.\n Through our interview process, what matters most is that you can always explain your approach, showing us not just what you know, but how you think. You can read more about our AI interview philosophy and how we use AI in our recruiting process here .\n Pinterest is seeking a thoughtful, operationally rigorous manager to lead Privacy Operations. This team helps honor people\u2019s privacy rights by managing data subject access requests, deletion requests, PII removals, and underage workflows. The role is based in Dublin and reports to the Privacy Operations leadership team.\n What you\u2019ll do\n Lead day-to-day Privacy Operations performance across request intake, prioritization, service-level commitments, turnaround times, quality, and applicable legal requirements.\n Use metrics and operating rhythms to forecast demand, manage backlog and capacity, identify risk, and implement mitigations; escalate material issues with clear recommendations.\n Directly manage, coach, and develop full-time Privacy Operations employees through clear goals, 1:1s, feedback, performance management, career development, and inclusive team practices.\n Lead contingent-workforce execution through clear goals, training, recruiting partnership, and strong vendor relationships.\n Build scalable onboarding, training, process documentation, and knowledge-management practices for full-time employees, specialists, and contingent teams.\n Strengthen operational quality through durable QA, reporting, process controls, and continuous-improvement mechanisms; delegate effectively while retaining accountability for outcomes.\n Serve as a primary operational point of contact for escalations and partner with Legal, the DPO, and cross-functional teams on privacy initiatives that affect operations.\n Assess the operational impact of policy, regulatory, process, or product changes and drive readiness plans, decisions, and escalations within your remit.\n Contribute to team OKRs and monthly progress reporting, and partner with leadership on short- and long-term strategy, capacity, and operating-model planning.\n Use AI and automation responsibly to improve analysis and operations while protecting sensitive information, validating accuracy, and maintaining ownership of final decisions.\n What we\u2019re looking for\n Demonstrated experience leading high-volume, high-judgment operations with service, quality, risk, or regulatory commitments.\n Demonstrated experience directly managing, coaching, performance-managing, and developing full-time employees; experience leading contingent workforce and/or vendor partners is strongly preferred.\n Ability to use operational data to set priorities, diagnose root causes, communicate risk, and deliver measurable process improvements.\n Strong judgment in ambiguous, sensitive, or regulated environments, including knowing when and how to escalate.\n Excellent cross-functional communication and partnership skills, including experience working with Legal, Compliance, Policy, Product, Engineering, or similarly complex stakeholders.\n Experience in Privacy Operations, Legal Operations, Trust & Safety, Compliance, Customer Operations, or another regulated operational environment. Direct privacy-rights request experience is preferred but not required.\n Practical experience using AI or automation to improve work, paired with a disciplined approach to data protection, validation, critical thinking, and accountability.\n Bachelor\u2019s degree in a relevant field, or equivalent experience.\n Relocation Statement: \n This position is not eligible for relocation assistance. Visit our PinFlex page to learn more about our working model.\n In-Office Requirement Statement: \n We let the type of work you do guide the collaboration style. That means we're not always working in an office, but we continue to gather for key moments of collaboration and connection.\n This role will need to be in the office for in-person collaboration 1-2 times per week and therefore needs to be in a commutable distance from the Dublin office.\n#LI-HYBRID or #LI-PS1\n At Pinterest we believe the workplace should be equitable, inclusive, and inspiring for every employee. In an effort to provide greater transparency, we are sharing the base salary range for this position. The position is also eligible for equity. Final salary is based on a number of factors including location, travel, relevant prior experience, or particular skills and expertise.\n Information regarding the culture at Pinterest and benefits available for this position can be found here . \n Location based applicants \u20ac86.561 \u2014 \u20ac151.482 EUR Our Commitment to Inclusion: \n Pinterest is an equal opportunity employer and makes employment decisions on the basis of merit. We want to have the best qualified people in every job. All qualified applicants will receive consideration for employment without regard to race, color, ancestry, national origin, religion or religious creed, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, age, marital status, status as a protected veteran, physical or mental disability, medical condition, genetic information or characteristics (or those of a family member) or any other consideration made unlawful by applicable federal, state or local laws. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. If you require a medical or religious accommodation during the job application process, please complete\u00a0 this form for support. \n By submitting this application, I certify that all information submitted in my application and throughout the hiring process is true, accurate, and complete to the best of my knowledge. I understand that any false statement, omission, or misrepresentation may disqualify me from employment consideration or result in termination if discovered after hire. Explore what\u2019s next at Pinterest .\n Apply for this role",
+   "salary": "EUR 86,561\u2013151,482 (Location based applicants)",
+   "apply_url": "https://www.pinterestcareers.com/jobs/?gh_jid=8401528",
+   "company_meta": {
+    "investors": "Andreessen Horowitz (a16z)",
+    "stage": "IPO",
+    "funding_stage": "Growth",
+    "size": "1K-5K",
+    "industry": "Consumer"
+   },
+   "sources": [
+    "a16z Jobs"
+   ],
+   "loc_tag": "Visa/Relocation",
+   "score": 51.4,
+   "reasons": [
+    "manager-level title",
+    "is not eligible for relocation assistance. Visit our PinFlex"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "daff6a21063e9f3e"
+  },
+  {
+   "source": "a16z Jobs",
+   "title": "Country Director",
+   "company": "Zipline",
+   "url": "https://jobs.a16z.com/jobs/zipline/8215181003--country-director",
+   "location": "Kigali, Rwanda",
+   "remote": false,
+   "posted_at": "2026-11-24T12:45:48+00:00",
+   "description": "About Zipline\n Zipline is the world\u2019s largest and most experienced drone delivery service. We are on a mission to serve all humans equally by ensuring access to food, medicine and essential goods anytime, anywhere. We design, build, and operate the world\u2019s largest autonomous logistics system, delivering critical supplies quickly and reliably. Today, Zipline operates on four continents, makes a delivery somewhere in the world every 30 seconds, and has completed millions of deliveries to date, including blood, vaccines, medical supplies, food, and retail products.\u00a0\n Our customers include the world\u2019s largest and most prominent healthcare systems, governments, retailers, restaurants and global businesses who rely on us to save lives, reduce emissions, increase economic opportunity, and provide delivery from point A to point B as fast as possible. The drone is only 15% of what we\u2019ve built to enable seamless, reliable, global operations.\n Our system strengthens supply chains, reduces congestion, and gives people time back. With more than 140 million commercial autonomous miles safely flown, Zipline is redefining access to healthcare, consumer products, and food across the globe.\n We operate at a global scale and are looking for practical problem solvers who thrive on real-world challenges and rapid growth. Our team is motivated by building systems that have a direct, meaningful impact on people\u2019s lives and by scaling the future of logistics. We are seeking people who sculpt from first principles, enjoy facing adversity, and can do the impossible at record breaking speeds.\n About You and The Role\u00a0\u00a0 \n We are seeking a strategic, hands-on Country Director to lead Zipline\u2019s business in Rwanda. As the senior in-country leader, you will translate Zipline\u2019s priorities into safe, reliable, financially sustainable operations that deliver meaningful results for our customers and communities. You will shape Zipline\u2019s profile and strategic relationships in Rwanda, engaging with national media, senior public and private sector leaders, and the country\u2019s startup and business communities. Working closely with Africa and global teams, you will guide the continued growth of Zipline\u2019s autonomous logistics network and services in Rwanda.\u00a0\n You will set a high bar for leadership, accountability, and performance, ensuring Zipline\u2019s work in Rwanda earns the trust of the partners and communities it serves.\n What You'll Do\u00a0\u00a0 \n Own the country strategy and overall business performance, including plans, financial results, cost discipline, service quality, growth, and customer outcomes.\n Partner with the Head of Operations to ensure country operations always meet the highest bar; commit to clear goals and operating rhythms; maintain high standards for safety, reliability, service quality, and customer experience.\n Build trusted relationships with senior government officials, regulators, health institutions, funders, and commercial partners; represent Zipline in negotiations and public forums.\n Support the commercial team to develop partnerships from engagement and service design through launch, adoption, and growth; ensure solutions fit partner workflows and deliver measurable public-health, operational, or commercial value.\n Partner across Operations, Deployments, Logistics, Finance, Legal, Regulatory, Engineering, Safety, Commercial, and People teams to align resources, manage risks, and deliver Rwanda\u2019s plan.\n Build and lead an accountable, inclusive, high-performing Rwanda team; coach leaders, strengthen local talent, and build clear ownership at every level; ensure Zipline Rwanda is the best place to work and can attract the region\u2019s top talent.\n Use operational data, customer feedback, and market insight to identify problems, prioritize investments, improve performance, and inform regional and global decisions.\n What You'll Bring\u00a0 \n Significant leadership experience in business, country management, operations, commercial strategy, partnerships, or government affairs in a complex environment.\n A track record of owning business performance, including financial plans or P&L, operating metrics, cost discipline, and customer outcomes.\n Experience leading managers and cross-functional teams, developing talent, and setting clear accountability.\n Success building trust with senior public- and private-sector leaders, including government, regulators, health systems, or commercial partners.\n Strong strategic, analytical, and execution skills; able to turn ambiguous challenges into practical plans and use data to assess progress.\n Ability to align local priorities with regional and global teams and to communicate clearly with varied stakeholders.\n Sound judgment, adaptability, resilience, and a hands-on approach in a fast-growing, operationally complex environment.\n Mission-driven, low-ego leadership, with a bias toward practical problem-solving, learning, and continuous improvement. Experience in logistics, healthcare, technology, or infrastructure is an advantage.\n What Else You Need to Know \u00a0\u00a0\u00a0 \n The role is based in Kigali, Rwanda, and includes regular travel to Zipline operating sites and partner locations across the country.\n Zipline is an equal opportunity employer and prohibits discrimination and harassment of any type without regard to race, color, ancestry, national origin, religion or religious creed, mental or physical disability, medical condition, genetic information, sex (including pregnancy, childbirth, and related medical conditions), sexual orientation, gender identity, gender expression, age, marital status, military or veteran status, citizenship, or other characteristics protected by state, federal or local law or our other policies.\n We value diversity at Zipline and welcome applications from those who are traditionally underrepresented in tech. If you like the sound of this position but are not sure if you are the perfect fit, please apply!\n Voluntary Self-Identification \n For government reporting purposes, we ask candidates to respond to the below self-identification survey. Completion of the form is entirely voluntary. Whatever your decision, it will not be considered in the hiring process or thereafter. Any information that you do provide will be recorded and maintained in a confidential file.\n As set forth in Zipline \u2019s Equal Employment Opportunity policy, we do not discriminate on the basis of any protected group status under any applicable law.\n Explore what\u2019s next at Zipline .\n Apply for this role",
+   "salary": "",
+   "apply_url": "https://www.zipline.com/open-roles/8215181003?gh_jid=8215181003",
+   "company_meta": {
+    "investors": "Andreessen Horowitz (a16z)",
+    "stage": "Series H",
+    "funding_stage": "Growth",
+    "size": "1K-5K",
+    "industry": "American Dynamism, Consumer"
+   },
+   "sources": [
+    "a16z Jobs"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 47.4,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (Kigali, Rwanda), JD silent on visa"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "7cc39f42a19982bc"
+  },
+  {
+   "source": "a16z Jobs",
+   "title": "Business Development Lead, Compute Strategy & Partnerships",
+   "company": "OpenAI",
+   "url": "https://jobs.a16z.com/jobs/openai/607078a7-0b16-4615-8d5b-55c89853d3ff--business-development-lead-compute-strategy-partnerships",
+   "location": "San Francisco / San Francisco, California, United States",
+   "remote": false,
+   "posted_at": "2026-11-24T20:08:27.810000+00:00",
+   "description": "Business Development Lead \n Internal draft from the existing intake. The broader current Ashby JD is retained in the Ashby JD tab; this tailored version is not confirmed as the posted JD. \n About the team \n OpenAI\u2019s Compute Strategy & Partnerships team develops the partnerships and transactions that support our long-term ambitions. Our work across industrial compute spans cloud infrastructure, semiconductors, datacenters, energy, and financing\u2014bringing together the technology, capital, and commercial relationships needed to build and deploy AI at scale.\n About the role \n We\u2019re looking for a Business Development professional to help originate, structure, negotiate, and execute complex strategic partnerships. You\u2019ll work at the intersection of business strategy, finance, technology, and law, turning ambitious objectives into executable agreements and durable relationships.\n This role offers direct commercial responsibility across the transaction lifecycle: identifying opportunities, developing a business case, shaping deal terms, aligning internal stakeholders, negotiating with counterparties, and supporting implementation. Many of these transactions involve novel structures, competing priorities, and decisions with significant long-term consequences.\n We welcome candidates with backgrounds in business development, transactional law, finance, or investing. An experienced attorney interested in applying their deal skills to commercial strategy and execution could be an excellent fit.\n Key Responsibilities \n Develop strategic opportunities. Identify and evaluate partnerships across the compute and infrastructure ecosystem, informed by OpenAI\u2019s priorities and an understanding of counterparties\u2019 capabilities and incentives.\n Structure and negotiate transactions. Develop commercial proposals and negotiate arrangements involving capacity, hardware supply, infrastructure development, financing, strategic investments, and joint ventures.\n Evaluate economics and risk. Work with finance and technical partners to assess pricing, capital requirements, financing alternatives, delivery commitments, and downside scenarios.\n Connect strategy to contract terms. Translate business objectives and technical requirements into practical terms that balance economics, flexibility, accountability, and execution certainty.\n Drive decisions and execution. Coordinate engineering, infrastructure, finance, legal, and other stakeholders; resolve open issues; and maintain momentum through diligence, approvals, negotiation, and closing.\n Build lasting partner relationships. Understand counterparties\u2019 objectives, navigate difficult negotiations constructively, and develop solutions that support successful execution.\n Communicate clearly with leadership. Distill complex issues into concise recommendations that explain the opportunity, key tradeoffs, and decisions required.\n Support partnerships after signing. Help manage commercial commitments, address changing circumstances, and translate lessons from individual transactions into better structures and processes.\n Qualifications \n Eight or more years of relevant experience in business development, corporate development, transactional law, investment banking, investing, or a related field.\n Meaningful experience structuring and negotiating complex transactions. Relevant backgrounds include M&A, structured finance, project finance, restructuring, commercial real estate, and strategic commercial agreements.\n Strong commercial and financial judgment, including the ability to connect contractual provisions to economics, incentives, and practical business outcomes.\n A record of taking ownership of demanding workstreams and advancing transactions involving multiple parties and competing priorities.\n Excellent writing and communication skills, with the ability to explain complex matters clearly to executives, technical colleagues, and external partners.\n Sound judgment about which issues matter most, when to escalate, and how to propose a workable path forward.\n Intellectual curiosity, attention to detail, and the ability to learn unfamiliar technologies and industries quickly.\n Preferred Skills \n Juris Doctor (JD).\n Experience with capital-intensive businesses, infrastructure, technology, energy, or semiconductor supply chains.\n Experience developing novel transaction structures or negotiating agreements involving multiple interdependent parties.\n Familiarity with financial models and evaluating investment or financing alternatives.\n Prior AI or semiconductor experience is helpful, but strong transaction skills, commercial judgment, and a willingness to learn are central to success in this role.\n About OpenAI \n OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.\u00a0\n We are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic. \n For additional information, please see OpenAI\u2019s Affirmative Action and Equal Employment Opportunity Policy Statement .\n Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.\n To notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form . No response will be provided to inquiries unrelated to job posting compliance.\n We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link .\n OpenAI Global Applicant Privacy Policy \n At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.\n Explore what\u2019s next at OpenAI .\n Apply for this role",
+   "salary": "$401K \u2013 $445K \u2022 Offers Equity",
+   "apply_url": "https://jobs.ashbyhq.com/openai/607078a7-0b16-4615-8d5b-55c89853d3ff/application",
+   "company_meta": {
+    "investors": "Andreessen Horowitz (a16z)",
+    "stage": "Series D",
+    "funding_stage": "Growth",
+    "size": "1K-5K",
+    "industry": "Enterprise, Infra",
+    "department": "Scaling",
+    "employment_type": "FullTime"
+   },
+   "sources": [
+    "a16z Jobs"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 45.8,
+   "reasons": [
+    "sales/BD-led role",
+    "pay $401K \u2013 $445K \u2022 Offers Equity",
+    "abroad, visa unknown",
+    "abroad (San Francisco / San Francisco, Californi), JD silent on visa"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "af966da1696e6ed4"
+  }
+ ],
+ "backlog": [
+  {
+   "source": "Startup Gallery",
+   "title": "Pricing Engine Lead, Special Projects (Office of the CEO)",
+   "company": "Norm AI",
+   "url": "https://jobs.ashbyhq.com/norm/10b4468a-3216-4cc2-b279-cc4b468a105b",
+   "location": "New York City",
+   "remote": false,
+   "posted_at": "2026-11-24T00:00:00+00:00",
+   "description": "About Norm \n Norm builds AI-native professional services firms and the technology that powers them. Our mission is to help expert professionals deliver better work at greater scale.\n Developing the technology and the firms together lets us rethink how work gets done, how teams operate and what clients can expect. Professional judgment and experience guide what we build, while advances in the technology expand what our firms can deliver. Our shared agentic platform connects that progress across teams and services.\n Founded in 2023, Norm brings together experts across engineering, research, product, design and professional practice. Our legal and compliance platform serves institutions representing more than $35 trillion in combined assets under management.\n Norm also powers Norm Law, LLP, an affiliated AI-native law firm whose attorneys advise leading institutions on complex corporate matters.\n AI Fluency: \nNorm prefers all team members to be fluent in AI. Successful candidates actively use AI in their day-to-day work to support thinking, creation, and problem-solving. They use it to improve the quality and speed of their work and to continuously refine how work gets done end-to-end.\nCandidates should be prepared to demonstrate and discuss their AI usage throughout the interview process, including concrete examples of tools, workflows, and outcomes. We look for practical, hands-on experience, not theoretical familiarity.\n This Role: \n Special Projects is the business team inside the Office of the CEO. The team is composed of attorneys, strategy analysts, and other personnel whose objectives are to drive CEO priorities and execute on company decisions. The team serves as the go-to-market function across an array of high-stakes AI-native professional services business lines, but also works to automate away the traditional, manual parts of GTM. Special Projects focuses primarily on work that serves the company\u2019s growth by deciding what to prioritize, sizing the opportunity, building the plan, and driving it through to revenue. This work helps leadership decide where to invest, which offerings to develop, and how to turn promising ideas into businesses that work.\n Norm\u2019s AI-native services pricing model is outcomes-based. This provides clients with upfront, fixed pricing, offering a reduction in cost from clients\u2019 historic spend and predictability when working with Norm. Every proposal carries a fixed fee, a per-unit price, a subscription or a combination, with the scope written out and the price tied to it. As part of our pricing model, we\u2019ve built out an automated, proprietary Pricing Engine that incorporates pricing into Norm\u2019s technology and offers automated pricing suggestions, with continual learning from prior pricing.\n You will own the Pricing Engine and the pricing information that flows into it. You will scope new engagements, enforce consistency across offerings and clients, and work with our data and engineer teams to enhance the technology underlying the Pricing Engine.\n This is a job for someone who has prior experience with alternative fee arrangement or outcomes-based services pricing, has built a model behind it, and worked with data and engineers to systematize that work. You do not need to come from a law firm. We will teach you how legal work is scoped and priced.\n What You\u2019ll Do: \n Scope and price new engagements : You draft the price and the scope for each opportunity, using precedent and the Pricing Engine, and get it to the client as soon as possible.\n Own the Pricing Engine and the data behind it: Feed every deal back into it so pricing gets more consistent and the Engine gets smarter over time.\n Set the direction for the Pricing Engine with our data and engineering teams, and keep it ahead of where AI and services pricing are going.\n Write the pricing sections of proposals and RFP responses, and enable others on the team how we price.\n What We\u2019re Looking For: \n Three to seven years in pricing, monetization, revenue strategy, client value or strategic finance, where you priced the thing the business sold and were judged on whether the number held. Software, fintech, law firm, consulting and professional services backgrounds all fit.\n You have pulled your own numbers from systems that were not built for the question you were asking, built the model on top of them, and found the errors before anyone else did. With AI tools or without, you know when a number is wrong.\n AI fluency and experience with using AI in prior pricing/modeling.\n Excellent writing and editing skills, ideally only relying on AI as a tool to draft your writing, but not relying exclusively upon it.\n The standing to recommend a number to a partner and defend it, and the judgment to know when to yield.\n Low ego. Lawyers and engineers will edit your work, and you will be managed on business questions by people who have never built a model.\n Strong discretion. You will work on confidential and sensitive matters across the company, including the ones the CEO is weighing before anyone else knows about them, and you will be trusted to keep them that way.\n Nice to Have: \n Experience pricing legal, consulting or other professional services, including fixed-fee, per-unit or subscription work.\n Familiarity with how large financial institutions and asset managers buy outside services.\n A finance, economics, statistics or accounting degree. A JD is not required.\n What Success Looks Like: \n 30 Days. You have deep familiarity with how we structure existing proposals. You play a significant role during the intake to engagement letter process, and you are already drafting proposals by relying on the Pricing Engine.\n 60 Days. First drafts of price and scope on new engagements come from you. You and engineering have a spec for enhancements to the Pricing Engine.\n 90 Days. Pricing is consistent across practices, and partners rely on the Pricing Engine. They approve proposal drafts with fewer changes than when you started.\n Compensation and Benefits \n Base salary: $185,000 - $220,000 per year \n The range displayed in this job posting reflects the minimum and maximum target for new-hire salary for this position. Within the range, individual pay is determined by various factors, including job-related skills, experience, and relevant education or training.\n Equity & Bonus: Included\n Benefits: 401(k) with employer match; health, dental, and vision coverage; unlimited paid time off; free lunch in the office daily; and an employee referral bonus program.\n \u00a0 Work Location \n Location: 1 WTC, New York City\n In-office expectation: 4-5 days per week\n To learn more about Norm, visit our website .",
+   "salary": "",
+   "apply_url": "https://jobs.ashbyhq.com/norm/10b4468a-3216-4cc2-b279-cc4b468a105b/application",
+   "company_meta": {
+    "funding": "$120M",
+    "industry": "AI",
+    "founded": "2023",
+    "website": "https://www.norm.ai/",
+    "tagline": "Legal and compliance AI.",
+    "gallery_url": "https://startups.gallery/companies/norm-ai",
+    "department": "OCEO",
+    "employment_type": "FullTime",
+    "workplace": "Hybrid",
+    "ats": "ashby"
+   },
+   "sources": [
+    "Startup Gallery"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 37.8,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (New York City), JD silent on visa"
+   ],
+   "family": "Chief of Staff",
+   "extra_links": {},
+   "key": "6260dd3e17f0ea09"
+  },
+  {
+   "source": "a16z Jobs",
+   "title": "Strategy & Operations Manager, GTM",
+   "company": "Cognition",
+   "url": "https://jobs.a16z.com/jobs/cognition/a4797878-8027-4334-8cc3-dd553cf722c6--strategy-operations-manager-gtm",
+   "location": "San Francisco / San Francisco, California, United States / New York City / New York City, NY, United States",
+   "remote": false,
+   "posted_at": "2026-11-24T23:31:56.098000+00:00",
+   "description": "We are an applied AI lab building end-to-end software agents. \n We're the makers of Devin, the first AI software engineer. \n Our team is extremely talent-dense. Among our founding team, we have world-class competitive programmers, former founders, and leaders from companies at the cutting edge of AI including Scale AI, Palantir, Cursor, Waymo, Tesla, Lunchclub, Modal, Google DeepMind, and Nuro.\n Building Devin is just the first step\u2014our hardest challenges still lie ahead. If you\u2019re excited to solve some of the world\u2019s biggest problems and build AI that can reason on real-world tasks, apply to join us.\nAbout the Role\n Cognition works with some of the world\u2019s largest enterprises and fastest-growing startups on ambitious applications of AI software engineering. From modernizing decades-old systems to changing how thousands of engineers build software, our customers are doing extraordinary work with Devin\u2014and have compelling stories and results to show for it.\n You\u2019ll build the operating engine behind one of Cognition\u2019s most important go-to-market initiatives: creating the most ambitious customer-led marketing operation in AI, spanning everything from major brand campaigns and documentary films to a steady stream of customer proof that helps Sales win deals.\n Cognition believes in investing heavily in AI, internal tools, and repeatable systems so a small team can operate like a much larger one. You\u2019ll help set priorities, build internal tools with Devin, and develop the processes that let our customer marketers and creative teams produce great work consistently\u2014and get it into the hands of the marketers and sellers who need it.\n You\u2019ll also directly own the customer reference program, develop our measurement framework, and help find exceptional external creative partners. You\u2019ll work closely with marketing leadership, Sales, forward-deployed engineers, and creative teams, with substantial ownership over how the operation is designed and run.\n You should be an exceptional BizOps generalist who wants to apply their skills to building an AI-native marketing operation.\n What you\u2019ll do\n Shape priorities. Work with marketing leadership, Sales, and FDEs to identify the most important customer stories, industries, programs, and proof gaps, and help determine where the team should focus its resources.\n Design and run the operating model. Own how customer marketing work is prioritized, planned, coordinated, approved, and delivered. Establish clear processes and responsibilities so the team can execute reliably at scale.\n Productize the operation. Use Devin to build internal tools and automate workflows across story discovery, intake, production coordination, approvals, asset management, and distribution.\n Build scalable programs. Develop repeatable formats, templates, and processes that support both ambitious creative productions and a steady stream of high-quality customer proof.\n Build our amplification programs. Partner with brand, demand generation, field marketing, and Sales to establish repeatable ways of launching customer stories and adapting them for paid media, social, web, events, and other channels.\n Productize customer proof for Sales. Build tools that let account executives quickly find relevant customer results, quotes, clips, and case studies, and establish feedback loops to identify gaps.\n Own the customer reference program. Build and manage the program end to end, including recruiting customer references, matching them to prospective buyers, managing requests, and coordinating with Sales and account teams.\n Build our measurement framework. Define how we measure customer marketing\u2019s contribution to brand awareness, engagement, pipeline, deal acceleration, and expansion. Use quantitative results and qualitative feedback to evaluate programs and inform priorities.\n Recruit exceptional creative partners. Help find and evaluate production companies, filmmakers, writers, designers, and other external collaborators as we expand our creative capabilities.\n Continuously improve the operation. Identify bottlenecks, eliminate unnecessary manual work, and find ways for a small team to take on increasingly ambitious projects.\n Who we\u2019re looking for\n An outstanding cross-functional operator. You\u2019re exceptional at stakeholder alignment, organizing complex initiatives, clarifying responsibilities, and driving execution across teams.\n Commercially minded. You\u2019ve worked closely with Marketing or Sales in a hypergrowth environment and understand how GTM organizations operate.\n A systems thinker. You recognize opportunities to turn recurring problems into repeatable processes, tools, and programs.\n Extremely AI-native. You use AI extensively, independently build useful software and automations, and enjoy experimenting with tools to improve how teams work.\n Highly analytical. You can structure ambiguous problems, work with data, develop useful metrics, and use quantitative and qualitative information to make decisions.\n High agency. You take ownership of difficult problems, find practical solutions, and see them through to completion.\n Ideally, you\u2019ve spent at least two years in consulting, private equity, or another analytically rigorous environment, followed by two or more years in BizOps, Strategy & Operations, GTM Operations, or a similar role at a hypergrowth technology company.\n Our Commitment \n Equal Opportunity. Cognition is an equal opportunity employer. We do not discriminate on the basis of any protected characteristic under applicable law. We are committed to providing reasonable accommodations for candidates with disabilities throughout the hiring process - please let us know if you need any. Cognition also considers applicants with criminal histories consistent with the SF Fair Chance Ordinance and similar local laws.\n Data Privacy and Arbitration: By submitting your application, you agree to our Global Applicant and Job Candidate Privacy Notice . For US applicants, by submitting your application, you agree to the Applicant Arbitration Agreement .\n Explore what\u2019s next at Cognition .\n Apply for this role",
+   "salary": "",
+   "apply_url": "https://jobs.ashbyhq.com/cognition/a4797878-8027-4334-8cc3-dd553cf722c6/application",
+   "company_meta": {
+    "investors": "Andreessen Horowitz (a16z)",
+    "department": "Marketing",
+    "workplace": "OnSite",
+    "employment_type": "FullTime"
+   },
+   "sources": [
+    "a16z Jobs"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 33.8,
+   "reasons": [
+    "manager-level title",
+    "abroad, visa unknown",
+    "abroad (San Francisco / San Francisco, Californi), JD silent on visa"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "0fd629a8ae4d1c68"
+  }
+ ],
+ "rejects": {
+  "comp_below_floor": [
+   "Business Head @ Allied Resource Management Servicesindia [\u20b915-20 LPA]",
+   "Business Head @ Triveni Rasayan [\u20b912-15 LPA]",
+   "State Head Business Development @ Usekiwi Infolabs [\u20b915-20 LPA]",
+   "Cluster Business Head @ Neeb Hr Consultancy [\u20b98.4-9.6 LPA]",
+   "General Manager @ Suchirindia Constructions [\u20b910-12 LPA]",
+   "General Manager @ Golden Aero Logistics And Concierge Services Priva Te [\u20b99.5-11 LPA]",
+   "General Manager Operations and Sales @ Chromosome Labs [\u20b915-18 LPA]",
+   "General Manager / Operations Manager- Lagoona London Salon & Spa @ Cavern Saloon And Spa [\u20b97-10 LPA]",
+   "General Manager Supply chain and Operations @ Hospilab Technology [\u20b93.5-8.5 LPA]",
+   "Associate General Manager @ NoBroker [\u20b912-16 LPA]",
+   "General Manager Real Estate-Sales & Marketing @ Mittal Group of Companies [\u20b911-12 LPA]",
+   "General Manager Sales @ Eternal Hr [\u20b92.25-5 LPA]",
+   "Deputy General Manager @ LR Energy [\u20b99.6-12 LPA]",
+   "Operations Head/ Operations Manager (Manpower Supply) @ Winext Polytech [\u20b96-9 LPA]",
+   "Regional Sales & Operations Manager @ Eagle Security & Personnel Service [\u20b912-18 LPA]",
+   "Chief of Staff @ Ushakiron Movies [\u20b915-22.5 LPA]",
+   "Head Operations @ Manav Management Group Faridabad [\u20b97-12 LPA]",
+   "Head of Operations  International Recruitment @ People Management Mantras [\u20b915-23 LPA]",
+   "Head of Operations For Digital Marketing Agency @ Learnilm World [\u20b910-15 LPA]",
+   "Head Back End Operations Stone Concierge @ Stonex India [\u20b95-14 LPA]",
+   "Operations Manager @ Anjaneyaa Tech Solutions [\u20b94.5-7 LPA]",
+   "Operations Manager @ Indian Lifters [\u20b93.75-5 LPA]",
+   "Operations Manager @ Chemin Enviro Systems [\u20b94.25-8.5 LPA]"
+  ],
+  "wrong_role": [
+   "Regional Head-Sales&BD - 7..5LPA @ Jobs N Ta Hr Services",
+   "Regional Business Head- Bancasurance- Branch Banking Channel- Life Ins @ Prodigy Recruitment & Consulting",
+   "International Business Development  & Export Head @ Premier Consultants",
+   "GM/Business Head - Operation - Hospital Business @ Benovymed Healthcare Private Limited",
+   "Business Development Manager @ HCLTech",
+   "Walk-in || Business Development Manager @ Ecomex Infotech",
+   "Business Development Manager  - D2C @ Barista",
+   "Business Development Manager || On - Site || Bhiwadi @ Sunrise Job Consultancy Dehradun",
+   "Business Development Manager/Deputy Manager Automotive Seating Systems @ Tata AutoComp",
+   "Senior Business Development Manager - Defence, Aerospace & Space @ Coreel Technologies",
+   "Business Development Manager @ OYO",
+   "Business Development Manager @ Kotak Life Insurance",
+   "Area Sales Manager/Business Development Manager (Project Sales) @ Action TESA",
+   "Area Sales Manager/Business Development Manager (Project Sales) @ Action TESA",
+   "International Business Development Manager @ Vaka Hr Syndicate",
+   "Group  Manager-BD-Recruitment Industry @ Careernet",
+   "Head of Sales & Marketing (Export Business) @ 4S Advisory",
+   "Head of Sales & Marketing ( Export Business ) @ 4S Advisory",
+   "Business Development Manager @ The Organic World",
+   "Business Development Manager @ TalentPro",
+   "Category Planning & Brand Experience Manager - C1 @ Capgemini",
+   "Sr. Manager -Strategic Sourcing & Category Management - US Shift @ HCLTech",
+   "Category & Brand Planner @ Capgemini",
+   "S&C - GN - SC&E - S&P - Procurement Transformation - Manager @ Accenture",
+   "Manager  / Senior Manager  - SOC / Threat Hunting @ KPMG Assurance and Consulting Services LLP",
+   "Lead -Strategic Sourcing & Category Management - US Shift - Hybrid @ HCLTech",
+   "Campaign Management Manager @ Accenture",
+   "Senior Manager - Fleet Ops - Gurgaon / Mumbai @ Delhivery",
+   "Marketing Manager - Brand & Integrated Marketing @ Narayana Health (NH)",
+   "Order To Cash Operations Assoc Manager @ Accenture",
+   "I&F Decision Sci Practitioner Assoc Mgr @ Accenture",
+   "E Commerce Manager @ Xoriant",
+   "Assistant Manager @ Max Healthcare",
+   "Assistant General Manager Horticulture @ Oberoi Realty",
+   "Manager @ Tech Mahindra",
+   "Training Manager @ Zydus Lifesciences",
+   "Manager Branding @ Max Healthcare",
+   "Senior Manager - Technical Product Owner- Treasury @ Johnson & Johnson",
+   "Senior Manager Quality @ Fortis",
+   "Brand Manager - FMCG (Snacks Category) @ Tulip Consulting Services",
+   "Buyer MEP Electrical Capex- Service Contracts @ Reliance Industries (RIL)",
+   "Senior Manager-Finance @ VFS Global",
+   "Senior Manager - OAP @ Zee Entertainment Enterprises",
+   "Senior Manager (Zscaler, Proxy & Micro segmentation Security) @ Hdfc Securities",
+   "AGM / Senior Manager - R&D ( Biochemistry) @ Transasia Bio Medicals",
+   "Assistant manager/Manager @ Kpmg Delivery Network",
+   "Walk-in || General Manager @ Rosemerry Solvent Pvt Ltd",
+   "Assistant General Manager Sales @ JAIN HOUSING & CONSTRUCTION",
+   "Deputy General Manager - Finance IT Transformation PMO @ Tata Motors Global Services Limited",
+   "Assistant General Manager-seed Production @ RJ Bio Seeds",
+   "Assistant General Manager - Architect @ K Raheja Corp",
+   "Assistant General Manager - Seed Processing @ RJ Bio Seeds Pvt Ltd",
+   "Deputy General Manager Purchase @ Addverb Technologies",
+   "Assistant General Manager -Sales - Bangalore. @ Shri Lakshmi Steel Suppliers",
+   "Assistant General Manager (AGM) / Deputy General Manager (DGM) @ Teknodome",
+   "Deputy General Manager Finance @ Opeka Serve",
+   "Deputy General Manager - Finance & Credit Control @ Finpeople Analytics",
+   "Walk-in || General Manager Sales @ OM Ventures",
+   "Hotel general manager @ ZN Recruiters",
+   "Assistant General Manager - Finance - Real Estate @ Raveshia Realtors",
+   "Assistant Vice President/General Manager - Chief Financial Officer @ Benovymed Healthcare Private Limited",
+   "Assistant General Manager (Real Estate) @ Nextcore Hr Solutions Delhi",
+   "Assistant General Manager/Senior Manager  - Planning @ T And T Infrazone",
+   "Head of Business Finance operations, process and Governance : Navi Mum @ QKTech",
+   "Assistant Vice President / Manager - Medical Business Operation @ Benovymed Healthcare Private Limited",
+   "Business Intelligence Manager @ Aditya Birla Education Trust",
+   "Hiring For Manager Portfolio Operations - Bang/Hyd @ Grant Thornton",
+   "Manager - Operations @ Total Group",
+   "Lab Operations - Director @ Qualcomm",
+   "Delivery Operations Associate Manager @ Accenture Solutions Pvt Ltd",
+   "Delivery Operations Associate Manager - INC @ Accenture Solutions Pvt Ltd",
+   "Delivery Operations Associate Manager @ Accenture",
+   "Delivery Operations Associate Manager @ Accenture",
+   "Senior Manager- Operations, Product & Policy  (NBFC) @ Delhivery",
+   "City Manager- Operations @ Stanza Living",
+   "Cluster Business Manager Business Banking @ AU Small Finance Bank",
+   "HVAC- Data Center Service Operations Manager @ Carrier",
+   "Sr. Manager International Business - Animal Healthcre co - Mumbai @ HRD House",
+   "Senior Manager - Business Finance @ Mobikwik",
+   "Director/Senior Consultant -  Medical Operation/Medical Affairs @ Benovymed Healthcare Private Limited",
+   "Founding Leadership Member/Director/Sr Consultant - Medical Operation @ Benovymed Healthcare Private Limited",
+   "Digital HR & Operations Manager @ Hector And Streak Consulting",
+   "IVF head @ Space Consultant",
+   "Head- ECM Syndication @ Intellectual Capital Hr Consulting",
+   "Head Reinsurance @ Intellectual Capital Hr Consulting",
+   "Head  D2C (Direct-to-Consumer) @ Prime Talent Partners",
+   "Sr. GTM Strategy & Commercial Ops, Consultant @ Blink Health",
+   "Opening For Area Business Manager For OTC division @ Lupin",
+   "Zonal Sales Manager @ Opus Global Services",
+   "Team Manager- Sales- CTC Upto 13L PA- 30 Openings @ Global Serve Solutions",
+   "Presales Manager @ Aionos",
+   "Executive Assistant To Managing Director @ Vahini Consulting Services",
+   "HOD - Procurement (Mining Operations) @ Nirupama Mining And Trasporting",
+   "Senior Account Manager @ Lumina Datamatics",
+   "Back End Developer @ Swazei Tech",
+   "Delivery Operations Team Lead @ Accenture Solutions Pvt Ltd",
+   "I&F Decision Sci Practitioner Specialist @ Accenture",
+   "Creative Production Senior Analyst @ Accenture Solutions Pvt Ltd",
+   "Delivery Operations Specialist @ Accenture",
+   "Delivery Operations Specialist @ Accenture",
+   "Application Support Engineer @ Accenture",
+   "Delivery Operations Team Lead @ Accenture",
+   "Delivery Operations Team Lead @ Accenture",
+   "Mobilization Associate Manager @ Accenture Solutions Pvt Ltd",
+   "S&C Global Network - AI - Supply Chain Analytics - Consultant @ Accenture",
+   "Delivery Operations Associate Manager @ Accenture",
+   "Business and Integration Practitioner @ Accenture",
+   "RIS Oracle Tech/AI SA Associate Manager @ Accenture",
+   "Order To Cash Operations Specialist @ Accenture",
+   "Delivery Operations Team Lead - INC @ Accenture",
+   "RIS Oracle EBS/JDE/Core SA Associate Director @ Accenture Solutions Pvt Ltd",
+   "PPSM Specialist @ Accenture",
+   "RIS Oracle Finance SA Associate Director @ Accenture",
+   "Chief of Staff ( Hospital ) @ Quadrangle",
+   "SoC Emulation, FPGA Design & Prototyping Engineer (Lead/Staff) @ Qualcomm",
+   "Lead-Staff Data Engineer | Hybrid | Chennai & Pune @ Hiresquad",
+   "Head Operation CFS & ICD - Gujarat @ Seagull International",
+   "Operations Head - Lending @ Think People Solutions",
+   "Operation Head @ Shri Lakshmi Steel Suppliers",
+   "Head of Operations and Compliance @ Callisto Talent Solutions",
+   "Head Security - Operations @ Stanza Living",
+   "Country Manager/Head of Sourcing Support Operations @ Career Click",
+   "Branch Operations Head @ Axis Bank",
+   "Associate Head of Creative Operations @ BOT Vfx",
+   "Head ECM Origination @ Intellectual Capital Hr Consulting",
+   "Growth Marketing Manager @ Icare Lift System",
+   "Growth Manager (Performance Marketing) @ Heycoach",
+   "Partnerships and Growth Manager @ Super Scholar",
+   "Growth Product Manager B2B Cloud Marketplace & Data Platform Germn MNC @ Valuable Consulting And Technologies",
+   "Business Growth Manager @ Eagle Security & Personnel Service",
+   "Growth Marketing Manager @ Katyayani Organics",
+   "Chief Growth officer Account Manager/ Director @ YRSK",
+   "Primary Science Teacher @ K12 Techno Services",
+   "Sales Engineer/ Area Sales manager @ Winoa Abrasives India",
+   "Product Sales Specialist @ Proactive Data Systems",
+   "Assistant Manager 4PL Logistics/Transport (Taloja MIDC) @ Allana Group",
+   "Head Human Resource @ South Asian Foods Corporation",
+   "Inside Sales Manager @ Delhivery",
+   "Territory Sales Manager :: Admixture JSW Green Cement Pvt Ltd @ JSW Steel",
+   "Primary SST @ K12 Techno Services",
+   "Group Product Manager- CIS @ Navlakha Management Services",
+   "D365 Finance Functional Consultant @ Systems Advisers Group (SAG)",
+   "Manager - Marketing and Communications @ Krsv Innovative Auto Solutions",
+   "Sr. Specialist Consumer Technical Insights, AMEA @ Mars Incorporated",
+   "Primary English Teacher @ K12 Techno Services",
+   "Business Development Manager @ Viable Search Consultants",
+   "Secondary English Teacher @ K12 Techno Services",
+   "Global Payroll Senior Accountant @ Frontline Managed Services",
+   "Packaged/SaaS Application Engineer @ Accenture",
+   "Manager \u2013 Business Development @ Four Aces Fashion House",
+   "Business Development Manager @ Francorp",
+   "HOTEL Business Development Manager @ Viable Search Consultants",
+   "Business Development Manager @ Solvian Buildcon",
+   "Sr. Manager International Business Development CRO Business @ Best Fit Recruitment Rider",
+   "Manager - Business Development, Global Engg. & EPC Solutions Provider @ Best Fit Recruitment Rider",
+   "Business Development Manager @ IPI Technolab",
+   "Business Development Manager @ Precisio Technologies",
+   "Business Development Manager @ Binary Global",
+   "Business Development Manager @ Winfort",
+   "Business Development Manager @ NIIT",
+   "Sr. Manager/Manager - Business Development @ TVS Industrial & Logistics Parks",
+   "Business Development Manager @ Technique Control Facility Management",
+   "Business Development Manager-Recruitment @ Wisecor Services",
+   "Business Development Manager @ The Digital Group Infotech",
+   "Business Development Manager @ Cavalier Wireless",
+   "Business Development Manager ( Turnkey Projects ) @ APT Hr",
+   "Business Development Manager- Flat Steel @ AMS",
+   "Senior Enterprise Sales Manager AI, SaaS & Digital Transformation @ ADG Online Solutions",
+   "Manager/Sr.Manag-Artificial Intelligence (AI) & Digital Transformation @ India Coke And Power",
+   "AI Solution Architect \u2013 Agentic AI & Engineering Transformation @ Ness Digital Engineering",
+   "I&P GN-I&E-Utilities- Architect -Consultant @ Accenture",
+   "Business Transformation Consultant-Change Management @ IBM",
+   "Strategy Consultant-Enterprise Strategy @ IBM",
+   "Value Engineer/ Presale / Process ReEngineering/ Digital Trasformation @ Celonis",
+   "Finance Process Transformation_ MNC @ Sigma Allied Services",
+   "Staff Engineer - AISW @ Qualcomm",
+   "SoC Physical Design CAD Engineer (Staff/Sr Staff) @ Qualcomm",
+   "Data Implementation Manager @ Kyndryl",
+   "Sr Automation Engineer - Power Platform & RPA (UiPath / PL-500) @ Kyndryl",
+   "Enterprise Solution Architect @ Wipro",
+   "Senior Consultant: Business Analyst, Project Manager @ Centre For Recruitment & Selection",
+   "Senior Manager - Enterprise Transformation @ Osfin.ai",
+   "SAP Joule AI Architect @ Convey Tech Labs",
+   "Principal AI Engineering Architect @ Search Advisers Services Guj",
+   "Urgent Hiring For Technology Strategy GCC Advisory With TOP MNC @ Sigma Allied Services",
+   "Principal AIOps Architect - Cloud & Agentic AI @ Epam Systems",
+   "Associate Principal Lead- Computer Vision Specialist @ Tiger Analytics",
+   "Ai Ml Engineer / AIML - Solution Architect @ Dreamz Hire",
+   "Solutioning Architect - Insurance Domain @ Coforge",
+   "Java Developer with AI @ ZapCom",
+   "Business Consultant SAP FICO (S/4HANA) Implementation @ Syngenta",
+   "Generative AI, Rag, Python @ Infosys",
+   "AI Native Software Engineer @ Accenture Solutions Pvt Ltd",
+   "Custom Software Engineer @ Accenture",
+   "LLM Full Stack Engineer @ Accenture",
+   "S&C Global Network - AI - Supply Chain Analytics - Consultant @ Accenture",
+   "AI / ML Engineer @ Accenture",
+   "Business Development Representative - Sales @ Trayd",
+   "Head of Construction Operations @ Charge Robotics",
+   "Founding GTM @ Nessie"
+  ],
+  "too_junior": [
+   "Senior Operations Manager @ Taskus (3+ yrs)",
+   "Operations Manager, Customer Service @ Pinkerton Corporate Risk Management India (3+ yrs)",
+   "Operations Manager @ Dusters Total Solutions Services (DTSS) (3+ yrs)",
+   "Operations Manager @ Fusionled Resources (2+ yrs)",
+   "Strategy and Operations Lead, EMEA @ FirstWork (4+ yrs)",
+   "Strategic Operations Manager @ Saronic (2+ yrs)",
+   "Field Operations Manager, Americas @ Exa (3+ yrs)",
+   "Strategy and Operations, Europe @ Rain (3+ yrs)",
+   "(Sr) Lead, Strategy & Operations @ Nourish (3+ yrs)",
+   "Business Operations @ Mercor (1+ yrs)",
+   "RFP Strategy & Operations, Public Sector @ Sierra (2+ yrs)",
+   "Lab Operations Manager @ Lila Sciences (2+ yrs)",
+   "City Operations Manager \u2013 Bologna @ Voi Technology (3+ yrs)"
+  ],
+  "location_blocked": [
+   "Country Manager @ BDHRS TALENT 4.0 PRIVATE LIMITED [Mozambique] -> overseas listing on Naukri (agent spam pattern)",
+   "Director, Enterprise Sales Field Operations, Americas @ Fivetran [Remote, California, United States, AMER] -> remote fenced to a non-India region",
+   "Director, Business Development - Space Imaging @ Anduril [Costa Mesa, California, United States] -> JD blocks: ive U.S. Top Secret security clearance. PREFERRED QUALIFI",
+   "Business Operations, Defense @ Arc [Torrance, CA] -> JD blocks: and DFARS clauses, ITAR and EAR, CUI handli",
+   "Director of Growth Innovation @ Saronic [San Diego, CA / San Diego, California, United States / Austin, TX / Austin, Texas, United States / Arlington, VA / Arlington, Virginia, United States] -> JD blocks: t residents (a.k.a. green card holders), and (3) c",
+   "Head of Brokerage Operations @ Savvy Wealth [NYC Office, Remote - US] -> remote fenced to a non-India region"
+  ]
+ }
+}
