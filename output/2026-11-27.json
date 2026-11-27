@@ -1,0 +1,1381 @@
+{
+ "runlog": {
+  "date": "2026-11-27",
+  "ran_at": "2026-11-27T08:53:44.933959+00:00",
+  "stats": {
+   "fetched": 586,
+   "too_old": 1,
+   "comp_below_floor": 22,
+   "wrong_role": 470,
+   "location_blocked": 8,
+   "too_junior": 6,
+   "cross_portal_dupes": 4,
+   "already_sent": 40,
+   "ai_reviewed": 0,
+   "today": 23,
+   "backlog": 12
+  },
+  "sources": [
+   {
+    "source": "hiring_cafe",
+    "fetched": 0,
+    "error": "ApifyError: memo23/apify-hiring-cafe-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor r",
+    "secs": 0
+   },
+   {
+    "source": "naukri",
+    "fetched": 299,
+    "error": "",
+    "secs": 128
+   },
+   {
+    "source": "iimjobs",
+    "fetched": 0,
+    "error": "ApifyError: data_daemon/iimjobs-jobs-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor r",
+    "secs": 0
+   },
+   {
+    "source": "instahyre",
+    "fetched": 0,
+    "error": "ApifyError: getascraper/instahyre-jobs-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor",
+    "secs": 0
+   },
+   {
+    "source": "wellfound",
+    "fetched": 0,
+    "error": "ApifyError: memo23/wellfound-jobs-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor runs",
+    "secs": 0
+   },
+   {
+    "source": "builtin",
+    "fetched": 0,
+    "error": "ApifyError: solidcode/builtin-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor runs. Pl",
+    "secs": 0
+   },
+   {
+    "source": "wttj",
+    "fetched": 35,
+    "error": "",
+    "secs": 128
+   },
+   {
+    "source": "yc",
+    "fetched": 11,
+    "error": "",
+    "secs": 32
+   },
+   {
+    "source": "a16z",
+    "fetched": 181,
+    "error": "",
+    "secs": 106
+   },
+   {
+    "source": "remotive",
+    "fetched": 0,
+    "error": "",
+    "secs": 0
+   },
+   {
+    "source": "startup_jobs",
+    "fetched": 0,
+    "error": "RuntimeError: startup_jobs: all actor runs failed: shahidirfan/Startup-Jobs-Scraper: run HVe3xTaD3WE1Dh5xA ended FAILED | shahidirfan/Startup-Jobs-Scraper: run 0Ze1vknSWWycF5oxZ ended FAILED | shahidirfan/Startup-J",
+    "secs": 21
+   },
+   {
+    "source": "ventureloop",
+    "fetched": 0,
+    "error": "RuntimeError: ventureloop: every request failed",
+    "secs": 16
+   },
+   {
+    "source": "startups_gallery",
+    "fetched": 56,
+    "error": "",
+    "secs": 31
+   },
+   {
+    "source": "thehub",
+    "fetched": 4,
+    "error": "",
+    "secs": 72
+   }
+  ],
+  "apify_usd": 0.04,
+  "apify_by_actor": {
+   "valig/naukri-jobs-scraper": 0.012,
+   "shahidirfan/Startup-Jobs-Scraper": 0.0003,
+   "clearpath/welcome-to-the-jungle-jobs-api": 0.0275
+  },
+  "ai_tokens": {
+   "in": 0,
+   "out": 0,
+   "calls": 0
+  }
+ },
+ "today": [
+  {
+   "source": "Naukri",
+   "title": "Business Head- Digital Metal",
+   "company": "MMTC PAMP",
+   "url": "https://www.naukri.com/job-listings-business-head-digital-metal-mmtc-pamp-gurugram-8-to-10-years-271126014555",
+   "location": "Gurugram",
+   "remote": false,
+   "posted_at": "2026-11-27T06:16:52.496000+00:00",
+   "description": "Experience: 8-10 Yrs\nMMTC PAMP is Indias first and only LBMA-accredited Gold & Silver refinery,renowned globally for its quality,integrity,and technological excellence\nA legal background isn t required\n8 12 years of experience spanning most of the areas below\nExperience with UPI or digital-wallet payment flows,or in a precious-metals / commodities D2C business\n8-12 years experience with P&L ownership, fintech/payments expertise, D2C product sense, commercial negotiation skills, and contract/legal literacy\nOwn P&L for Digital Metal D2C business, improve user journeys, lead partner negotiations, track market share, and report to leadership\nSkills: Digital Payment, Fintech, p&L management, Commercial Negotiations, Key Account Management, d2c, Payments, Profit and Loss, Partnership Management, Contract Negotiations",
+   "salary": "\u20b937.5-50 LPA",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Metals & Mining",
+    "rating": "3.8",
+    "reviews": "244"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 77.6,
+   "reasons": [
+    "pay \u20b937.5-50 LPA"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "c6e6873e60464237"
+  },
+  {
+   "source": "Naukri",
+   "title": "Sr.Vice President - Head - Business Operations",
+   "company": "Lead Hr Services",
+   "url": "https://www.naukri.com/job-listings-sr-vice-president-head-business-operations-lead-hr-services-chennai-10-to-15-years-271126010648",
+   "location": "Chennai",
+   "remote": false,
+   "posted_at": "2026-11-27T04:35:55.837000+00:00",
+   "description": "Experience: 10-15 Yrs\nGENDER: MALE ONLY . \nExperience: 10+yrs. Qualification: MBA . Desired Experience Level: 10+ Years post MBA\nExperience of handling large scale PAN India operations will be a plus\n Experience of having handled large scale PSU / Government Contracts will be a plus\nMBA with 10+ years post-MBA experience in business operations, expertise in PAN India operations and government contracts\nLead delivery governance, manage CXO-level customer relationships, ensure SLA adherence, drive revenue and P&L management, coordinate cross-functional teams\nSkills: Business Operations, account delivery, revenue realization, Cxo, P&L, PAN India operations, Government Contracts",
+   "salary": "\u20b940-45 LPA",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Auto Components",
+    "posted_by": "consultant",
+    "hiring_for": "Auto component"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 76.0,
+   "reasons": [
+    "pay \u20b940-45 LPA"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "2eaf72f8af7a1374"
+  },
+  {
+   "source": "Naukri",
+   "title": "Deputy General Manager",
+   "company": "Kp Energy",
+   "url": "https://www.naukri.com/job-listings-deputy-general-manager-kp-energy-matar-10-to-14-years-271126015571",
+   "location": "Matar",
+   "remote": false,
+   "posted_at": "2026-11-27T06:45:44.455000+00:00",
+   "description": "Experience: 10-14 Yrs\nBachelors degree in Electrical,Chemical or Environmental Engineering,or Occupational Health & Safety \nCertification such as Advanced Diploma in Industrial Safety,NEBOSH,IOSH or CSP\nBachelor's in Electrical, Chemical, Environmental Engineering or OHS with NEBOSH/IOSH/CSP certification and 10+ years in safety leadership in BESS or industrial settings\nLead safety management for battery energy storage systems, conduct risk assessments, run audits and incident investigations, and implement QEHS processes\nSkills: Loto, Permit to Work, Safety Audit, Environment Health Safety, Battery Energy Storage System, Lithium Ion Battery, Hazard Identification, Incident Investigation, Statutory Compliance, Industrial Safety, EHS Management, Fire Protection",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Power",
+    "rating": "4.2",
+    "reviews": "124"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 68.8,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "e150b851be6d2ab5"
+  },
+  {
+   "source": "Naukri",
+   "title": "Head of Operations - Order Execution",
+   "company": "Scope T&m",
+   "url": "https://www.naukri.com/job-listings-head-of-operations-order-execution-scope-t-m-pune-10-to-15-years-250926035531",
+   "location": "Pune",
+   "remote": false,
+   "posted_at": "2026-11-27T06:29:26.875000+00:00",
+   "description": "Experience: 10-15 Yrs\nMinimum 5 years of team leadership experience\nExperience in Electrical Equipment,Test & Measurement,Power,EPC,or Industrial Manufacturing preferred\n10+ years in Operations with expertise in SAP ERP, government and utility order execution, and commercial documentation\nLead post-order execution including production planning, compliance management, dispatch, and coordination of utility and export projects\nSkills: Production Planning & Inventory Control, Order Execution, SAP ERP, Project Coordination, Bank Guarantee, Letter of Credit, Factory Acceptance Test, Third Party Inspection, Export Documentation, Utility",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Electronic Components / Semiconductors",
+    "rating": "3.3",
+    "reviews": "132"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 67.2,
+   "reasons": [],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "3c5ebd57839dc40d"
+  },
+  {
+   "source": "Naukri",
+   "title": "Circle Business Head - Popeyes - Chandigarh / Mohali (Manager)",
+   "company": "Jubilant FoodWorks",
+   "url": "https://www.naukri.com/job-listings-circle-business-head-popeyes-chandigarh-mohali-manager-jubilant-foodworks-mohali-chandigarh-zirakpur-8-to-12-years-261126018362",
+   "location": "Mohali, Chandigarh, Zirakpur",
+   "remote": false,
+   "posted_at": "2026-11-26T06:16:03.318000+00:00",
+   "description": "Experience: 8-12 Yrs\nEmpowers the team to satisfy Guest needs and resolve concerns Removes barriers to delivering Hospitality behaviours during shift\nPreferred candidate profile . Any Graduate / Post Graduate from a recognised university with 12+ years of relevant experience\nProvides the support needed to the team in respect of personal development and coaching,as required\nGraduate/Post Graduate with 12+ years in business operations and team leadership\nLead circle business operations, drive sales growth, ensure operational excellence, build and coach teams, manage costs, and expand business footprint\nSkills: Sales, Retail Operations, Retail Outlets, B2C, Operations Manager, regional sales manager, City Head, Retail Sales",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Hotels & Restaurants",
+    "rating": "3.7",
+    "reviews": "5125"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 64.8,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "e398136bdc667814"
+  },
+  {
+   "source": "Naukri",
+   "title": "Global Head of Technology, Business Unit Transformers",
+   "company": "Hitachi Energy",
+   "url": "https://www.naukri.com/job-listings-global-head-of-technology-business-unit-transformers-hitachi-energy-india-limited-maneja-7-to-12-years-261126911948",
+   "location": "Maneja",
+   "remote": false,
+   "posted_at": "2026-11-26T05:06:01.297000+00:00",
+   "description": "Experience: 7-12 Yrs\n. Masters or Doctorate degree in Electrical Engineering,Mechanical Engineering,or a related technical field. . \nThe minimum salary for this position in the location specified is as follows: . Italy: starting from 130,800 EUR base salary per year. Applicable CBA: Dirigente\nMaster's or Doctorate in Electrical or Mechanical Engineering with 20+ years in R&D and technology management, including 7+ years senior leadership\nLead global technology strategy, develop innovation roadmaps, manage R&D budgets, drive cross-functional collaboration, and build strategic partnerships\nCompetitive salary starting at 130,800 EUR with incentives, flexible work options, and financial security benefits\nSkills: communication skills, electrical engineering, energy sector, financial security, market trends, mechanical engineering, product development, project execution, research, selection process, stakeholder management, strategic partnerships",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Power (Solar)",
+    "rating": "4.0",
+    "reviews": "1348"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 64.8,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "92f6e6fe4cb1a9d0"
+  },
+  {
+   "source": "Naukri",
+   "title": "General Manager - Operations",
+   "company": "Dr.Kamakshi Memorial Hospital",
+   "url": "https://www.naukri.com/job-listings-general-manager-operations-dr-kamakshi-memorial-hospital-chennai-10-to-15-years-240926012252",
+   "location": "Chennai",
+   "remote": false,
+   "posted_at": "2026-11-25T12:05:45.405000+00:00",
+   "description": "Experience: 10-15 Yrs\nIdentify opportunities to improve patient experience,operational efficiency,service quality,and revenue-supporting processes\nExperience in hospital operations management with strong leadership and interdepartmental coordination skills\nOversee daily hospital operations, manage department heads, ensure patient flow and service quality, implement SOPs and quality standards, monitor KPIs, and support strategic planning\nSkills: Operations, Interdepartmental Coordination, Leadership, Communication Skills, Decision Making",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Medical Services / Hospital",
+    "rating": "3.9",
+    "reviews": "97"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 64.8,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "ca34b99f45a5e6bd"
+  },
+  {
+   "source": "Naukri",
+   "title": "Senior General Manager- Strategy and operations",
+   "company": "Prop Solutions4u",
+   "url": "https://www.naukri.com/job-listings-senior-general-manager-strategy-and-operations-prop-solutions4u-mumbai-9-to-14-years-251126034610",
+   "location": "Mumbai",
+   "remote": false,
+   "posted_at": "2026-11-25T14:00:08.629000+00:00",
+   "description": "Experience: 9-14 Yrs\nMBA / PGDM from IIMs,ISB,FMS,XLRI,or equivalent Tier-1 institutes,preferably in Strategy,Operations,\nFinance,or Business Management,or graduation from Tier-1 engineering institutes such as IITs,BITS,and \nThe ideal candidate should possess strong business acumen,strategic thinking,analytical capabilities,and leadership \npreferred.\nMBA/PGDM from Tier-1 institutes or engineering from IITs/BITS/NITs with 7-12 years leadership experience in real estate, channel partner, or strategy roles\nLead business strategy, operational excellence, P&L management, cross-functional alignment, and strategic projects\nProvident Fund, Paid Leaves, Medical & Personal Accident Insurance, Maternity/Paternity Leaves, Annual Diwali Bonus, Performance Rewards\nSkills: Business Strategy, Growth Strategy, Gtm Strategy, Corporate Strategy, Strategic Business Planning, Business Planning",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Real Estate (Co-working)",
+    "rating": "3.9",
+    "reviews": "100"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 64.8,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "9e6d91ca54bc627e"
+  },
+  {
+   "source": "Naukri",
+   "title": "Associate General Manager - ES- Talent Operations",
+   "company": "Sopra Steria",
+   "url": "https://www.naukri.com/job-listings-associate-general-manager-es-talent-operations-soprasteria-noida-10-to-15-years-180526007821",
+   "location": "Noida",
+   "remote": false,
+   "posted_at": "2026-11-26T06:47:42.282000+00:00",
+   "description": "Experience: 10-15 Yrs\nPreferably,10 15+ years of progressive HR experience,with significant understanding and exposure of HR operations,compliance,and employee relation . . Strong background in HR governance and audits\nExperience managing diverse HR teams and stakeholder management\n10-15+ years HR experience with expertise in HR operations, compliance, employee relations, HR governance, audits, and HRIS automation\nSupport Talent Operations by managing HR teams, driving process excellence, stakeholder management, and implementing GenAI-led solutions to enhance efficiency and employee experience\nSkills: Risk Management, Operations Management, Employee Relations, Process Excellence, Verbal Communication, Hrsd, Auditing, HR Operations, Change Management, Automation, Operations, Management, Stakeholder Management, Compliance, Writing, Leadership, Governance, Communication Skills",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "IT Services & Consulting",
+    "rating": "3.9",
+    "reviews": "2588"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 64.8,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "4d457eea9673adb4"
+  },
+  {
+   "source": "Naukri",
+   "title": "Head Operations",
+   "company": "Think People Solutions",
+   "url": "https://www.naukri.com/job-listings-head-operations-think-people-solutions-bengaluru-6-to-11-years-251126025619",
+   "location": "Bengaluru",
+   "remote": false,
+   "posted_at": "2026-11-25T09:44:45.679000+00:00",
+   "description": "Experience: 6-11 Yrs\nPreferred candidate profile . \n8+ years in NBFC,fintech or digital lending operations,with hands-on experience in unsecured,small-ticket,short-tenure loans,AppLoans,Payday loans\nExperience building processes in an early-stage or 0-to-1 environment,not just running existing ones\n8+ years in NBFC or fintech lending operations with expertise in unsecured small-ticket loans and RBI Digital Lending Directions\nManage end-to-end loan operations, collections and recovery, vendor management, compliance, reporting, and lead operations and customer support teams\nSkills: HEAD Operation, NBFC, RBI digital LENDING",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Banking",
+    "posted_by": "consultant"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 64.8,
+   "reasons": [],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "f47ba08346d8b59c"
+  },
+  {
+   "source": "Naukri",
+   "title": "Director AI Transformation",
+   "company": "UOW Global Enterprises",
+   "url": "https://www.naukri.com/job-listings-director-ai-transformation-uow-global-enterprises-mumbai-8-to-13-years-261126032075",
+   "location": "Mumbai",
+   "remote": false,
+   "posted_at": "2026-11-26T09:55:37.332000+00:00",
+   "description": "Experience: 8-13 Yrs\nEssential: . Bachelors degree in data science,computer science,information systems,analytics,or related discipline \nDesirable: . Postgraduate qualification in AI,data science,analytics,or business \nExperience with AI lifecycle and model management practices \nSignificant experience leading AI,advanced analytics,or digital transformation delivery in a complex organisation\nEssential: . Bachelors degree in data science,computer science,information systems,analytics,or related discipline \nDesirable: . Postgraduate qualification in AI,data science,analytics,or business \nExperience with AI lifecycle and model management practices \nSignificant experience leading AI,advanced analytics,or digital transformation delivery in a complex organisation\nSkills: AI Transformation, AI, advanced analytics, digital transformation delivery, data  analytics, Azure, Power BI, AI platforms, AI lifecycle management framework, project delivery, AI risk management",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Education / Training"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 62.4,
+   "reasons": [],
+   "family": "AI Ops",
+   "extra_links": {},
+   "key": "e369d597821f960f"
+  },
+  {
+   "source": "Naukri",
+   "title": "General Manager Sales and Marketing",
+   "company": "Alfanzyme Life Science",
+   "url": "https://www.naukri.com/job-listings-general-manager-sales-and-marketing-alfanzyme-life-science-belagavi-5-to-10-years-251126027651",
+   "location": "Belagavi",
+   "remote": false,
+   "posted_at": "2026-11-25T10:36:55.511000+00:00",
+   "description": "Experience: 5-10 Yrs\nMinimum 5 7 years in a senior leadership role managing regional or national sales teams in Biotechnology,Industrial Enzymes,Specialty Chemicals,or Sugar / Distillery industries\nDirect exposure to enzyme manufacturing,plant trials,and technical sales in sugar processing and fermentation / distillery operations is highly preferred\n5-12+ years B2B industrial/technical sales with 5-7 years senior leadership in Biotechnology, Industrial Enzymes, Specialty Chemicals, or Sugar/Distillery industries\nDrive sales growth, manage key accounts, develop new business, lead sales team, and coordinate technical plant trials\nSkills: Sales, Content Marketing, Business Development, Content Creation",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Pharmaceutical & Life Sciences",
+    "rating": "3.7",
+    "reviews": "45"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 59.2,
+   "reasons": [
+    "sales/BD-led role"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "ddb004bd22acde33"
+  },
+  {
+   "source": "Naukri",
+   "title": "Regional Head-Sales strategy Bussiness Planning",
+   "company": "Ingenuity Inc",
+   "url": "https://www.naukri.com/job-listings-regional-head-sales-strategy-bussiness-planning-ingenuity-inc-hyderabad-chennai-bengaluru-6-to-11-years-261126923520",
+   "location": "Hyderabad, Chennai, Bengaluru",
+   "remote": false,
+   "posted_at": "2026-11-26T07:10:48.431000+00:00",
+   "description": "Experience: 6-11 Yrs\nJob Summary \n Business Development & Revenue Growth \n Responsibilities \n Develop and execute the national sales strategy\n Real Estate Sensitivity Index\n Acquire new developer, construction material company and institutional customers across India.\n Build relationships with leading real estate developers, development groups and industry decision-makers.\n Drive subscription sales for individual cities as well as multi-city and pan-India\n Identify opportunities for customised research, market studies\n Develop new customer segments and applications\n Establish relationships with leading construction material manufacturers and suppliers.\n Develop strategic partnerships with industry associations, consultants and channel partners.\n Ensure customer retention, renewals\n Location - Bengaluru,Hyderabad ,Chennai,Delhi / NCR\nSkills: sales, sales strategy, strategic partnerships, business development, construction, research, national sales, real estate, customer retention, construction material, subscription sales",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Real Estate",
+    "posted_by": "consultant",
+    "hiring_for": "Leading Client"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 58.1,
+   "reasons": [
+    "sales/BD-led role"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "942d88be56bbcaf1"
+  },
+  {
+   "source": "Naukri",
+   "title": "National Head-Sales strategy Bussiness Planning",
+   "company": "Ingenuity Inc",
+   "url": "https://www.naukri.com/job-listings-national-head-sales-strategy-bussiness-planning-ingenuity-inc-mumbai-6-to-11-years-261126923152",
+   "location": "Mumbai",
+   "remote": false,
+   "posted_at": "2026-11-26T07:07:16.768000+00:00",
+   "description": "Experience: 6-11 Yrs\nJob Summary \n Business Development & Revenue Growth Develop and execute the national sales strategy Real Estate Sensitivity Index Acquire new developer, construction material company and institutional customers across India. \n Responsibilities \n Develop and execute the national sales strategy.\n Acquire new developer, construction material company and institutional customers across India.\n Build relationships with leading real estate developers, development groups and industry decision-makers.\n Drive subscription sales for individual cities as well as multi-city and pan-India.\n Identify opportunities for customised research, market studies.\n Develop new customer segments and applications.\n Establish relationships with leading construction material manufacturers and suppliers.\n Develop strategic partnerships with industry associations, consultants and channel partners.\n Ensure customer retention, renewals.\nSkills: sales, sales strategy, strategic partnerships, business development, construction, research, national sales, real estate, customer retention, construction material, subscription sales",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Real Estate",
+    "posted_by": "consultant",
+    "hiring_for": "Leading Client"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 58.1,
+   "reasons": [
+    "sales/BD-led role"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "3f267299cfc9c586"
+  },
+  {
+   "source": "Naukri",
+   "title": "Deputy General Manager Sales",
+   "company": "Decorpot",
+   "url": "https://www.naukri.com/job-listings-deputy-general-manager-sales-decorpot-hyderabad-10-to-15-years-251126031319",
+   "location": "Hyderabad",
+   "remote": false,
+   "posted_at": "2026-11-25T12:08:19.691000+00:00",
+   "description": "Experience: 10-15 Yrs\nAnalyze market trends and competitor activity to identify opportunities for expansion into new markets or product lines. Job Requirements : . 10-15 years of experience in B2C sales or related field (e.g.,interior works)\n10-15 years B2C sales experience with expertise in interior design and proven revenue growth\nDevelop sales strategies, manage sales team, build client relationships, analyze market trends\nSkills: Team Handling, B2C Sales, client Escalation, Revenue Generation, Interior Works",
+   "salary": "\u20b918-24 LPA",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Architecture / Interior Design",
+    "rating": "2.8",
+    "reviews": "349"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 57.6,
+   "reasons": [
+    "sales/BD-led role"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "34171c55a1c585cf"
+  },
+  {
+   "source": "Naukri",
+   "title": "AGM/DGM/GM Sales - Home Loans",
+   "company": "NoBroker",
+   "url": "https://www.naukri.com/job-listings-agm-dgm-gm-sales-home-loans-nobroker-bengaluru-10-to-20-years-291026034851",
+   "location": "Bengaluru",
+   "remote": false,
+   "posted_at": "2026-11-26T07:44:25.360000+00:00",
+   "description": "Experience: 10-20 Yrs\nExperience in managing stakeholders and small to medium sized teams\nMBA / Graduation from a reputed institution preferred\nExperience: 15+ years. About NoBroker External Home Loans . NoBroker External Home Loans is part of the NoBroker Group,India s premier prop-tech unicorn with a pan-India presence\nA combination of good IQ and EQ is expected for this role\n15+ years experience in home loans and mortgage space with active developer and banker network\nDrive growth of external home loans by building developer partnerships, managing sourcing-to-disbursal funnel, leading teams, and ensuring compliance\nSkills: Sales, Home Loans, Retail Operations, Business Development, Loan Sales",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Real Estate",
+    "rating": "3.0",
+    "reviews": "3046"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 57.6,
+   "reasons": [
+    "sales/BD-led role"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "383fb4f707d185c9"
+  },
+  {
+   "source": "Naukri",
+   "title": "Director, Growth Office",
+   "company": "BDO India",
+   "url": "https://www.naukri.com/job-listings-director-growth-office-bdo-india-mumbai-10-to-12-years-251126034991",
+   "location": "Mumbai",
+   "remote": false,
+   "posted_at": "2026-11-25T14:35:02.461000+00:00",
+   "description": "Experience: 10-12 Yrs\nRequired Qualifications & Experience . Around 10 years of experience in: . Business development within a professional services firm,OR\n10 years in business development or relationship management in PE/VC or financial services with strong knowledge of fund structures and regulatory frameworks\nDrive revenue growth by acquiring PE/VC clients, lead pitches and proposals, manage relationships with fund managers and ecosystem partners, identify cross-selling opportunities, and provide market intelligence\nSkills: Corporate Sales, Business Development, New Business Development, Revenue Generation, Enterprise Sales, Revenue Growth, Client Acquisition, Business Acquisition, New Business Acquisition, Business Generation, Private Equity",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Accounting / Auditing",
+    "rating": "2.9",
+    "reviews": "846"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 56.8,
+   "reasons": [],
+   "family": "Growth",
+   "extra_links": {},
+   "key": "505a3be6e56ccd10"
+  },
+  {
+   "source": "Naukri",
+   "title": "Learning Operations Manager",
+   "company": "Ramboll",
+   "url": "https://www.naukri.com/job-listings-learning-operations-manager-ramboll-india-private-limited-gurugram-greater-noida-7-to-12-years-261126503265",
+   "location": "Gurugram, Greater Noida",
+   "remote": false,
+   "posted_at": "2026-11-26T12:19:01+00:00",
+   "description": "Experience: 7-12 Yrs\nBuild and maintain a service-oriented approach that improves efficiency,consistency,and end- user experience\nThe role owns the operational backbone required to deliver those concepts reliably,efficiently,and at scale. \n Own the operational oversight of learning platforms and LMS-related processes required to support learning delivery.\nBuild and maintain a service-oriented approach that improves efficiency,consistency,and end- user experience\nThe role owns the operational backbone required to deliver those concepts reliably,efficiently,and at scale. \n Own the operational oversight of learning platforms and LMS-related processes required to support learning delivery.\nSkills: Automation, microsoft, Workflow, Recruitment, LMS, Scheduling, Process design, google maps, Operations, Stakeholder management",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Engineering & Construction",
+    "rating": "3.9",
+    "reviews": "725"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 52.2,
+   "reasons": [
+    "manager-level title"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "5a52723b23670827"
+  },
+  {
+   "source": "Naukri",
+   "title": "Operations Manager,",
+   "company": "OCS Group",
+   "url": "https://www.naukri.com/job-listings-operations-manager-ocs-group-hyderabad-8-to-20-years-271126014858",
+   "location": "Hyderabad",
+   "remote": false,
+   "posted_at": "2026-11-27T06:24:57.076000+00:00",
+   "description": "Experience: 8-20 Yrs\nCoordinate and supervise technical teams for daily operations,breakdown maintenance,and emergency response activities. . Plan,monitor,and execute preventive and predictive maintenance programs to ensure maximum equipment uptime.\n8-20 years experience in facility management with strong knowledge of electrical maintenance and manpower management\nOversee electrical systems operation and maintenance, supervise technical teams, execute preventive maintenance, conduct audits, and manage technical manpower\nSkills: Electrical Maintenance, Facility Management, Manpower Planning",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Facility Management Services",
+    "rating": "4.1",
+    "reviews": "1086"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 50.6,
+   "reasons": [
+    "manager-level title"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "0d804952dfcc83b5"
+  },
+  {
+   "source": "Naukri",
+   "title": "SENIOR BUSINESS OPERATIONS - AML / KYC Operations Professional",
+   "company": "Happiest Minds Technologies",
+   "url": "https://www.naukri.com/job-listings-senior-business-operations-aml-kyc-operations-professional-happiest-minds-technologies-pvt-ltd-noida-5-to-10-years-251126506078",
+   "location": "Noida",
+   "remote": false,
+   "posted_at": "2026-11-25T12:03:16+00:00",
+   "description": "Experience: 5-10 Yrs\nJob Description Corporate Onboarding Responsibilities: Ensure to process the incoming private clients applications in accordance with the KYC business procedures, and in line with the Global Minimum KYC Standards and Companys Risk Appetite. \n To meet the SLAs for processing and meet the agreed Quality standards in stipulated deadlines. \n To identify and escalate potential areas for process improvement and system automation with focus on enhancing the client experience and focus on key objectives agreed with your leader. \n To participate in daily tasks such as quality check, review of results of the ongoing client AML screening, dedicatedly work on assigned tasks.. \n Responsible for periodic review and to work on Audit recommendations of Private clients and to ensure documentation is accurate & current. \n To work with key internal stakeholders within the Global ODD and Remediation teams. \n To be able to work independently after appropriate training has been provided and cross-train for different geographies and various remediation projects. \n To interact and cooperate with other relevant departments to ensure compliance, operational efficiency, proper business procedures, and client focus. \n Your Profile: As a person you are known for your outmost professionalism, integrity, and trustworthiness. You are a curious, collaborative, and outgoing person that thrives in different environments. You are comfortable with communicating and taking the lead, and at the same time, where necessary, you are willing to challenge the status quo. Further we are looking for a candidate with the following professional competencies: Education: Graduate or other equivalent degree. Minimum experience required:5+ Years. Minimum 5-year relevant experience in corporate onboarding & KYC. Knowledge of AML/KYC on corporate clients. Good communication skills (Verbal and Written) \nDisclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.\nSkills: Process improvement, Auditing, Business operations, Automation, Operations, remediation, Corporate, Focus, Quality check, Quality standards",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "IT Services & Consulting",
+    "rating": "3.4",
+    "reviews": "1744"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 50.4,
+   "reasons": [],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "c8f1f75e403d9394"
+  },
+  {
+   "source": "Naukri",
+   "title": "Business Operations Manager",
+   "company": "Cisco",
+   "url": "https://www.naukri.com/job-listings-business-operations-manager-cisco-bengaluru-5-to-10-years-251126504593",
+   "location": "Bengaluru",
+   "remote": false,
+   "posted_at": "2026-11-25T10:03:09+00:00",
+   "description": "Experience: 5-10 Yrs\nBachelors degree plus five years of related experience,or Masters degree plus two years of related experience. . Strong analytical and AI skills to identify trends and patterns in data and interpret,synthesize,and communicate results. \nMinimum Qualifications\nPreferred Qualifications\nBachelors degree plus five years of related experience,or Masters degree plus two years of related experience. . Strong analytical and AI skills to identify trends and patterns in data and interpret,synthesize,and communicate results. \nMinimum Qualifications\nPreferred Qualifications\nSkills: Business intelligence, GSM, cisco, Analytical, Business operations, SOW, Operations, Claims, data governance, OPEX",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Electronic Components / Semiconductors",
+    "rating": "4.1",
+    "reviews": "2556"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 48.2,
+   "reasons": [
+    "manager-level title"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "92ad1b86491d7c13"
+  },
+  {
+   "source": "Naukri",
+   "title": "Principal Business Operations Manager",
+   "company": "Beta Simulation Solutions",
+   "url": "https://www.naukri.com/job-listings-principal-business-operations-manager-beta-simulation-solutions-bengaluru-10-to-15-years-251126501542",
+   "location": "Bengaluru",
+   "remote": false,
+   "posted_at": "2026-11-25T09:55:18+00:00",
+   "description": "Experience: 10-15 Yrs\nImprove operational efficiency by simplifying hand-offs,reducing manual work and reconciliation,standardizing workflows and preserving required Legal,Trade Compliance and business controls. . Champion workflow automation,analytics and AI-enabled operations\nPreferred Qualifications .\nImprove operational efficiency by simplifying hand-offs,reducing manual work and reconciliation,standardizing workflows and preserving required Legal,Trade Compliance and business controls. . Champion workflow automation,analytics and AI-enabled operations\nPreferred Qualifications .\nSkills: Business operations, Customer support, Reconciliation, Order management, Workflow, Business analytics, Analytical, Automation, Operations, Licensing",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Electronic Components / Semiconductors",
+    "rating": "3.7",
+    "reviews": "381"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 48.2,
+   "reasons": [
+    "manager-level title"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "f7692c6090e69b42"
+  },
+  {
+   "source": "Naukri",
+   "title": "Category Manager, Glass",
+   "company": "GSK",
+   "url": "https://www.naukri.com/job-listings-category-manager-glass-glaxosmithkline-pharmaceuticals-limited-bengaluru-5-to-10-years-251126502467",
+   "location": "Bengaluru",
+   "remote": false,
+   "posted_at": "2026-11-25T09:57:13+00:00",
+   "description": "Experience: 5-10 Yrs\nJob Summary\n In this role, you will lead the category management for glass packaging materials across multiple sites in Poland and Europe. You will work closely with suppliers, internal teams, and stakeholders to develop strategies that ensure quality, supply security, and cost efficiency. Our team values collaboration, curiosity, and a strong focus on continuous improvement. Joining us means contributing to a purpose-led company where your work supports innovations that improve health worldwide. This role offers you a chance to grow your career while making a meaningful impact through procurement excellence.\n Responsibilities\n Develop and implement category strategies for glass packaging that align with business needs and GSK's strategic goals.\n Manage supplier relationships, including selection, negotiation, contract management, and performance monitoring.\n Collaborate with internal stakeholders such as Quality, Supply Chain, and R&D to ensure packaging solutions meet regulatory and business requirements.\n Identify cost savings, innovation opportunities, and risk mitigation plans within the glass category.\n Conduct market analysis to monitor trends, supplier capabilities, and emerging technologies in glass packaging.\n Drive compliance with company procurement policies, ethical standards, and sustainability initiatives related to the glass category.\n Basic Qualifications\n Bachelor's degree in Procurement, Business, Supply Chain, Engineering, or a related field.\n At least 5 years of experience in procurement or category management, ideally with packaging materials or glass suppliers.\n Strong negotiation and contract management skills with proven commercial acumen.\n Experience working with cross-functional teams and multiple stakeholders in a fast-paced environment.\n Ability to analyze market data and supplier performance to inform decisions.\n English fluency is required; Polish language skills are a plus.\n Preferred Qualifications\n Experience in the pharmaceutical, chemical, or food packaging industry.\n Knowledge of glass manufacturing processes and sustainability challenges.\n Track record of driving innovation and continuous improvement in supplier relationships.\n Familiarity with regulatory requirements for packaging in life sciences or regulated industries.\n Experience working in a global or matrix organization with multicultural teams.\n Advanced skills in procurement tools and data analytics platforms.\n Work arrangement\n This role is hybrid. You will be expected to work from the office at least two days per week.\n Skills\n Category Strategy\n Contract Management\n Data Analysis\n Digital Literacy\n Financial Acumen\n Negotiation\n Sourcing Management\n Stakeholder Management\n Supplier Relationship Management\nDisclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.\nSkills: Procurement, Data analysis, Healthcare, Supply chain, Contract management, Packaging, Clinical data management, Market analysis, Pharma, CMS",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Medical Services / Hospital",
+    "rating": "4.1",
+    "reviews": "2436"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 46.6,
+   "reasons": [
+    "manager-level title"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "700bd56ee5a48b55"
+  }
+ ],
+ "backlog": [
+  {
+   "source": "Naukri",
+   "title": "Regional Head-Sales strategy Bussiness Planning- Real Estate",
+   "company": "Ingenuity Inc",
+   "url": "https://www.naukri.com/job-listings-regional-head-sales-strategy-bussiness-planning-real-estate-ingenuity-inc-hyderabad-chennai-bengaluru-hyderabad-chennai-bengaluru-6-to-11-years-261126923090",
+   "location": "Hyderabad, Chennai, Bengaluru, Hyderabad, Chennai, Bengaluru",
+   "remote": false,
+   "posted_at": "2026-11-26T07:06:37.820000+00:00",
+   "description": "Experience: 6-11 Yrs\nJob Summary Business Development & Revenue Growth. Develop and execute the national sales strategy. Real Estate Sensitivity Index. Acquire new developer, construction material company and institutional customers across India.\n Responsibilities Build relationships with leading real estate developers, development groups and industry decision-makers.\n Drive subscription sales for individual cities as well as multi-city and pan-India.\n Identify opportunities for customised research, market studies.\n Develop new customer segments and applications.\n Establish relationships with leading construction material manufacturers and suppliers.\n Develop strategic partnerships with industry associations, consultants and channel partners.\n Ensure customer retention and renewals.\n Key Skills Business Development\n Revenue Growth\n National Sales Strategy\n Customer Acquisition\n Relationship Management\n Subscription Sales\n Market Research\n Strategic Partnerships\n Channel Partnerships\n Location - Bengaluru , Hyderabad ,Chennai , Delhi / NCR\nSkills: Sales strategy, Sensitivity Index, Real estate sales, lease, Bussiness Planning, Business Development, sales, sales strategy, real estate, strategic partnerships, business development, construction, research, national sales, customer retention, construction material",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Real Estate",
+    "posted_by": "consultant",
+    "hiring_for": "Leading Client"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 58.1,
+   "reasons": [
+    "sales/BD-led role"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "baefb1aeced7f8c1"
+  },
+  {
+   "source": "Naukri",
+   "title": "National Head-Sales strategy Bussiness Planning- Real Estate",
+   "company": "Ingenuity Inc",
+   "url": "https://www.naukri.com/job-listings-national-head-sales-strategy-bussiness-planning-real-estate-ingenuity-inc-mumbai-mumbai-6-to-11-years-261126923089",
+   "location": "Mumbai, Mumbai",
+   "remote": false,
+   "posted_at": "2026-11-26T07:06:37.500000+00:00",
+   "description": "Experience: 6-11 Yrs\nJob Summary Business Development & Revenue Growth Develop and execute the national sales strategy Real Estate Sensitivity Index Acquire new developer, construction material company and institutional customers across India.\n Responsibilities Build relationships with leading real estate developers, development groups and industry decision-makers.\n Drive subscription sales for individual cities as well as multi-city and pan-India.\n Identify opportunities for customised research, market studies.\n Develop new customer segments and applications.\n Establish relationships with leading construction material manufacturers and suppliers.\n Develop strategic partnerships with industry associations, consultants and channel partners.\n Ensure customer retention, renewals.\nSkills: Sales strategy, Sensitivity Index, Real estate sales, lease, Bussiness Planning, Business Development, sales, sales strategy, real estate, strategic partnerships, business development, construction, research, national sales, customer retention, construction material",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Real Estate",
+    "posted_by": "consultant",
+    "hiring_for": "Leading Client"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 58.1,
+   "reasons": [
+    "sales/BD-led role"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "4163f935ddd04df5"
+  },
+  {
+   "source": "Naukri",
+   "title": "National Head - Sales strategy Bussiness Planning",
+   "company": "Ingenuity Inc",
+   "url": "https://www.naukri.com/job-listings-national-head-sales-strategy-bussiness-planning-ingenuity-inc-mumbai-6-to-11-years-251126930416",
+   "location": "Mumbai",
+   "remote": false,
+   "posted_at": "2026-11-25T11:44:24.009000+00:00",
+   "description": "Experience: 6-11 Yrs\nJob Summary \n Business Development & Revenue Growth. Develop and execute the national sales strategy Real Estate Sensitivity Index. Acquire new developer, construction material company and institutional customers across India. Build relationships with leading real estate developers, development groups and industry decision-makers. Drive subscription sales for individual cities as well as multi-city and pan-India. Identify opportunities for customised research, market studies. Develop new customer segments and applications. Establish relationships with leading construction material manufacturers and suppliers. Develop strategic partnerships with industry associations, consultants and channel partners. Ensure customer retention, renewals.\n Responsibilities \n Develop and execute the national sales strategy Real Estate Sensitivity Index.\n Acquire new developer, construction material company and institutional customers across India.\n Build relationships with leading real estate developers, development groups and industry decision-makers.\n Drive subscription sales for individual cities as well as multi-city and pan-India.\n Identify opportunities for customised research, market studies.\n Develop new customer segments and applications.\n Establish relationships with leading construction material manufacturers and suppliers.\n Develop strategic partnerships with industry associations, consultants and channel partners.\n Ensure customer retention and renewals.\nExperience in national sales strategy and business development within real estate and construction sectors\nDevelop and execute sales strategy, acquire and retain customers, build industry partnerships, and drive subscription sales across India\nSkills: sales, sales strategy, strategic partnerships, business development, construction, research, national sales, real estate, customer retention, construction material, subscription sales",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Real Estate",
+    "posted_by": "consultant",
+    "hiring_for": "Leading Client"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 58.1,
+   "reasons": [
+    "sales/BD-led role"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "5202a0f78fbe70b7"
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "title": "General Manager, Health Coaching",
+   "company": "Visible",
+   "url": "https://www.welcometothejungle.com/en/companies/visible/jobs/9515fa96-faa5-48d3-964a-7f03642b40a8",
+   "location": "London, GB",
+   "remote": false,
+   "posted_at": "2026-11-26T11:57:47+00:00",
+   "description": "Join Visible, a digital health company focused on improving the lives of people living with complex chronic illnesses. As the General Manager of Health Coaching, you will be responsible for building and managing a new business line from scratch, owning the P&L, and leading a team of coaches. You will work closely with the founders, clinicians, product, data, and operations teams to shape the future of Visible's support for its members.\n\nBetter health outcomes depend on sustained behaviour change, and we believe pairing the app with a human coach will help members make and keep those changes. A coach can help people apply pacing principles to their own data and circumstances, hold them accountable to their plan, and offer a relationship with someone who understands their condition and takes them seriously. With major new versions of our pacing system, regulation toolkit, trends and sleep features about to ship, and our Monthly check-in moving to validated PROMIS measures, now is the right time to find out what coaching adds.\n You'll be the general manager of a new business line: standing up Visible's health coaching proposition from scratch and owning its results, from the offer and the team that delivers it to pricing, unit economics and the P&L. Success looks like a proposition members value and will pay for, clear evidence that it improves outcomes, and a business case for whether and how we scale it.\n Standing up the proposition from scratch - defining the coaching offer, who it's for, how it's priced and how it sits alongside the Visible subscription, so it helps members pace, regulate their nervous system and stay motivated.\n Owning the P&L - building the financial model, testing pricing and willingness to pay, managing delivery costs, and tracking revenue and unit economics against targets.\n Building the team that delivers it - working with our clinical team to define the coaching model, then hiring, onboarding and managing the coaches who deliver it, whether contract health coaches or clinicians. You don't need to be a coach yourself.\n Running operations lean - running the pilot on tools we already have (Intercom, Switchboard and Stripe), automating repetitive work, with no engineering needed.\n Measuring what works - working with our Data and Clinical teams to track outcomes through our monthly PROMs and shorter-term measures, alongside engagement, retention and revenue.\n Bringing insights back to the team - spotting what members struggle with and what helps, and sharing clear takeaways that shape our pacing system and education programme.\n Making the call on what's next - writing a business case with a clear recommendation to scale, change or stop, and, if we scale, the team, pricing and tooling we'd need.\n Competitive and flexible day rate for an initial three-month pilot, with the potential to continue full-time if successful.\n London office based in Shoreditch, with remote working available.\n Opportunity to build a new business line from the ground up and shape how Visible supports members in the future.\n Work on a mission that directly improves the lives of people living with complex chronic illness.\n Close collaboration with founders, clinicians, product, data, and operations teams.\n\n\ud83d\ude4b Who you are\n You've stood up a proposition from scratch. As a former founder, or in strategy or management consulting, you've taken a new business or product line from idea to paying customers.\n You've owned a P&L. You're comfortable building a financial model, setting pricing and making calls based on unit economics.\n You can build and lead a team. You've hired and managed people, and you know how to get consistent quality from a team delivering a service.\n You're analytical. You can work with our Data team to read member and outcome data and judge honestly what's working.\n You're quick with tools, including AI. You're at home running a service on tools like Intercom, Stripe and Typeform, and use AI and automation to cut out repetitive admin, while handling member data with care.\n You're a self-starter who is comfortable working on your own. You'll run this largely separately from the core team, with light-touch support from leadership.\n You care about our mission. You know many people with these conditions have felt dismissed or overlooked, and you're keen to understand pacing and energy-limiting illness deeply.\n \u2b50 Nice to have, but not a showstopper\n Clinical or personal experience with Long Covid, ME/CFS, POTS, fibromyalgia, or other energy-limiting conditions, including an understanding of post-exertional malaise and pacing.\n Experience in digital health, healthcare services or a coaching business.\n Experience hiring or managing coaches or clinicians.\n A background in health coaching, occupational therapy, physiotherapy, psychology or a related field.\n Familiarity with validated outcome measures such as PROMIS.\n No one's a perfect match on paper. If you care about what we're building and can see yourself in this role, don't let a missing bullet point hold you back.",
+   "salary": "GBP 500-700 yearly",
+   "apply_url": "https://ats.welcometothejungle.com/board/visible-ayXMYR/job/9515fa96-faa5-48d3-964a-7f03642b40a8/apply?referrer=wttj",
+   "company_meta": {
+    "size": 30,
+    "founded": 2022,
+    "contract_type": "temporary",
+    "language": "en",
+    "remote_policy": "partial",
+    "hq_country": "IE",
+    "company_website": "https://makevisible.com"
+   },
+   "sources": [
+    "Welcome to the Jungle"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 44.4,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (London, GB), JD silent on visa"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "96dcbe8c06852693"
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "title": "Chief of Staff",
+   "company": "Joko",
+   "url": "https://www.welcometothejungle.com/en/companies/joko/jobs/chief-of-staff_paris_JOKO_0WbwDXd",
+   "location": "Paris, FR",
+   "remote": false,
+   "posted_at": "2026-11-26T23:02:09+00:00",
+   "description": "Join Joko, a tech company on a mission to help consumers save time and money while shopping. As Chief of Staff, you will work closely with the CEO and co-founders, leading strategic projects and reinforcing teams as needed. You will play a central role in governance, proactive projects, reactive missions, and culture. This position is based in Paris and requires 10+ years of experience, including strategy consulting and operating experience in a high-growth tech startup or scale-up.\n\nAt Joko, our mission is to help consumers save time and money when shopping online or in-store. \nFounded in Paris, Joko is a tech company and certified B Corp with over 130 talents across Paris, Barcelona, and New York (and beyond). More than 7 million users already save money every day at 10,000+ merchants with Joko. \nFrom cashback and automatic coupons to price alerts, we've kept expanding our products to make shopping smarter. Today, Joko is an AI shopping app: with Juno, our shopping assistant, users can find the right product at the best price in only a few seconds, with recommendations that get sharper the more they use it.\nHaving reached profitability in our core market, we\u2019re now scaling globally, with a strong focus on the US. \n It\u2019s still day 1, come build the future of shopping with us! \n This position is based in Paris. \n \ud83d\udd25 The CEO Office \n The CEO Office is a hands-on team of high-potential generalists who lead Joko's strategic projects and, when needed, step in to reinforce teams on short to medium deployments. You'll take over a team of five Founder Associates, with room to grow as the company scales.\n As the leader of that team, your job is to build a team people are proud to be part of, where every Founder Associate grows quickly and contributes meaningfully to Joko\u2019s most important priorities.\n \ud83c\udfaf What you will do \n You'll be the CEO's strategic partner at a specific, rare moment in a company's life: a profitable scale-up entering its international chapter, expanding new business lines, doubling in headcount over the next 18 months, and investing heavily in AI \u2014 with a mature leadership team, a culture worth protecting, and a team that demands excellence.\n You'll report directly to Xavier (CEO), partner closely with co-founders Nicolas (CRO) and Alexandre (CTO), and serve as secretary of the Steering Committee, which is composed of the founders, the CMO, the COO, the VP People, and the Head of Online \u2014 putting you at the heart of every strategic decision the company makes.\n The Chief of Staff role is built around the CEO, and the CEO Office is in turn built around the Chief of Staff \u2014 together, the team exists to act as an extension of the CEO. The mandate is fourfold today, and you'll be the architect of all four pillars (as well as the future ones).\n Governance. Your team and you will own the rhythm and quality of how Joko is run at the top \u2014 board meetings, executive team meetings, All Hands, and the communication cadence that ties them together. You'll play a central role as animator and alignment driver for the leadership team.\n Proactive projects. Your team and you will lead the company-wide initiatives that matter most to the CEO and to Joko's next chapter \u2014 the kind of cross-functional, high-stakes work that doesn't naturally fit any single team.\n Reactive missions. When a team needs short-term reinforcement, you'll deploy Founder Associates as a strike force, helping us address critical gaps without hiring in a rush. This will represent a decreasing share of the team's activity as the organization grows.\n Culture. Like every member of the SteerCo \u2014 and like the CEO \u2014 you'll be expected to embody Joko's culture and lead by example.\n A word from Xavier \n \"This is one of the most consequential hires I'll make this year. I'm looking for a real partner \u2014 someone with the rigor to challenge my thinking, the architectural mind to build durable systems, and the warmth to carry our culture as we scale. The Chief of Staff is, in many ways, an extension of me, and the right person will shape Joko's next chapter alongside Alex, Nico, and me.\" \n \u2014 Xavier Starkloff, CEO\n \ud83d\udc40 Who we're looking for \n 10+ years of experience , combining Tier 1 strategy consulting (BCG, McKinsey, Bain, or equivalent) with operating experience in a high-growth tech startup or scale-up.\n Direct and substantive management experience , with a proven ability to hire and retain great talent.\n Architectural thinking: You're as comfortable designing a multi-quarter operating model as you are fixing a broken process. You think in systems, not tasks.\n Analytical rigor: Structured thinking, attention to detail, comfort with numbers, ability to write a board memo that holds up under CEO and investor scrutiny.\n Emotional intelligence and stakeholder management: This role lives at the intersection of the CEO, the SteerCo, the Founder Associates, and every team in the company. You read people well, you build trust quickly across very different stakeholders, and you handle sensitive conversations with care.\n Energy: You bring genuine drive and presence into a room. You'll be one of the cultural carriers of the company and a representative of the CEO.\n AI fluency: You already use AI tools fluently in your own work, you have a point of view on how they reshape how teams operate, and you're excited to help Joko go further \u2014 the CEO Office is expected to lead by example on this front.\n Efficiency: You're fluent in productivity tools, ruthless about prioritization, and known for delivering on time across complex projects with many stakeholders. You instinctively look for the highest-leverage version of any task.\n Entrepreneurial mindset: You thrive in fast-moving, ambiguous environments. You take ownership without being asked, you welcome feedback, you're an insatiable learner, and you go the extra mile by default.\n Languages: Fluency in English.\n Location: Paris-based.\n Bonus: M&A, corporate development, and/or corporate finance exposure.\n \ud83d\udc8e Our perks \n (Some of the benefits listed below are available to full-time positions only) \n At Joko, we believe that flexibility and trust are essential. Our work environment reflects this through:\n Flexible remote : If you live in Paris, you can choose to work from our office or from home with no constraints. If you live elsewhere, we can provide access to a coworking space and a coworking budget.\n Work from anywhere : Want to spend a month in Italy while working? You can work from most countries in the world for up to 3 months per year.\n On top of that, we offer plenty of perks:\n \ud83d\udcb8 Top-market compensation\n \ud83d\udcc8 Equity for everyone with the chance to own a piece of what you build\n \ud83e\udd16 Half-day each week dedicated to leveling up with AI by exploring new tools, iterating hard, and sharpening your skills\n \ud83c\udf34 Yearly offsite in amazing locations and budget for team-building events & monthly in-person gatherings\n \ud83d\udcaa Contribution to your ClassPass subscription\n \ud83c\udf7c 8-week leave paid 100% for the second parent\n \u2026and much more, check the full list here !\n \ud83e\udd1d Our hiring process \n Intro call: Quick screening with the Hiring Manager or the Talent team.\n Step 1 \u2013 Team interview (45 min): Conversation with two Joko team members (could include the Hiring Manager, people from the team you\u2019d join, or colleagues from other teams).\n Step 2 \u2013 Role-specific assessments \n For non-engineering roles : A take-home case study followed by a 45-min interview. We assess both your output and how you think in real time. The exercise will be relevant to your role (e.g. analysis, strategy, or process design).\n For engineering roles : A 90-min live technical interview on CoderPad covering code understanding, review, system design, and product thinking (with AI serving as a collaboration tool).\n Step 3 \u2013 Leadership interview (45 min): Conversation with a SteerCo member and a Founder.\n References: Up to 3 calls with former colleagues or managers.\n \u2615 You may also be invited for coffee with team members to get a feel for our culture.",
+   "salary": "EUR 107000-173000 yearly",
+   "apply_url": "https://jobs.ashbyhq.com/joko/c03b1958-e32a-47b7-bb03-a39cad0b760a?source=welcome-to-the-jungle",
+   "company_meta": {
+    "industry": "Mobile Apps, Artificial Intelligence / Machine Learning, FinTech / InsurTech",
+    "size": 120,
+    "founded": 2018,
+    "contract_type": "full_time",
+    "language": "en",
+    "remote_policy": "partial",
+    "hq_country": "FR",
+    "company_website": "https://www.joko.com/fr"
+   },
+   "sources": [
+    "Welcome to the Jungle"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 42.0,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (Paris, FR), JD silent on visa"
+   ],
+   "family": "Chief of Staff",
+   "extra_links": {},
+   "key": "b5579147581c5e58"
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "title": "Directeur d'h\u00f4tel / General Manager (F/H/X) - Paris Bastille",
+   "company": "Adagio Aparthotel",
+   "url": "https://www.welcometothejungle.com/en/companies/aparthotels-adagio/jobs/directeur-d-hotel-general-manager-f-h-x-paris-bastille_paris",
+   "location": "Paris, FR",
+   "remote": false,
+   "posted_at": "2026-11-25T10:46:25+00:00",
+   "description": "Rejoignez Adagio, une marque en pleine croissance dans le secteur de l'appart'h\u00f4tellerie. En tant que Directeur de l'Adagio Aparthotel \u00e0 Bastille, vous serez responsable de la gestion de l'\u00e9quipe, de la s\u00e9curit\u00e9 du site, de la gestion financi\u00e8re et de l'optimisation de la satisfaction client. Vous devez avoir une passion pour la satisfaction client, \u00eatre un leader \u00e9nergique et efficace, et ma\u00eetriser l'anglais. Des avantages tels que des jours de cong\u00e9s suppl\u00e9mentaires, des primes et des r\u00e9ductions exclusives dans nos \u00e9tablissements sont offerts.\n\nDescription de l\u2019entreprise \n Depuis sa cr\u00e9ation en 2007 par Accor et Pierre & Vacances Center-Parcs, Adagio a compl\u00e8tement r\u00e9volutionn\u00e9 l\u2019exp\u00e9rience de l\u2019appart\u2019h\u00f4tellerie, devenant ainsi un leader incontest\u00e9 en seulement quelques ann\u00e9es !\n Nous avons ouvert plus de 133 aparthotels \u00e0 travers le monde, offrant \u00e0 nos clients un h\u00e9bergement unique et confortable.\n Rejoindre Adagio, ce n\u2019est pas juste d\u00e9crocher un job, c\u2019est int\u00e9grer une Team o\u00f9 le Partage, l\u2019Audace et la Responsabilit\u00e9 sont nos v\u00e9ritables leitmotivs.\n Et en prime, c\u2019est rejoindre une marque en pleine croissance, qui sait reconna\u00eetre les talents cr\u00e9atifs !\n Description du poste \n Nous recherchons notre nouveau Directeur de site au sein de l\u2019Adagio Aparthotel situ\u00e9 \u00e0 Bastille !\n L\u2019Adagio Access Paris Bastille, deux\u00a0 \u00e9toiles, est situ\u00e9 en plein c\u0153ur du 12eme arrondissement de Paris et facilement accessible via les lignes de transport en commun m\u00e9tro Bastille ligne 1,5,8, 14\u00a0; proximit\u00e9 \u00e9galement de la gare de Lyon . Ouvert 24h/24, Il dispose de 26 \u00a0logements g\u00e9r\u00e9s par une \u00e9quipe de 7 collaborateurs.\n Vous \u00eates le Capitaine d\u2019une \u00e9quipe dynamique, pr\u00eate \u00e0 embarquer avec vous pour r\u00e9inventer l\u2019accueil et offrir aux clients une exp\u00e9rience m\u00e9morable, du premier pas jusqu\u2019au dernier sourire.\n Vos missions, si vous les acceptez\u00a0? \n Vous managez les \u00e9quipes du site, les formez et vous assurez une dynamique de travail positive ainsi que\u00a0la mise en place des marqueurs de la marque.\n Vous \u00eates garant de la s\u00e9curit\u00e9 du site.\n Vous \u00eates le point de contact des partenaires cl\u00e9s.\n Vous \u00eates en charge de la gestion financi\u00e8re du site et garant de la rentabilit\u00e9 et des r\u00e9sultats.\n Vous vous assurez de la r\u00e9duction de l\u2019empreinte carbone du site tout en boostant la performance.\n Vous mettez en place et optimisez\u00a0les process ainsi que\u00a0la satisfaction client.\n Qualifications \n Chez Adagio, nous recrutons avant tout une personnalit\u00e9, alors pr\u00eat pour l\u2019aventure\u00a0?\n Vous \u00eates anim\u00e9 par la satisfaction client ?\n Vous \u00eates bienveillant et \u00ab\u00a0problem solver\u00a0\u00bb ?\n Vous \u00eates un leader qui fait avancer les choses avec \u00e9nergie et efficacit\u00e9 ?\n Vous avez le don de transmettre votre enthousiasme et votre expertise?\n Vous aimez participer \u00e0 la commercialisation et optimiser la performance ?\n Vous savez constituer, d\u00e9velopper et exploiter votre r\u00e9seau pour promouvoir votre \u00e9tablissement ?\n Vous ma\u00eetrisez l\u2019anglais of course et pourquoi pas d\u2019autres langues \u00e9trang\u00e8res ?\n Vous avez une app\u00e9tence pour\u00a0la RSE ?\n Vous\u00a0ma\u00eetrisez, id\u00e9alement, les outils tels que\u00a0:\u200b Opera Cloud, SAP\u2026?\n Informations suppl\u00e9mentaires \n Nos engagements \n D\u00e9j\u00e0 envie de nous rejoindre\u00a0? Pr\u00e9parez-vous \u00e0 d\u00e9couvrir ce qui vous attend!\n On d\u00e9marre avec un onboarding personnalis\u00e9 et progressif pour que vous vous sentez comme chez vous d\u00e8s le d\u00e9but !\n On vous propose aussi des avantages non n\u00e9gligeables (jours de cong\u00e9s suppl\u00e9mentaires, primes, participation\u2026).\n En mati\u00e8re de RSE, nos collaborateurs sont tellement engag\u00e9s que m\u00eame nos pauses-caf\u00e9 sont \u00e9co-responsables : on trie nos blagues pour qu\u2019elles soient 100% recyclables\u00a0!\n Pr\u00eat pour la touche finale\u00a0? Int\u00e9grer notre Team, c\u2019est avoir droit \u00e0 des r\u00e9ductions exclusives au sein de nos \u00e9tablissements Adagio. Et ce n\u2019est pas tout\u00a0! B\u00e9n\u00e9ficiez de tarifs tr\u00e8s avantageux sur l\u2019ensemble du r\u00e9seau Accor et des marques du Groupe Pierre & Vacances Center-Parcs.\n Si vous vous reconnaissez dans cette offre, postulez et racontez-nous votre histoire\u00a0!\n On compte sur vous pour faire d\u2019Adagio une destination incontournable\u00a0!\n Adagio : here for you\u00a0!",
+   "salary": "",
+   "apply_url": "https://easyapply.jobs/r/0Lcaoi038GOql021Jht1",
+   "company_meta": {
+    "industry": "Hotel, Tourism, Leisure",
+    "size": 1200,
+    "revenue": "360M\u20ac (volume d'affaires)",
+    "founded": 2007,
+    "contract_type": "full_time",
+    "experience": 1,
+    "language": "fr",
+    "remote_policy": "no",
+    "hq_country": "FR",
+    "company_website": "https://www.adagio-city.com"
+   },
+   "sources": [
+    "Welcome to the Jungle"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 41.4,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (Paris, FR), JD silent on visa"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "ac7647b3246209cc"
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "title": "Head of Operations (Digital Transfer Agency)",
+   "company": "ZILO",
+   "url": "https://www.welcometothejungle.com/en/companies/zilo/jobs/head-of-operations-digital-transfer-agency_boston_ofhqszhd",
+   "location": "Boston, US",
+   "remote": null,
+   "posted_at": "2026-11-26T00:22:40+00:00",
+   "description": "Join ZILO, a leading digital transfer agency, as the Head of Operations - US. In this senior role, you will have operational accountability for our SEC-registered transfer agent, overseeing performance, turnaround, and exception clearance. You will work closely with our UK operations hub and line manage the Operations Analyst - US. This is an exciting opportunity to lead operations in a fast-growing digital finance company.\n\nReporting To: Head of Operations, ZILO UK operations hub\n The Head of Operations \u2013 US holds in-jurisdiction operational accountability for the SEC-registered transfer agent: US-hours coverage of the dealing window, turnaround performance, escalation ownership, and the operational face of the registrant to the SEC, to the fund\u2019s board and to the distributing broker-dealer\n The role will work in conjunction with the UK operations hub for the completion of processes but owns the outcome in the United States\n It is the senior ZILO operations role in the jurisdiction and line manages the Operations Analyst \u2013 US\n Hold in-jurisdiction operational accountability for the registrant\u2019s performance of the transfer agent rule set: turnaround under Rule 17Ad-2, posting and the control book under Rule 17Ad-10, aged record differences under Rule 17Ad-11, and the creation and retention of records under Rules 17Ad-6 and 17Ad-7 \u2013 whether the underlying processing is performed in the United States or by the UK operations hub\n Own the operational outcome of the US transfer agency: dealing window coverage, turnaround against Rule 17Ad-2, exception clearance and escalation, and the daily operational close in US hours\n Act as the escalation point between the UK hub and the US registrant, ensuring that issues arising outside UK working hours are handled promptly and evidenced\n Oversee the delegated processing performed by the UK hub for the US line, testing that it is delivered to the ZILO standard and to the standard the SEC expects of the registrant itself\n Own the operational readiness of the US line at launch, including cutover, parallel running and the operational elements of the registration and go-live plan\n Line manage the Operations Analyst \u2013 US, setting objectives, reviewing output and holding the standard of the in-jurisdiction team\n Hold the US operational oversight recorded against the controls operated by the UK hub for the US line, reviewing their operation and the evidence they produce rather than re-performing them\n Maintain continuity of the US line through planned and unplanned absence, with the UK hub analysts providing named cover for processing and a documented handover at each end of the US day\n Hold in-jurisdiction accountability for the integrity of the master securityholder file across its two parts \u2013 the canonical on-chain record and the off-chain book-entry layer joined by ZILO-controlled referential linkage\n Own the daily three-way reconciliation outcome for the US line and the timely investigation and clearance of breaks\n Exercise the TA Controller function for the US line as the named primary holder, including the operational execution of token clawback and forced transfer where lawfully instructed. Where the primary holder is unavailable the function passes to the Head of Operations, ZILO UK operations hub, as standing delegate, and each use of the delegation is recorded and evidenced\n Manage the operational relationship with the distributing broker-dealer, covering order flow, payment attestation quality and exception handling\n Support oversight of the fund accountant, custodian, and the identity and screening providers as they affect the US line, feeding into external service-provider oversight\n Represent operational capability in due diligence, client operational reviews and fund board reporting\n Evidence the operation of the controls assigned to the US operations line and support the annual internal accounting control study so that it reaches every layer, including technology\n Contribute to SEC examination readiness, providing operational records, walkthroughs and evidence on request\n Escalate operational risk events, near misses and control failures through the risk and compliance line without filtering\n Rule 17Ad-1 et seq \u2013 turnaround, recordkeeping and the operational standards applying to a registered transfer agent\n Rule 17Ad-2 \u2013 turnaround of items and the associated reporting where standards are not met\n Rule 17Ad-10 \u2013 posting, the control book and maintenance of the master securityholder file\n Rule 17Ad-11 \u2013 reporting of aged record differences and buy-ins\n Rule 17Ad-13 \u2013 the annual study and evaluation of internal accounting control, to which this role contributes operational evidence\n FATCA, 26 U.S.C. 1471\u20131474 \u2013 operational support to the withholding and reporting obligations of the US line\n Form TA-1 \u2013 disclosure as an officer or control person of the registrant, and amendment of the form where that changes\n Operational ownership \u2013 able to hold the outcome in jurisdiction while the work is performed elsewhere, without either duplicating the hub or rubber-stamping it\n Regulatory literacy \u2013 a genuine understanding of what a registered transfer agent owes the SEC, and the judgement to translate that into daily practice\n Comfort with novelty \u2013 a digital-native register behaves differently from a traditional one, and the role requires someone who will engage with that rather than force old patterns onto it\n Attention to detail \u2013 a high standard of accuracy in processing, documentation and control evidence, recognising that errors on a register carry direct investor consequences\n Adaptability \u2013 comfortable in a growth-stage environment where not every process or answer yet exists, and willing to help build what is missing\n Clear communicator \u2013 able to explain operational and regulatory matters plainly to colleagues, auditors, counterparties and regulators\n\nExperience of line managing operational staff and of holding a standard across a team working in more than one location\n Confident escalation and clear written communication, including the ability to produce records that will stand up in an SEC examination\n Experience owning a dealing window end to end, including cut-off enforcement, forward pricing and the operational consequences of a late or failed NAV\n Experience of an outsourced or intra-group delivery model, holding a provider to account while remaining answerable to the regulator for the outsourced work\n Strong reconciliation discipline and the judgement to distinguish a timing break from a control failure\n Eligible to be fingerprinted and submitted for an FBI criminal history record check through an approved channeler under Rule 17f-2, which is a condition of appointment\n Proven operational leadership in a US transfer agency, fund administration or investment platform environment, with direct experience of a registered transfer agent\u2019s obligations\n Working knowledge of the Section 17A and 17Ad rule set applied in practice, not in theory \u2013 turnaround, recordkeeping, control book, aged record differences and the annual control study\n Exposure to tokenised funds, digital assets or blockchain-based settlement infrastructure\n Experience of a transfer agent operating a money market fund, including same-day and intraday dealing patterns\n Experience of a transfer agency launch or registration, rather than only steady-state operation\n Familiarity with broker-dealer distribution relationships and payment attestation models\n Experience of transfer agency platforms such as Multifonds, GTAS or similar",
+   "salary": "",
+   "apply_url": "https://apply.workable.com/zilo-1/j/65D553862C/",
+   "company_meta": {
+    "industry": "Artificial Intelligence / Machine Learning, Finance",
+    "size": 158,
+    "contract_type": "full_time",
+    "experience": 7,
+    "language": "en",
+    "remote_policy": "unknown",
+    "hq_country": "GB",
+    "company_website": "https://www.zilo.co.uk/"
+   },
+   "sources": [
+    "Welcome to the Jungle"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 41.4,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (Boston, US), JD silent on visa"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "48577c16ad15a4c4"
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "title": "Chief of Staff - DefenseTech / DeepTech",
+   "company": "Bureaudestalents",
+   "url": "https://www.welcometothejungle.com/en/companies/bureaudestalents/jobs/chief-of-staff-defensetech-deeptech_evry-courcouronnes_ndpvpzcd",
+   "location": "\u00c9vry-Courcouronnes, FR",
+   "remote": false,
+   "posted_at": "2026-11-25T23:01:04+00:00",
+   "description": "Rejoignez une startup innovante du secteur DefenseTech en tant que Chief of Staff. Vous serez le bras droit strat\u00e9gique et op\u00e9rationnel du CEO, intervenant sur des sujets \u00e0 forte valeur ajout\u00e9e. Vos principales priorit\u00e9s incluront la lev\u00e9e de fonds, la communication strat\u00e9gique et le d\u00e9veloppement commercial. Vous b\u00e9n\u00e9ficierez d'une proximit\u00e9 exceptionnelle avec le CEO, d'une exposition aux investisseurs et d'un poste extr\u00eamement transverse.\n\nDescription\n \ud83d\ude80 Le Bureau des Talents est sp\u00e9cialis\u00e9 dans la chasse, l\u2019accompagnement et le coaching des talents pour les startups, les scale-ups et les entreprises \u00e0 impact.\n Nous accompagnons une startup innovante du secteur de la DefenseTech , sp\u00e9cialis\u00e9e dans le d\u00e9veloppement et le d\u00e9ploiement de solutions a\u00e9riennes \u00e0 destination d'acteurs institutionnels, gouvernementaux et industriels.\n Positionn\u00e9e sur des enjeux strat\u00e9giques de s\u00e9curit\u00e9, de souverainet\u00e9 europ\u00e9enne et de protection des infrastructures critiques, l'entreprise d\u00e9veloppe une technologie de pointe combinant hardware, software et intelligence op\u00e9rationnelle.\n En pleine phase d'industrialisation et d'acc\u00e9l\u00e9ration commerciale , elle pr\u00e9pare une nouvelle \u00e9tape majeure de son d\u00e9veloppement, notamment \u00e0 travers une prochaine lev\u00e9e de fonds.\n Dans ce contexte, elle recherche un Chief of Staff pour accompagner directement son CEO et jouer un r\u00f4le central dans sa structuration et sa croissance.\n Mission\n V\u00e9ritable bras droit strat\u00e9gique et op\u00e9rationnel du CEO , vous interviendrez sur des sujets \u00e0 forte valeur ajout\u00e9e, avec une exposition directe aux fondateurs, investisseurs et partenaires strat\u00e9giques.\n L'objectif : permettre au dirigeant de se concentrer sur les grandes orientations de l'entreprise en prenant en charge la pr\u00e9paration, la coordination et l'ex\u00e9cution de projets transversaux.\n Le poste s'articule autour de trois priorit\u00e9s majeures .\n 1. Fundraising & Investor Relations \u2014 Priorit\u00e9 principale\n Vous jouerez un r\u00f4le central dans la pr\u00e9paration et l'accompagnement de la prochaine lev\u00e9e de fonds.\n Participer \u00e0 la structuration de la strat\u00e9gie de financement aux c\u00f4t\u00e9s du CEO et des conseils financiers. \n Construire, maintenir et fiabiliser les mod\u00e8les financiers, pr\u00e9visionnels et documents investisseurs. \n Pr\u00e9parer et organiser la data room, les pr\u00e9sentations et les supports de lev\u00e9e de fonds. \n Identifier, qualifier et suivre les investisseurs potentiels. \n Participer aux \u00e9changes avec les fonds d'investissement et \u00eatre capable de pr\u00e9senter le projet aupr\u00e8s de certains interlocuteurs. \n Pr\u00e9parer les reportings investisseurs et les supports de gouvernance. \n 2. Communication strat\u00e9gique & Positionnement\n Vous contribuerez directement \u00e0 renforcer la visibilit\u00e9, la cr\u00e9dibilit\u00e9 et l'attractivit\u00e9 de l'entreprise aupr\u00e8s de son \u00e9cosyst\u00e8me et des investisseurs.\n Construire un storytelling convaincant autour de la technologie, du march\u00e9 et des ambitions de l'entreprise. \n Coordonner les actions de communication corporate : relations presse, LinkedIn et annonces strat\u00e9giques. \n Identifier les \u00e9v\u00e9nements et opportunit\u00e9s de visibilit\u00e9 aupr\u00e8s des acteurs institutionnels et industriels. \n Piloter des prestataires externes en marketing et communication. \n Garantir la coh\u00e9rence des messages adress\u00e9s aux investisseurs, partenaires et clients. \n 3. Business Development & Projets transversaux\n Vous accompagnerez le CEO dans le d\u00e9veloppement commercial et la structuration op\u00e9rationnelle de l'entreprise.\n Participer \u00e0 la pr\u00e9paration de rendez-vous strat\u00e9giques et repr\u00e9senter ponctuellement l'entreprise aupr\u00e8s de partenaires ou clients. \n Identifier et qualifier les opportunit\u00e9s commerciales et appels d'offres pertinents en France et \u00e0 l'international. \n Coordonner les r\u00e9ponses aux appels d'offres avec les \u00e9quipes internes et les partenaires externes. \n Contribuer au pilotage des priorit\u00e9s commerciales, du CRM et des indicateurs de performance. \n Prendre en charge des projets strat\u00e9giques transversaux : nouveaux march\u00e9s, partenariats, structuration interne. \n En parall\u00e8le , vous accompagnerez le CEO dans le suivi des d\u00e9cisions, la coordination des \u00e9quipes, la pr\u00e9paration de r\u00e9unions importantes et, ponctuellement, l'organisation des recrutements et de l'onboarding.\n Profile\n Nous recherchons avant tout une personnalit\u00e9 polyvalente, structur\u00e9e et particuli\u00e8rement autonome , souhaitant \u00e9voluer au contact direct d'un entrepreneur dans un environnement technologique exigeant.\n Parcours privil\u00e9gi\u00e9s : \n Formation sup\u00e9rieure d'excellence, id\u00e9alement issue d'une grande \u00e9cole de commerce ou d'ing\u00e9nieurs. \n Premi\u00e8re exp\u00e9rience significative de 1 \u00e0 4 ans en Venture Capital, conseil en strat\u00e9gie, finance d'entreprise ou dans une fonction strat\u00e9gique et op\u00e9rationnelle en startup. \n Une exp\u00e9rience en fundraising, analyse d'investissement ou accompagnement de dirigeants constitue un atout majeur. \n Une sensibilit\u00e9 aux secteurs DeepTech, DefenseTech, Aerospace ou aux enjeux de souverainet\u00e9 est appr\u00e9ci\u00e9e. \n Comp\u00e9tences attendues : \n Excellentes capacit\u00e9s d'analyse, de synth\u00e8se et de structuration. \n Solide compr\u00e9hension des enjeux financiers et aisance avec la mod\u00e9lisation financi\u00e8re. \n Tr\u00e8s bonnes qualit\u00e9s r\u00e9dactionnelles et orales, en fran\u00e7ais comme en anglais. \n Capacit\u00e9 \u00e0 construire un argumentaire convaincant et \u00e0 \u00e9changer avec des interlocuteurs de haut niveau. \n Forte autonomie, rigueur, capacit\u00e9 de priorisation et sens de l'ex\u00e9cution. \n Polyvalence et capacit\u00e9 \u00e0 passer rapidement de sujets strat\u00e9giques \u00e0 des probl\u00e9matiques tr\u00e8s op\u00e9rationnelles. \n Discr\u00e9tion et capacit\u00e9 \u00e0 traiter des informations confidentielles. \n Pourquoi rejoindre cette aventure ?\n Une proximit\u00e9 exceptionnelle avec le CEO : travailler directement avec les fondateurs et participer aux d\u00e9cisions qui fa\u00e7onnent l'avenir de l'entreprise. \n Une exposition aux investisseurs : contribuer activement \u00e0 une lev\u00e9e de fonds et d\u00e9velopper une compr\u00e9hension approfondie du financement des startups technologiques. \n Un poste extr\u00eamement transverse : intervenir sur la finance, la strat\u00e9gie, la communication, le d\u00e9veloppement commercial et les op\u00e9rations. \n Un secteur strat\u00e9gique : participer au d\u00e9veloppement de technologies europ\u00e9ennes r\u00e9pondant \u00e0 des enjeux majeurs de souverainet\u00e9 et de s\u00e9curit\u00e9. \n Une entreprise \u00e0 un moment charni\u00e8re : rejoindre une structure en pleine acc\u00e9l\u00e9ration, o\u00f9 les initiatives individuelles peuvent avoir un impact direct. \n Des perspectives d'\u00e9volution : possibilit\u00e9 d'\u00e9largir progressivement son p\u00e9rim\u00e8tre de responsabilit\u00e9s en fonction de la croissance de l'entreprise et des r\u00e9sultats obtenus. \n Conditions\n Contrat : CDI \n T\u00e9l\u00e9travail : 2 jours par semaine apr\u00e8s une phase d'int\u00e9gration principalement en pr\u00e9sentiel \n BSPCE : pr\u00e9vus, modalit\u00e9s \u00e0 d\u00e9finir selon profil \n Bonus : possibilit\u00e9 d'une prime sur r\u00e9sultats",
+   "salary": "EUR 55000-65000 yearly",
+   "apply_url": "https://careers.flatchr.io/fr/company/bureau-des-talents/vacancy/r8q3bp4oelq90rmg-chief-of-staff-defensetech-deeptech",
+   "company_meta": {
+    "industry": "Human Resources, EdTech, Recruitment",
+    "size": 20,
+    "revenue": "1M\u20ac",
+    "founded": 2023,
+    "contract_type": "full_time",
+    "experience": 3,
+    "language": "fr",
+    "remote_policy": "partial",
+    "hq_country": "FR",
+    "company_website": "www.bureaudestalents.com"
+   },
+   "sources": [
+    "Welcome to the Jungle"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 39.0,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (\u00c9vry-Courcouronnes, FR), JD silent on visa"
+   ],
+   "family": "Chief of Staff",
+   "extra_links": {},
+   "key": "862f55398de8c181"
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "title": "Chief of Staff",
+   "company": "TRL11",
+   "url": "https://www.welcometothejungle.com/en/companies/trl11/jobs/chief-of-staff_irvine_ufhm7bbo",
+   "location": "Irvine, US",
+   "remote": null,
+   "posted_at": "2026-11-26T00:16:05+00:00",
+   "description": "Join a promising startup in the space industry as the Chief of Staff. In this role, you will provide general administrative, sales and marketing, logistics, and finance support to the CEO and executive team. You will manage special projects, act as a liaison between the executive team and other departments, and ensure effective communication and execution of company strategy. This position offers a unique opportunity for growth and development in a fast-paced startup environment.\n\nAs Chief of Staff, you will provide general admin, sales and marketing, logistics and and finance support to the CEO and executive team.\n You will also manage and execute special projects, and act as a liaison between the executive team and other departments to ensure effective communication and execution of company strategy. This is a unique opportunity to work and grow with a promising startup in the space industry\n Provide general office admin support as needed to the executive team and on other special projects that arise\n Manage special projects with the CEO, including shows, events, travel, ensuring timely completion and delivery of results\n Maintain a deep understanding of the company\u2019s strategies, and priorities, and ensure that all departments are aligned\n Act as a liaison between the CEO and the rest of the company, including managing internal communication and attending meetings on behalf of the CEO as needed\n Coordinate and facilitate cross-functional meetings to ensure efficient execution of company strategies\n Prepare and deliver reports, presentations, and other materials for the executive team as needed\n Monitor progress and conduct research to identify new initiatives, trends, and opportunities that will improve performance\n Benefits\n Health Care Plan (Medical, Dental & Vision)\n Life Insurance (Basic, Voluntary & AD&D)\n Family Leave (Maternity, Paternity)\n Stock Option Plan\n Paid Time Off (Vacation, Sick & Public Holidays)\n Retirement Plan (401k, IRA)\n\nExcellent organizational and project management skills, with the ability to manage multiple projects simultaneously\n 3+ years of experience working in management consulting, business operations, or a similar role\n Detail-oriented with a focus on quality and accuracy\n Bachelor\u2019s degree in business, management, or a related field\n Ability to work independently and as part of a team in a fast-paced startup environment\n Proficient in supporting finance, HR, sales an marketing teams\n Strong analytical and problem-solving skills, with the ability to communicate complex ideas effectively",
+   "salary": "",
+   "apply_url": "https://apply.workable.com/trl11-inc/j/6F61B6B0B0/",
+   "company_meta": {
+    "industry": "Software",
+    "size": 29,
+    "contract_type": "full_time",
+    "experience": 3,
+    "language": "en",
+    "remote_policy": "unknown",
+    "hq_country": "US",
+    "company_website": "https://www.trl11.com/"
+   },
+   "sources": [
+    "Welcome to the Jungle"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 33.2,
+   "reasons": [
+    "junior band (3+ yrs)",
+    "abroad, visa unknown",
+    "abroad (Irvine, US), JD silent on visa"
+   ],
+   "family": "Chief of Staff",
+   "extra_links": {},
+   "key": "8a2c6f1f3da5869e"
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "title": "Head of Business Development (Global)",
+   "company": "Hyperline",
+   "url": "https://www.welcometothejungle.com/en/companies/hyperline/jobs/6c055114-bfd8-4bb2-9781-8aeffd54f04a",
+   "location": "Paris, FR",
+   "remote": false,
+   "posted_at": "2026-11-25T17:07:55+00:00",
+   "description": "Join Hyperline, a fast-growing B2B SaaS company focused on automating finance and operations. As the Head of Business Development, you will build our outbound engine from scratch, own the numbers, and hire and coach the team. This is a global role with a focus on the UK, DACH, France, and the US. You will be based in Paris, with a competitive package and benefits.\n\nHyperline helps finance and operations teams run their revenue: quotes, subscriptions, invoicing and analytics, with a strong focus on automation and speed. Since 2023, 350+ customers have chosen us and $1B of ARR runs through the platform. We raised $14M led by Index Ventures.\n We have strong product-market fit: customers come to us, stay and grow with us. Now we want to go out and win the next wave ourselves, in Europe and the US.\n As our Head of Business Development , you'll build our outbound engine from scratch : the strategy, the playbook, the hiring, and the results. You'll report to our CRO and work hand in hand with our Head of Growth . Your scope is global from day one: UK, DACH, France and the US .\n You'll be hands-on at the start, writing sequences, making calls and testing messaging yourself, then scale what works with your team.\n Build the outbound engine\n Refine our ICP and personas by market, using win/loss data, customer insights and market signals\n Craft and test messaging that lands with Finance and RevOps leaders in each region\n Define the playbook : sequences, cadences, qualification criteria, BDR/AE handoff and SLAs\n Prioritise the territories and accounts to attack in the UK, DACH, France and the US\n Work with our Head of Growth on the outbound stack and data workflows (Lemlist, Pipecorn, Attio, Allo, Sales Navigator)\n Own the numbers\n Be accountable for pipeline generation : meetings booked, qualified opportunities, pipeline value and its contribution to revenue\n Set targets and build the reporting behind them, with clear funnel metrics by market and by rep\n Work closely with Account Executives and Marketing so that pipeline turns into revenue\n Hire and coach the team\n Recruit a full team of BDRs across Europe and the US, and define what great looks like\n Build an onboarding program so new hires ramp fast\n Coach every week : call reviews, 1:1s, role-plays, feedback on sequence\n Based in Paris near R\u00e9publique\n 4 days a week at the office and 1 day remote\n One trip per quarter to New York \n Competitive package , including BSPCE\n Swile, Alan\n\n6+ years of sales experience, including at least 2+ years managing BDRs/SDRs and hitting pipeline targets, ideally in fast-growing B2B SaaS\n You've built or scaled an outbound motion, ideally across several markets. Experience selling to Finance, RevOps or technical buyers is a strong plus\n Fluent English . French is a plus\n You still love prospecting yourself: you're happy to jump on a call or rewrite an email to show how it's done\n You take initiative, love testing new things and set a high bar for yourself and your team\n You enjoy coaching and helping people grow\n You want to build something for the long run",
+   "salary": "",
+   "apply_url": "https://ats.welcometothejungle.com/board/hyperline-gwVLLT/job/6c055114-bfd8-4bb2-9781-8aeffd54f04a/apply?referrer=wttj",
+   "company_meta": {
+    "industry": "FinTech / InsurTech, SaaS / Cloud Services",
+    "size": 25,
+    "founded": 2023,
+    "contract_type": "full_time",
+    "language": "en",
+    "remote_policy": "partial",
+    "hq_country": "US",
+    "company_website": "https://www.hyperline.co/"
+   },
+   "sources": [
+    "Welcome to the Jungle"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 32.2,
+   "reasons": [
+    "sales/BD-led role",
+    "junior band (2+ yrs)",
+    "abroad, visa unknown",
+    "abroad (Paris, FR), JD silent on visa"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "aeabb088782e5622"
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "title": "Principal of AI-Driven GTM Strategy and Operations",
+   "company": "Palo Alto Networks",
+   "url": "https://www.welcometothejungle.com/en/companies/palo-alto-networks-1/jobs/principal-of-ai-driven-gtm-strategy-and-operations_us_bvizpk52",
+   "location": "US",
+   "remote": null,
+   "posted_at": "2026-11-26T00:16:17+00:00",
+   "description": "Join Palo Alto Networks, a world-leading cybersecurity company, as a Principal of AI-Driven GTM Strategy and Operations. In this role, you will shape the future of our flagship agentic AI SOC platform, collaborate on complex business and technology problems, and drive our industry-leading growth. You will work closely with executive leaders, coordinate launches, leverage AI-surfaced insights, lead strategic AI projects, and ensure cross-functional alignment. This is a high-visibility role that requires a unique blend of business insight, strategy experience, and technical fluency.\n\nOur GTM Strategy team works on our most critical business challenges to drive and support Palo Alto Networks\u2019 industry-leading growth\n Your efforts will directly impact the overall strategy and success of a world-leading cybersecurity business\n You will collaborate on complex business and technology problems that are top-of-mind for our executives\n You possess a unique blend of business insight, business strategy experience, big-picture thinking, influencing skills and ability to collaborate with a large number of constituents within Palo Alto Networks\n Palo Alto Networks is scaling its world-class GTM Strategy organization and looking for its next Strategy and AI-led Analytics leader for the Cortex portfolio\n The Palo Alto Networks GTM Strategy function is a focused team that works on our most mission-critical business challenges to drive and support our industry-leading growth\n As a Principal, Cortex Strategy and AI-led Analytics, you will shape the future of our flagship agentic AI SOC platform\n You are a seasoned strategist with hands-on GTM strategy and analytics experience, depth in Enterprise Tech, and a proven ability to leverage modern AI tools\n The scope of this role spans from strategy conception through execution, holding you accountable for shaping the business trajectory and delivering AI-led analytics\n Balancing big-picture thinking and C-suite influencing skills with a \u201croll up your sleeves\u201d mindset is critical for success in this disruptive, high-visibility team\n Business Strategy: Partner with executive leaders to define Northstar metrics, strategic initiatives, and board-level updates, advising on resource allocation to maximize long-term value\n Orchestrate GTM Readiness: Coordinate launches, narratives, collateral, packaging, and positioning in partnership with Product and Marketing leaders\n AI-led strategy formulation: Leverage AI-surfaced insights to identify new market opportunities, optimize pricing strategies, and refine the ideal customer profile (ICP) for Palo Alto Networks\u2019 evolving product suite\n Lead Strategic AI Projects: Direct cross-functional teams in high-impact AI projects to unlock growth, identifying market gaps and developing programmatic solutions from conception to outcome realization\n ROB: Design, implement, and lead the GTM operating cadence, including Quarterly Business Reviews, monthly operational reviews, and weekly pipeline /performance check-ins\n Cross-functional alignment: Serve as the connective tissue across Product, Sales, Marketing, Finance ensuring cross-functional alignment on product performance, field enablement, and GTM targets\n Operational cadence: Support essential operational activities including forecasting, quota/territory reviews, sales incentives input, and metric tracking. Identify bottlenecks in the current operational cadence and proactively redesign processes to reduce friction and increase executive visibility\n Primary AI architect: Act as the primary hands-on owner to partner w/ other owners and develop next-generation reporting, transitioning the organization from legacy manual dashboards to AI-driven, predictive analytics models\n Growth Analytics: Utilize advanced AI tools (e.g., ChatGPT Advanced Data Analysis, LLM-integrated BI tools, Copilot, or Python-based AI frameworks) to automate data querying, anomaly detection, and performance summaries\n Analytical Infrastructure: Partner with IT and other AI teams to integrate agentic workflows and ensure the analytical infrastructure (data pipelines, warehouse models, tooling) supports the speed of analysis our business requires\n AI-Led Analysis: Develop automated narrative reports that translate raw data into actionable executive insights, answering the \u201cwhy\u201d behind the numbers rather than just the \u201cwhat.\u201d Provide systematic, AI-accelerated support for critical business priorities (e.g., deal inspection, competitive teardowns, narrative rewrites, and enablement)\n Benefits\n Healthcare: We value your health and provide options so you can choose what best supports your lifestyle and personal health goals. Various nationwide plans \u2014 including Blue Shield of California, Kaiser Permanente, Delta Dental, VSP, and more \u2014 are available to you and your family. Our providers offer the flexibility you want and the coverage you need\n Wellness: With a large on-site gym and daily, instructor-led exercise classes at HQ in Santa Clara, Palo Alto Networks actively supports employee fitness. Our juice bar, Gym & Juice, features fresh juice blends, a quick and nutritious option pre- or post-workout. And our ongoing wellness speaker series highlights the latest trends in health and wellness\n Development: Professional development is serious business at Palo Alto Networks, where the Talent Development team offers 25+ courses to help employees boost their careers and develop leadership capability\n Financial: Most roles are eligible for equity grants, and we now offer new hires a quarterly vesting schedule right away. We want you to be fairly compensated and rewarded as soon as you make an impact \u2013 on our team, that happens immediately! And because we consider every employee a stakeholder in our long-term success, we offer an Employee Stock Purchase Plan (ESPP) with a 24-month lookback. From life insurance to health savings accounts, we provide ways to help you protect and grow your wealth. Palo Alto Networks offers both traditional and Roth 401(k) options, along with a company match of 50% to a max annual amount of $1,000\n Time Off: In addition to paid corporate holidays, Flexible Time Off programs empower our employees to balance their work schedules with personal time off. We offer 12 weeks of full pay for medical leave and 6 weeks of full pay for parental leave. As a company with strong ties to the military and veterans, we also offer 26 weeks of full pay for military leave\n Perks: Our corporate discount program provides employees with significant discounts on merchandise, travel and entertainment. We offer many on-site perks at headquarters, including cafeterias, fuel service, dry cleaning service, EV charging stations, and a company store. We also provide complimentary drinks, fresh fruit, and snacks in break rooms across our campus to help everyone power through the day.\n Life at Palo Alto Network\n\nMaterial Enterprise Tech experience with a deep understanding of Cybersecurity and/or SaaS business models\n Strong verbal and written communication skills with the proven ability to build partnerships, bridge technical and business discussions, and present effectively to executive leaders\n Proven track record of designing and running complex, cross-functional corporate operating rhythms at scale\n 10+ years of total experience in Biz / GTM Strategy, data analytics, product operations, and / or a related field either at a top-tier strategy consulting firm (e.g., BCG, Bain, McKinsey) and/or a leading / AI-first enterprise technology company\n Superior analytical and problem-solving skills with the ability to process information quickly and deliver against tight deadlines\n Automation Mindset: Deep familiarity with building automated pipelines that connect CRM data (Salesforce) to analytics engines without relying heavily on a separate IT or centralized data team\n Technical Fluency: While they don\u2019t need to be a core software engineer, advanced proficiency in SQL, Python, or robust prompt-engineering frameworks is required to manipulate large datasets and build custom AI-driven reporting layers\n Advanced Data Literacy: Proficiency with modern BI stacks (Tableau, PowerBI, Snowflake) specifically focusing on their AI integrations (e.g., Tableau AI, Snowflake Cortex)\n Hands-on AI Application: Demonstrated experience applying Generative AI and Machine Learning tools directly to business operations. They should be able to speak to specific use cases where they built AI-assisted workflows or reporting",
+   "salary": "USD 224900-308700 yearly",
+   "apply_url": "https://paloaltonetworks.wd5.myworkdayjobs.com/en-GB/panwexternalcareers/job/Office---USA---CA---Headquarters/Lead--Cortex-GTM-Strategy---Ops_JR-023018",
+   "company_meta": {
+    "industry": "Big Data",
+    "size": 17401,
+    "contract_type": "full_time",
+    "experience": 7,
+    "language": "en",
+    "remote_policy": "unknown",
+    "hq_country": "US",
+    "company_website": "https://www.paloaltonetworks.com/"
+   },
+   "sources": [
+    "Welcome to the Jungle"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 31.8,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (US), JD silent on visa"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "67e84374362f6971"
+  },
+  {
+   "source": "The Hub",
+   "title": "Tournament Operations Manager",
+   "company": "BLAST",
+   "url": "https://thehub.io/jobs/6b0778ef051b4e9c791230f7",
+   "location": "Berlin, Germany",
+   "remote": false,
+   "posted_at": "2026-11-26T11:01:17.372000+00:00",
+   "description": "About BLAST \n BLAST is a global competitive entertainment company working with some of the world's biggest game publishers, brands and entertainment properties to create world-class esports and live entertainment experiences.\n We operate globally across multiple ecosystems, delivering everything from large-scale arena events and broadcasts to digital products and content.\n Our values \u2014 Make it Bold, Make it Together and Make it Happen \u2014 shape how we work, collaborate and deliver.\n About the role \n We are looking for an experienced and highly organised Tournament Operations Manager to oversee the planning, preparation and execution of an official Riot Games VALORANT online circuit.\n The role covers the full competitive operations lifecycle, from pre-season preparation and team onboarding to live match operations, competitive integrity enforcement and post-match incident reporting.\n Working in close collaboration with Competitive Operations, Match Operations and Compliance teams, the Tournament Operations Manager will be responsible for ensuring that all tournament processes, competition rules and operational standards are consistently implemented and upheld.\n This is a hands-on position requiring someone comfortable making operational decisions, managing multiple priorities and navigating a high-paced competitive environment.\n We are looking for someone experienced who can join immediately and become operational with minimal onboarding.\n Responsibilities \n 1. Tournament Planning & Preparation\n Coordinate season preparation and tournament, including tools infrastructure and operational workflows.\n Manage team communications, onboarding and registration support.\n Oversee registration monitoring and player/team eligibility checks.\n 2. Competitive Operations & Administration\n Ensure tournament rulesets and rulebook compliance.\n Manage team seeding, draws, brackets and qualification scenarios in collaboration with Riot Match Operations.\n Oversee tournament administration and competitive progression.\n 3. Live Match Operations & Integrity\n Oversee live match operations and enforce competitive integrity standards.\n Coordinate match-day activities and referee operations.\n Act as a referee on every match day.\n Handle operational disruptions, match incidents and escalations.\n 4. Incident Management & Reporting\n Maintain incident documentation, reporting and issue-tracking processes.\n Monitor outstanding issues and coordinate their resolution.\n Ensure accurate records of incidents, decisions and escalations.\n 5. Staff & Referee Management\n Support referee and operational staff recruitment.\n Coordinate onboarding, training and match-day briefings.\n Manage referee allocation, performance and operational consistency.\n Requirements \n Proven experience in tournament operations, esports competition management or competitive operations, ideally within professional or semi-professional VALORANT esports.\n Strong understanding of VALORANT's competitive environment, tournament structures, formats, qualification systems, seeding and bracket management.\n Experience interpreting and enforcing competition rulesets, managing live match operations and coordinating referee teams.\n Experience handling competitive incidents, disputes, rule violations and operational escalations.\n Familiarity with online tournament infrastructure and the coordination of players, teams, referees and other stakeholders.\n Ability to manage multiple workstreams and prioritise effectively.\n Proactive approach to problem-solving, risk anticipation and adapting to unexpected situations or changing priorities.\n Strong organisational, documentation and communication skills, with the ability to brief, guide and hold operational staff accountable.\n Ability to maintain high operational standards and make sound decisions in a fast-paced, high-pressure tournament environment.\n Ability to work independently and integrate quickly into an existing operational structure.\n Working Conditions & Availability \n Working model: Primarily remote / online tournament operations, with occasional travel when required.\n Schedule: Flexibility required around tournament schedules and match days, including potential evenings and weekends.\n Availability: Immediate availability strongly preferred.\n Onboarding: The successful candidate should be able to integrate quickly and take ownership of operational responsibilities from the outset.\n Ideal Candidate Profile \n The ideal candidate is an experienced esports operations professional who combines strong tournament administration skills with hands-on competitive experience.\n They should be comfortable managing the broader operational picture while remaining directly involved in match execution, referee coordination and competitive incident handling.\n We are particularly interested in candidates who have previously worked in demanding tournament environments, understand the pace and complexity of live esports competitions, and can demonstrate the ability to operate autonomously while collaborating effectively with publisher-side stakeholders.\n Benefits \n What We Offer \u2013 Life at BLAST\u00a0 \n At BLAST, you\u2019ll join a creative, collaborative, and international environment where no two\u00a0 days are the same. We\u2019re proud of our culture \u2013 one where people are seen, heard, and\u00a0 encouraged to bring ideas forward.\n Here\u2019s a glimpse of what you\u2019ll get:\u00a0 \n A fast-paced and supportive workplace\u00a0\n Great colleagues\u00a0\n Flexible working conditions\u00a0\n Personal and professional development opportunities\u00a0\n Social events, and access to world-class esports action",
+   "salary": "",
+   "apply_url": "https://blast.workable.com/jobs/6295546?utm_source=thehub",
+   "company_meta": {
+    "size": "11-50",
+    "founded": "2016",
+    "website": "https://blastpremier.com/",
+    "about": "We are BLAST \u2013 the global esports media network delivering world class entertainment experiences. Whether it be intimate broadcast studio shows, arena events, digital platforms or top-class multi-platform content, we create the most exciting, exhilarating and euphoric moments in esports. This includes BLAST Premier; a worldwide Counter-Strike: Global Offensive tournament where the best teams and brightest stars fight it out for a $4.25m total prize pool. Broadcast around the world in 100 territo",
+    "hub_url": "https://thehub.io/startups/blast-aps",
+    "market": "EU",
+    "expires": "2027-05-27"
+   },
+   "sources": [
+    "The Hub"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 30.7,
+   "reasons": [
+    "manager-level title",
+    "abroad, visa unknown",
+    "abroad (Berlin, Germany), JD silent on visa"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "b9e2db22fa601548"
+  }
+ ],
+ "rejects": {
+  "comp_below_floor": [
+   "Business Head @ Drishti Lifesaving [\u20b97-14 LPA]",
+   "Business Head @ Allied Resource Management Servicesindia [\u20b915-20 LPA]",
+   "Business Head - Garment & Riding Gear Division (Helmet Industry) @ Team Recruiters [\u20b912-18 LPA]",
+   "State Head Business Development @ Usekiwi Infolabs [\u20b915-20 LPA]",
+   "Area Business Head- Direct channel @ Skywings Advisors [\u20b910-12 LPA]",
+   "General Manager @ Suchirindia Constructions [\u20b910-12 LPA]",
+   "General Manager Cinema @ INOX [\u20b98-11 LPA]",
+   "General Manager Operations and Sales @ Chromosome Labs [\u20b915-18 LPA]",
+   "General Manager / Operations Manager- Lagoona London Salon & Spa @ Cavern Saloon And Spa [\u20b97-10 LPA]",
+   "General Manager Sales @ Inframantra [\u20b912-18 LPA]",
+   "General Manager Sales @ Premsons Motor Udyog [\u20b96-11 LPA]",
+   "General Manager (Sales & Business Development) @ Aaxis Nano Technologies [\u20b98.5-18.5 LPA]",
+   "General Manager Supply chain and Operations @ Hospilab Technology [\u20b93.5-8.5 LPA]",
+   "Deputy General Manager Marketing @ Unicorn Petroleum Industries [\u20b99-18 LPA]",
+   "General Manager Sales @ Eternal Hr [\u20b92.25-5 LPA]",
+   "Operations Manager @ Flipkart [\u20b915-20 LPA]",
+   "Head Operations @ Think People Solutions [\u20b98-18 LPA]",
+   "Head Operations @ Jacob Marciline Johnson [\u20b96-8.4 LPA]",
+   "Head Operations @ Surana Equity [\u20b98-12 LPA]",
+   "Head Operations @ Manav Management Group Faridabad [\u20b97-12 LPA]",
+   "Circle Head Operations @ Pratap Technocrats [\u20b912-15 LPA]",
+   "Head of Operations  International Recruitment @ People Management Mantras [\u20b915-23 LPA]"
+  ],
+  "wrong_role": [
+   "Sales / Business Head - IT Staffing & Recruitment @ Consultbae",
+   "Business Development Head - B2B Partnership - Healthcare & Wellness @ Anantam Hr Surat",
+   "Sales / Business Head - IT Staffing & Recruitment @ Consultbae",
+   "Sales / Business Head - IT Staffing & Recruitment @ Consultbae",
+   "Sales / Business Head - IT Staffing & Recruitment @ Consultbae",
+   "Sales / Business Head - IT Staffing & Recruitment @ Consultbae",
+   "Sales / Business Head - IT Staffing & Recruitment @ Consultbae",
+   "Sales / Business Head - IT Staffing & Recruitment @ Consultbae",
+   "Sales / Business Head - IT Staffing & Recruitment @ Consultbae",
+   "Sales / Business Head - IT Staffing & Recruitment @ Consultbae",
+   "Sales / Business Head - IT Staffing & Recruitment @ Consultbae",
+   "Sales / Business Head - IT Staffing & Recruitment @ Consultbae",
+   "Sales / Business Head - IT Staffing & Recruitment @ Consultbae",
+   "Sales / Business Head - IT Staffing & Recruitment @ Consultbae",
+   "Sales / Business Head - IT Staffing & Recruitment @ Consultbae",
+   "Regional Business Head- Bancasurance- Branch Banking Channel- Life Ins @ Prodigy Recruitment & Consulting",
+   "Sr.Business Development Head @ Maxina Infra",
+   "International Business Development  & Export Head @ Premier Consultants",
+   "Business Development Manager - Wallet, Payments and Commerce @ Apple",
+   "Business Development Manager @ Careernet",
+   "Business Development Manager @ Apple",
+   "Sr. Manager -Strategic Sourcing & Category Management - US Shift @ HCLTech",
+   "Category Planning and Activation Manager @ Bajaj Electricals",
+   "Category & Brand Planner @ Capgemini",
+   "Manager Category Procurement @ Hersheys",
+   "Senior Manager - Vulnerability Management Services - Workstation @ Pepsico",
+   "Area Manager - Payments - E - Commerce/Senior Area Manager @ Bajaj Finance",
+   "S&C - GN - SC&E - S&P - Procurement Transformation - Manager @ Accenture",
+   "Senior Manager, Project Pursuit @ Emerson",
+   "Senior Manager, Project Pursuit @ Emerson",
+   "Senior Manager \u2013 Client Servicing @ TP",
+   "Senior Manager-Part Sales Service Network @ Tata Motors",
+   "HR Services Sr. Manager @ Syngenta",
+   "Lead -Strategic Sourcing & Category Management - US Shift - Hybrid @ HCLTech",
+   "Manager Category Support @ Lowe's",
+   "Campaign Management Assoc Manager @ Accenture",
+   "Campaign Management Manager @ Accenture",
+   "Customer Success Manager, Manager @ Salesforce",
+   "Manager - Services @ Schneider Electric",
+   "Manager Indirect Sourcing ( Admin services) @ Tata Electronics (TEPL)",
+   "Product Manager @ Alkem MedTech Pvt. Ltd",
+   "Senior Manager - Draughtsman @ Phoenix Mills",
+   "Senior Manager -R&D @ Schneider Electric",
+   "Senior Manager @ EY",
+   "Senior Manager @ EY",
+   "Senior Manager - Litigation @ Cipla",
+   "Fleet Operation - Senior Manager - Mumbai @ Delhivery",
+   "Manager / Senior Manager - Purchase @ Zetwerk",
+   "Senior Manager Software Engineer Python, Perl/Shell Scripting, AWS @ JPMorgan Chase Bank",
+   "Manager/Senior Manager - Finance @ K Raheja Corp",
+   "Product Manager @ Allegis Group",
+   "Walk-in || General Manager @ Rosemerry Solvent Pvt Ltd",
+   "Deputy General Manager - Allied Sales Retail Network @ Tata Motors",
+   "Assistant General Manager Horticulture @ Oberoi Realty",
+   "Assistant General Manager - Warehouse Operation & Coordination @ Shanti Gd Ispat And Power",
+   "Deputy General Manager - Corporate Legal @ Tata Communications",
+   "General Manager - Finance @ Micro Labs",
+   "Assistant General Manager - Finance - Real Estate @ Raveshia Realtors",
+   "Deputy General Manager Maintenance @ Atul Engineering Udyog",
+   "Walk-in || General Manager Sales @ OM Ventures",
+   "Hotel general manager @ ZN Recruiters",
+   "Assistant General Manager - Inverter Specialist Gurgaon @ Renew",
+   "Business Ops Specialist @ Accenture",
+   "Delivery Operations Associate Manager @ Accenture",
+   "Delivery Operations Associate Manager @ Accenture",
+   "Sr. Manager Maintenance Operations Supervision @ Schneider Electric",
+   "Delivery Operations Associate Manager @ Accenture",
+   "Delivery Operations Associate Manager @ Accenture",
+   "Manager - Banking Operations @ Zetwerk",
+   "Manager - Operations @ Total Group",
+   "Walk-in || E2E Planning-Team / Operation Manager @ Capgemini",
+   "Delivery Operations Associate Manager - INC @ Accenture",
+   "Delivery Operations Associate Manager @ Accenture",
+   "Delivery Operations Associate Manager @ Accenture",
+   "Delivery Operations Associate Manager @ Accenture",
+   "Delivery Operations Associate Manager @ Accenture",
+   "Delivery Operations Associate Manager @ Accenture",
+   "Finance Manager Operations, AS @ Deutsche Bank",
+   "Technical Operations Manager @ EY",
+   "Technical Operations Manager (Software/IT) @ EY",
+   "HR & Business operations Officer @ Kefilo",
+   "Infosys BPM Hiring for- Operation Manager - Bangalore @ Infosys BPM",
+   "Senior Manager Channel Programs & Operations @ Akamai",
+   "Human Resource Operations Manager @ Kalpataru International",
+   "Senior Manager- Operations, Product & Policy  (NBFC) @ Delhivery",
+   "Head of RevOps @ Think People Solutions",
+   "IVF head @ Space Consultant",
+   "Head PreClinical- Animal Pharmacology & Toxicology @ Venus Remedies (VRL)",
+   "Solar Head @ Shanti Gd Ispat And Power",
+   "Head- ECM Syndication @ Intellectual Capital Hr Consulting",
+   "Head Reinsurance @ Intellectual Capital Hr Consulting",
+   "Head  D2C (Direct-to-Consumer) @ Prime Talent Partners",
+   "AVP- Operations Strategy @ The House of Abhinandan Lodha",
+   "Manager - Health, Safety & Environment (HSE) @ Shapoorji Pallonji Group",
+   "Consumer Marketing Head- Brand Building @ UltraTech Cement",
+   "Costing Lead - Capex @ Tata Electronics (TEPL)",
+   "BESS Lead @ AECOM",
+   "MLE/MLOps consultant @ Infosys",
+   "Senior Designer Mechanical - Wastewater/Water @ AECOM",
+   "IT & Information Security Manager @ Acuver Consulting",
+   "Anaplan Model Builder @ FNZ Group",
+   "MongoDB DBA - 5+ YoE - Dubai (Onsite) @ Clover Infotech",
+   "Technical Service Lead_Films PVC/PE/PVdC film and Aluminium Foils @ ACG",
+   "Lead  Operational Excellence ACG Capsules Dahanu @ ACG-Associated Capsules Private Limited",
+   "Anaplan Model Builder L3/L2 @ Deloitte Shared Services India",
+   "Regional Sales Manager - 3Pl Logistic @ V-Trans group",
+   "Branch Manager @ Jana Small Finance Bank",
+   "Sr Data Scientist @ F5",
+   "Lead - Administrative Assistant @ CME Group",
+   "Lead - Tech Transformation/Senior Lead - Tech Transformation @ Bajaj Finance",
+   "Senior Domain Manager Cloud @ Bajaj Finance",
+   "Senior Delivery Manager - Enterprise Network @ Bajaj Finance",
+   "Tech Transformation Manager @ Bajaj Finance",
+   "Unit Manager - Tech Transformation/Senior Unit Manager @ Bajaj Finance",
+   "Engineering Manager - BIGIP Next For Kubernetes @ F5",
+   "R&D Principal Technologist @ Aveva",
+   "Connect Account Manager @ Aveva",
+   "Senior Product Manager - Oracle RMCS @ Equinix",
+   "Application Architect - Java @ Deloitte US-India Offices",
+   "Python Developer Lead @ Techstar Group",
+   "Maintenance Engineer @ ExxonMobil",
+   "Ops Tech Engineer @ ExxonMobil",
+   "Welfare Officer @ Ather Energy",
+   "Lead-Staff Data Engineer | Hybrid | Chennai & Pune @ Hiresquad",
+   "Sr. Project Manager @ Highlevel Llc",
+   "Strategy & Digital Growth (MD's Office) | Bhopal @ WOW Softech",
+   "Head Operation CFS & ICD - Gujarat @ Seagull International",
+   "Operations Head - Lending @ Think People Solutions",
+   "Head of Operations and Compliance @ Callisto Talent Solutions",
+   "Operations Head  (PPC) @ Infinity Exists",
+   "Head Security - Operations @ Stanza Living",
+   "Manager - GL Ops @ Bajaj Finance",
+   "Insights Operations/ Vendor & Capability Manager @ Capgemini",
+   "Country Manager/Head of Sourcing Support Operations @ Career Click",
+   "Manager - Cybersecurity Operations @ Tata Communications",
+   "Walk-in Drive Hiring Branch Operations Head For Gurgaon @ Axis Bank",
+   "Operations Manager (Hospitality Candidates only) @ Treebo Hotels",
+   "Operations Head (Plant Operations & Control) @ Greenberry Foils India Limited",
+   "Manufacturing/Operations/ Plant Head @ Presmech Engineering Pvt Ltd",
+   "Innovation Hub Operations and Infrastructure Lead @ Accenture",
+   "Operations Head - Clinical Ops @ India ivf fertility",
+   "Head D2C @ Arihant Hr Consultancy",
+   "Head ECM Origination @ Intellectual Capital Hr Consulting",
+   "Head D2C E-commerce & Digital Growth @ Ageless Digital Technologies",
+   "Growth Demand Manager @ ARISE TECHGLOBAL PRIVATE LIMITED",
+   "Growth Demand Manager @ ARISE TECHGLOBAL PRIVATE LIMITED",
+   "Associate Growth Account Manager, SME & Growth, ANZ @ Airwallex",
+   "Growth Strategist @ BBP India",
+   "Marketing Manager - Healthcare Growth (Physician Relations & Patient A @ CARDIAC CITI",
+   "Growth - Lead @ Tatvic Analytics",
+   "Growth Account Manager, EMEA @ Airwallex",
+   "Growth Marketing Manager @ Art Technology And Software",
+   "Senior Manager - Growth & Impact @ Convegenius Edu",
+   "Regional Manager - IMF & New Growth Initiatives @ Axis Max Life Insurance",
+   "Sales Team Lead @ Mumbai /Bangalore/ Pune/ Hyderabad @ Home Bazaar Services",
+   "Senior Sales Manager @ Yashaswi Group",
+   "Divisional Manager Car Loans @ Mahindra Finance",
+   "Marketing Manager-Cherthala-For a Reputed Manufacturing Co. @ Populux HR",
+   "Leasing Manager @ Mahindra Finance",
+   "Product Sales Specialist @ Proactive Data Systems",
+   "Data Architect @ Fulcrum Worldwide Software",
+   "Senior ETL QA Analyst @ Intercontinental Exchange (ICE)",
+   "Principal Analyst (Data Scientist) @ Factspan Analytics",
+   "Lead - Business Analyst @ Golden Opportunities",
+   "Environment Advocacy Communications Consultant @ AECOM",
+   "Structural Engineer V @ AECOM",
+   "Manager/Sr. Manager- Business Development @ Waaree Group- Sudarshan Aluminium",
+   "Business Development Manager @ Nihilent",
+   "Business Development Manager @ OYO",
+   "Sales Manager/Business Development-Freight Forwarding @ Resource Management Group Plus",
+   "Area Sales Manager/Business Development Manager (Project Sales) @ Action TESA",
+   "Business Development Manager @ Manpowergroup Services India",
+   "Business Development Manager @ Ashoka Buildcon",
+   "International Business Development Manager @ Info Edge",
+   "Manager Business Development - Popeyes - Coimbatore (ROTN) @ Jubilant FoodWorks",
+   "Business Development Manager  - D2C @ Barista",
+   "Business Development Manager- Gas Detection / Fire Detection @ Le Human Resources Solutions",
+   "Sr. Manager - Business Development @ Adler Talent Solutions",
+   "Business Development Manager - Formulation Division @ Hospimax",
+   "Key Accounts Manager (KAM) / Business Development Manager / Marketing @ Geofast Industries",
+   "Business Development Manager @ Fifth Element Consultancy Services",
+   "Business Development Manager @ Credgenics",
+   "Business Development Manager @ Aakit Technologies",
+   "Business Development Manager @ Firstmeridian Global Services",
+   "Manager \u2013 Business Development @ Four Aces Fashion House",
+   "Business Development Manager @ Nihilent",
+   "Senior Business Development Manager @ Futran Tech Solutions",
+   "Senior Business Development Manager-AWS @ Futran Tech Solutions",
+   "Business Development Manager @ Francorp",
+   "Group  Manager-BD-Recruitment Industry @ Careernet",
+   "Business Development / Client Acquisition Manager / Sales Manager @ Mars Placement And Hr Solutions",
+   "Business Development Manager @ Puranik Builders",
+   "Business Development Manager @ Solvian Buildcon",
+   "Senior Business Development / Marketing Manager - Remote @ WovVTech",
+   "Business Development Manager @ Nihilent",
+   "Change Management Lead - AI & Digital Transformation @ Hitachi Energy",
+   "Lead AI Process Transformation Engineer @ Kenan Management Consultants",
+   "Senior Enterprise Sales Manager AI, SaaS & Digital Transformation @ ADG Online Solutions",
+   "Network AIops - Automation Specialist @ 9nexus",
+   "Enterprise AI - Platform Engineering @ Skillventory"
+  ],
+  "location_blocked": [
+   "Category Manager @ Arkay Investments [Zambia] -> overseas listing on Naukri (agent spam pattern)",
+   "Country Manager @ BDHRS TALENT 4.0 PRIVATE LIMITED [Mozambique] -> overseas listing on Naukri (agent spam pattern)",
+   "Program Operations Manager @ Saronic [Austin, TX / Austin, Texas, United States / Arlington, VA / Arlington, Virginia, United States] -> JD blocks: t residents (a.k.a. green card holders), and (3) c",
+   "Director, Enterprise Sales Field Operations, Americas @ Fivetran [Remote, California, United States, AMER] -> remote fenced to a non-India region",
+   "Director, Business Development - Space Imaging @ Anduril [Costa Mesa, California, United States] -> JD blocks: ive U.S. Top Secret security clearance. PREFERRED QUALIFI",
+   "Business Operations, Defense @ Arc [Torrance, CA] -> JD blocks: and DFARS clauses, ITAR and EAR, CUI handli",
+   "Head of Brokerage Operations @ Savvy Wealth [NYC Office, Remote - US] -> remote fenced to a non-India region",
+   "Director, Strategic Growth @ Savvy Wealth [Remote - US] -> remote fenced to a non-India region"
+  ],
+  "too_junior": [
+   "Strategy & Operations Manager @ Rula (2+ yrs)",
+   "Country Manager Germany @ VoltaBack (2+ yrs)",
+   "Strategy and Operations Lead, EMEA @ FirstWork (4+ yrs)",
+   "Training Lead, AV Field Operations @ Lyft (3+ yrs)",
+   "Teleoperations Operations Manager @ Mind Robotics (4+ yrs)",
+   "Strategy & Operations Manager - Brokerage @ Savvy Wealth (3+ yrs)"
+  ]
+ }
+}
