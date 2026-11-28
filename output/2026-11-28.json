@@ -1,0 +1,1105 @@
+{
+ "runlog": {
+  "date": "2026-11-28",
+  "ran_at": "2026-11-28T08:14:02.164240+00:00",
+  "stats": {
+   "fetched": 520,
+   "too_old": 1,
+   "comp_below_floor": 16,
+   "wrong_role": 386,
+   "location_blocked": 3,
+   "too_junior": 3,
+   "cross_portal_dupes": 34,
+   "already_sent": 52,
+   "ai_reviewed": 0,
+   "today": 14,
+   "backlog": 11
+  },
+  "sources": [
+   {
+    "source": "hiring_cafe",
+    "fetched": 0,
+    "error": "ApifyError: memo23/apify-hiring-cafe-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor r",
+    "secs": 0
+   },
+   {
+    "source": "naukri",
+    "fetched": 302,
+    "error": "",
+    "secs": 128
+   },
+   {
+    "source": "iimjobs",
+    "fetched": 56,
+    "error": "",
+    "secs": 21
+   },
+   {
+    "source": "instahyre",
+    "fetched": 0,
+    "error": "ApifyError: getascraper/instahyre-jobs-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor",
+    "secs": 0
+   },
+   {
+    "source": "wellfound",
+    "fetched": 0,
+    "error": "ApifyError: memo23/wellfound-jobs-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor runs",
+    "secs": 0
+   },
+   {
+    "source": "builtin",
+    "fetched": 0,
+    "error": "ApifyError: solidcode/builtin-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor runs. Pl",
+    "secs": 0
+   },
+   {
+    "source": "wttj",
+    "fetched": 33,
+    "error": "",
+    "secs": 128
+   },
+   {
+    "source": "yc",
+    "fetched": 8,
+    "error": "",
+    "secs": 26
+   },
+   {
+    "source": "a16z",
+    "fetched": 104,
+    "error": "",
+    "secs": 63
+   },
+   {
+    "source": "remotive",
+    "fetched": 0,
+    "error": "",
+    "secs": 0
+   },
+   {
+    "source": "startup_jobs",
+    "fetched": 0,
+    "error": "RuntimeError: startup_jobs: all actor runs failed: shahidirfan/Startup-Jobs-Scraper: run eUM9EbgVYiCfc9MlF ended FAILED | shahidirfan/Startup-Jobs-Scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-ru",
+    "secs": 11
+   },
+   {
+    "source": "ventureloop",
+    "fetched": 0,
+    "error": "RuntimeError: ventureloop: every request failed",
+    "secs": 16
+   },
+   {
+    "source": "startups_gallery",
+    "fetched": 10,
+    "error": "",
+    "secs": 8
+   },
+   {
+    "source": "thehub",
+    "fetched": 7,
+    "error": "",
+    "secs": 80
+   }
+  ],
+  "apify_usd": 0.121,
+  "apify_by_actor": {
+   "valig/naukri-jobs-scraper": 0.012,
+   "shahidirfan/Startup-Jobs-Scraper": 0.0001,
+   "clearpath/welcome-to-the-jungle-jobs-api": 0.0155,
+   "data_daemon/iimjobs-jobs-scraper": 0.093
+  },
+  "ai_tokens": {
+   "in": 0,
+   "out": 0,
+   "calls": 0
+  }
+ },
+ "today": [
+  {
+   "source": "Naukri",
+   "title": "Head - Strategy",
+   "company": "Hector And Streak Consulting",
+   "url": "https://www.naukri.com/job-listings-head-strategy-hector-and-streak-consulting-hyderabad-9-to-14-years-271126040717",
+   "location": "Hyderabad",
+   "remote": false,
+   "posted_at": "2026-11-27T11:02:00.839000+00:00",
+   "description": "Experience: 9-14 Yrs\nQualification : BE+ MBA(From Premium college) \nRequired to understand the Objectives and ensure that the presentations are in line with them. . .\nBE and MBA from premium college with expertise in Business and Financial MIS analysis\nGenerate and analyze business and financial MIS, conduct market and competitor research, track strategic initiatives, prepare financial reports, develop project deliverables, and coordinate with stakeholders\nSkills: Strategic Planning, Corporate Strategy, Business Strategy, Strategy Consulting, Business Consulting",
+   "salary": "\u20b950-80 LPA",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Consumer Electronics & Appliances",
+    "posted_by": "consultant",
+    "hiring_for": "Hector & Streak Consulting"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 76.0,
+   "reasons": [
+    "pay \u20b950-80 LPA"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "ea788414d41effb5"
+  },
+  {
+   "source": "Naukri",
+   "title": "Director, Business Operations",
+   "company": "Conduent",
+   "url": "https://www.naukri.com/job-listings-director-business-operations-conduent-business-services-india-llp-kochi-10-to-16-years-271126927349",
+   "location": "Kochi",
+   "remote": false,
+   "posted_at": "2026-11-27T08:59:03.950000+00:00",
+   "description": "Experience: 10-16 Yrs\nManages a large book of business overseeing the utilization of the organization's Operations analysis team who serve as primary liaisons between internal and external customers and Operations leadership and teams to meet organizational and/or customer objectives and needs.\n Builds a customer-focused relationship with internal and/or external strategic decision makers and Senior Management team to align project objectives, and to continuously promote the organization's ability for their domain expertise and data analyses abilities.\n Develops, leads, approves and presents recommendations of operational strategic plans and initiatives to advance the divisional missions and objectives.\n Manages the development, growth, and quality of Operations Analysts to build and continuously improve well rounded teams.\n Provides domain specific subject matter expertise (advisory) to Operations Teams and remains updated on trends in the marketplace.\n Facilitates and coordinates the approval of day-to-day recommendations of the Operations analyst team related to operational dashboards, SLAs, operating procedures, goverce structures and metrics for process and cost improvements.\nSkills: Operations, Business Operations, Sales, Business Development, Project Management, Marketing, Pmo, Key Account Management, Heading, Team Management, Vp, Program Management, Revenue Generation, Client Management, Operations Management",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "BPM / BPO",
+    "rating": "3.3",
+    "reviews": "3760"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 70.4,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "3c7d1f12ba9a23a9"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "Business Head - Electric Two Wheelers",
+   "company": "Lagrange Point International",
+   "url": "https://www.iimjobs.com/j/business-head-electric-two-wheelers-1748614",
+   "location": "Gurgaon/Gurugram, Delhi NCR",
+   "remote": false,
+   "posted_at": "2026-11-28T06:21:25.120000+00:00",
+   "description": "Experience: 10-12 Yrs\nLocation: Gurgaon/Delhi NCR\n\nReporting to: CEO\n\nExperience: 10+ years\n\nAbout the Opportunity:\n\nA growing consumer mobility business is looking to appoint a Business Unit Head to lead the next phase of expansion of its electric two-wheeler business.\n\nThis is a leadership opportunity with end-to-end P&L ownership, where the individual will be responsible for defining the business strategy, driving market expansion and building a scalable operating model.\n\nRole Overview:\n\nThe Business Unit Head will own the overall business performance, including revenue growth, profitability, market expansion and operational execution. The role will work closely with the organisation's sales, distribution and sourcing teams to drive business growth.\n\nKey Responsibilities:\n\n- Own the complete business P&L, including revenue, margins, operating costs and profitability.\n\n- Develop and execute the business expansion strategy, identifying priority markets, growth opportunities and distribution channels.\n\n- Drive market penetration and scale the business across geographies.\n\n- Work closely with sales and distribution teams to strengthen channel performance and market coverage.\n\n- Partner with sourcing and supply chain teams to ensure product availability, cost optimisation and operational efficiency.\n\n- Lead a team of approximately 10 professionals, establishing clear objectives, accountability and performance metrics.\n\n- Identify new business opportunities and drive strategic initiatives to accelerate growth.\n\n- Work directly with the CEO on business strategy, performance reviews and expansion priorities.\n\nIdeal Candidate Profile:\n\n- 10+ years of overall professional experience, with meaningful leadership experience in the electric two-wheeler or EV ecosystem.\n\n- Experience working with an electric scooter startup or scale-up is strongly preferred.\n\n- Demonstrated experience across both 0-to-1 business building and 1-to-10 scaling.\n\n- Experience launching an electric scooter business/product line and subsequently scaling it across markets or distribution channels.\n\n- Strong understanding of the EV ecosystem, channel development, sales and distribution.\n\n- Demonstrated P&L ownership with an ability to balance revenue growth, margins and operating costs.\n\n- Experience leading cross-functional teams and executing business expansion strategies.\n\n- Exposure to the low-speed electric two-wheeler segment would be an advantage.\n\nWhat the Opportunity Offers:\n\n- End-to-end ownership of an electric mobility business.\n\n- Opportunity to shape the next phase of business expansion and growth.\n\n- Direct reporting to the CEO with significant decision-making responsibility.\n\n- An opportunity to build and scale a business within an established consumer organisation.\n\n- Confidential Search: The organisation's name will be disclosed to shortlisted candidates during the selection process.\nSkills: Business Head, P&L, P&L Head, Sales Head, Sales, EV Product Sales",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "domain": "lagrangepoint.co.in",
+    "recruiter": "None (Senior Consultant)",
+    "applicants": 56
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 70.4,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "1acb8556b13f8d01"
+  },
+  {
+   "source": "Naukri",
+   "title": "Country Manager - Africa | Pharma Formulations",
+   "company": "Hindco Recruitment Consultants",
+   "url": "https://www.naukri.com/job-listings-country-manager-africa-pharma-formulations-hindco-recruitment-consultants-ahmedabad-10-to-20-years-271126945150",
+   "location": "Ahmedabad",
+   "remote": false,
+   "posted_at": "2026-11-27T12:02:05.638000+00:00",
+   "description": "Experience: 10-20 Yrs\n- Manage entire International Sales for finished pharma formulations across global markets majorly in Africa, Latam & Middle East Regions\n- Build strategic distribution network to expand business reach; monitor market trends, - 10+yrs experience in International Sales / Exports in Pharma / Finished formulations industry\n- Must be Travelling Internationally for Business Development\n10+ years experience in International Sales/Exports in Pharma finished formulations with international travel for business development\nManage international sales across Africa, Latam & Middle East; build strategic distribution networks and monitor market trends\nSkills: International Sales, Country Manager, Pharma Sales, Formulation, Pharmaceutical, Latam, Africa, Nigeria, Tanzania, Congo, USV, Cadila, Alkem, Ipca, Ajanta Pharma, Shalina, Kopran, Elkos, Cipla, Mankind, Eris, Vasudha Lifesciences, Export Sales, International Business, Sales, Business Development",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Pharmaceutical & Life Sciences",
+    "posted_by": "consultant",
+    "hiring_for": "Leading Client"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 68.8,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {
+    "Naukri": "https://www.naukri.com/job-listings-country-manager-dr-congo-pharma-formulations-hindco-recruitment-consultants-faridabad-5-to-10-years-271126945126"
+   },
+   "key": "d550d770095db38b"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "Chief of Staff/General Manager - Support Functions - GCC",
+   "company": "ARC Consulting",
+   "url": "https://www.iimjobs.com/j/chief-of-staffgeneral-manager-support-functions-gcc-1748553",
+   "location": "Gurgaon/Gurugram",
+   "remote": false,
+   "posted_at": "2026-11-27T10:51:39.157000+00:00",
+   "description": "Experience: 15-20 Yrs\nJob Description:\n\nDate of description: November 2026\n\nJob title:\n\nChief of Staff (General Manager, Support Functions)\n\nReports to:\n\nHead of GCC\n\nPeople manager:\n\nYes\n\nApproved persons role:\n\nN/A\n\nLocation:\n\nGurugram, India Office\n\nPurpose of the role:\n\nTo act as the trusted right hand to the Head of GCC, driving the priorities of the Gurugram centre and its alignment with SBG's UK business.\n\nTo own the risk, legal, compliance and governance framework for the India entity, and to provide financial oversight and lead the support functions (HR, facilities and administration).\n\nTo lead India change and communication initiatives, and to undertake ad hoc projects and duties as required to support the needs of the business.\n\nResponsibilities:\n\n- Advise the Head of GCC on priorities and decisions, run the leadership operating rhythm and track actions to closure.\n\n- Act as the key liaison between the Head of GCC, the India leadership team and UK stakeholders, and prepare executive reporting and MIS.\n\n- Maintain the risk, legal and compliance framework for the India entity with the onshore risk team, including Indian law and labour law compliance via external legal providers.\n\n- Oversee Business Continuity Planning, insurance risk management and incident management, including out-of-hours support when required.\n\n- Provide P&L analysis, budgeting and financial reporting to the Head of GCC, and manage support function budgets and costs.\n\n- Manage third-party suppliers and major contracts, ensuring obligations are met in line with SBG's transformation programme.\n\n- Oversee HR (rewards, onboarding, workforce planning, engagement), facilities and administration, including leases, vendor contracts and workplace safety and security.\n\n- Lead office transition and transformation projects and all related change communications.\n\n- Lead, coach and develop the team, including HR consultants and offshore administrative teams.\n\nCritical Skills Required:\n\n- Risk, legal and compliance management\n\n- P&L analysis, budgeting and financial modelling; MIS and dashboards (Excel, Power BI)\n\n- Supplier and contract management\n\n- Project and change management\n\n- Stakeholder management and communication with onshore leadership\n\n- People leadership and process improvement\n\nCritical Knowledge Required:\n\n- Circa 15 - 20 years' experience in finance, operations, risk or support functions, including senior leadership of an India entity, GCC or captive centre.\n\n- Indian statutory, labour law and corporate governance requirements; business continuity and insurance risk.\n\n- HR policy, facilities management and workplace safety.\n\n- Onshore - offshore operating models, ideally within a UK regulated financial services environment.\n\nCritical Behaviours Required:\n\n- Communication: A\n\n- Technical: B\n\n- Managing & leading yourself & others: A\n\n- Developing yourself & others: A\n\n- Service Excellence: B\n\n- Commercially focused: A\n\n- Embracing Change: A\n\n- Teamwork: A\n\nQualifications Required:\n\nEssential:\n\n- Bachelor's degree, preferably in commerce, finance or business, or equivalent experience.\n\nDesirable:\n\n- Master's/MBA in finance or management, or CA/CMA/CS; Lean Six Sigma.\n\nExperience Required:\n\nEssential:\n\n- Senior leadership experience in a GCC, captive centre or global services entity.\n\n- Experience of owning a risk, legal and compliance framework, and of P&L analysis and budgeting.\n\n- Experience of managing suppliers and leading HR, facilities and administration functions.\n\n- Experience of delivering cross-functional change projects, such as an office transition, and working with UK/global leadership.\n\n- Experience of leading and developing teams, including consultant and outsourced teams.\n\nDesirable:\n\n- Prior Chief of Staff or business head's office experience.\n\n- Experience in financial services, mortgage or insurance, ideally in an FCA-regulated environment.\n\nOur Expectations:\n\nOur Approach to Risk Management:\n\nYou will require an awareness of operational and regulatory risk, which may impact on SBG. You will be responsible for reporting to their line manager any risk which may impact on the business.\n\nThree Lines of Defence Risk Management Model:\n\nYou will be required to deliver your role competently and comply with the relevant standards and procedures, ensuring that SBG deliver a service where suitable advice is given to the end consumer, which is adequately recorded and ultimately promotes good customer outcomes. This can either be through direct influence or in a support services capacity.\nSkills: Chief of Staff, Risk Management, Compliance",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "rating": 3.7,
+    "domain": "arc-consult.com",
+    "recruiter": "None (Manager)",
+    "applicants": 42
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 68.8,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "f3d97f7cfcb70de0"
+  },
+  {
+   "source": "Naukri",
+   "title": "Head - Programmatic and Ad Operations",
+   "company": "Dainik Bhaskar Group",
+   "url": "https://www.naukri.com/job-listings-head-programmatic-and-ad-operations-dainik-bhaskar-group-noida-8-to-13-years-271126051634",
+   "location": "Noida",
+   "remote": false,
+   "posted_at": "2026-11-27T13:01:19.163000+00:00",
+   "description": "Experience: 8-13 Yrs\nDrive programmatic revenue growth through Open Auction,AdX,Header Bidding,Prebid,Open Bidding,Mediation,SDK Integration,PMP,Preferred Deals\nEnsure high standards of ad quality,brand safety,user experience,viewability,invalid traffic prevention,compliance and advertising policy adherence\nExpertise in Google Ad Manager, programmatic revenue strategies, SSPs, DSPs, SDK integration, and video ad serving technologies\nLead ad operations and programmatic revenue across digital platforms, manage GAM campaigns, optimize yield and inventory monetization, collaborate with product and tech teams, ensure ad quality and compliance\nSkills: Ad Operations, programmatic revenue, SSP, DSP, Gam, Ad Trafficking",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Printing & Publishing",
+    "rating": "4.0",
+    "reviews": "1686"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 67.2,
+   "reasons": [],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "2510c08a0a5b4828"
+  },
+  {
+   "source": "Naukri",
+   "title": "General Manager",
+   "company": "Thyrocare",
+   "url": "https://www.naukri.com/job-listings-general-manager-thyrocare-technologies-ltd-navi-mumbai-7-to-10-years-271126912731",
+   "location": "Navi Mumbai",
+   "remote": false,
+   "posted_at": "2026-11-27T05:28:50.860000+00:00",
+   "description": "Experience: 7-10 Yrs\nGraduate degree in Commerce,Business Administration,Pharmacy or a related . discipline\nPreferred industry experience: FMCG,Consumer Healthcare,OTC Pharma,Wellness,Nutraceuticals or . \nEnsure maximum relevant SKU listings across quick commerce platforms\n Should have experience in expanding product listings,SKU penetration and geographic . coverage\nExperience managing quick commerce platforms like Blinkit, Zepto, Swiggy Instamart with strong platform relationship and commercial negotiation skills\nLead sales, account management, business development, product onboarding, and commercial negotiations to drive revenue and expand product presence across quick commerce platforms\nSkills: account management, administration, b2b, business development, business management, buying, commercial negotiations, finance, forecasting, healthcare, key account management, marketing, negotiate pricing, onboarding, operations, otc",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Medical Services / Hospital",
+    "rating": "3.7",
+    "reviews": "1339"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 66.4,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "a7a89ea2ba1745e0"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "MMTC-PAMP - Business Head - Digital Metal",
+   "company": "MMTC-PAMP",
+   "url": "https://www.iimjobs.com/j/mmtc-pamp-business-head-digital-metal-1748478",
+   "location": "Gurgaon/Gurugram",
+   "remote": false,
+   "posted_at": "2026-11-27T08:04:27.931000+00:00",
+   "description": "Experience: 8-12 Yrs\nAbout MMTC-PAMP:\n\nMMTC-PAMP is India's first and only LBMA-accredited Gold & Silver refinery, renowned globally for its quality, integrity, and technological excellence. It is a joint venture between PAMP SA, Switzerland, and MMTC Ltd., a Government of India Undertaking. Established in 2008, the company operates one of the world's most advanced precious metals refining and minting facilities, offering 999.9 pure gold and silver products crafted with Swiss precision and Indian artistry.\n\nOfficial Website:\n\nhttps://www.mmtcpamp.com/\n\nRole Overview:\n\nMMTC-PAMP is looking for a Business Head to own the P&L for its Digital Metal D2C business, with full accountability for revenue, margin and volume growth across our web and app channels and partner-driven channels. You will also lead the commercial conversations with the payment and platform partners that drive the business.\n\nThe role pairs a strong grasp of consumer buying and selling journeys with the commercial judgment to grow and renegotiate partnerships that move the P&L. Contracts and negotiations support that mandate; the heart of the role is growing the business.\n\nWhat you will do:\n\n- Own the P&L for the Digital Metal business: revenue, margin, volume and growth targets across owned D2C channels (web, app) and partner-driven channels\n\n- Understand and continuously improve D2C user journeys (acquisition, buy/sell/redemption flows, retention, conversion), working closely with Product and Tech to prioritize the changes that move the P&L\n\n- Lead commercial conversations with payment and platform partners to grow transacting volumes, improve economics and resolve commercial issues as they arise\n\n- Build a working understanding of payment flows and settlement mechanics, so you can negotiate from a position of strength and find opportunities to improve margin\n\n- Review and negotiate the commercial terms of partner agreements, amendments and vendor SOWs, with Legal support, so they serve the P&L\n\n- Track competitive positioning and market share in the digital metal category, and build the business case for new initiatives, partnerships or product bets\n\n- Report business performance, risks and growth opportunities to leadership on a regular cadence\n\nWhat we are looking for:\n\n- 8 - 12 years of experience spanning most of the areas below. We are after breadth across more than one of them rather than deep specialization in just one.\n\n- P&L ownership: You have owned revenue/margin targets for a product, business line or channel, not just managed relationships around one.\n\n- Fintech / payments understanding: A solid grasp of how payment systems and flows work (settlement, reconciliation, commission structures, payment gateway mechanics), built from working in or closely with a fintech or payments-heavy e-commerce business.\n\n- Consumer / D2C product sense: You are comfortable reviewing and improving user journeys on an app or website, working hand-in-hand with Product and Design.\n\n- Commercial negotiation: You can lead conversations with large partners independently, balancing commercial upside, risk and long-term relationship health.\n\n- Contracts and legal literacy: You are comfortable reading and negotiating commercial agreements and understanding liability/indemnity implications. A legal background is not required; you will work with legal counsel as needed.\n\n- Executive presence: You can represent the business directly with senior leadership and partner-side counterparts.\n\nNice to have:\n\n- Experience with UPI or digital-wallet payment flows, or in a precious-metals/commodities D2C business\n\n- Experience owning or reviewing vendor SOWs for tech or data-migration projects\nSkills: Business Head, P&L, P&L Head, D2C, Industrial Sales, Sales, Sales Head",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "rating": 3.8,
+    "domain": "mmtcpamp.com",
+    "recruiter": "None (Talent Acquisition Lead)",
+    "applicants": 51
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 66.4,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "d47643726aecca65"
+  },
+  {
+   "source": "Naukri",
+   "title": "Senior Director-Customer Growth Marketing",
+   "company": "Innovaccer",
+   "url": "https://www.naukri.com/job-listings-senior-director-customer-growth-marketing-innovaccer-noida-10-to-15-years-171225917045",
+   "location": "Noida",
+   "remote": false,
+   "posted_at": "2026-11-27T17:21:39.054000+00:00",
+   "description": "Experience: 10-15 Yrs\nDemonstrated ability to analyze customer data,interview stakeholders,and map opportunities for cross-sell / upsell. \n Bachelors degree in Marketing,Business,or a related field\n Masters degree / MBA preferred. \nExperience driving multi-channel programs (email,webinars,in-app messaging,events) targeting existing customers with relevant solutions\nDemonstrated ability to analyze customer data,interview stakeholders,and map opportunities for cross-sell / upsell. \n Bachelors degree in Marketing,Business,or a related field\n Masters degree / MBA preferred. \nExperience driving multi-channel programs (email,webinars,in-app messaging,events) targeting existing customers with relevant solutions\nSkills: growth marketing, marketing, customer growth, user engagement, upsell, spark, tableau, power bi, content marketing, sales, crm, salesforce, analytics, healthcare, customer success, healthcare systems, saas, customer engagement, analytics platforms",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "IT Services & Consulting",
+    "rating": "2.4",
+    "reviews": "647"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 62.4,
+   "reasons": [],
+   "family": "Growth",
+   "extra_links": {},
+   "key": "ccfda3136d23bfff"
+  },
+  {
+   "source": "Naukri",
+   "title": "Sr General Manager Sales and Operations - - Khed Pune (Upto 24 LPA)",
+   "company": "Honeybeez Consultancy",
+   "url": "https://www.naukri.com/job-listings-sr-general-manager-sales-and-operations-khed-pune-upto-24-lpa-honeybeez-consultancy-pune-10-to-20-years-281126010446",
+   "location": "Pune",
+   "remote": false,
+   "posted_at": "2026-11-28T07:10:31.573000+00:00",
+   "description": "Experience: 10-20 Yrs\nPosition : Sr. General Manager Sales & Operations\nLocation : Khed Shivapur, Pune\nRemuneration : Upto 25 LPA\nRole : Strategy, Profitability, Revenue & People Management.\nEmail CVs to shayne.honeybeezconsultancy@gmail.com\nExperience in sales and operations management with strategic and people management skills\nOversee strategy, profitability, revenue, and team management\nRemuneration up to 25 LPA\nSkills: Operations Management, Sales Management",
+   "salary": "\u20b920-25 LPA",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Engineering & Construction",
+    "posted_by": "consultant"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 61.6,
+   "reasons": [
+    "sales/BD-led role"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "1f7fb6b3543318a4"
+  },
+  {
+   "source": "Naukri",
+   "title": "Director AI Transformation",
+   "company": "UOW Global Education",
+   "url": "https://www.naukri.com/job-listings-director-ai-transformation-uow-global-enterprises-mumbai-8-to-13-years-261126032075",
+   "location": "Mumbai",
+   "remote": false,
+   "posted_at": "2026-11-26T09:55:37.332000+00:00",
+   "description": "Experience: 8-13 Yrs\nEssential: . Bachelors degree in data science,computer science,information systems,analytics,or related discipline \nDesirable: . Postgraduate qualification in AI,data science,analytics,or business \nExperience with AI lifecycle and model management practices \nSignificant experience leading AI,advanced analytics,or digital transformation delivery in a complex organisation\nEssential: . Bachelors degree in data science,computer science,information systems,analytics,or related discipline \nDesirable: . Postgraduate qualification in AI,data science,analytics,or business \nExperience with AI lifecycle and model management practices \nSignificant experience leading AI,advanced analytics,or digital transformation delivery in a complex organisation\nSkills: AI Transformation, AI, advanced analytics, digital transformation delivery, data  analytics, Azure, Power BI, AI platforms, AI lifecycle management framework, project delivery, AI risk management",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Education / Training"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 58.4,
+   "reasons": [],
+   "family": "AI Ops",
+   "extra_links": {},
+   "key": "88996b1710928ac2"
+  },
+  {
+   "source": "Naukri",
+   "title": "Business head (Marketing / Merchandising / Sales)",
+   "company": "Go Go International Pvt Ltd.,",
+   "url": "https://www.naukri.com/job-listings-business-head-marketing-merchandising-sales-go-go-international-pvt-ltd-bengaluru-10-to-15-years-271126919843",
+   "location": "Bengaluru",
+   "remote": false,
+   "posted_at": "2026-11-27T08:07:44.304000+00:00",
+   "description": "Experience: 10-15 Yrs\nProven experience in marketing,merchandising,or sales within the textiles industry\nExperience in developing and implementing successful business strategies. .\nProven marketing and merchandising experience in textiles with strong market analysis skills\nDevelop marketing strategies, lead merchandiser team, analyze trends, manage customer relations, and control expenses\nSkills: Marketing, sales, marketing strategies, merchandising, market research, market analysis, textile, product development",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Banking",
+    "rating": "4.4",
+    "reviews": "60"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 57.6,
+   "reasons": [
+    "sales/BD-led role"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "a38da0aeaf5cc87c"
+  },
+  {
+   "source": "Naukri",
+   "title": "Business Development Leader(Asst General Manager level) - India Market",
+   "company": "Maxis Clinical Sciences",
+   "url": "https://www.naukri.com/job-listings-business-development-leader-asst-general-manager-level-india-market-maxis-clinical-sciences-bengaluru-10-to-20-years-261126013755",
+   "location": "Bengaluru",
+   "remote": false,
+   "posted_at": "2026-11-26T05:29:39.151000+00:00",
+   "description": "Experience: 10-20 Yrs\nExperience 10+ Years experience in API Pharma Sales & Marketing. .\nMBA in Marketing with 10+ years in API Pharma Sales & Marketing\nDevelop and execute business development plans, manage customer accounts, lead commercial negotiations, and coordinate cross-functional teams for order execution\nSkills: Sales, API, Indian Market, B2B",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Pharmaceutical & Life Sciences",
+    "posted_by": "consultant",
+    "hiring_for": "A leading Pharma predominantly into API manufacturing among other businesses"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 54.4,
+   "reasons": [
+    "sales/BD-led role"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "6bd9fb1bff446fde"
+  },
+  {
+   "source": "Naukri",
+   "title": "Business and Operations Manager - Government Business",
+   "company": "I-Net Secure Labs(I-NET CSC)",
+   "url": "https://www.naukri.com/job-listings-business-and-operations-manager-government-business-i-net-secure-labs-patna-7-to-10-years-271126505895",
+   "location": "Patna",
+   "remote": false,
+   "posted_at": "2026-11-27T11:57:55+00:00",
+   "description": "Experience: 7-10 Yrs\nFull Time\nProvide market intelligence,competitor analysis,and business updates . . Support operations and execution of government projects when required\nRequired Skills & Qualifications\nFull Time\nProvide market intelligence,competitor analysis,and business updates . . Support operations and execution of government projects when required\nRequired Skills & Qualifications\nSkills: Market intelligence, Procurement, business acquisition, government business, Interpersonal skills, Business management, Competitor analysis, Head Business Development, Proposal preparation, Project execution",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "IT Services & Consulting",
+    "rating": "3.9",
+    "reviews": "35"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 50.6,
+   "reasons": [
+    "manager-level title"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "0f44cb2355eacb04"
+  }
+ ],
+ "backlog": [
+  {
+   "source": "Welcome to the Jungle",
+   "title": "Head of Customer Operations",
+   "company": "Wiz",
+   "url": "https://www.welcometothejungle.com/en/companies/wiz/jobs/head-of-customer-operations_us_ivhkgm2m",
+   "location": "US",
+   "remote": true,
+   "posted_at": "2026-11-28T00:17:01+00:00",
+   "description": "Join our team as the Head of Customer Operations, where you will play a crucial role in aligning cross-functional execution, team management, and operational rigor across Customer Engineering, Post Sales, and Renewals. You will report directly to the Head of GTM Operations and drive operational excellence in support of broader business objectives. Your core objective will be to integrate and consolidate the Technical, Renewals, and Post-Sales teams into a single, cohesive operational engine. You will also drive automation and efficiency throughout the organization.\n\nThe Head of Customer Operations will play a pivotal strategic and operational role in aligning cross functional execution, team management, and operational rigor across Customer Engineering, Post Sales and Renewals\n Reporting directly to the Head of GTM Operations, this leader will drive operational excellence in dedicated support of Fred Meek and his broader business objectives\n The core objective of this role is to integrate and consolidate the Technical, Renewals and Post-Sales teams into a single, cohesive operational engine\n By establishing unified processes, cross functional governance, and streamlined execution models, this leader will eliminate operational silos, increase agility, and ensure end-to-end accountability across the customer lifecycle\n They will also drive automation and efficiency throughout the organization\n In this position you will manage multiple teams, providing leadership, setting functional priorities, and driving strategic alignment across all sub teams supporting the Pre-Sales & Post-Sales organizations\n Lead the operational integration and alignment of the Technical, Renewal, and Post-Sales functions\n Establish unified operational frameworks, standardized handoff protocols, and shared cadence routines across pre-sales technical alignment, renewals, and post-sales delivery\n Identify operational redundancies, bridge communication gaps between teams, and build end-to-end visibility to better enable and support the Post Sales leadership\n Maintain close alignment with GTM Leadership to report on operational health, resource utilization, organizational risks, and key performance initiatives\n Partner regularly with Leadership to translate business priorities into structured operational roadmaps and track progress against strategic targets\n Drive key operational efficiencies that align to the organizations KPIs (Net Retention Rate, On-Time renewals, POV win-rate and lifecycle as well as other metrics)\n Define clear scope, ownership structures, and performance benchmarks for each managed leader and their team members\n Cultivate a high performing, transparent, and collaborative team culture across technical and customer facing domains, utilizing the Servant Leadership style as a core anchor\n Oversee team tooling, resource allocation, and budget considerations to maximize operational leverage and return on investment\n\nProven track record of consolidating and leading complex, cross functional teams (specifically encompassing Technical, Renewals, and Post-Sales/Services teams)\n Substantial experience in business operations, strategy, or operational leadership within a high growth or enterprise tech organization. Minimum of 5-8 years of Global Leadership experience\n Demonstrated experience as a direct manager with a history of coaching, developing, and scaling management talent\n Exceptional strategic insight with strong hands on capabilities in building operational processes, governance frameworks, and data driven management models\n Experience navigating matrixed organizations and acting as a key liaison between senior executive leadership and functional execution teams\n Strong understanding of pre-sales technical engagements, renewal sales motion, and post-sales adoption strategies\n Advanced analytical and executive presentation skills",
+   "salary": "USD 234000-300000 yearly",
+   "apply_url": "https://www.wiz.io/careers/job/4723471006/:title?gh_jid=4723471006",
+   "company_meta": {
+    "industry": "Software",
+    "size": 2898,
+    "contract_type": "full_time",
+    "experience": 5,
+    "language": "en",
+    "remote_policy": "fulltime",
+    "hq_country": "US",
+    "company_website": "https://wiz.io/"
+   },
+   "sources": [
+    "Welcome to the Jungle"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 43.2,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (US), JD silent on visa"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "4a477815f6b331b6"
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "title": "Chief of Staff to CEO",
+   "company": "project44",
+   "url": "https://www.welcometothejungle.com/en/companies/project44/jobs/chief-of-staff-to-ceo_chicago_rv23k6rm",
+   "location": "Chicago, US",
+   "remote": false,
+   "posted_at": "2026-11-28T00:16:32+00:00",
+   "description": "Join project44, a leading supply chain visibility platform, as the Chief of Staff to the CEO. In this high-impact role, you will serve as a trusted partner to the CEO, reviewing and sharpening communications, ensuring brand consistency, and driving executive alignment. You will also manage the CEO's external thought-leadership presence and embed modern AI tools into the core of the executive office's operations. The ideal candidate will have 7+ years of experience in communications, product marketing, or brand strategy, and a strong command of modern presentation and content tools.\n\nThe Chief of Staff to the CEO is a high-impact, high-visibility role built around communications, brand, and narrative\n Reporting directly to the Founder & CEO, you will serve as a trusted partner and editorial right hand \u2013 reviewing, sharpening, and helping prepare the CEO\u2019s communications and the executive office\u2019s most important materials before they reach their audience, whether that\u2019s the company, the press, or a customer\n This position requires someone with exceptional writing and editorial instincts, sharp judgment, and full fluency in brand and product marketing craft\n You will act as a close partner to the CEO\u2019s voice \u2013 reviewing drafts, tightening narrative, and ensuring consistency across every channel the CEO and company show up in\n At project44, leveraging AI is a company-wide expectation, and the Chief of Staff must use these tools fluently and inventively to compound their output, sharpen executive content, and drive the rhythm of the executive office\n Document & Communications Review: Serve as the final editorial check on the executive office\u2019s highest-stakes written materials \u2013 press releases, bylines, media Q&A, and board and leadership presentations \u2013 reviewing drafts, resolving open comments, and ensuring everything is clear, accurate, and ready before it reaches the CEO or its intended audience\n Brand & Narrative Stewardship: Serve as a guardian of project44\u2019s brand narrative and messaging framework, ensuring consistency across product launches, company announcements, and the CEO\u2019s public presence\n Product Marketing Partnership: Partner closely with Product Marketing and Marketing leadership to shape the story behind major product and company announcements, ensuring the CEO\u2019s voice and company positioning are woven through every go-to-market narrative\n Executive Content & Thought Leadership: Build and manage the CEO\u2019s external thought-leadership presence \u2013 bylines, keynotes, panels, press interviews, and social platforms \u2013 that reinforce project44\u2019s category leadership\n Executive Alignment: Partner closely with the Executive Leadership Team (ELT) to capture key decisions, drive cross-functional alignment, and track follow-through on the CEO\u2019s top communications and brand priorities\n Information Triage: Act as a strategic filter for the Office of the CEO. Triage inbound requests and exercise high-level judgment to determine what requires the CEO\u2019s direct attention versus what can be resolved independently or routed elsewhere\n AI Tooling & Workflows: Embed modern AI tools into the core of how the Office of the CEO operates. Build AI workflows, write effective prompts, and critically evaluate output to accelerate content drafting, narrative development, and information triage\n Special Projects: Manage the CEO\u2019s most sensitive, time-critical communications and brand projects from end to end\n\nYou are deeply fluent with modern AI tools and use them as a core part of how you work. You build personal AI workflows, write effective prompts, and evaluate output\n You possess strong command of modern presentation and content tools, and are able to translate complex ideas into compelling, executive-ready narrative and visuals\n Your sharp instincts span brand, product marketing, and go-to-market storytelling, so you can act as an effective sounding board and editor for executive and company narrative\n You have direct, hands-on experience in logistics, supply chain, freight, or transportation technology\n You have a proven track record of executing quickly and thriving in the fast-paced and intense environment of an executive office\n You possess exceptional writing skills and can seamlessly adapt your style to draft compelling content in the CEO\u2019s voice, across formats from a keynote to a customer-facing byline\n You exercise impeccable judgment and absolute discretion when managing highly sensitive or confidential information\n You have 7+ years of experience in communications, product marketing, brand strategy, corporate communications, or a previous Chief of Staff role within a fast-scaling B2B environment\n A Bachelor\u2019s degree is required\n Even if you don\u2019t meet 100% of the above qualifications, you should still seriously consider applying. Studies show that you can still be considered for a role if you meet just 50% of the role\u2019s requirements\n You have a background in journalism, corporate communications, or product marketing, with a portfolio of executive or brand narrative work you\u2019re proud of\n You have direct experience partnering with product marketing or brand teams on major company or product launches\n You bring exceptional emotional intelligence and executive presence, enabling you to build trust quickly with media, industry analysts, customers, and the broader leadership team\n You exhibit a high degree of comfort navigating ambiguity and can autonomously drive outcomes even when executive priorities rapidly shift\n You have experience operating within a highly complex, technical B2B SaaS ecosystem",
+   "salary": "USD 180000-200000 yearly",
+   "apply_url": "https://job-boards.greenhouse.io/project44/jobs/8374848",
+   "company_meta": {
+    "industry": "Software, Big Data",
+    "size": 775,
+    "contract_type": "full_time",
+    "experience": 5,
+    "language": "en",
+    "remote_policy": "punctual",
+    "hq_country": "US",
+    "company_website": "https://www.project44.com"
+   },
+   "sources": [
+    "Welcome to the Jungle"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 42.0,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (Chicago, US), JD silent on visa"
+   ],
+   "family": "Chief of Staff",
+   "extra_links": {},
+   "key": "2773ba9f5925b04e"
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "title": "Chief of Staff- Commercial",
+   "company": "Zinc Work",
+   "url": "https://www.welcometothejungle.com/en/companies/zinc-work/jobs/chief-of-staff-commercial_london_izxrpu22",
+   "location": "London, GB",
+   "remote": false,
+   "posted_at": "2026-11-27T23:02:40+00:00",
+   "description": "Join Zinc, a fast-growing company in the commercial sector. As the Chief of Staff, you will work closely with the CRO and CMO to ensure projects are delivered on time, the plan is clear, and the numbers are trusted. You will own the forecast, operating rhythm, and decide which cross-functional problem gets solved next. This role requires strong quantitative problem-solving skills, commercial understanding, and the ability to deliver across teams.\n\nZinc's revenue engine runs across Sales, SDR, Marketing, Partnerships and RevOps. The CRO and CMO both need one person who makes sure projects are delivered on time, the plan is clear, the numbers are trusted, and the right problems get solved in the right order. That person is the Chief of Staff.\n You'll be the right hand of our CRO and CMO, equally. You won't run a function and you won't have a team. You'll own the things that cut across all of them: the plan, the targets, the forecast, and the handful of big bets no single team has the time or visibility to run. You'll get them done by mobilising RevOps, Core Ops and some very smart commercial leaders who don't report to you. \n \u26a1\ufe0f Two executives, one revenue team, and you're the person who keeps them in lockstep \n \u26a1\ufe0f Real ownership of the forecast, the operating rhythm and the numbers \n \u26a1\ufe0f Use frontier AI models and Core Ops to take cost out of every pound of pipeline, then hand it over and move on \n \u26a1\ufe0f You decide which unowned, cross-functional problem gets solved next, and see it through \n Key Responsibilities \ud83d\udddd\ufe0f\n Keep the CRO and CMO aligned. Sales, Outbound, Partnerships and Marketing run as one revenue team. Make sure joint projects land on time with the outcomes we wanted. \n Own the forecast and operating rhythm. Run how the commercial team forecasts, reviews and reports: weekly business reviews, QBRs, and the commercial view for the exec team and board. Keep the cadence short, useful and consistent. \n GTM Efficiency. Make every pound of pipeline cheaper. Find where the funnel leaks and where effort is wasted. Use frontier AI models and Core Ops to automate commercial work. Prove it works, hand it to the team that will run it, then move on. \n Decide what's next. Be the single point deciding which unowned, cross-functional commercial problem gets tackled next, and run it from first question to handover. \n Build the plan and the targets. Turn ambition into a clear plan the whole revenue team can repeat back, with numbers everyone trusts. \n Skills, Knowledge and Expertise \ud83d\ude80\n We care more about how you think than how long your CV is. That said, you will need:\n Quantitative problem-solving. You've built complex models from scratch, and you already use AI tools to pull insight out of messy, unstructured data that would have been hard or impossible to get before. Linear regressions, decision trees and k-means are a normal part of your vocabulary. \n Commercial understanding. You know how Sales, SDR and Marketing really work in a venture or PE-backed company, and what actually moves pipeline and revenue. \n Delivery across teams. You've landed cross-functional projects from scratch in a business of real scale (\u00a350-500m ARR), using influence rather than authority. \n Judgement under ambiguity. You make real progress with imperfect information and can run short, medium and long-term bets at the same time, at different levels of granularity. \n Executive communication. Presenting to a board, 20 people or 200 doesn't phase you. You tell a brilliant story, with or without the data. \n Bonus Points For: \n Having built or run a forecasting model that a CRO and CFO both trusted \n Hands-on experience shipping AI automation into a commercial team \n Experience working for two executives at once \n The hard bits (we'd rather you heard them now) \n There's no playbook and no team of your own. You build capability through people who don't report to you. \n You serve two executives. Their priorities will rarely clash, but you'll need to manage workload and prioritisation with skill. \n You'll work at different altitudes in a single week, from one pipeline definition to the shape of next year's plan. \n Some of your time goes on negotiating other people's day-job commitments against new work. \n What we offer \ud83c\udf49\n 24 days holiday + Bank Holidays + your birthday off \ud83c\udf89 \n \u00a31200 annual benefits allowance ( ThanksBen , from month 2) \n Early finish Fridays (16:00) \n Yearly company retreat abroad \u2708\ufe0f \n 30 days to Work from anywhere \ud83c\udf0d \n Enhanced Maternity, Paternity, and Adoption Leave (13 weeks full pay, 17 weeks half pay, then SMP for maternity, 1 month full pay for paternity/adoption) \ud83d\udc23 \n Statutory pension with NEST (3% employer, 5% employee) \n Zinc shares, issued through the EMI Scheme \n Unlimited access to Spill Therapy \n Company socials, quarterly team socials Free Monday lunches \n Nursery workplace benefit scheme (Yellownest) \n Option to lease an electric car through Electric Car Scheme \n Celebrated Zinc anniversaries \ud83e\udd73",
+   "salary": "GBP 95000-95000 yearly",
+   "apply_url": "https://zincwork.pinpointhq.com/en/jobs/624333",
+   "company_meta": {
+    "industry": "Software",
+    "size": 113,
+    "contract_type": "full_time",
+    "language": "en",
+    "remote_policy": "no",
+    "hq_country": "GB",
+    "company_website": "https://zincwork.com/"
+   },
+   "sources": [
+    "Welcome to the Jungle"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 42.0,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (London, GB), JD silent on visa"
+   ],
+   "family": "Chief of Staff",
+   "extra_links": {},
+   "key": "a9a69a0665f2971e"
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "title": "Head of Business Development (H/F)",
+   "company": "Banz-Ai",
+   "url": "https://www.welcometothejungle.com/en/companies/banz-ai/jobs/909d54eb-4ddc-4fa2-8f0d-6a228eee7771",
+   "location": "Paris, FR",
+   "remote": false,
+   "posted_at": "2026-11-27T10:26:38+00:00",
+   "description": "Rejoignez Banz-Ai, une entreprise en pleine croissance dans le domaine de l'intelligence artificielle. En tant que Head of Business Development, vous serez responsable du d\u00e9veloppement commercial, de la prospection \u00e0 la signature des contrats, tout en posant les bases d'une fonction commerciale structur\u00e9e et durable. Vous travaillerez en \u00e9troite collaboration avec le CEO et l'\u00e9quipe Delivery, et aurez un impact direct sur la trajectoire de l'entreprise.\n\nVous prenez en main le d\u00e9veloppement commercial de Banz-Ai avec un mandat clair : faire entrer de nouveaux clients, s\u00e9curiser le chiffre d\u2019affaires sign\u00e9 et contribuer \u00e0 l\u2019essor de l\u2019entreprise.\n Rattach\u00e9(e) au CEO, vous serez dans un r\u00f4le tr\u00e8s op\u00e9rationnel au d\u00e9part. Vous m\u00e8nerez vous-m\u00eame les rendez-vous, construirez les offres avec l\u2019\u00e9quipe Delivery et signerez les opportunit\u00e9s, tout en posant les bases d\u2019une fonction commerciale structur\u00e9e et durable.\n Le poste combine donc prospection, vente complexe et structuration : faire grandir les comptes, formaliser les m\u00e9thodes de vente, piloter un pipe fiable et faire \u00e9voluer les offres au fil des \u00e9changes terrain. Vous travaillerez au plus pr\u00e8s des enjeux clients, avec une logique de conseil, d\u2019adaptation et d\u2019impact concret.\n C\u2019est une opportunit\u00e9 pour une personne qui aime avoir les mains dans le business, qui souhaite construire autant que vendre, et qui veut faire grandir une activit\u00e9 commerciale au sein d\u2019un cabinet en d\u00e9veloppement.\n Mener les rendez-vous de d\u00e9couverte avec des dirigeants, DSI et directions m\u00e9tiers de PME et ETI.\n Comprendre les enjeux m\u00e9tiers, identifier les t\u00e2ches chronophages et qualifier le besoin, le budget, les d\u00e9cideurs et le calendrier.\n Construire les propositions commerciales avec l\u2019\u00e9quipe Delivery, en adaptant chaque dispositif au besoin du client.\n N\u00e9gocier les conditions commerciales et signer les opportunit\u00e9s avec un objectif de chiffre d\u2019affaires sign\u00e9.\n Assurer le suivi commercial des comptes pendant le projet et maintenir une relation de proximit\u00e9 avec le client.\n Transformer un premier diagnostic ou une formation en projet, puis en contrat de maintenance ou en mission r\u00e9currente.\n Formaliser le processus de vente : crit\u00e8res de qualification, trame de d\u00e9couverte, mod\u00e8les de proposition et suivi du pipe.\n Faire \u00e9voluer les offres avec l\u2019\u00e9quipe Delivery et contribuer au ciblage ainsi qu\u2019aux recrutements commerciaux.\n Un poste de direction avec un vrai mandat de construction de la fonction commerciale.\n Un contact direct avec le Pr\u00e9sident et avec les clients PME et ETI.\n Une offre d\u2019intelligence artificielle concr\u00e8te, d\u00e9j\u00e0 vendue et livr\u00e9e, sur un march\u00e9 en croissance.\n Un environnement entrepreneurial o\u00f9 l\u2019initiative compte davantage que les process fig\u00e9s.\n Une r\u00e9mun\u00e9ration fixe comprise entre 50 000 \u20ac et 70 000 \u20ac bruts annuels, avec une part variable non plafonn\u00e9e.\n Un r\u00f4le expos\u00e9 et responsabilisant, avec un impact direct sur la trajectoire de l\u2019entreprise.\n Une \u00e9quipe resserr\u00e9e, engag\u00e9e et tourn\u00e9e vers l\u2019op\u00e9rationnel.\n\n5 \u00e0 8 ans d\u2019exp\u00e9rience en vente complexe B2B, avec des cycles longs et plusieurs interlocuteurs.\n Exp\u00e9rience en cabinet de conseil fortement souhait\u00e9e.\n Capacit\u00e9 \u00e0 conduire une d\u00e9couverte centr\u00e9e sur les enjeux m\u00e9tier, sans d\u00e9pendre d\u2019une d\u00e9monstration produit.\n Aisance face \u00e0 un dirigeant, un DSI ou des directions m\u00e9tiers, avec une communication claire et cr\u00e9dible.\n Exp\u00e9rience de prospection \u00e0 froid, y compris par t\u00e9l\u00e9phone.\n Capacit\u00e9 \u00e0 structurer ou am\u00e9liorer un processus commercial, une offre, un CRM ou l\u2019int\u00e9gration d\u2019un nouveau commercial.\n Int\u00e9r\u00eat marqu\u00e9 pour l\u2019IA, avec une utilisation r\u00e9guli\u00e8re et une bonne compr\u00e9hension de ses usages et de ses limites.",
+   "salary": "EUR 50000-70000 yearly",
+   "apply_url": "https://ats.welcometothejungle.com/board/banz-ai-imP9u9/job/909d54eb-4ddc-4fa2-8f0d-6a228eee7771/apply?referrer=wttj",
+   "company_meta": {
+    "industry": "Artificial Intelligence / Machine Learning, Organization / Management, Digital",
+    "founded": 2025,
+    "contract_type": "full_time",
+    "language": "fr",
+    "remote_policy": "no",
+    "hq_country": "FR"
+   },
+   "sources": [
+    "Welcome to the Jungle"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 40.2,
+   "reasons": [
+    "sales/BD-led role",
+    "abroad, visa unknown",
+    "abroad (Paris, FR), JD silent on visa"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "341251292d5d9bf3"
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "title": "Head of Sales Operations",
+   "company": "Spotlight Sports Group",
+   "url": "https://www.welcometothejungle.com/en/companies/spotlight-sports-group/jobs/head-of-sales-operations_london_epcd2z66",
+   "location": "London, GB",
+   "remote": null,
+   "posted_at": "2026-11-28T00:19:53+00:00",
+   "description": "Join our team as the Head of Sales Operations, where you will play a crucial role in driving the commercial performance of our Partnerships department. You will be responsible for the operational infrastructure, processes, and coordination that support our sales strategy and priorities. Your strong commercial awareness, organizational skills, and analytical capabilities will be key to your success in this role. You will work closely with various internal stakeholders, including the Managing Director B2B, sales leadership, finance, marketing, and senior commercial and business leadership.\n\nThe Head of Sales Operations will work directly under the guidance of the Managing Director B2B, taking responsibility for the operational infrastructure, processes and coordination that support the Partnerships department\u2019s commercial performance\n The role will be central to ensuring that departmental sales strategy and priorities are effectively operationalised, with the appropriate systems, processes, reporting and planning in place to support their delivery. By providing structure, visibility and operational support, the role will enable the wider commercial team to focus on driving revenue growth and maintaining strong partner relationships\n The successful candidate will combine strong commercial awareness with excellent organisational, analytical and operational capabilities. They will be proactive in identifying operational challenges and opportunities for improvement, while working closely with the Managing Director B2B and sales leadership to ensure departmental activity is aligned with the agreed commercial direction\n CRM and Pipeline Management: Lead the construction, implementation and ongoing management of CRM processes, ensuring comprehensive visibility of sales pipelines, opportunities, account activity and commercial performance. Maintain accurate records of account ownership, segmentation and allocation as agreed by sales leadership\n Partner Revenue Data: Maintain accurate and accessible partner revenue information, working with Finance and commercial stakeholders to provide meaningful analysis of performance, trends and growth opportunities\n Sales Forecasting and Budget Tracking: Coordinate departmental revenue forecasting and budget tracking, working closely with Finance and sales leadership to maintain visibility of expected performance, commercial risks, growth opportunities and potential revenue shortfalls\n Sales Planning and Performance: Coordinate the operational planning and tracking of departmental sales activity against agreed commercial objectives, targets and priorities. Maintain visibility of performance KPIs, activity levels and progress against departmental plans, highlighting areas requiring attention from sales leadership\n Contract Workflows and Sales Governance: Work as a conduit between the Partnerships Team and the Head of Commercial Services role to ensure streamlined and efficient contracting workflows and guidelines, including appropriate forward planning and action\n Renewals, Upsell and Cross-Sell Planning: Coordinate the planning and tracking of renewal activity, account development, upsell and cross-sell opportunities, ensuring clear ownership, timelines and visibility of progress against agreed commercial objectives\n Reporting and Meeting Management: Develop and coordinate departmental reporting, sales performance reviews and commercial meeting cadences. Ensure consistent visibility of team and individual performance against targets, pipeline progression and key commercial KPIs, with clear actions and effective follow-through\n Commission Schemes: Support the administration, implementation and ongoing management of sales commission and incentive schemes as agreed by departmental leadership, ensuring accurate performance measurement and reporting\n Sales Strategy Implementation: Work directly with the Managing Director B2B and sales leadership to translate agreed commercial strategies and priorities into structured operational plans, activities and reporting processes. Track progress against these plans and ensure appropriate visibility of delivery across the department\n Revenue Handover and Delivery: Coordinate processes to ensure completed sales agreements are effectively transitioned into operational delivery, working with Account Management, Finance and other stakeholders to ensure commercial commitments are understood, tracked and appropriately actioned\n Client Hospitality and Events: Coordinate the planning and organisation of client hospitality, conferences and commercial events in line with agreed sales priorities and relationship development objectives\n Sales Marketing Requirements: Coordinate departmental requirements for sales presentations, collateral, product materials and wider sales enablement activity, working with Marketing and relevant internal teams to ensure the commercial team is equipped with high-quality, market-leading materials\n Sales Process Improvement and Enablement: Identify and recommend opportunities to improve departmental efficiency, reporting, technology adoption and ways of working. Support the onboarding of new sales team members, ensuring effective adoption of departmental processes, systems and commercial tools\n The successful candidate will work closely with internal stakeholders across the business, including:\n Managing Director B2B\n Sales Team & Account Management Team\n Head of Commercial Services\n Finance Team\n Marketing Team\n Senior Commercial and Business Leadership\n Benefits\n Pension Scheme\n Excellent Parental Leave\n 33 Days Holiday (including eight public/bank holiday days)\n Private Healthcare Cover\n Birthday Day Off\n Mental Health Support\n A Working Globally Policy\n\nSignificant experience working with CRM systems, sales pipelines and commercial reporting\n Strong analytical capabilities, particularly in relation to revenue data, forecasting and sales performance\n Excellent organisational and operational management skills, with the ability to manage multiple priorities simultaneously\n Comfortable operating in a fast-paced commercial environment, supporting a broad range of sales activities and business priorities\n Excellent stakeholder management and communication skills, with the confidence to work closely with leadership\n Proactive, solutions-focused approach with a commitment to improving processes and departmental effectiveness\n High attention to detail, particularly across contractual information, commercial data and reporting\n Strong commercial acumen and understanding of sales operations within a media or B2B environment\n Ability to translate commercial strategy into structured, measurable operational plans",
+   "salary": "",
+   "apply_url": "https://apply.workable.com/spotlightsportsgroup/j/4C87FA9DE9/",
+   "company_meta": {
+    "industry": "Software, Media",
+    "size": 210,
+    "contract_type": "full_time",
+    "experience": 5,
+    "language": "en",
+    "remote_policy": "unknown",
+    "hq_country": "GB",
+    "company_website": "https://www.spotlightsportsgroup.com/"
+   },
+   "sources": [
+    "Welcome to the Jungle"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 39.4,
+   "reasons": [
+    "sales/BD-led role",
+    "abroad, visa unknown",
+    "abroad (London, GB), JD silent on visa"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "a2985613db3d2159"
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "title": "Head of Growth",
+   "company": "Ray studios",
+   "url": "https://www.welcometothejungle.com/en/companies/ray-studios/jobs/growth-manager-paid-acquisition_paris",
+   "location": "Paris, FR",
+   "remote": false,
+   "posted_at": "2026-11-27T14:25:42+00:00",
+   "description": "Rejoignez Ray studios, le leader du d\u00e9tatouage laser en Europe, en tant que Growth Manager, Paid Acquisition. Vous serez responsable de la strat\u00e9gie d'acquisition payante sur plusieurs march\u00e9s, de la gestion des comptes \u00e0 l'allocation des budgets et au reporting. Vous travaillerez en \u00e9troite collaboration avec l'\u00e9quipe marketing et le Head of Marketing.\n\nRay studios recrute un Growth Manager, Paid Acquisition, pour piloter la croissance en France, en Espagne, en Belgique, en Irlande, au Royaume-Uni et au Portugal (2028). C\u2019est un poste op\u00e9rationnel, avec des budgets importants et la pleine responsabilit\u00e9 des r\u00e9sultats, pour quelqu\u2019un qui a d\u00e9j\u00e0 fait grandir des campagnes payantes et veut un p\u00e9rim\u00e8tre plus large.\n \u00c0 propos de Ray studios \n Ray studios est le r\u00e9seau leader du d\u00e9tatouage laser en Europe. Notre activit\u00e9 double chaque ann\u00e9e depuis 2024, et nous continuons d\u2019ouvrir de nouveaux studios sur nos six march\u00e9s.\n Le poste \n Vous pilotez l\u2019acquisition payante de bout en bout : strat\u00e9gie, gestion des comptes, allocation des budgets et reporting. Les six march\u00e9s partagent le m\u00eame tunnel de conversion, avec des ajustements locaux selon la langue, les options de r\u00e9servation et les r\u00e8gles de publicit\u00e9 m\u00e9dicale. Votre r\u00f4le est de mener une strat\u00e9gie unique et coh\u00e9rente, et de l\u2019adapter l\u00e0 o\u00f9 chaque march\u00e9 l\u2019exige.\n Vous rejoignez l\u2019\u00e9quipe marketing, sous la responsabilit\u00e9 du Head of Marketing.\n Vos missions \n Acquisition payante \n Piloter des campagnes payantes multicanales (Meta, Google, TikTok, etc.) sur plusieurs march\u00e9s.\n R\u00e9partir les budgets entre march\u00e9s, studios et canaux selon les r\u00e9sultats business plut\u00f4t que les m\u00e9triques des plateformes.\n Choisir les bons signaux de conversion et passer \u00e0 des ench\u00e8res bas\u00e9es sur la valeur.\n Mesurer l\u2019incr\u00e9mentalit\u00e9 pour savoir ce que chaque canal apporte r\u00e9ellement.\n Traduire les donn\u00e9es de performance en priorit\u00e9s claires pour l\u2019\u00e9quipe content.\n Strat\u00e9gie de croissance \n Construire et tenir \u00e0 jour le mod\u00e8le de croissance de chaque march\u00e9 : co\u00fbt d\u2019acquisition, taux de conversion, valeur vie client et niveau de d\u00e9pense que chaque march\u00e9 peut absorber de fa\u00e7on rentable.\n D\u00e9finir la feuille de route trimestrielle d\u2019acquisition avec la direction, et d\u00e9cider o\u00f9 investir, tester ou couper.\n Prioriser les leviers de croissance sur l\u2019ensemble du tunnel selon leur impact attendu sur le chiffre d\u2019affaires.\n Planifier l\u2019acquisition des nouveaux studios et des nouveaux march\u00e9s.\n Identifier, tester et d\u00e9ployer de nouveaux canaux d\u2019acquisition.\n Conversion \n Mener des tests A/B sur les landing pages et le parcours de r\u00e9servation.\n Travailler avec les Op\u00e9rations pour transformer davantage de r\u00e9servations en patients.\n Mesure et automatisation \n \u00catre responsable du dispositif de tracking et d\u2019attribution, des tags aux conversions offline.\n Maintenir les tableaux de bord et rendre compte du co\u00fbt d\u2019acquisition, de la conversion et du chiffre d\u2019affaires par march\u00e9.\n Automatiser les t\u00e2ches r\u00e9p\u00e9titives gr\u00e2ce aux outils d\u2019IA.\n\nCe que l\u2019on cherche \n 4 \u00e0 6 ans d\u2019exp\u00e9rience op\u00e9rationnelle en acquisition payante, chez l\u2019annonceur ou en agence.\n Vous avez personnellement g\u00e9r\u00e9 des budgets d\u2019au moins 100 k\u20ac par mois, en \u00e9tant responsable des r\u00e9sultats.\n Une solide ma\u00eetrise de Meta Ads et Google Ads. Une exp\u00e9rience sur TikTok Ads est un plus.\n Vous avez men\u00e9 des campagnes multi-sites dans plusieurs pays et dans plus d\u2019une langue.\n Vous avez mis en place le tracking vous-m\u00eame, du tag management au server-side et aux conversions offline.\n L\u2019IA fait d\u00e9j\u00e0 partie de votre fa\u00e7on de travailler. Vous l\u2019utilisez pour analyser des donn\u00e9es, \u00e9crire des scripts et cr\u00e9er des automatisations, et vous pouvez nous montrer comment.\n Vous raisonnez en co\u00fbt d\u2019acquisition, en conversion et en marge, pas seulement en CPC ou en taux de clic.\n Anglais courant.\n Vous d\u00e9fendez vos d\u00e9cisions avec des chiffres.",
+   "salary": "EUR 40000-60000 yearly",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Health",
+    "size": 17,
+    "founded": 2021,
+    "contract_type": "full_time",
+    "experience": 4,
+    "language": "fr",
+    "remote_policy": "punctual",
+    "hq_country": "FR",
+    "company_website": "https://www.ray-studios.com/"
+   },
+   "sources": [
+    "Welcome to the Jungle"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 38.4,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (Paris, FR), JD silent on visa"
+   ],
+   "family": "Growth",
+   "extra_links": {},
+   "key": "bdd6a1e4493aba88"
+  },
+  {
+   "source": "a16z Jobs",
+   "title": "Product Strategy & Operations, Crypto S&O",
+   "company": "Stripe",
+   "url": "https://jobs.a16z.com/jobs/stripe/8421263--product-strategy-operations-crypto-s-o",
+   "location": "New York, NY",
+   "remote": false,
+   "posted_at": "2026-11-27T18:26:45+00:00",
+   "description": "Who we are \n About Stripe\u00a0 \n Stripe, LLC. is a financial infrastructure platform for businesses. Millions of companies - from the world\u2019s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career.\n What you\u2019ll do \n Responsibilities \n Partner closely with Product leadership to define the long-range vision, strategy, and priorities for the team.\n Lead or advise on mission-critical product and GTM strategy initiatives.\u00a0\n Help shape the product roadmap for the Crypto business through robust gathering of competitive intelligence and user insights.\n Partner with GTM leadership to drive GTM strategy and lead commercialization of key product launches.\n Partner with Finance to drive planning processes, including investment decisions, strategy updates, operational plans, and OKRs.\n Maintain a pulse on the financial health of the Crypto business, highlighting key metrics and trends to develop action plans and drive improvements.\n Oversee efficient running of the Crypto organization, creating the processes and conditions that enable the Crypto teams to do their best efficient work.\n Who you are \n Minimum requirements \n Must have a Bachelor's Degree or foreign equivalent degree in Business Administration, Finance, Economics, or a related field, plus five (5) years of post bachelor's progressive related work experience in Strategy & Operations, Product Strategy, Product Management or similar roles.\u00a0\n In the alternative, employer will accept a Master\u2019s degree or foreign equivalent degree in Business Administration, Finance, Economics, or a related field and three years of related work experience in Strategy & Operations, Product Strategy, Product Management or related roles.\n Must also have three (3) years of experience in each of the following:\n Querying data stores using SQL (Hubble);\n Data manipulation and advanced data modeling using advanced Excel/spreadsheets;\n Using data visualization tools including creating dashboards in Hubble to track KPIs and operational performance;\n Process mapping and improvements including designing workflows using Whimsical and Figma; and\n Software for planning, tracking, and managing project milestones using Jira.\n Salary: $161,637 - $238,700/yr.\u00a0\u00a0\n This salary range represents the base salary range for the role and any sales commissions/sales bonuses targets, if applicable, would be in addition to the base salary.\n 40 hrs/week\n 50% Telecommuting permitted.\n Multiple Positions Available.\u00a0\n Additional benefits for this role may include: equity, company bonus or sales commissions/bonuses; 401(k) plan; medical, dental, and vision benefits; and wellness stipends. NY88 \n #LI-DNI \n Explore what\u2019s next at Stripe .\n Apply for this role",
+   "salary": "",
+   "apply_url": "https://stripe.com/jobs/search?gh_jid=8421263",
+   "company_meta": {
+    "investors": "Andreessen Horowitz (a16z)",
+    "stage": "Series I",
+    "funding_stage": "Growth",
+    "size": "5K-10K",
+    "industry": "Fintech"
+   },
+   "sources": [
+    "a16z Jobs"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 36.6,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (New York, NY), JD silent on visa"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "eb7ca00a4443d113"
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "title": "Head of AI Transformation (Revenue & Go-To-Market)",
+   "company": "Formlabs",
+   "url": "https://www.welcometothejungle.com/en/companies/formlabs/jobs/head-of-ai-transformation-revenue-go-to-market_somerville_5jap3wyv",
+   "location": "Somerville, US",
+   "remote": null,
+   "posted_at": "2026-11-28T00:11:24+00:00",
+   "description": "Join Formlabs as the Head of AI Transformation, Revenue & Go-To-Market. In this hands-on role, you will lead the strategy and implementation of AI across our Sales, Services, and Go-To-Market teams. You will work closely with the Chief Revenue Officer, Marketing, Revenue Operations, and the Systems team to drive a multi-year AI transformation roadmap. Your responsibilities will include designing and deploying AI agents and workflows, equipping our sales team and global reseller network with AI tools, partnering with Marketing to apply AI to content creation and campaign targeting, and working with Customer Service and Technical Support to use AI for ticket triage and proactive customer health monitoring. You will also ensure our CRM and customer data are ready for AI, drive adoption and change management, measure outcomes, and set governance for responsible AI.\n\nAs the Head of AI Transformation, Revenue & Go-To-Market (GTM) at Formlabs, you will lead how our Sales, Services, and Go-To-Market teams use AI to find, win, grow, and keep customers. This is a hands-on role. You will set the strategy, and you will personally build, ship, and measure the workflows and agents that change how our commercial teams work every day\n You will partner closely with our Chief Revenue Officer, Marketing, Revenue Operations, and the Systems team, which enables every Formlabs team with enterprise applications, infrastructure, data, AI, and security\n Strategy & Roadmap: Define and drive a multi-year AI transformation roadmap for Revenue and GTM, prioritized by impact on pipeline, win rate, deal velocity, retention, and cost to serve. Explain it in business terms to the CRO, CFO, and company leadership\n Build & Ship: Personally design, prototype, and deploy AI agents and workflows across the funnel: account research and prospecting, lead scoring and routing, outbound personalization, call preparation and summaries, quoting, forecasting, renewal and expansion signals, and support deflection\n Sales & Channel Enablement: Equip our direct sales team and global reseller network with AI tools that help them understand customer applications, recommend the right printers and materials, and move faster from first conversation to purchase order\n Marketing & Growth: Partner with Marketing to apply AI to content creation and localization, campaign targeting, SEO and web experience, and ecommerce conversion\n Customer Success & Services: Work with Customer Service and Technical Support to use AI for ticket triage, knowledge management, and proactive customer health monitoring\n Data Foundation: Partner with Revenue Operations, Data Engineering, and Systems to make sure our CRM and customer data are clean, connected, and ready for AI. Make clear build/buy/partner decisions across the GTM tech stack\n Adoption & Change Management: Drive real usage, not just pilots. Train and coach teams, build a network of AI champions, and redesign processes and roles where AI changes the work\n Measurement: Set baselines and track outcomes for every initiative: hours saved, pipeline created, conversion lift, forecast accuracy, and ROI. Report progress to leadership on a regular cadence\n Governance & Responsible AI: With Legal, Security, and IT, set practical guardrails for data privacy, customer data, brand voice, and model use globally\n\nBusiness Acumen: You understand B2B sales motions (direct, inside sales, channel, and ecommerce), and can tie every initiative to a revenue or cost outcome\n Bachelor\u2019s degree or equivalent experience\n GTM Systems Depth: Strong working knowledge of CRM (Salesforce or similar), marketing automation, conversation intelligence, and how data flows across the funnel\n Hands-On Builder: You can build it yourself. Practical experience with LLMs, prompt and agent design, and workflow automation tools; you can prototype a working agent in days, not quarters\n Experience: 5+ years across Revenue Operations, Sales or Marketing Operations, GTM strategy, or GTM systems, including 2+ years leading AI, automation, or digital transformation programs for commercial teams\n Proven Results: A track record of taking AI or automation from pilot to wide adoption, with measurable impact on revenue, productivity, or customer experience\n Change Leadership: You know how to win over skeptical sellers and managers, and you measure adoption as rigorously as you measure output\n Communication: You translate technical options into clear business decisions for executives, and write clear plans, playbooks, and recommendations\n Even if you don\u2019t check every box, but see yourself contributing, please apply\n Experience in a hardware, manufacturing, or other technical B2B company with a global reseller channel\n Scripting or development skills (Python, SQL, APIs) and experience with tools such as Salesforce Agentforce, Gong, Clay, HubSpot, Zapier, n8n, or similar\n Experience operating across the US, Europe, and Asia Pacific, including EU data privacy requirements\n Background in sales, solutions engineering, or consulting before moving into operations or AI\n Passion for tech and/or 3D printing",
+   "salary": "USD 125000-200000 yearly",
+   "apply_url": "https://careers.formlabs.com/job/8401220/apply/?gh_jid=8401220",
+   "company_meta": {
+    "industry": "Software",
+    "size": 698,
+    "contract_type": "full_time",
+    "experience": 5,
+    "language": "en",
+    "remote_policy": "unknown",
+    "hq_country": "US",
+    "company_website": "https://formlabs.com/"
+   },
+   "sources": [
+    "Welcome to the Jungle"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 34.8,
+   "reasons": [
+    "junior band (2+ yrs)",
+    "abroad, visa unknown",
+    "abroad (Somerville, US), JD silent on visa"
+   ],
+   "family": "AI Ops",
+   "extra_links": {},
+   "key": "99da65ec8781b4b0"
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "title": "Director of Sales Strategy & Operations",
+   "company": "Ethos Life",
+   "url": "https://www.welcometothejungle.com/en/companies/ethos-life/jobs/director-of-sales-strategy-operations_new-york_uzbxifa3",
+   "location": "New York, US",
+   "remote": true,
+   "posted_at": "2026-11-28T00:10:09+00:00",
+   "description": "Join Ethos, a fast-growing insurtech startup, as the Director of Sales Strategy & Operations. In this role, you will own one of our four Consumer product families end-to-end, influence the operations of the other three, and drive the revenue engine. You will build and mentor a small team of Revenue Operations Analysts, optimize processes and system configuration, and partner with Sales Managers and Directors. Additionally, you will own the marketing-to-sales funnel process, monitor system health, and design and analyze experiments to improve the sales motion.\n\nThis role owns one of our four Consumer product families end-to-end and sets the standard other RevOps team members build toward\n Beyond your own product family, you participate meaningfully in and influence the operations of the other three, and you\u2019re expected to take the lead on daily operations across the broader business unit during certain operating windows as needed - coverage, launches, escalations, or other moments where the business needs a single owner across all four families\n Your job is to keep the revenue engine running correctly, interpret the data, and continuously evolve the sales motion - with a 6+ month horizon, not just the current quarter\n You translate quantitative and qualitative signal into recommendations that shape decisions at the channel and company level, while independently driving the longer-term projects behind rapid revenue growth and scalability. That takes the judgment to know what should change, the rigor to get it built and adopted at scale, and the ability to influence - not just execute - the strategy that governs your area\n Own the sales motion end-to-end for your assigned product family: document the motion at the business-logic level, define pipeline stage definitions, specify what happens on key events, and maintain outreach targets, call cadences, and follow-up sequences\n Participate meaningfully in and influence the sales motion of the other three product families, and take the lead on daily operations across the broader business unit during certain operating windows as needed\n Build, coach, and mentor a small team of Revenue Operations Analysts within your first several months on the job - delegate meaningfully and use them as leverage to extend your reach\n Proactively monitor and maintain high levels of data quality, accuracy, and process consistency across Revenue Operations; catch and resolve system errors before they impact reporting or revenue\n Develop, implement, and maintain standard operating procedures for Salesforce and other systems, built with a 6+ month scaling horizon in mind\n Continuously optimize processes and system configuration to improve the efficiency and effectiveness of our sales programs across multiple business lines at once\n Partner with Sales Managers and Directors as a peer - you own the motion design, documentation, and system changes for your product family, and meaningfully influence them for the other three. Coordinate changes across multiple Sales Managers simultaneously to ensure adoption\n Drive end-to-end initiatives aligned with the quarterly strategic goals of the Revenue Org, and increasingly inform those goals - coordinate cross-functionally with direct visibility to VPs\n Own the narrative for your product family\u2019s weekly performance deck, and contribute meaningfully to the broader business unit\u2019s view: key metrics, trend commentary, and forward-looking implications, presented in a form senior leadership can act on directly\n Own creation of analytical models - not just reports - that forecast capacity and conversion through the funnel for your product family, with visibility into how the other three are trending\n Drive data cleanliness initiatives and support reporting needs for Executive and GTM teams, including monthly revenue dashboards and Quarterly Business Reviews\n Serve as the primary point of contact for data requests from Sales Managers and the Director/VP layer - fulfill directly or route to Analytics with a clear written requirement\n Lead the quarterly OKR and goal-setting process for your product family; meaningfully influence the OKRs of the other three and how they roll up to the broader Revenue Org\u2019s goals\n Turn quantitative analysis and qualitative feedback into recommendations that inform decisions at the business-unit or company level, not just process-level fixes\n Own - end to end - the marketing-to-sales funnel process, data, systems, and workflows for your product family, and meaningfully influence how the other three run theirs\n Own cross-team shared infrastructure for the Consumer Sales system stack, including Salesforce and other tools, while continuously evaluating what\u2019s next for the business unit as a whole\n For systems you have direct access to: write a clear PRD, implement the change - including workflows that require logic or automation (e.g., Apex) - audit the output, and validate it\u2019s working\n For systems you don\u2019t have direct access to: write a clear PRD, coordinate with the appropriate technical partner, and track larger, more complex initiatives to completion\n Monitor system health across the business unit\u2019s shared infrastructure; resolve data errors and workflow breaks quickly with a documented root cause and a prevention plan that holds up over multiple quarters\n Design, run, and analyze experiments that test improvements to the sales motion - outreach cadence, scripting and SMS tests, lead routing based on conversion patterns - coordinated as a testing roadmap across business lines rather than one line at a time\n Proactively bring iteration ideas to Directors and VPs, and partner cross-functionally with Product, Finance, and Marketing to bring new experiments to life at business-unit scale\n Own a documented experiment and iteration trail for the business unit, forecasting how KPIs should move based on historical data and trend lines\n Define the enablement standard for the team: produce training documentation for any new motion, system change, or process update, and mentor other RevOps team members on how to do the same\n Deliver materials to multiple Sales Managers in a format that lets them educate their agents and hold them accountable for adoption\n Keep documentation clear, current, and actionable, and model the bar you expect from others on the team\n Benefits\n Comprehensive benefits packages: Awesome medical dental, vision and as applicable insurance coverage and retirement plans (in the US we offer a 401(k) plan).\n Company Equity: We want you to feel and act like an owner.\n Rest, relax & recharge: We encourage our employees to take time off, in addition to our fully paid global company holiday schedule. When you need time away from work, we have paid and flex time options based on your role and location, and additional paid leave programs.\n Generous leave programs: As well as offering a wide array of leave programs, new parents can take leave with 100% wage replacement. Our healthcare plans offer coverage on family planning and fertility.\n\nEthos is looking for a highly driven, strategic operator to join the Revenue Operations team for our B2C go-to-market teams\n Highly preferred: Salesforce system admin experience; experience configuring and using sales technologies (CRM, telephony tools, dialer platforms, etc.), including building workflows that require logic or automation\n 10+ years of overall experience, preferably in Revenue/Sales Operations, P&L, Ops & Strategy, or related fields\n Must have: 2+ years of direct experience in revenue/sales operations with decision-making authority over daily activities\n Ready to build, coach, and manage a small team of analysts shortly after joining\n High standards of accuracy and strong attention to detail \u2014 you get things right, and you hold others to that same bar\n Demonstrated ability to own a product line end-to-end without a playbook, while meaningfully influencing adjacent lines you don\u2019t directly own\n Proficient in analytical tools including Excel and SQL; demonstrated ability to build forecasting or capacity models, not just descriptive reports\n Comfort with ambiguity at the business-unit level, a positive attitude, and a drive to manage projects to completion in a fast-moving startup environment\n Strong project management discipline: can independently drive cross-functional work to completion across a 6+ month horizon without continuous check-ins\n Demonstrated experience in high-growth, ambiguous startup environments; B2C/D2C experience preferred\n Exceptional written and oral communication skills; able to write clearly for diverse audiences, and comfortable presenting directly to senior leadership\n Don\u2019t meet every single requirement? If you\u2019re excited about this role but your past experience doesn\u2019t align perfectly with every qualification in the job description, we encourage you to apply anyway",
+   "salary": "USD 162000-287000 yearly",
+   "apply_url": "https://job-boards.greenhouse.io/ethoslife/jobs/8922155002",
+   "company_meta": {
+    "industry": "Finance",
+    "size": 880,
+    "contract_type": "full_time",
+    "experience": 7,
+    "language": "en",
+    "remote_policy": "fulltime",
+    "hq_country": "US",
+    "company_website": "https://www.ethoslife.com"
+   },
+   "sources": [
+    "Welcome to the Jungle"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 34.6,
+   "reasons": [
+    "sales/BD-led role",
+    "junior band (2+ yrs)",
+    "abroad, visa unknown",
+    "abroad (New York, US), JD silent on visa"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "0a6e2ebeec80f288"
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "title": "Senior Manager of Employee Experience Strategy & Operations",
+   "company": "ServiceNow",
+   "url": "https://www.welcometothejungle.com/en/companies/servicenow/jobs/senior-manager-of-employee-experience-strategy-operations_mountain-view-ca_p2gd62hr",
+   "location": "Mountain View, CA, US",
+   "remote": null,
+   "posted_at": "2026-11-28T00:18:58+00:00",
+   "description": "Join ServiceNow's Employee Experience Group as a Senior Manager of Employee Experience Strategy & Operations. In this role, you will drive the strategy and operations for customer implementation and adoption of our product. You will partner closely with Customer Success, Product, Partner, and Sales teams to ensure we meet customer demand at scale. Your success will be measured by clarity on post-sales priorities, identification of cross-functional gaps, prioritization of needs, and a shared view of post-sales health among BU executives.\n\nServiceNow\u2019s Employee Experience Group is transforming employee productivity for the agentic era with a world-class operating system that connects across every system, app, and agent \u2013 so employees can find anything, get work done, and build the tools that unblock their next project on a governed platform. The business is now in hyper-growth and represents one of the most exciting growth environments in enterprise AI\n As a result, ensuring every customer fully implements and adopts our product is a top business priority. In this role, you\u2019ll drive the strategy and operations for that outcome, partnering closely with Customer Success, Product, Partner, and Sales teams to ensure we meet customer demand at scale\n Partner with Customer Success and Product to build the processes and infrastructure that get customers live predictably \u2013 the handoff from sales, scoping, sequencing, data. You\u2019ll bring the operating rigor that helps these teams scale, and the initiative to close gaps as you find them\n Work alongside Product, CS, and Partners to build a shared view of the metrics that matter after deal close (time-to-live, engaged usage, and consumption) and help identify the levers that move them\n Surface the bottlenecks between demand and delivery \u2014 whether that\u2019s technical needs, capacity limits, or process breaks \u2014 and help unblock them by framing the trade-offs clearly and driving them to a choice with the right manager\n Build and manage the forums that give BU executives a shared view of delivery health and produce choices rather than status updates\n Guide the cross-functional review for BU and executive executives to understand how we\u2019re meeting customer demand, with a supportable point of view on what the data is telling us\n What success looks like in 6 months\n Clarity on the top post-sales / implementation priorities for the business \u2013 with coordination across Product, CS, Partner, and Sales teams to drive them\n Cross-functional gaps from sales to go-live identified and documented with a clear resolution plan\n Product, CS, and Partner needs prioritized/sequenced, with dependencies surfaced early enough to act on\n BU executives operating from one shared view of post-sales health, and spending their time on the two or three choices that actually move it\n Benefits\n Generous family leave\n Matched donations\n Annual learning stipends\n Flexible PTO\n Competitive retirement plan\n Paid volunteer time\n\nStartup exposure or comparable muscle \u2014 comfort operating quickly with incomplete information\n Operating experience inside a large technology company, ideally enterprise software/AI\n ~8 years of experience, including top-tier management consulting; MBA preferred\n Executive presence and the ability to work on your own with VP-level executives, including the judgment to push back when it matters\n Experience in GTM strategy, post-sales, implementation, customer success, and/or product \u2014 or comparable experience building operating processes from scratch\n Strong commercial instincts and fluency with data: you can build the model, find the insight, and support the conclusion",
+   "salary": "USD 165500-289600 yearly",
+   "apply_url": "https://jobs.smartrecruiters.com/ServiceNow/744000162798067-senior-manager-employee-experience-strategy-operations-",
+   "company_meta": {
+    "industry": "Software",
+    "size": 25000,
+    "contract_type": "full_time",
+    "experience": 5,
+    "language": "en",
+    "remote_policy": "unknown",
+    "hq_country": "US",
+    "company_website": "https://www.servicenow.co.uk/"
+   },
+   "sources": [
+    "Welcome to the Jungle"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 31.9,
+   "reasons": [
+    "manager-level title",
+    "abroad, visa unknown",
+    "abroad (Mountain View, CA, US), JD silent on visa"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "484ad51eea5b6724"
+  },
+  {
+   "source": "Startup Gallery",
+   "title": "Field Operations Manager",
+   "company": "Humanoid",
+   "url": "https://jobs.ashbyhq.com/humanoid/45992ce5-981f-4641-a626-59933e80768b",
+   "location": "Germany",
+   "remote": null,
+   "posted_at": "2026-11-26T00:00:00+00:00",
+   "description": "Here at Humanoid, we believe in a future where robots amplify human potential. That\u2019s why we\u2019ve set out on a mission to build the world\u2019s most capable, commercially-scalable, and safe humanoid robots. We\u2019re bringing that mission to life with HMND\u201101 - our rapidly developed humanoid platform being deployed in real industrial environments - and we\u2019re growing the team to take it even further.\n About the Role\n We are seeking an EU Field Operations Manager to lead field operations of our humanoid robot solutions at customer facilities across Europe. The role involves managing a field operations team, including planning and resourcing across sites. This position requires leadership, technical expertise, sound judgement under pressure, and a customer-centric approach.\nWillingness to travel frequently between customer sites across Europe, with occasional visits to our London HQ.\n Up to 80% at peak times\n Remaining work can be done from home or at a local Humanoid office of your choice\n Unrestricted right to work and live in the European Union.\n Able to occasionally support robot operations during early shifts (starting at 05:00) or late shifts (finishing at 22:00), Central European time.\n What You'll Do \n Manage the field operations teams in Europe, line manage team leads, including 1:1s, performance, mentoring and coaching.\n Allocate and schedule team and shift cover across customer sites, and manage overall field operations demand with recruitment teams across Europe.\n Manage the onboarding and training of Field Operations Team Leads in our offices and Field Operations Associates on site.\n Ensure teams have the tools, equipment, spare parts, and support they need on site, escalating where required.\n Drive continuous improvement implementation during live operations across customer sites, working closely with deployment, engineering and service teams.\n Support deployment engineers through commissioning and shift ramp-up on pilot projects.\n Take over day-to-day robot operations from the deployment team once a site reaches stable operation after commissioning, and lead them into commercial operations.\n Monitor and report availability, robot performance and reliability against the targets agreed with each customer, with stakeholders across the company and senior customer stakeholders.\n Oversee the use of standard operating procedures (SOPs) across customer sites and feed learnings from field issues back to the deployment team.\n Oversee the response to production incidents in cooperation with deployment, service and engineering teams, escalating where required.\n Oversee compliance with customer and company site safety rules across all customer sites.\n Prioritise operational data and customer feedback for engineering and product teams; implement improvements to field operations efficiency.\n Act as the primary operational contact for customer site managers once sites reach stable operation.\n What We're Looking For \n Bachelor's degree in Engineering (Mechanical, Electrical, Robotics, Mechatronics, or a related field) or equivalent technical qualification.\n 5+ years of experience in industrial automation, robotics, logistics, or automotive operations.\n Experience managing a team of team leads or supervisors in demanding operational environments.\n Experience running multi-shift operations across more than one site.\n Technical understanding of mechanical, electrical, and networking systems, with hands-on experience in troubleshooting, assembly, test or maintenance.\n Track record of overseeing the resolution of customer-facing technical issues, on site under pressure.\n Experience using operational data to measure performance against targets and drive continuous improvements.\n Experience managing customer stakeholders on-site.\n Business-fluent English.\n Preferred Qualifications \n Prior experience in warehouse/logistics automation, industrial robotics, or humanoid robotics deployment.\n Working knowledge of a relevant local language (e.g. German).\n Experience managing teams that include agency or contract staff.\n Experience working to service level agreements (SLAs) for uptime and availability.\n Health and safety qualification for industrial environments (e.g. NEBOSH, IOSH, or equivalent).\n Experience with lean or continuous improvement methods.\n Experience with commissioning, acceptance testing, or software validation.\n Valid Class B (or equivalent) driver's licence.",
+   "salary": "",
+   "apply_url": "https://jobs.ashbyhq.com/humanoid/45992ce5-981f-4641-a626-59933e80768b/application",
+   "company_meta": {
+    "funding": "$152M",
+    "industry": "Robotics",
+    "founded": "2024",
+    "website": "https://thehumanoid.ai/",
+    "tagline": "Advanced humanoids for industrial use.",
+    "gallery_url": "https://startups.gallery/companies/humanoid",
+    "department": "Product",
+    "employment_type": "FullTime",
+    "ats": "ashby"
+   },
+   "sources": [
+    "Startup Gallery"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 25.4,
+   "reasons": [
+    "manager-level title",
+    "abroad, visa unknown",
+    "abroad (Germany), JD silent on visa"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "3cd2ef2e91c6835b"
+  }
+ ],
+ "rejects": {
+  "comp_below_floor": [
+   "Business Head @ Drishti Lifesaving [\u20b97-14 LPA]",
+   "Business Head - Garment & Riding Gear Division (Helmet Industry) @ Team Recruiters [\u20b912-18 LPA]",
+   "Area Business Head- Direct channel @ Skywings Advisors [\u20b910-12 LPA]",
+   "General Manager @ Suchirindia Constructions [\u20b910-12 LPA]",
+   "General Manager Cinema @ INOX [\u20b98-11 LPA]",
+   "General Manager - Operation @ SRM Institute of Science and Technology [\u20b950,000-1.25 LPA]",
+   "General Manager Sales @ Inframantra [\u20b912-18 LPA]",
+   "General Manager Sales @ Premsons Motor Udyog [\u20b96-11 LPA]",
+   "General Manager (Sales & Business Development) @ Aaxis Nano Technologies [\u20b98.5-18.5 LPA]",
+   "Deputy General Manager Marketing @ Unicorn Petroleum Industries [\u20b99-18 LPA]",
+   "FC Operations Manager @ DMart [\u20b99-13 LPA]",
+   "Head Operations @ Think People Solutions [\u20b98-18 LPA]",
+   "Head Operations @ Jacob Marciline Johnson [\u20b96-8.4 LPA]",
+   "Head Operations @ Surana Equity [\u20b98-12 LPA]",
+   "Circle Head Operations @ Pratap Technocrats [\u20b912-15 LPA]",
+   "Operations Manager @ Flipkart [\u20b915-20 LPA]"
+  ],
+  "wrong_role": [
+   "Sales / Business Head - IT Staffing & Recruitment @ Consultbae",
+   "Business Development Head - B2B Partnership - Healthcare & Wellness @ Anantam Hr Surat",
+   "Sales / Business Head - IT Staffing & Recruitment @ Consultbae",
+   "Sales / Business Head - IT Staffing & Recruitment @ Consultbae",
+   "Sales / Business Head - IT Staffing & Recruitment @ Consultbae",
+   "Sales / Business Head - IT Staffing & Recruitment @ Consultbae",
+   "Sales / Business Head - IT Staffing & Recruitment @ Consultbae",
+   "Sales / Business Head - IT Staffing & Recruitment @ Consultbae",
+   "Sales / Business Head - IT Staffing & Recruitment @ Consultbae",
+   "Sales / Business Head - IT Staffing & Recruitment @ Consultbae",
+   "Sales / Business Head - IT Staffing & Recruitment @ Consultbae",
+   "Sales / Business Head - IT Staffing & Recruitment @ Consultbae",
+   "Sales / Business Head - IT Staffing & Recruitment @ Consultbae",
+   "Sales / Business Head - IT Staffing & Recruitment @ Consultbae",
+   "Sales / Business Head - IT Staffing & Recruitment @ Consultbae",
+   "Branch Head Business Development @ First Resource",
+   "Sr.Business Development Head @ Maxina Infra",
+   "Business Development Manager - Wallet, Payments and Commerce @ Apple",
+   "Business Development Manager @ Careernet",
+   "Business Unit Finance Shared Services Head (US Property Accounting) @ Perfect Placers",
+   "Business Development Manager @ Apple",
+   "Business Development Manager @ HCLTech",
+   "Business / Sales Head - IT Staffing & Recruitment | Gurgaon @ Consultbae",
+   "Category Planning and Activation Manager @ Bajaj Electricals",
+   "Category & Brand Planner @ Capgemini",
+   "Senior Manager - Vulnerability Management Services - Workstation @ Pepsico",
+   "Senior Manager, App Dev & Support Services @ Conduent",
+   "Senior Manager, Accounting Services @ Conduent",
+   "Senior Manager, App Dev & Support Services @ Conduent",
+   "Manager Category Procurement @ Hersheys",
+   "Area Manager - Payments - E - Commerce/Senior Area Manager @ Bajaj Finance",
+   "Senior Manager, Project Pursuit @ Emerson",
+   "Senior Manager, Project Pursuit @ Emerson",
+   "Senior Manager \u2013 Client Servicing @ TP",
+   "Senior Manager-Part Sales Service Network @ Tata Motors",
+   "HR Services Sr. Manager @ Syngenta",
+   "S&C - GN - SC&E - S&P - Procurement Transformation - Manager @ Accenture",
+   "Manager - Services @ Schneider Electric",
+   "Senior Manager @ Schneider Electric",
+   "Senior Manager -R&D @ Schneider Electric",
+   "Senior Manager @ EY",
+   "Senior Manager @ EY",
+   "Senior Manager - Litigation @ Cipla",
+   "Fleet Operation - Senior Manager - Mumbai @ Delhivery",
+   "Manager Category Support @ Lowe's",
+   "Campaign Management Assoc Manager @ Accenture",
+   "Campaign Management Manager @ Accenture",
+   "Product Manager @ Allegis Group",
+   "Manager Indirect Sourcing ( Admin services) @ Tata Electronics (TEPL)",
+   "Customer Success Manager, Manager @ Salesforce",
+   "I&P GN - Finance - Manager - Corporate Finance & Resilience @ Accenture",
+   "Product Manager @ Alkem MedTech Pvt. Ltd",
+   "Deputy General Manager - Allied Sales Retail Network @ Tata Motors",
+   "General Manager Operations - Environment (Spent Acid Treatment Plant) @ Novel Spent Acid Management",
+   "Assistant General Manager - Warehouse Operation & Coordination @ Shanti Gd Ispat And Power",
+   "Deputy General Manager - Corporate Legal @ Tata Communications",
+   "General Manager - Design @ Livspace",
+   "Senior Manager/Assistant General Manager - B2B Marketplace @ 4th Orbit Business Solutions",
+   "General Manager - Finance @ Micro Labs",
+   "Deputy General Manager Treasury @ Symbiosis Management Consultants",
+   "Deputy General Manager Maintenance @ Atul Engineering Udyog",
+   "Assistant General Manager - Inverter Specialist Gurgaon @ Renew",
+   "Assistant General Manager @ Adyar Ananda Bhavan Sweets India",
+   "Executive Assistant To General Manager @ CBA Cross Border Associates",
+   "Assistant General Manager - Finance - Real Estate @ Raveshia Realtors",
+   "Business Ops Specialist @ Accenture",
+   "Senior Business Operations Analyst @ Conduent",
+   "Delivery Operations Associate Manager @ Accenture",
+   "Manager, IT Operations @ Conduent",
+   "Delivery Operations Associate Manager @ Accenture",
+   "Sr. Manager Maintenance Operations Supervision @ Schneider Electric",
+   "Professor - Business ? Operations & Supply Chain @ Gandhi Institute of Technology and Management (GITAM)",
+   "Visiting Professor - Business ? Operations & Supply Chain @ Gandhi Institute of Technology and Management (GITAM)",
+   "Luxury Retail Manager Operations Head / Unit Head /Store Director @ GR Recruitments",
+   "Delivery Operations Associate Manager @ Accenture",
+   "Delivery Operations Associate Manager @ Accenture",
+   "Manager - Banking Operations @ Zetwerk",
+   "Manager - Cyber Defence Operations @ Hitachi Digital",
+   "IT Operations Manager @ Chegg",
+   "Walk-in || E2E Planning-Team / Operation Manager @ Capgemini",
+   "HR & Business operations Officer @ Kefilo",
+   "Infosys BPM Hiring for- Operation Manager - Bangalore @ Infosys BPM",
+   "Senior Manager Channel Programs & Operations @ Akamai",
+   "Human Resource Operations Manager @ Kalpataru International",
+   "Delivery Operations Associate Manager - INC @ Accenture",
+   "Delivery Operations Associate Manager @ Accenture",
+   "Solar Head @ Shanti Gd Ispat And Power",
+   "Head of RevOps @ Think People Solutions",
+   "IVF head @ Space Consultant",
+   "Head PreClinical- Animal Pharmacology & Toxicology @ Venus Remedies (VRL)",
+   "AVP- Operations Strategy @ The House of Abhinandan Lodha",
+   "Manager - Health, Safety & Environment (HSE) @ Shapoorji Pallonji Group",
+   "Costing Lead - Capex @ Tata Electronics (TEPL)",
+   "BESS Lead @ AECOM",
+   "MLE/MLOps consultant @ Infosys",
+   "Senior Designer Mechanical - Wastewater/Water @ AECOM",
+   "IT & Information Security Manager @ Acuver Consulting",
+   "Anaplan Model Builder @ FNZ Group",
+   "MongoDB DBA - 5+ YoE - Dubai (Onsite) @ Clover Infotech",
+   "Technical Service Lead_Films PVC/PE/PVdC film and Aluminium Foils @ ACG",
+   "Lead  Operational Excellence ACG Capsules Dahanu @ ACG-Associated Capsules Private Limited",
+   "Anaplan Model Builder L3/L2 @ Deloitte Shared Services India",
+   "Regional Sales Manager - 3Pl Logistic @ V-Trans group",
+   "Branch Manager @ Jana Small Finance Bank",
+   "Sr Data Scientist @ F5",
+   "Lead - Administrative Assistant @ CME Group",
+   "Lead - Tech Transformation/Senior Lead - Tech Transformation @ Bajaj Finance",
+   "Senior Domain Manager Cloud @ Bajaj Finance",
+   "Senior Delivery Manager - Enterprise Network @ Bajaj Finance",
+   "Tech Transformation Manager @ Bajaj Finance",
+   "Unit Manager - Tech Transformation/Senior Unit Manager @ Bajaj Finance",
+   "Engineering Manager - BIGIP Next For Kubernetes @ F5",
+   "R&D Principal Technologist @ Aveva",
+   "Connect Account Manager @ Aveva",
+   "Senior Product Manager - Oracle RMCS @ Equinix",
+   "Application Architect - Java @ Deloitte US-India Offices",
+   "Python Developer Lead @ Techstar Group",
+   "Maintenance Engineer @ ExxonMobil",
+   "Ops Tech Engineer @ ExxonMobil",
+   "Welfare Officer @ Ather Energy",
+   "Technology and Digital Transformation @ Yes Bank",
+   "Lead-Staff Data Engineer | Hybrid | Chennai & Pune @ Hiresquad",
+   "Sr. Project Manager @ Highlevel Llc",
+   "Strategy & Digital Growth (MD's Office) | Bhopal @ WOW Softech",
+   "Operations Head @ Hindco Recruitment Consultants",
+   "Operations Head @ Hindco Recruitment Consultants",
+   "Operations Head @ Hindco Recruitment Consultants",
+   "Operations Head @ Hindco Recruitment Consultants",
+   "Operations Head @ Hindco Recruitment Consultants",
+   "Operations Head @ Hindco Recruitment Consultants",
+   "Operations Head @ Hindco Recruitment Consultants",
+   "Operations Head @ Hindco Recruitment Consultants",
+   "Operations Head @ Hindco Recruitment Consultants",
+   "Operations Head @ Hindco Recruitment Consultants",
+   "Operations Head @ Hindco Recruitment Consultants",
+   "Operations Head @ Hindco Recruitment Consultants",
+   "Operations Head @ Hindco Recruitment Consultants",
+   "Operations Head @ Hindco Recruitment Consultants",
+   "Operations Head @ Hindco Recruitment Consultants",
+   "Operations Head  (PPC) @ Infinity Exists",
+   "Head Security - Operations @ Stanza Living",
+   "Manager - GL Ops @ Bajaj Finance",
+   "Insights Operations/ Vendor & Capability Manager @ Capgemini",
+   "Manager - Cybersecurity Operations @ Tata Communications",
+   "Walk-in Drive Hiring Branch Operations Head For Gurgaon @ Axis Bank",
+   "Head D2C @ Arihant Hr Consultancy",
+   "Head D2C E-commerce & Digital Growth @ Ageless Digital Technologies",
+   "Associate Director - Client Acquisition & Growth @ Ascentiacore Consulting",
+   "Senior Sales Specialist - Franchise Growth @ Institute Of Quantum Marketing",
+   "Growth Strategy Lead @ Wormos",
+   "D2C Growth Manager @ The Earth Store",
+   "Growth Demand Manager @ ARISE TECHGLOBAL PRIVATE LIMITED",
+   "Growth Demand Manager @ ARISE TECHGLOBAL PRIVATE LIMITED",
+   "Associate Growth Account Manager, SME & Growth, ANZ @ Airwallex",
+   "Growth Strategist @ BBP India",
+   "Marketing Manager - Healthcare Growth (Physician Relations & Patient A @ CARDIAC CITI",
+   "Sales Team Lead @ Mumbai /Bangalore/ Pune/ Hyderabad @ Home Bazaar Services",
+   "Senior Sales Manager @ Yashaswi Group",
+   "Divisional Manager Car Loans @ Mahindra Finance",
+   "Marketing Manager-Cherthala-For a Reputed Manufacturing Co. @ Populux HR",
+   "Leasing Manager @ Mahindra Finance",
+   "Senior ETL QA Analyst @ Intercontinental Exchange (ICE)",
+   "Principal Analyst (Data Scientist) @ Factspan Analytics",
+   "Lead - Business Analyst @ Golden Opportunities",
+   "Environment Advocacy Communications Consultant @ AECOM",
+   "Structural Engineer V @ AECOM",
+   "Senior Manager, Accounting @ Mongodb",
+   "Senior Technical Account Manager @ Red Hat",
+   "Cloud Automation Professional @ Capgemini",
+   "Business Analyst - Investment banking-Q3 @ Infosys",
+   "Senior Business Analyst Trade Surveillance and Compliance @ FIS",
+   "Aws Devops Engineer @ Fractal Analytics",
+   "Key Accounts Manager @ M Tek Engineers",
+   "Financial Control Accountant @ FNZ Group",
+   "BI-AAEEF - Data Scientist (Classical ML + CV) - Hybrid - Bangalore @ Bounteous",
+   "Technical Lead Product Manager @ UKG",
+   "Manager - HR AI Transformation & Business Partnering @ Tavant",
+   "Change Management Lead - AI & Digital Transformation @ Hitachi Energy",
+   "Lead AI Process Transformation Engineer @ Kenan Management Consultants",
+   "Manager - Digital Transformation, IT & AI @ The Bhor Chemicals And Plastics",
+   "Process Excellence/Transformation -  Consultant/Manger/Senior Manger @ Placewell",
+   "Enterprise AI - Platform Engineering @ Skillventory",
+   "Manager AI, Technology & Digital Transformation @ Siddh Multispecialty Hospital",
+   "Full Stack Engineer @ Accenture",
+   "Generative AI Consultant @ Infosys",
+   "Snowflake Solution Architect @ Marlabs",
+   "TM1 Solution Architect @ Marlabs",
+   "Product Marketing @ Newgen",
+   "Gen AI Architect @ Infosys",
+   "Senior Business Analyst @ Prodapt Solutions",
+   "Customer Service Executive - Platform Planning & Network Design @ Tata Communications",
+   "Lead Software Engineer - Observability, Python, MongoDB, AI Framework @ Wells Fargo",
+   "Automation Lead - Infrastructure, Python & AI Automation @ Capgemini",
+   "R&D Packaging Engineer @ Pepsico",
+   "Director, Accounting Services @ Conduent",
+   "Business Transformation Consultant-Application Automation @ IBM",
+   "Business Transformation Consultant-Finance Analytics @ IBM",
+   "LLM Model Developer @ Accenture",
+   "LLM Model Developer @ Accenture",
+   "Marketing Transformation Practitioner @ Accenture"
+  ],
+  "location_blocked": [
+   "Category Manager @ Arkay Investments [Zambia] -> overseas listing on Naukri (agent spam pattern)",
+   "Country Manager @ BDHRS TALENT 4.0 PRIVATE LIMITED [Mozambique] -> overseas listing on Naukri (agent spam pattern)",
+   "Program Operations Manager @ Saronic [Austin, TX / Austin, Texas, United States / Arlington, VA / Arlington, Virginia, United States] -> JD blocks: t residents (a.k.a. green card holders), and (3) c"
+  ],
+  "too_junior": [
+   "Business Operations @ Stripe (2+ yrs)",
+   "Training Lead, AV Field Operations @ Lyft (3+ yrs)",
+   "Teleoperations Operations Manager @ Mind Robotics (4+ yrs)"
+  ]
+ }
+}
