@@ -1,0 +1,171 @@
+{
+ "runlog": {
+  "date": "2026-11-30",
+  "ran_at": "2026-11-30T08:48:07.438546+00:00",
+  "stats": {
+   "fetched": 51,
+   "location_blocked": 1,
+   "wrong_role": 45,
+   "too_junior": 1,
+   "cross_portal_dupes": 0,
+   "already_sent": 4,
+   "ai_reviewed": 0,
+   "today": 0,
+   "backlog": 0
+  },
+  "sources": [
+   {
+    "source": "hiring_cafe",
+    "fetched": 0,
+    "error": "ApifyError: memo23/apify-hiring-cafe-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor r",
+    "secs": 0
+   },
+   {
+    "source": "naukri",
+    "fetched": 0,
+    "error": "ApifyError: valig/naukri-jobs-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor runs. Pl",
+    "secs": 0
+   },
+   {
+    "source": "iimjobs",
+    "fetched": 0,
+    "error": "ApifyError: data_daemon/iimjobs-jobs-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor r",
+    "secs": 0
+   },
+   {
+    "source": "instahyre",
+    "fetched": 0,
+    "error": "ApifyError: getascraper/instahyre-jobs-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor",
+    "secs": 0
+   },
+   {
+    "source": "wellfound",
+    "fetched": 1,
+    "error": "",
+    "secs": 41
+   },
+   {
+    "source": "builtin",
+    "fetched": 0,
+    "error": "ApifyError: solidcode/builtin-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor runs. Pl",
+    "secs": 0
+   },
+   {
+    "source": "wttj",
+    "fetched": 10,
+    "error": "",
+    "secs": 74
+   },
+   {
+    "source": "yc",
+    "fetched": 3,
+    "error": "",
+    "secs": 20
+   },
+   {
+    "source": "a16z",
+    "fetched": 26,
+    "error": "",
+    "secs": 22
+   },
+   {
+    "source": "remotive",
+    "fetched": 0,
+    "error": "",
+    "secs": 0
+   },
+   {
+    "source": "startup_jobs",
+    "fetched": 0,
+    "error": "RuntimeError: startup_jobs: all actor runs failed: shahidirfan/Startup-Jobs-Scraper: run tC4VGbZiMKCKm695C ended FAILED | shahidirfan/Startup-Jobs-Scraper: run Lk1pWNBMFBvBWolY4 ended FAILED | shahidirfan/Startup-J",
+    "secs": 21
+   },
+   {
+    "source": "ventureloop",
+    "fetched": 0,
+    "error": "RuntimeError: ventureloop: every request failed",
+    "secs": 16
+   },
+   {
+    "source": "startups_gallery",
+    "fetched": 9,
+    "error": "",
+    "secs": 6
+   },
+   {
+    "source": "thehub",
+    "fetched": 2,
+    "error": "",
+    "secs": 69
+   }
+  ],
+  "apify_usd": 0.04,
+  "apify_by_actor": {
+   "shahidirfan/Startup-Jobs-Scraper": 0.0004,
+   "clearpath/welcome-to-the-jungle-jobs-api": 0.0301,
+   "memo23/wellfound-jobs-scraper": 0.01
+  },
+  "ai_tokens": {
+   "in": 0,
+   "out": 0,
+   "calls": 0
+  }
+ },
+ "today": [],
+ "backlog": [],
+ "rejects": {
+  "location_blocked": [
+   "Chief of Staff @ Careful Security [Burbank | Remote (United States)] -> remote fenced to a non-India region"
+  ],
+  "wrong_role": [
+   "Head of Product (Platform, Growth & Spend Management) @ Jeeves",
+   "Head of Product (Platform, Growth & Spend Management) @ Jeeves",
+   "Senior AI Transformation Engineer @ Roku",
+   "Senior AI Transformation Engineer @ Roku",
+   "Senior AI Transformation Engineer @ Roku",
+   "Program Manager (Operations and Member Experience, Strategic Operations and Transformation Office) @ Chime",
+   "Stagiaire Charg\u00e9 de Projet de Transformation (F/H) @ Carrefour",
+   "Head of Finance @ SigNoz",
+   "Sr Product Manager - IC @ SigNoz",
+   "Account Executive @ Lance",
+   "Workplace Operations Associate @ EliseAI",
+   "Investor Operations Associate @ Point",
+   "Director of Product Marketing, Models and Research @ Mistral",
+   "Growth generalist @ Slingshot AI",
+   "Fulfillment Operations Associate (On-site, Amsterdam Warehouse) @ Deel",
+   "Director, Talent Network - Private Equity and Private Credit @ Carta",
+   "Company Operations Lead @ ElevenLabs",
+   "Vendor Procurement Manager @ Flexport",
+   "Intern, Supply Chain Management (Co-op) @ Heron Power",
+   "Export Logistics Manager @ Anduril",
+   "Territory Manager - Taiwan @ Shield AI",
+   "Member of Technical Staff, Safety & Alignment @ Mirendil",
+   "Member of Technical Staff, Product Development @ Mirendil",
+   "B2B Marketing - France @ ElevenLabs",
+   "Product Manager, Boltz Lab & API @ Boltz",
+   "Program Manager, Recruiting Events @ OpenAI",
+   "Staff Forward Deployment Strategist @ Databricks",
+   "Senior Account Executive, Strategic Pod @ hyperexponential",
+   "Enterprise Customer Success Manager @ Navan",
+   "Staff Analyst - Workday Techno-Functional Consultant @ Okta",
+   "Procurement Excellence Manager @ Mistral",
+   "Strategic Account Executive, DACH @ Harvey",
+   "Workplace Experience - New York @ ElevenLabs",
+   "Manager, Delivery Solutions Architects @ Databricks",
+   "Concierge Operations Lead @ Atlas Card",
+   "Founding GTM Leader @ Trajectory",
+   "Head of Revenue Operations @ Candid Health",
+   "Founding Account Executive @ Heidi Health",
+   "Partnerships Manager @ Heidi Health",
+   "Staff Product Manager - Growth @ Legora",
+   "Founding Growth Marketer @ AgentMail",
+   "Senior Business Assistant (to the CFO) @ Humanoid",
+   "Founding Account Executive @ Trajectory",
+   "Digital Marketing and Strategy (Volunteer) @ ITU Student Council",
+   "Revenue Operations Manager @ Pandektes"
+  ],
+  "too_junior": [
+   "Business Operations @ Stripe (2+ yrs)"
+  ]
+ }
+}
