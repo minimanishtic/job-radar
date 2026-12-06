@@ -1,0 +1,790 @@
+{
+ "runlog": {
+  "date": "2026-12-06",
+  "ran_at": "2026-12-06T07:56:52.070103+00:00",
+  "stats": {
+   "fetched": 517,
+   "wrong_role": 394,
+   "location_blocked": 12,
+   "too_junior": 12,
+   "cross_portal_dupes": 4,
+   "already_sent": 81,
+   "ai_reviewed": 0,
+   "today": 2,
+   "backlog": 12
+  },
+  "sources": [
+   {
+    "source": "hiring_cafe",
+    "fetched": 0,
+    "error": "ApifyError: memo23/apify-hiring-cafe-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor r",
+    "secs": 0
+   },
+   {
+    "source": "naukri",
+    "fetched": 0,
+    "error": "ApifyError: valig/naukri-jobs-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor runs. Pl",
+    "secs": 0
+   },
+   {
+    "source": "iimjobs",
+    "fetched": 54,
+    "error": "",
+    "secs": 21
+   },
+   {
+    "source": "instahyre",
+    "fetched": 0,
+    "error": "ApifyError: getascraper/instahyre-jobs-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor",
+    "secs": 0
+   },
+   {
+    "source": "wellfound",
+    "fetched": 0,
+    "error": "ApifyError: memo23/wellfound-jobs-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor runs",
+    "secs": 0
+   },
+   {
+    "source": "builtin",
+    "fetched": 178,
+    "error": "",
+    "secs": 222
+   },
+   {
+    "source": "wttj",
+    "fetched": 31,
+    "error": "",
+    "secs": 125
+   },
+   {
+    "source": "yc",
+    "fetched": 18,
+    "error": "",
+    "secs": 35
+   },
+   {
+    "source": "a16z",
+    "fetched": 181,
+    "error": "",
+    "secs": 118
+   },
+   {
+    "source": "remotive",
+    "fetched": 0,
+    "error": "",
+    "secs": 0
+   },
+   {
+    "source": "startup_jobs",
+    "fetched": 0,
+    "error": "RuntimeError: startup_jobs: all actor runs failed: shahidirfan/Startup-Jobs-Scraper: run bUYBLD7FZgBZNX28H ended FAILED | shahidirfan/Startup-Jobs-Scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-ru",
+    "secs": 10
+   },
+   {
+    "source": "ventureloop",
+    "fetched": 0,
+    "error": "RuntimeError: ventureloop: every request failed",
+    "secs": 15
+   },
+   {
+    "source": "startups_gallery",
+    "fetched": 50,
+    "error": "",
+    "secs": 24
+   },
+   {
+    "source": "thehub",
+    "fetched": 5,
+    "error": "",
+    "secs": 62
+   }
+  ],
+  "apify_usd": 0.456,
+  "apify_by_actor": {
+   "clearpath/welcome-to-the-jungle-jobs-api": 0.0783,
+   "shahidirfan/Startup-Jobs-Scraper": 0.0001,
+   "data_daemon/iimjobs-jobs-scraper": 0.196,
+   "solidcode/builtin-scraper": 0.182
+  },
+  "ai_tokens": {
+   "in": 0,
+   "out": 0,
+   "calls": 0
+  }
+ },
+ "today": [
+  {
+   "source": "IIMJobs",
+   "title": "Head of Product - Unsecured Business Loans",
+   "company": "Skillventory",
+   "url": "https://www.iimjobs.com/j/head-of-product-unsecured-business-loans-1750290",
+   "location": "Gurgaon/Gurugram",
+   "remote": false,
+   "posted_at": "2026-12-05T11:13:24.630000+00:00",
+   "description": "Experience: 12-20 Yrs\nJob Description:\n\nThe Key Responsibility Areas (KRAs) for a Product Head - Business Loans center on owning product strategy, portfolio growth, P&L performance, digital journeys, cross-functional alignment, and regulatory compliance for MSME/SME or business lending products.\n\nCore KRAs for Product Head - Business Loans:\n\n- Product Strategy & Design: Define the product roadmap, structure loan offerings (such as unsecured business loans, working capital, or term loans), and design tailored products for MSME/SME segments.\n\n- Portfolio Growth & P&L Ownership: Drive business volume, customer acquisition, pricing, and overall profit-and-loss (P&L) performance across target markets.\n\n- Portfolio Quality & Risk Alignment: Partner with credit, risk, and collections teams to refine underwriting policies, monitor delinquency/default trends, and protect asset quality.\n\n- Digital Journeys & Customer Experience: Lead end-to-end digital lending workflows, improve turnaround time (TAT) and conversion funnels, and enhance borrower and partner experience.\n\n- Distribution, Partnerships & Sales Enablement: Build and manage bank, NBFC, fintech, or channel partnerships while aligning with sales and marketing teams on acquisition and growth.\n\n- Analytics-Led Decision Making: Track unit economics, portfolio analytics, and market trends to guide product tweaks, pricing adjustments, and new launches.\n\n- Regulatory Compliance & Governance: Ensure product terms, disclosures, and lending processes adhere to applicable financial regulations, internal policies, and audit standards.\n\n- Experience Requirements: Looking for 12+ years of experience in Business loans in a bank or NBFC.\nSkills: Product Management, Product Head, Banking, P&L, P&L Head, BFSI Sales, Credit Risk, Portfolio Management",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "rating": 3.8,
+    "domain": "skillventory.com",
+    "recruiter": "None (AVP - BFSI)",
+    "applicants": 21
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 70.4,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "e79c1522daa26520"
+  },
+  {
+   "source": "Built In",
+   "title": "Head / Lead \u2013 Growth Marketing, User Acquisition & Partnerships",
+   "company": "2COMS Consulting Pvt. Ltd.",
+   "url": "https://builtin.com/job/head-lead-growth-marketing-user-acquisition-partnerships/12914635",
+   "location": "Bengaluru North, Yelahanka, Bengaluru Urban, Karnataka, IND",
+   "remote": false,
+   "posted_at": "2026-12-05T00:00:00+00:00",
+   "description": "Job Description \u2013 Head / Lead \u2013 Growth Marketing, User Acquisition & Partnerships Experience: 12+ Years CTC: Up to \u20b940 LPA Location : Bangalore Employment Type: Full-Time Department: Growth Marketing Job Summary We are looking for an experienced Growth Marketing professional to drive user acquisition, strategic partnerships, customer engagement, retention, and monetisation. The ideal candidate should have strong expertise in performance marketing, mobile app growth, digital analytics, lifecycle management, and partnership development, preferably within the FinTech or digital platform ecosystem. Key Responsibilities 1. User Acquisition & Growth Strategy Plan and execute multi-channel acquisition campaigns across Google, Meta, affiliates, OEMs, and digital platforms. Drive campaign optimisation using performance marketing data and attribution tools such as AppsFlyer and Google Analytics. Identify new acquisition channels and strategies to improve conversions and reduce CAC. Manage attribution, deep-funnel analysis, and campaign performance. 2. Strategic Partnerships Identify, negotiate, and manage partnerships with fintech platforms, external ecosystems, and marketing partners. Develop partnership models to drive user acquisition, engagement, retention, and monetisation. Evaluate partnership performance and ROI. Coordinate with technical teams for API integrations and partnership implementation. 3. Customer Lifecycle & Engagement Develop lifecycle marketing strategies to improve user activation, retention, and reactivation. Work with Product and CRM teams to execute targeted customer engagement campaigns. Analyse customer cohorts and user behaviour to identify growth opportunities and reduce churn. Leverage tools such as CleverTap, AppsFlyer, and internal analytics dashboards. 4. Product Collaboration & Insights Collaborate with Product teams to improve customer experience and conversion across user touchpoints. Provide data-driven insights for product enhancements and growth initiatives. Support go-to-market strategies for new product features and launches. 5. Monetisation & Loyalty Develop and execute monetisation strategies for the existing user base. Manage knowledge and implementation of AdMob, Google Ad Manager (GAM), and mediation partners. Drive loyalty and rewards programmes through strategic brand collaborations. Build cross-promotional partnerships that deliver customer value and revenue growth. 6. App Store Optimisation & Technical Integration Manage Google Play Console and Apple App Store activities, including ASO and app health monitoring. Coordinate integration of pixels, tags, APIs, and tracking mechanisms. Monitor content and creative quality across marketing campaigns and platforms. Requirements Strong experience in Growth Marketing, Performance Marketing, and User Acquisition. Expertise in mobile app marketing, attribution, and deep-funnel analytics. Hands-on knowledge of AppsFlyer, Google Analytics, CleverTap, Google Ads, and Meta Ads. Understanding of AdMob, Google Ad Manager, and mediation platforms. Experience in strategic partnerships, API integrations, loyalty programmes, and monetisation. Strong analytical, negotiation, stakeholder management, and problem-solving skills.",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Agency \u2022 Professional Services \u2022 Consulting",
+    "seniority": "Expert/Leader",
+    "workplace": "On-site",
+    "company_url": "https://builtin.com/company/2coms-consulting-pvt-ltd"
+   },
+   "sources": [
+    "Built In"
+   ],
+   "loc_tag": "India",
+   "score": 58.4,
+   "reasons": [],
+   "family": "Growth",
+   "extra_links": {},
+   "key": "9e18544cd6151773"
+  }
+ ],
+ "backlog": [
+  {
+   "source": "Welcome to the Jungle",
+   "title": "Vice President of Chief of Staff to the CEO",
+   "company": "Scale AI",
+   "url": "https://www.welcometothejungle.com/en/companies/scale-ai/jobs/vice-president-of-chief-of-staff-to-the-ceo_san-francisco_zrcpni25",
+   "location": "San Francisco, US",
+   "remote": null,
+   "posted_at": "2026-12-06T00:21:30+00:00",
+   "description": "Join Scale AI as the Vice President of Chief of Staff to the CEO. In this VP-level role, you will represent the CEO externally, vet partnerships, run strategic initiatives, operate the internal system, and absorb miscellaneous requests. You will have a significant impact on the company's growth and success.\n\nThe Chief of Staff to the CEO is a VP-level role that extends Francis deSouza\u2019s reach: you represent him with customers and senior external audiences, assist with partnership requests, and run strategic initiatives that cut across product, go-to-market, and corporate development\n Scale already has chiefs of staff inside other parts of the company; this role is different because it speaks and acts for the CEO internally and externally, and is his trusted advisor while increasing the speed and effectiveness of him and the company around him\n Represent the CEO externally. Represent the CEO in customer meetings when he cannot attend, join senior external settings (government, industry forums, etc.), and act as his public voice\n Vet partnerships. Help shape how Scale partners with other companies and give a clear recommendation on engagement\n Run strategic initiatives. Help lead product positioning with product and go-to-market, support corporate development and acquisitions, and join investor relations calls. Support board preparation and executive hiring as priorities arise\n Operate the system. Run internal communications and the CEO\u2019s operating rhythm, and navigate the organization to find the right people for each meeting or request. Track the most important priorities and make sure decisions turn into action\n Absorb the catch-all. Own the miscellaneous requests that currently bounce between executives and their teams. Help the CEO put his time where it has the most impact\n Benefits\n Health & Wellbeing: Our holistic approach to supporting Scaliens includes comprehensive health coverage, dental and vision insurance, mental healthcare services, and more. PTO policies and accommodating schedules ensure you\u2019ll get time off when you need it to relax and recharge. Note that our offerings may vary by region as we strive to respond to the unique needs of Scaliens around the globe.\n Personal & Career Growth: Continuously learn and grow through annual learning & development stipend, attending leadership breakfasts, manager training, speaker series, and joining an ERG.\n Building Scale Community: We welcome guests to our offices, and you can expect to see Scalien families and friends around. Join local happy hours, and accept invites to game nights, book clubs, and many other employee-led community events.\n Parental Support: Balancing work and family is essential, and Scale understands the importance of having adequate leave policies in place to promote a healthy home and work life.\n\nStrong analytical judgment: you can take an ambiguous problem to a clear recommendation\n A track record of owning partnership, alliance, or corporate development decisions, including deals, and of building and selling joint solutions with partners\n Credibility representing a senior leader with customers, boards, or government, and the ability to make complicated topics simple for executives and operators alike\n Experience running a function or a CEO\u2019s office through hypergrowth, an IPO, an acquisition, or a restructuring, with clear outcomes\n Direct accountability for results, not only advising, and a record of driving work through people who do not report to you\n 15+ years of experience in strategy, operations, or go-to-market roles at a fast-growing technology company, startup, or top consulting firm\n Sales, go-to-market, or alliance experience (a technical background is not required)\n Industry experience in AI, enterprise software, security, or the public sector\n Prior experience as Chief of Staff to a CEO\n Consulting background and MBA\n Existing relationships across the technology and policy ecosystem\n Experience with partnerships, strategy and operations at a high-growth startup\n Experience taking new initiatives from zero to one and handing it to a dedicated owner\n Experience with board preparation, fundraising, or company-level planning",
+   "salary": "USD 342400-428000 yearly",
+   "apply_url": "https://job-boards.greenhouse.io/scaleai/jobs/4759798005",
+   "company_meta": {
+    "industry": "Software, Artificial Intelligence / Machine Learning",
+    "size": 5953,
+    "contract_type": "full_time",
+    "experience": 7,
+    "language": "en",
+    "remote_policy": "unknown",
+    "hq_country": "US",
+    "company_website": "https://scale.com/"
+   },
+   "sources": [
+    "Welcome to the Jungle"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 42.0,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (San Francisco, US), JD silent on visa"
+   ],
+   "family": "Chief of Staff",
+   "extra_links": {},
+   "key": "1ed1b633fc03e036"
+  },
+  {
+   "source": "Built In",
+   "title": "Strategy & Operations Lead, EMEA",
+   "company": "Firstwork",
+   "url": "https://builtin.com/job/strategy-operations-lead-emea/12918571",
+   "location": "London, Greater London, England, GBR",
+   "remote": true,
+   "posted_at": "2026-12-05T00:00:00+00:00",
+   "description": "About Firstwork Labour markets are broken. Millions of people are ready to work and can't start. Screening, right-to-work checks, contracts, onboarding and scheduling still run across disconnected systems, with hundreds of manual decisions in between. Firstwork builds AI agents that run frontline workforce operations end to end. We activate hundreds of thousands of workers a month globally for some of the world's largest employers and staffing firms, working forward-deployed inside the customer's operation. Backed by Y Combinator and Gradient (Google\u2019s AI fund), with offices in New York, with London and Dubai opening later this year. Why this role A significant part of Firstwork\u2019s growth over the next few years will be determined by how successfully we build the business in Europe. Which markets we enter and in what order, how we price against the incumbents, which partnerships and investors are worth the time, and how the company runs once it is spread across two continents. Those decisions sit with the CEO, and this role sits next to him and the Chief of Staff. You work in the Office of the CEO alongside the Chief of Staff, and you own the European half of the agenda. That covers the market entry plan and the work of actually executing it, board and investor material, the relationships with private equity firms and their portfolio companies that drive our largest deals, and the strategic projects that have no owner yet. One week that looks like a pricing model. The next it looks like being in a major city getting an entity live and a first customer signed. You will learn how a company really works, quickly, and then get handed a piece of it to run. What you'll do Own the European market entry plan, from sequencing and targets through to entity setup and first customers Build board, investor and strategic partner material with the CEO and Chief of Staff Support the private equity relationships and the pipeline running through their portfolio companies, including the preparation and the follow-through Run pricing, packaging and competitive analysis for the region Set the operating cadence for the European team, meaning planning, metrics and the weekly rhythm Localise go-to-market with Sales, Marketing and Product, covering messaging, contracts and how we position on compliance Pick up the projects the Office of the CEO needs done properly and nobody owns What we're looking for Four to eight years in tier one strategy consulting, investment banking, private equity, or a strategy role inside a company growing fast The ability to take an ambiguous question, build the model behind it, and write the two pages the board will actually read Enough range to be useful to a PE partner, a CFO and a Head of Operations in the same conversation A bias to finishing. Getting the entity live counts. Writing the recommendation doesn't Experience across more than one European market, and a European language beyond English A habit of reaching for AI and automation before spreadsheets and headcount If you want the closest available seat while a company goes from one continent to two, this is the job. Firstwork is an equal opportunity employer. We evaluate applicants without regard to race, color, religion, sex, national origin, age, disability, or any other protected status.",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Artificial Intelligence \u2022 HR Tech",
+    "seniority": "Senior level",
+    "workplace": "Remote",
+    "company_url": "https://builtin.com/company/firstwork"
+   },
+   "sources": [
+    "Built In"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 40.2,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (London, Greater London, England, GBR), JD silent on visa"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "5b8928daac20f5d9"
+  },
+  {
+   "source": "Built In",
+   "title": "Head Start - Operations Manager",
+   "company": "Keystone Human Services",
+   "url": "https://builtin.com/job/head-start-operations-manager/12921386",
+   "location": "Hummelstown, PA, USA",
+   "remote": false,
+   "posted_at": "2026-12-05T00:00:00+00:00",
+   "description": "Keystone Human Services is seeking an Operations Manager to join the Capital Area Head Start team. The Operations Manager will supervise staff and keep day-to-day program operations safe, compliant, and running smoothly. In this role, you\u2019ll set annual operating priorities, manage approved budgets and projects, and oversee facilities, maintenance, emergency preparedness, purchasing, inventory, and vendor performance. You\u2019ll partner with program leaders and Information Technology to coordinate operational support, keep sites ready for audits and inspections, and use performance data to improve services and flag risks and resource needs to leadership. Responsibilities Include: Promote Keystone\u2019s mission, values, and culture through all aspects of the role Lead day-to-day operations across program sites. Develop the annual operations work plan, setting priorities, timelines, resource needs, and performance measures. Report outcomes, risks, and resource needs to leadership Supervise assigned staff, set clear expectations, assign work, and manage schedules and coverage within budget guidelines. Participate in hiring, coach and mentor staff, and provide feedback and performance evaluations Develop proposed operating budgets, monitor spending and variances, and forecast resource needs. Obtain approval for spending or changes beyond delegated limits Develop short- and long-term facility plans for leases, preventive maintenance, repairs, and upgrades. Coordinate space planning and program moves with program leaders to minimize service disruptions Prioritize building and grounds maintenance, assign work to staff or vendors, and verify completion. Coordinate HVAC, fire, and life-safety inspections, repairs, and required certifications with contractors, landlords, and local municipalities Manage assigned capital projects from planning through completion, tracking schedules, costs, approvals, and deliverables. Escalate changes that exceed delegated authority Maintain emergency preparedness, severe weather response, continuity, and site safety plans. Serve as an operational emergency contact, participate in the assigned on-call rotation, and ensure sites maintain required emergency supplies and personal protective equipment Coordinate responses to facility, safety, and operational emergencies. Work with the Safety Committee to assess site concerns and verify that corrective actions are completed Oversee purchasing, receiving, and invoice resolution. Lead requests for proposals (RFPs) and competitive bidding, address vendor performance issues, and recommend contract awards and renewals. Authorize purchases within delegated limits and obtain required approvals before making contract commitments Maintain appropriate and professional boundaries Maintain inventories of equipment, technology, furniture, and supplies. Coordinate replacements, transfers, and disposal, and partner with Information Technology on equipment, access, installations, and moves Maintain accurate operational records and prepare sites for audits, inspections, and monitoring reviews. Respond to requests for documentation and verify that corrective actions are completed on time Follow agency purchasing controls and applicable federal, prevailing wage, and grant requirements. Use operations data to identify service gaps and improve approved procedures, tracking tools, and workflows Perform other duties as assigned Compensation & Benefits: Full-time, non-exempt position $28.79 per hour Pay rate may increase depending on education and experience Eligible employees will have access to our comprehensive benefits package, including medical, dental, and vision insurance; 401(k) retirement plan with company match; paid time off (PTO)tuition reimbursement, student loan forgiveness program subject to eligibility requirements, wellness programs, and more Education & Experience Qualifications: Minimum of four years of progressively responsible experience in operations, facilities management, procurement, project coordination, administrative management, or a related field, with demonstrated responsibility for managing operational projects, overseeing vendor relationships, and monitoring or managing budgets Prior supervisory experience with responsibility for assigning work, coordinating schedules, providing employee coaching and development, and conducting performance evaluations An equivalent combination of relevant education, training, and progressively responsible operational experience may be considered A bachelor\u2019s degree in business administration, operations management, facilities management, construction management, public administration, or a related field is preferred Experience supporting Head Start, Early Head Start, early childhood education, human services, or another regulated service environment is preferred Additional Qualifications: Ability to communicate clearly in both written and spoken formats, with the ability to understand and apply written information Knowledge of facility safety, emergency preparedness, procurement, vendor management, records management, internal controls, and regulatory compliance. Demonstrated ability to manage multiple projects, priorities, vendors, and deadlines across multiple locations Ability to use Microsoft 365, work-order or project tracking systems, and other online tools. A valid driver\u2019s license may be required. Depending on the work location, reliable daily access to a privately maintained and insured vehicle may also be required Ability to successfully complete required background checks and clearances This job description summarizes the position\u2019s primary duties and responsibilities and is not intended to be exhaustive. Duties, responsibilities, and activities may change, or new ones may be assigned as business needs change, consistent with applicable law. Keystone Human Services is an Equal Opportunity Employer and prohibits discrimination of any kind. We provide reasonable accommodations to applicants and employees with disabilities in accordance with the Americans with Disabilities Act (ADA) and applicable federal, state, or local laws. If you require an accommodation during the application or interview process, please contact a member of the Recruitment team at 717-775-1356 or Careers@khs.org .",
+   "salary": "29-29 Hourly",
+   "apply_url": "",
+   "company_meta": {
+    "seniority": "Mid level",
+    "workplace": "On-site",
+    "company_url": "https://builtin.com/company/keystone-human-services"
+   },
+   "sources": [
+    "Built In"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 40.2,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (Hummelstown, PA, USA), JD silent on visa"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "7f81a2360d13dabe"
+  },
+  {
+   "source": "Built In",
+   "title": "Director, Head of Operations Planning",
+   "company": "AIA Group Limited",
+   "url": "https://builtin.com/job/director-head-operations-planning/12918136",
+   "location": "Shanghai, Shanghai Municipality, Shanghai, CHN",
+   "remote": false,
+   "posted_at": "2026-12-05T00:00:00+00:00",
+   "description": "FIND YOUR 'BETTER' AT AIA We don\u2019t simply believe in being \u2018The Best\u2019. We believe in better - because there\u2019s no limit to how far \u2018better\u2019 can take us. We believe in empowering every one of our people to find their 'better' - in the work they do, the career they build, the life they live and the difference they make. So that together we can support even more people - including our own - to live Healthier, Longer, Better Lives. If you believe in better, we\u2019d love to hear from you. About the Role \u6839\u636e\u516c\u53f8\u6218\u7565\u53d1\u5c55\u65b9\u5411\uff0c\u534f\u52a9\u9996\u5e2d\u8fd0\u8425\u5b98\u5236\u5b9a\u8fd0\u8425\u613f\u666f\u4e0e\u6218\u7565\uff0c\u901a\u8fc7\u5173\u952e\u9879\u76ee\u7edf\u7b79\u3001\u6218\u7565\u89c4\u5212\u843d\u5b9e\u8ddf\u8fdb\u4e0e\u7ba1\u7406\uff0c\u81f4\u529b\u4e8e\u4ee5\u4e0d\u65ad\u63d0\u5347\u7684\u8fd0\u8425\u6548\u7387\u3001\u6548\u80fd\uff0c\u4fc3\u8fdb\u8fd0\u8425\u6218\u7565\u7684\u9ad8\u6548\u843d\u5730\u4ee5\u53ca\u8fd0\u8425\u6574\u4f53\u7ade\u4e89\u529b\u7684\u5f3a\u5316 Operations Development Planning\u8fd0\u8425\u53d1\u5c55\u89c4\u5212 \u2022\u4e3b\u5bfc\u5e02\u573a\u6d1e\u5bdf\u3001\u524d\u77bb\u6027\u7814\u7a76\u3001\u5185\u5916\u90e8\u5206\u6790\u7b49\u5de5\u4f5c\uff0c\u4e3a\u9996\u5e2d\u8fd0\u8425\u5b98\u5236\u5b9a\u8fd0\u8425\u6218\u7565\u63d0\u4f9b\u51b3\u7b56\u4f9d\u636e\u4e0e\u652f\u6301 \u2022\u57fa\u4e8e\u516c\u53f8\u6574\u4f53\u6218\u7565\uff0c\u534f\u52a9\u9996\u5e2d\u8fd0\u8425\u5b98\u5236\u5b9a\u8fd0\u8425\u4e2d\u957f\u671f\u6218\u7565\u4ee5\u53ca\u5e74\u5ea6\u89c4\u5212/\u4e1a\u52a1\u8ba1\u5212\uff0c\u5e76\u7edf\u7b79\u5728\u8fd0\u8425\u5404\u4e13\u4e1a\u90e8\u95e8/\u56e2\u961f\u7684\u843d\u5b9e\u63a8\u52a8 Operations Planning Management\u8fd0\u8425\u89c4\u5212\u7ba1\u7406 \u2022\u7edf\u7b79\u8fd0\u8425\u6307\u6807\u7ba1\u7406\u4f53\u7cfb\u5efa\u8bbe\u4e0e\u6307\u6807\u5236\u5b9a\uff0c\u5b9a\u671f\u76d1\u63a7\u7ee9\u6548\u8fbe\u6210\u60c5\u51b5\uff0c\u63a8\u52a8\u8fd0\u8425\u6574\u4f53\u6307\u6807\u7684\u6709\u6548\u8fbe\u6210 \u2022\u7acb\u8db3\u8fd0\u8425\u6574\u4f53\u6548\u80fd\u63d0\u5347\u76ee\u6807\uff0c\u4e3b\u5bfc\u8fd0\u8425\u4e1a\u52a1\u6570\u636e\u6df1\u6316\u4e0e\u7ba1\u7406\u76f8\u5173\u5de5\u4f5c\uff0c\u63a2\u7d22\u8fd0\u8425\u6548\u80fd\u63d0\u5347\u65b9\u5411\u4e0e\u4e3e\u63aa Project management/supervision\u8fd0\u8425\u9879\u76ee\u7ba1\u7406/\u7763\u5bfc \u2022\u4e3b\u5bfc\u8fd0\u8425\u9879\u76ee\u89c4\u5212\u4e0e\u7ba1\u7406\u4f53\u7cfb\u5efa\u8bbe\uff0c\u89c4\u8303\u8fd0\u8425\u9879\u76ee\u7ba1\u7406\uff0c\u63d0\u5347\u7ba1\u7406\u6548\u7387 \u2022\u7edf\u7b79\u8fd0\u8425\u8de8\u56e2\u961f/\u90e8\u95e8\u7684\u6218\u7565\u9879\u76ee\u7ba1\u7406\uff0c\u534f\u540c\u5185\u5916\u90e8\u5305\u62ec\u96c6\u56e2\u548c\u672c\u5730\u76f8\u5173\u90e8\u95e8\uff0c\u63a8\u52a8\u8fd0\u8425\u76f8\u5173\u7b56\u7565\u53ca\u9879\u76ee\u843d\u5730 \u2022\u7763\u5bfc\u8fd0\u8425\u91cd\u5927\u9879\u76ee\uff08\u5982\u8fd0\u8425\u8f6c\u578b\u4e3e\u63aa\uff0c\u91cd\u5927\u6280\u672f\u521b\u65b0\u7b49\uff09\u7684\u843d\u5730\uff0c\u63a8\u52a8\u8fd0\u8425\u6574\u4f53\u4f18\u5316\u6539\u5584 HC and Team Management\u56e2\u961f\u4e0e\u4eba\u5458\u7ba1\u7406 \u2022\u7edf\u7b79\u8fd0\u8425\u6574\u4f53\u4eba\u5458\u89c4\u5212\u4e0e\u4eba\u529b\u8d44\u672c\u7ba1\u7406\uff0c\u5b9e\u73b0\u9ad8\u6548\u3001\u6210\u672c\u7ba1\u7406\u548c\u652f\u6301\u4e1a\u52a1\u5feb\u901f\u589e\u957f\u7684\u76ee\u6807 \u5f00\u5c55\u8fd0\u8425\u4f01\u5212\u90e8\u95e8\u7684\u4eba\u5458\u7ba1\u7406\u4e0e\u56e2\u961f\u5efa\u8bbe\u5de5\u4f5c\uff0c\u4ee5\u53ef\u6301\u7eed\u7684\u4eba\u624d\u6210\u957f\u4e0e\u53d1\u5c55\u68af\u961f\u6709\u529b\u652f\u6301\u672a\u6765\u53d1\u5c55\u9700\u8981 Build a career with us as we help our customers and the community live Healthier, Longer, Better Lives. You must provide all requested information, including Personal Data, to be considered for this career opportunity. Failure to provide such information may influence the processing and outcome of your application. You are responsible for ensuring that the information you submit is accurate and up-to-date.",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Insurance \u2022 Financial Services",
+    "seniority": "Entry level",
+    "workplace": "On-site",
+    "company_url": "https://builtin.com/company/aia-group-limited"
+   },
+   "sources": [
+    "Built In"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 40.2,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (Shanghai, Shanghai Municipality, Shangha), JD silent on visa"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "4f1ebaf42ae87919"
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "title": "Senior Director of Global Sales Strategy and Operations",
+   "company": "Ironclad",
+   "url": "https://www.welcometothejungle.com/en/companies/ironclad/jobs/senior-director-of-global-sales-strategy-and-operations_us_f5lx3hwa",
+   "location": "US",
+   "remote": false,
+   "posted_at": "2026-12-06T00:08:16+00:00",
+   "description": "Join Ironclad as the Senior Director of Global Sales Strategy and Operations. In this role, you will own the operating infrastructure of the global sales organization, focusing on sales planning, pipeline and bookings performance, renewal and expansion execution, partner operations, and business development operations. You will work closely with various departments, including Marketing, Customer Experience, Finance, and GTM Engineering & Systems. This is a data-first, AI-forward role that requires a strong background in sales operations, revenue operations, or GTM strategy in a high-growth SaaS company.\n\nIronclad is looking for a Sr. Director, Global Sales Strategy and Operations to own the operating infrastructure of the global sales organization: sales planning, pipeline and bookings performance, renewal and expansion execution, partner operations, and business development operations. This is a GTM-first role. You\u2019ll partner as closely with Marketing, Customer Experience, Finance, and the GTM Engineering & Systems team as you do with Sales leadership, because we don\u2019t win by optimizing one function alone\n This is also a data-first, AI-forward role. You\u2019ll shape how Ironclad\u2019s revenue org uses AI internally, in tooling and forecasting, and how our GTM motion adapts as buyers get more AI-savvy themselves. Bring firsthand experience with what AI can already do inside a revenue org, plus a point of view on what\u2019s next\n This is not a \u2018keep the lights on\u2019 operations role. You will be responsible for automating away friction in our sales process, moving our team away from repetitive, transactional work and toward the strategic insights that actually move the needle\n This role calls for someone who will challenge sales leadership when the data calls for it: pressure-test plans, flag risk early, push back with evidence, and keep the relationship strong while doing it. This is a role for someone who wants to reshape how the business runs\n GTM Planning & Strategy\n Drive annual and long-range planning for the sales org, including new business, renewals, expansion, partners, and BDR, in partnership with Sales leadership and Finance\n Own territory design, quota allocation, compensation plan design, and capacity modeling for AE, CAE, BDR, and partner teams\n Define and maintain operating rules of engagement across GTM roles, so ownership, handoffs, and coverage stay clear as the business and its markets evolve\n Build the operational foundation for Ironclad\u2019s international expansion, adapting planning frameworks, territory models, and cadences so global teams execute with the same rigor as the core business\n Revenue Intelligence & Accountability\n Simplify and automate our forecasting and pipeline reporting. Your goal is to give leadership one clean, central view of the funnel, freeing up everyone\u2019s time to focus on closing deals rather than managing spreadsheets\n Drive accountability to the metrics that matter most: pipeline generation and coverage, net ARR and bookings attainment, and GRR and NDR performance, so the org closes gaps before they turn into missed targets\n Curate and lead our operating cadences\u2014forecast reviews, deal inspections, and pipeline councils\u2014ensuring they serve as a platform for real strategic decision-making, not just status updates\n In partnership with BI and Revenue leadership, define what gets measured and surfaced, then use that data to improve how the revenue organization operates and performs\n Sales Performance & Revenue Impact\n Turn trends across the funnel into programs that move the needle: a defined, forecastable expansion motion for the account management team, and renewal operations that deliver consistent GRR and NDR\n Build performance programs for partner- and BDR-sourced pipeline, including conversion analysis and enablement feedback, that lift their contribution to bookings\n AI & Transformation Leadership\n Use AI to supercharge our sales motion. We don\u2019t just want someone to manage tools; we want someone who looks at our current workflow and asks, \u2018How can we automate this?\u2019 to make our sellers more effective and our forecasting more accurate\n Co-develop Ironclad\u2019s GTM AI strategy as the primary field-side partner to the GTM Engineering & Systems team, so AI investments map to real field needs, with adoption tracked against clear metrics\n Strategic Leadership & Cross-Functional Influence\n Build and lead a high-performing operations team that shapes the business, and serve as a senior thought partner to Sales, Finance, and GTM leadership, translating signals into clear decisions and pushing back when the data calls for it\n Present to executive leadership with confidence, turning complex operational narratives into clear, data-backed recommendations for the CRO, CEO, and CFO\n Team Structure\n This role reports into the VP, Revenue Operations and Enablement. It leads a global sales operations team covering the Americas, EMEA, and APAC regions, along with strategy, planning, and sales programs. Structure and titles will flex based on the candidate and ongoing transitions\n Benefits\n Dental, and vision insurance\n 401K\n Wellness reimbursement\n Flexible vacation policy\n Generous parental leave for both primary and secondary caregivers\n Work from home opportunities\n Health insurance\n\n8+ years of people leadership, including experience managing managers, with a track record of building and developing high-performing ops teams\n Hands-on experience with the full GTM stack, including CRM, revenue intelligence platforms (forecasting, sales engagement, conversation intelligence, etc.), and AI productivity tooling (e.g., Claude, Actively, Glean, Minoa)\n 12+ years of progressive experience in Sales Operations, Revenue Operations, or GTM Strategy at a high-growth SaaS company\n Proven experience leading multi-functional operations portfolios spanning sales ops, renewals, and partnerships, or equivalent scope, globally rather than in a single region\n Genuine AI fluency: you understand how AI tools work in a GTM context, evaluate use cases critically, and drive adoption with conviction, both inside the revenue org and in how the org sells externally. You don\u2019t need to build agents. You need to speak the language and evaluate the ROI\n A trusted, credible voice with sales leadership who can challenge assumptions and push back constructively while keeping the relationship strong\n Strong analytical skills: able to build forecasting models, work with complex datasets, and translate data into executive-ready narratives\n Executive presence: equally effective presenting to front-line managers and C-suite audiences\n Deep familiarity with SaaS business mechanics: ARR, GRR, NDR, quota design, and partner economics\n A GTM-first mindset, with experience partnering across Sales, Marketing, Customer Experience, and Finance instead of optimizing for Sales alone\n High ownership, low ego, bias toward action",
+   "salary": "USD 225000-280000 yearly",
+   "apply_url": "https://jobs.ashbyhq.com/ironcladhq/22380e0c-4eb9-4334-aa18-73cea7944239",
+   "company_meta": {
+    "industry": "Artificial Intelligence / Machine Learning",
+    "size": 600,
+    "contract_type": "full_time",
+    "experience": 10,
+    "language": "en",
+    "remote_policy": "partial",
+    "hq_country": "US",
+    "company_website": "https://www.ironcladapp.com"
+   },
+   "sources": [
+    "Welcome to the Jungle"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 39.4,
+   "reasons": [
+    "sales/BD-led role",
+    "abroad, visa unknown",
+    "abroad (US), JD silent on visa"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "10619e227d5b7299"
+  },
+  {
+   "source": "Startup Gallery",
+   "title": "Business Operations Manager",
+   "company": "Airalo",
+   "url": "https://jobs.lever.co/airalo/747118b5-cb00-4902-98a9-db8482848fd9",
+   "location": "Europe",
+   "remote": true,
+   "posted_at": "2026-12-04T00:00:00+00:00",
+   "description": "Help Us Build The Future of Travel \n At Airalo, we're making it easier for people to stay connected wherever they travel. As the world's first eSIM store, we help millions of travelers access affordable mobile data in 200+ countries and regions around the world.\n Today, we're a team of 400+ people across 60+ countries, building a product used by travelers every day. We've grown quickly, but we've worked hard to keep what matters: trust, ownership, and the freedom for people to do great work without unnecessary layers or bureaucracy.\n We're fully remote by design, genuinely global, and united by a shared mission to make travel simpler for everyone.\n Your Next Destination \n Location: Remote.\n Contract: Full-time, permanent.\n Benefits:\u00a0 Learn more about our benefits here in this link - https://airalo-public.notion.site/Benefits-25396a97ffca81fb9bc1f0be479f1be3?pvs=74 \u00a0\n Languages: English is our main working language day to day, so you'll need to be comfortable communicating in it both in meetings and async.\n As a Business Operations Manager in our Networks team, you will own the operational side of our connectivity providers once a deal is signed. You'll launch new providers and direct roaming agreements, migrate traffic between providers and to our own Core network, and run day-to-day operations while checking that what we pay matches what we used. You'll build the processes, controls and reports that support catalogue, pricing, invoice and revenue assurance across Finance, the Network Operations Center, the Core Network team, the Networks Delivery team, Product, Engineering and our charging platform provider. \n What'll you do\n Own our catalogue of data plans and bundles: create, update and retire them, and run the change requests with our charging platform provider to set them up in our systems.\n Make sure the catalogue is ready for every launch and migration, including migrations to our own Core network, so the right plans go live on the right network from day one, implement price changes in line with the strategy set by our Pricing team, and check every price before it goes live.\n Run the business side of new provider and direct roaming launches from readiness to go-live, and plan and run traffic migrations between providers and to our own Core network with no cost leakage and no customer impact while keeping teams and partners informed.\n Reconcile supplier invoices against our own usage data and resolve discrepancies with providers and Finance.\n Track network cost and eSIM inventory, spot cost anomalies or revenue leakage early, and build analyses with Finance on cost, margin and invoice accuracy.\n Be the business contact for the Network Operations Center on provider incidents, including customer impact, and solve catalogue, pricing and configuration issues raised by Support and partner-facing teams.\n Design lean processes that let us scale from launch to run phase and make sure they are used.\n Replace manual checks with reports, alerts and automation, using AI wherever it saves time.\n What You'll Bring\n 5+ years in commercial operations, business operations or revenue assurance, ideally in a fast-growing, high-volume digital business\n Hands-on experience managing a large product catalogue end to end: creating, changing and retiring products, running change requests with a billing or catalogue system, and validating everything before go-live\n Proven experience reconciling supplier invoices against usage or transaction data, and resolving discrepancies with suppliers and Finance\n Comfortable with data: you explore and build your own reports in BI tools such as Lightdash, Looker or Tableau, are fluent in spreadsheets\n A track record of building processes in a scaling team: documented, adopted by others, and light enough not to slow the team down\n Strong attention to detail and reliability: you check every number before it goes live, and what you take on gets done without anyone chasing\n Able to coordinate many teams (Finance, Engineering, Operations, Support, Product) without formal authority, and to run several launches or migrations in parallel\n Excellent English, written and spoken, business fluent\n Nice to have\n Comfortable working with AI every day (we use Claude, Notion AI and Slack AI) to analyse data, document processes and automate repetitive work, while checking what it produces\n Curious and quick to learn a new industry: how mobile networks, roaming and wholesale billing work, and the travel and eSIM market around them\n Experience in one of these areas:\n Telecom, MVNO, roaming or eSIM, especially wholesale billing or roaming settlement\n Travel (airlines, online travel agencies, hospitality), especially supplier or revenue operations\n Marketplaces or platforms that reconcile and pay many suppliers\n Usage-based billing in SaaS, cloud, payments or fintech\n Experience with billing, charging or product catalogue systems (for example subscription billing, ERP, OCS or BSS)\n Experience with partner pricing, partner price lists or channel pricing\n Python or another scripting language for analysis and automation\n SQL to query BigQuery or a similar data warehouse directly, beyond what dashboards show\n Experience working with a 24/7 operations or incident team\n Why People Join Us \n We started Airalo to make staying connected effortless, wherever you are in the world. Today, millions of travelers rely on our eSIMs, and many of the people building the product were customers first.\n Our team spans 60+ countries, united by a shared belief that great work happens when people are trusted to own what they do. There's trust to own what you do, space to focus without constant layers of process, and a clear sense of what you're responsible for from day one.\n As Airalo continues to grow, so do the opportunities to learn, take on new challenges, and make a real impact - from anywhere in the world.\n Before You Hit Apply \n By applying, you acknowledge and agree that, in case of successful application, Airalo may request to run background checks as a condition for entering into an agreement with you. Rest assured that these checks will only occur upon your prior consent and at the end of the selection process, and will be strictly limited to what is allowed under the laws that are applicable to you. All data that you share or that we collect in connection with such checks will be processed in accordance with our Privacy Policy,\u00a0available here:\u00a0 www.airalo.com/more-info/privacy-policy?srsltid=AfmBOooBT0rXAj1FaNelZ3VfN0wvhwzvAoxdtHnOKSVETpiSjiXVuycy \u00a0 \n We sincerely thank all applicants in advance for submitting their interest in this opportunity. Airalo is an equal-opportunity employer and values diversity, equity & inclusion. We do not discriminate on the basis of race, religion, national origin, gender, sexual orientation, age, marital status, veteran status, or disability status. We are committed to providing reasonable accommodations upon request for individuals with disabilities throughout our job interview process.",
+   "salary": "GBP 71,600-107,400 / per-year-salary",
+   "apply_url": "https://jobs.lever.co/airalo/747118b5-cb00-4902-98a9-db8482848fd9/apply",
+   "company_meta": {
+    "funding": "$220M",
+    "industry": "Travel",
+    "founded": "2019",
+    "website": "https://www.airalo.com/",
+    "tagline": "eSIM store for travelers.",
+    "gallery_url": "https://startups.gallery/companies/airalo",
+    "department": "Technologies",
+    "employment_type": "Full-Time",
+    "workplace": "remote",
+    "ats": "lever"
+   },
+   "sources": [
+    "Startup Gallery"
+   ],
+   "loc_tag": "Remote",
+   "score": 39.4,
+   "reasons": [
+    "manager-level title",
+    "remote, no region fence found"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "0b65ebab2f6f6c92"
+  },
+  {
+   "source": "Built In",
+   "title": "Chief of Staff",
+   "company": "SharkNinja",
+   "url": "https://builtin.com/job/chief-staff/12921117",
+   "location": "Needham, MA, USA",
+   "remote": false,
+   "posted_at": "2026-12-05T00:00:00+00:00",
+   "description": "About Us SharkNinja is a global product design and technology company, with a diversified portfolio of 5-star rated lifestyle solutions that positively impact people's lives in homes around the world. Powered by two trusted, global brands, Shark and Ninja , the company has a proven track record of bringing disruptive innovation to market and developing one consumer product after another has allowed SharkNinja to enter multiple product categories, driving significant growth and market share gains. Headquartered in Needham, Massachusetts with more than 4,100 associates, the company's products are sold at key retailers, online and offline, and through distributors around the world. AI at SharkNinja At SharkNinja, we're building an AI-native culture. We're not waiting for the future; we're creating it. Our people are expected to experiment boldly, adopt new tools, and continuously raise what's possible to create meaningful impact for our consumers. If you believe the best way to do your job hasn't been invented yet, you'll fit right in. Our mission to positively impact people's lives every day in every home around the world allows our employees to be thinkers and tinkerers, designers and doers, creators and number crunchers, makers of things they love.  As we continue to grow, we are excited to add a Chief of Staff to our global team. Position Overview: As the Chief of Staff, you will serve as a crucial right-hand person to leadership, providing strategic and operational support to ensure efficient functioning and alignment within the engineering organization. Your responsibilities will involve a combination of project management, cross-functional collaboration, strategic planning, and operational oversight. Here are some of the EXCITING things you'll get to do: Responsibilities : Strategic Planning: Collaborate with leadership to define and execute the strategic roadmap for the product excellence, product development, and engineering departments. Assist in developing and implementing long-term strategies, setting goals, and defining key performance indicators (KPIs) to measure success. Operational Efficiency: Drive operational excellence within the engineering organization by identifying areas for improvement and implementing efficient processes. Streamline workflows and communication channels to enhance productivity and cohesion across engineering teams. Project Management: Oversee major engineering projects, ensuring they are completed within scope, budget, and timeline. Facilitate project planning, execution, and delivery by coordinating with various teams and stakeholders. Cross-Functional Collaboration: Foster collaboration between engineering and other departments (product, design, marketing, etc.) to facilitate seamless execution of cross-functional initiatives. Act as a liaison between engineering and other departments, ensuring alignment of goals and priorities. Team Development and Culture: Support the professional growth and development of engineering team members. Contribute to fostering a positive and inclusive work culture within the engineering department. Data Analysis and Reporting: Utilize data-driven insights to track progress, identify trends, and present reports to the engineering leadership team. Analyze metrics to make informed decisions and drive improvements. Leadership Support: Provide direct support to the Chief Technology Officer (CTO) in various capacities, including preparing materials for meetings, conducting research, and managing special projects. Basic Qualifications: Bachelor's or Master's degree in Engineering, Computer Science, or a related field. MBA or relevant business experience is a plus. 10+ years on a progressive leadership track driving strategic business transformation Proven experience in a senior leadership, operations, or project management role within an engineering or technology-driven organization. Strong project management skills with the ability to manage multiple projects simultaneously. Exceptional analytical and problem-solving abilities. Excellent communication and interpersonal skills, capable of interacting with individuals at all levels of the organization. Strategic thinker with the ability to translate strategies into actionable plans. Proficiency in data analysis and reporting tools. Leadership qualities and the ability to motivate and inspire teams. Flexibility and adaptability in a fast-paced, evolving environment. YOUR ROLE in DIVERSIFYING As a corporate citizen, learn and support SharkNinja's Diversity, Equity & Inclusion strategy Demonstrate a commitment to diversity, equity, and inclusion through continuous development, modeling inclusive behaviors, and proactively managing bias Explore SharkNinja's DEI Groups or volunteer to serve on committees that organize diversity-related events and activities Participate in employee engagement surveys and respond as openly and honestly as possible Become culturally competent; take the time to learn about different cultures, races, religions, and backgrounds represented by your colleagues Ensure equitable experiences, strengthen inclusion acumen, and promote a culture of inclusivity and belonging that embraces the contributions of all team members Be a Talent Scout; pipeline via diverse populations to enhance diversity of leaders at SharkNinja Salary and Other Compensation: The annual salary range for this position is displayed below. Factors which may affect starting pay within this range may include geography/market, skills, education, experience and other qualifications of the successful candidate. The Company offers the following benefits for this position, subject to applicable eligibility requirements: medical insurance, dental insurance, vision insurance, flexible spending accounts, health savings accounts (HSA) with company contribution, 401(k) retirement plan with matching, employee stock purchase program, life insurance, AD&D, short-term disability insurance, long-term disability insurance, generous paid time off, company holidays, parental leave, identity theft protection, pet insurance, pre-paid legal insurance, back-up child and eldercare days, product discounts, referral bonus program, and more. Pay Range $215,000-$265,000 USD Our Culture At SharkNinja, we don't just raise the bar-we push past it every single day. Our Outrageously Extraordinary mindset drives us to tackle the impossible, push boundaries, and deliver results that others only dream of. If you thrive on breaking out of your swim lane, you'll be right at home. What We Offer We offer competitive health insurance, retirement plans, paid time off, employee stock purchase options, wellness programs, SharkNinja product discounts, and more. We empower your personal and professional growth with high impact Learning Programs featuring bold voices redefining what's possible. When you join, you're not just part of a company-you're part of an outrageously extraordinary community. Together, we won't just launch products- we'll disrupt entire markets. At SharkNinja, Diversity, Equity, and Inclusion are vital to our global success. Valuing each unique voice and blending all of our diverse skills strengthens SharkNinja's innovation every day. We support ALL associates in bringing their authentic selves to work, making an impact, and having the opportunity for career acceleration. With help from our leadership, associates, and our community, we aim to have equity be a key component of the SharkNinja DNA. Learn more about us: Life At SharkNinja Outrageously Extraordinary SharkNinja Candidate Privacy Notice For candidates based in all regions , please refer to this Candidate Privacy Notice. For candidates based in China , please refer to this Candidate Privacy Notice. For candidates based in Vietnam , please refer to this Candidate Privacy Notice. We do not discriminate on the basis of race, religion, color, national origin, sex, gender, gender expression, sexual orientation, age, marital status, veteran status, disability, or any other class protected by legislation, and local law. SharkNinja will consider reasonable accommodations consistent with legislation, and local law. If you require a reasonable accommodation to participate in the job application or interview process, please contact SharkNinja People & Culture at accommodations@sharkninja.com",
+   "salary": "215K-265K Annually",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Beauty \u2022 Robotics \u2022 Design \u2022 Appliances \u2022 Manufacturing",
+    "seniority": "Expert/Leader",
+    "workplace": "On-site",
+    "company_url": "https://builtin.com/company/sharkninja"
+   },
+   "sources": [
+    "Built In"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 39.0,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (Needham, MA, USA), JD silent on visa"
+   ],
+   "family": "Chief of Staff",
+   "extra_links": {},
+   "key": "365cf81a88988c03"
+  },
+  {
+   "source": "Built In",
+   "title": "Chief of Staff GTM",
+   "company": "Lansweeper",
+   "url": "https://builtin.com/job/chief-staff-gtm/12915042",
+   "location": "Brussels, BEL",
+   "remote": false,
+   "posted_at": "2026-12-05T00:00:00+00:00",
+   "description": "Chief of Staff, Go-to-Market About Lansweeper Lansweeper is the leading AI Cyber Asset Intelligence Platform, giving organizations one trusted, continuously validated view of every IT, OT, cloud, and IoT asset. It turns fragmented asset data into a shared source of truth that IT and Security can align around and act on with confidence, powering safer automation and more reliable AI-driven decisions. About the Role Lansweeper's go-to-market leaders generate strong strategic ideas. Turning those ideas into running processes takes dedicated time and clear ownership. You work for the two leaders who run go-to-market and customer experience, the CRO and CCO. You help shape their strategy, take strategic and project work off their desks, carry it from first idea to a running process, lead the transformation initiatives that change how go-to-market works, and keep their priorities on schedule. You're a peer to the leadership group, not an assistant. You challenge the thinking, then you make it happen. You work without a team and without daily steering. You have decision-making power and exposure to the Executive Committee (ExCo). Your success shows in priorities that stay on schedule, action items that close, and initiatives that reach a running process. Responsibilities Help shape and challenge new strategic go-to-market decisions Drive strategic initiatives from idea to execution, with a mandate from both leaders, and keep action items visible until they close Lead go-to-market transformation initiatives end to end, from building the case for change and designing the new way of working through rollout and adoption, and track whether they deliver the intended results Run priorities and follow-through by blocking time for topics that keep slipping, bringing the right people into the room, leading the session, and chasing the outcome Set up and own go-to-market OKRs, including definitions, progress tracking, and readouts Organize go-to-market programs and events, such as a future sales kickoff Connect go-to-market, Customer Experience, Product, RevOps, and Marketing on cross-functional work, and bring people along at every level Scope Boundaries Forecasting, pipeline, metrics, reporting, and RevOps operations belong to the Head of RevOps. Operational priorities for go-to-market sit with the operations team. What You Bring Experience as a chief of staff, strategy and operations lead, transformation lead, or senior program lead in a B2B SaaS company Proven transformational experience: you have run transformation initiatives, such as a go-to-market restructure, a new operating model, or a sales methodology rollout, from diagnosis through to adoption, and can show the results A track record of taking open, cross-functional problems to finished outcomes without close direction Structure of your own, plus the ability to give structure to senior leaders Credibility with executives and individual contributors, and the confidence to challenge C-level leaders Speed, initiative, and the habit of following up until work closes Fluent English, with Dutch as a plus AI Specific Skills: Lansweeper is an AI-native company, and AI fluency is a core requirement for this role. You already use AI in your daily work to plan, analyze, and prepare for senior leaders. You can show what you've built, where it saves time, and how you check the output before anyone relies on it. In this role, you'll use AI to automate recurring leadership work, such as meeting preparation, action tracking, and readouts, and to double or triple your own output. You stay curious about AI: you test new tools, follow how AI changes the way teams work, and know where human judgment stays essential. Team Info: You'll join the go-to-market leadership group, working closely with the CRO, the CCO, Executive Committee peers, regional SVPs, RevOps, Operations, Customer Experience, Product, and Marketing. Based in Belgium, this is an individual contributor role with no direct reports. Our Offer: Salary: \u20ac110,263 - \u20ac137,829 gross per year (Belgium, based on full-time employment) Meal vouchers (\u20ac10/day), ecocheques (\u20ac250/year), vacation payout in June, and a 13th month in December. Time off - 20 days holiday + 12 ADV days + 12 public holidays. Health & protection - Full hospitalisation and outpatient insurance, life insurance, disability coverage, and mental health support. Pension - Employer-paid pension plan included. Work setup - Hybrid working with 3 days a week in the office, where connection, teamwork and strong collaboration come to life, plus full telework equipment and a monthly home working allowance. Extra - Flexible Income Plan to shape part of your package once a year. Company car or mobility budget included from a certain level. About Lansweeper Lansweeper is the AI Cyber Asset Intelligence platform helping IT and Security teams gain full visibility, reduce cyber risk, and scale automation with confidence. In today's complex IT, OT, cloud, and IoT environments, fragmented asset data slows decisions and increases risk. We transform raw asset data into a continuously validated, trusted source of truth - so teams can move faster and act with certainty. With Lansweeper, organizations can: \ufe0f See - Truly complete visibility across hybrid environments Know - Enriched asset intelligence with lifecycle and risk context \u26a1 Act - Automate workflows, coordinate remediation, and enforce policy at scale From universal asset discovery to AI-powered intelligence, we provide the shared foundation modern IT Operations, Cybersecurity, and Digital Transformation teams rely on. Our culture - built on four core values \u25b8 One Team - United across boundaries \u25b8 We Care - Customers and people at the center \u25b8 We Grow - Learning, sharing, improving \u25b8 We Deliver - Focusing on what truly matters Pay Transparency: At Lansweeper, every role is assigned to a level defined by three things: the expertise it requires, the complexity it involves, and the scope of impact it carries. Each level maps to a salary band based on salary benchmarks from the Software/SaaS industry of your country, so your pay reflects what the market pays for comparable roles. The gross salary range for this role is \u20ac110,263 - \u20ac137,829 (EUR) (Belgium) (based on full-time employment). Where you land within that range depends on the expertise you bring, the complexity you have navigated, the scope of impact you have owned, and your track record of delivering results in comparable roles - the same criteria applied consistently to every candidate. We welcome applicants of all backgrounds, regardless of gender, religion, ethnic origin, age, sexual orientation, or disability. AI Usage during Hiring Process: We use AI to support and not replace during the hiring process. HR decisions are made by our talent acquisition team. You can request more info at any time via recruitment@lansweeper.com Diversity Statement: It is Lansweeper's policy to provide equal employment opportunity to all applicants and employees. Lansweeper disapproves of, and will not tolerate, unlawful discrimination against any applicant or employee because of race, color, national origin or ancestry, gender (including pregnancy, childbirth, or related medical conditions), gender identity, age, religion, disability, family care status, veteran status, marital status, sexual orientation, or any other basis protected by local, state, or federal laws. Call to Action: Ready to join us? Click Apply now or share this role with someone in your network. #BI-Hybrid",
+   "salary": "110K-138K Annually",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Cloud \u2022 Information Technology \u2022 Software \u2022 Cybersecurity",
+    "seniority": "Expert/Leader",
+    "workplace": "Hybrid",
+    "company_url": "https://builtin.com/company/lansweeper"
+   },
+   "sources": [
+    "Built In"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 39.0,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (Brussels, BEL), JD silent on visa"
+   ],
+   "family": "Chief of Staff",
+   "extra_links": {},
+   "key": "63488d585159619b"
+  },
+  {
+   "source": "Built In",
+   "title": "Head of Growth (AI-first) (f/m/d)",
+   "company": "QUIN Technologies GmbH",
+   "url": "https://builtin.com/job/head-growth-ai-first-f-m-d/12913957",
+   "location": "Berlin, DEU",
+   "remote": false,
+   "posted_at": "2026-12-05T00:00:00+00:00",
+   "description": "What we do At getquin, we\u2019re on a mission to empower everyone to build wealth. Founded in 2020, we started with a simple idea: help people see their entire financial life in one place, so they can make more informed decisions. Today, getquin has grown into one of the largest wealth platforms globally, already helping over half a million users manage and grow their wealth. Our platform combines analytics, tools and community to make wealth-building accessible for everyone, not just the experts. After launching in Germany, we\u2019ve started expanding across Europe, with a focus on growing our user base, building valuable new features and helping even more people take control of their financial future. If you're excited to help shape the future of personal wealth management, join us. We're just getting started. What you'll be doing We're looking for a Head of Growth who builds. You'll own user acquisition and subscription growth for getquin in the app and on the web. You'll do it AI-first: you build the workflows, tools and automations that find, test and scale what works. Own our growth strategy end to end: paid acquisition, activation and subscription conversion Build with AI: workflows, funnels, landing pages, dashboards and optimizations that run end to end, ideally in code Scale and optimize performance campaigns on Meta, Google, Apple Search Ads and other paid channels Turn data into decisions: attribution, funnel and cohort analysis, and budgets set by ROI and user value Run a fast test-and-learn loop for creatives, channels and offers Work closely with product and engineering to remove friction across the whole funnel This role will report directly to our CEO. What we are looking for You build with AI, not just use it. Show us an end-to-end workflow you built and what it changed. You have hands-on performance marketing experience on the main paid channels: Meta, Google and Apple Search Ads (ideally B2C). You have a strong analytical track record, for example from tier-1 consulting, investment banking, a high-growth startup or an excellent degree. You've started or owned something and driven it to a result. You put sustained effort into what you care about, at work or outside it. We care about the evidence, not the title or the years. Strong plus if you have: Founder experience Experience in fintech or investing, or a real interest in it Excellence at a high level outside work, such as competitive sport, music or chess Why join getquin? We\u2019re a fast-growing B2C startup, and here, your work has real impact. From day one, you'll take ownership of your domain, ship features end-to-end, and help shape the direction of a product used across Europe. We value initiative, ownership and creativity - not layers of process. Ready to build something meaningful? Then join us at the forefront of making wealth building accessible to everyone!",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Fintech \u2022 Software \u2022 Analytics \u2022 Financial Services",
+    "seniority": "Entry level",
+    "workplace": "On-site",
+    "company_url": "https://builtin.com/company/quin-technologies-gmbh"
+   },
+   "sources": [
+    "Built In"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 36.6,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (Berlin, DEU), JD silent on visa"
+   ],
+   "family": "Growth",
+   "extra_links": {},
+   "key": "dbb69084ef213b60"
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "title": "Head of Growth (AI-First)",
+   "company": "getquin",
+   "url": "https://www.welcometothejungle.com/en/companies/getquin/jobs/senior-growth-marketing-manager_berlin_kd7g4qyo",
+   "location": "Berlin, DE",
+   "remote": null,
+   "posted_at": "2026-12-05T00:11:45+00:00",
+   "description": "Join getquin, an AI-first fintech startup, as the Head of Growth. In this role, you will own user acquisition and subscription growth, build workflows and tools using AI, and optimize performance campaigns across various paid channels. You will work closely with product and engineering teams and report directly to the CEO. Enjoy benefits such as a personalized benefits budget, career growth opportunities, and employee stock options.\n\nWe\u2019re looking for a Head of Growth who builds. You\u2019ll own user acquisition and subscription growth for getquin in the app and on the web. You\u2019ll do it AI-first: you build the workflows, tools and automations that find, test and scale what works\n Own our growth strategy end to end: paid acquisition, activation and subscription conversion\n Build with AI: workflows, funnels, landing pages, dashboards and optimizations that run end to end, ideally in code\n Scale and optimize performance campaigns on Meta, Google, Apple Search Ads and other paid channels\n Turn data into decisions: attribution, funnel and cohort analysis, and budgets set by ROI and user value\n Run a fast test-and-learn loop for creatives, channels and offers\n Work closely with product and engineering to remove friction across the whole funnel\n This role will report directly to our CEO\n Benefits\n Work set-up: We believe great work happens best together. That\u2019s why we work primarily from our Berlin HQ, with some flexibility - including 27 days of annual leave, up to 4 weeks working abroad per year, and a yearly team offsite to reconnect and recharge.\n Personal benefits: Enjoy a personalised benefits budget tailored to your lifestyle, with options like a BVG Jobticket, Urban Sports Club membership, and more. Plus connect with colleagues through our annual offsite, regular team events, and occasional bake-off competitions.\n Career growth: We support your development with an annual learning budget, and even more importantly, with real responsibility and room to grow in your role.\n Share in our success: Be a key part of getquin\u2019s journey. We recognise and reward strong performance with employee stock options, giving you a stake in our success.\n\nYou build with AI, not just use it. Show us an end-to-end workflow you built and what it changed\n You\u2019ve started or owned something and driven it to a result\n You put sustained effort into what you care about, at work or outside it\n You have hands-on performance marketing experience on the main paid channels: Meta, Google and Apple Search Ads (ideally B2C)\n You have a strong analytical track record, for example from tier-1 consulting, investment banking, a high-growth startup or an excellent degree\n We care about the evidence, not the title or the years\n Founder experience\n Experience in fintech or investing, or a real interest in it\n Excellence at a high level outside work, such as competitive sport, music or chess",
+   "salary": "",
+   "apply_url": "https://getquin.jobs.personio.de/job/1237455?language=en",
+   "company_meta": {
+    "industry": "Software, Finance",
+    "size": 32,
+    "contract_type": "full_time",
+    "experience": 3,
+    "language": "en",
+    "remote_policy": "unknown",
+    "hq_country": "DE",
+    "company_website": "https://www.getquin.com/"
+   },
+   "sources": [
+    "Welcome to the Jungle"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 36.6,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (Berlin, DE), JD silent on visa"
+   ],
+   "family": "Growth",
+   "extra_links": {},
+   "key": "da05b2f085fbd7ab"
+  },
+  {
+   "source": "Built In",
+   "title": "Chief of Staff",
+   "company": "Bidbus, Inc",
+   "url": "https://builtin.com/job/chief-staff/12922578",
+   "location": "Irvine, CA, USA",
+   "remote": false,
+   "posted_at": "2026-12-06T00:00:00+00:00",
+   "description": "Chief of Staff Location: Hybrid in Irvine, CA Compensation: $150,000\u2013$200,000 base salary, plus equity About Bidbus Bidbus is reinventing how people sell their cars. Instead of negotiating with a single dealership, consumers use Bidbus to list their vehicle and receive competing bids from licensed dealers in a fast, transparent marketplace. Backed by leading Silicon Valley investors and with over $18M raised, we are scaling rapidly across the U.S. as we build a more efficient, trusted, and consumer-friendly automotive marketplace. The Role Bidbus is hiring a Chief of Staff to serve as an executive partner to the founders and help drive the company\u2019s most important priorities forward. This is a high-trust, high-intensity role at the center of the company. You will work directly with the founders and leadership team to turn strategy into execution, drive cross-functional initiatives, improve operating cadence, and help solve the highest-leverage problems across the business. This role is ideal for someone who is highly organized, analytically strong, resourceful, and comfortable operating with urgency in a fast-moving environment. What You\u2019ll Own Lead annual and quarterly planning processes Drive leadership operating cadence, including meetings, priorities, and goals tracking Run cross-functional initiatives from definition through execution Build analyses to inform decisions across market economics, CAC, expansion opportunities, and resource allocation Own and maintain the company\u2019s financial model Support budgeting, forecasting, market-level P&L analysis, and board and investor materials Work with outside accountants and internal stakeholders to improve financial visibility and planning discipline Support people strategy and execution across compensation, compliance, org design, leveling, hiring, onboarding, and HR processes Build lightweight systems and workflows that help the company scale What We\u2019re Looking For 3 to 10+ years of relevant experience in a role such as Chief of Staff, business operations, strategy and operations, finance, consulting, investing, or as an operator in a high-growth company Strong program management and execution skills Excellent judgment and ability to prioritize effectively in a fast-moving environment Strong communication skills and comfort working closely with founders, executives, and cross-functional teams Comfort with ambiguity and willingness to take ownership of unstructured, high-stakes problems Strong analytical skills, including experience with financial modeling, forecasting, or unit economics, or the ability to ramp quickly A high-output, low-ego approach and willingness to do what is needed to move the business forward Nice to Have Experience in a marketplace business Experience in automotive or adjacent industries Experience with people operations or HR systems Experience at an early-stage, VC-backed company Experience in management consulting Why This Role Matters As Chief of Staff, you will increase the capacity of the founders and leadership team and help build the operating foundation for the next stage of growth. Interview Process We aim to move from the first conversation to a decision in about three weeks. Here\u2019s what to expect: First Round: Chief of Staff and Founder/CFO A 45-minute conversation with our current Chief of Staff and Founder/CFO. This round will include a mix of behavioral and case questions. Second Round: Founders, CEO, and COO A conversation with the founders, CEO, and COO. This round will also include a mix of behavioral and case questions. Location This role is based in Irvine, California, with an expectation of being in the office most days, typically five days per week. Compensation The base salary range for this role is $150,000\u2013$200,000, plus equity.",
+   "salary": "150K-200K Annually",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Artificial Intelligence \u2022 Automotive \u2022 eCommerce",
+    "seniority": "Expert/Leader",
+    "workplace": "Hybrid",
+    "company_url": "https://builtin.com/company/bidbus-inc"
+   },
+   "sources": [
+    "Built In"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 36.2,
+   "reasons": [
+    "junior band (3+ yrs)",
+    "abroad, visa unknown",
+    "abroad (Irvine, CA, USA), JD silent on visa"
+   ],
+   "family": "Chief of Staff",
+   "extra_links": {},
+   "key": "7f05abc5a3997267"
+  },
+  {
+   "source": "Startup Gallery",
+   "title": "Regional Sales Director, Growth (Germany)",
+   "company": "Grafana Labs",
+   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6267105004",
+   "location": "Germany (Remote)",
+   "remote": true,
+   "posted_at": "2026-12-04T00:00:00+00:00",
+   "description": "Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetry at scale. Built on open source and open standards and designed for interoperability across any stack, Grafana Cloud brings AI to observability and observability to AI, giving teams (and their agents) unified visibility so they can see, understand, and act on all their disparate data, wherever it lives, and move at the speed of their ambitions. Customers, including Anthropic, Bloomberg, NVIDIA, Microsoft, and Salesforce, rely on Grafana Labs. We are a 100% remote company with team members across 40+ countries, backed by leading investors including Lightspeed Venture Partners, Sequoia Capital, GIC, Coatue, J.P. Morgan, CapitalG, and Lead Edge Capital. Learn more at grafana.com and follow us on LinkedIn and X . \n We\u2019re scaling fast and staying true to what makes us different: an open-source legacy, a global collaborative culture, and a passion for meaningful work. Our team thrives in an innovation-driven environment where transparency, autonomy, and trust fuel everything we do.\n You may not meet every requirement, and that\u2019s okay. If this role excites you, we\u2019d love you to raise your hand for what could be a truly career-defining opportunity.\n The Opportunity\n Grafana Labs is looking for a\u00a0 Regional Sales Director, Growth, based in Germany, who will be responsible for leading a team of Enterprise Growth Account Executives across the Central Europe.\u00a0 As the RSD you will be asked to drive revenue growth, retain and attract new talent, and grow your customer base within your assigned territory. You will be recognised as a sales leader throughout the company \u2013 setting the tone and pace for your specified region. We are looking for an entrepreneurial sales leader - someone who thrives in a fast-paced, ever-evolving environment. You\u2019ll spend your time developing and executing sales strategies, mentoring your team, and strategically partnering with groups across the organisation.You will guide your team through a consultative sales approach where you will learn about your prospect\u2019s needs and then dive into the potential fit. Your expertise will be critical in helping articulate the value of our products and building strong relationships between the prospect and the Grafana sales team. \n Ideally, you come from a technical background and have sold visualisation, application performance management, or cloud-based tooling before. If you have worked with open-source software before, that\u2019s even better. This is a critical hire for the company and you\u2019ll be working closely with the rest of the GTM leadership team. We are looking for someone who wants to sign up for that challenge and build something great. \n What You\u2019ll Be Doing\n Develop and mentor your sales team\n Develop a pipeline to help over-achieve revenue targets\n Direct sales activities by establishing sales territories, quotas, and goals\n Build and maintain an annual sales plan (goals) in support of our organisational strategy and objectives\n Meet with prospects and strategise with sales representatives to help close deals\n Help the team prepare for QBRs and HBRs\n Develop long-term, strategic relationships with key contacts within their account base\u00a0\n Strategically partner with Marketing, Solution Engineers, R&D, Customer Support and other functional teams\n What Makes You a Great Fit:\n Minimum 2 years of leading a successful Commercial sales team\u00a0\n Minimum 8 years of successful direct sales experience\n Experience navigating complex sales cycles\n Excellent communication (written, oral) and presentation skills (in-person, virtual)\n Comfort working closely and building relationships with C-Level executives\n Consistent track record in shaping strategic seven-figure deals\n MEDDPICC expertise\n Experience working with ROI and cost modeling to educate and assist potential buyers\n Excellent organisational, prioritisation, and time management skills\n Unwavering dedication to integrity and professionalism\n Bonus Points For:\n Background in technical applications, familiarity with OSS is a big plus\n What You\u2019ll Be Doing\n Develop and mentor your sales team\n Develop a pipeline to help over-achieve revenue targets\n Direct sales activities by establishing sales territories, quotas, and goals\n Build and maintain an annual sales plan (goals) in support of our organisational strategy and objectives\n Meet with prospects and strategise with sales representatives to help close deals\n Help the team prepare for QBRs and HBRs\n Develop long-term, strategic relationships with key contacts within their account base\u00a0\n Strategically partner with Marketing, Solution Engineers, R&D, Customer Support and other functional teams\n What Makes You a Great Fit:\n Minimum 2 years of leading successful sales teams\n Minimum 8 years of successful direct sales experience\n Experience navigating complex sales cycles\n Excellent communication (written, oral) and presentation skills (in-person, virtual)\n Comfort working closely and building relationships with C-Level executives\n Consistent track record in shaping strategic seven-figure deals\n MEDDPICC expertise\n Experience working with ROI and cost modeling to educate and assist potential buyers\n Excellent organisational, prioritisation, and time management skills\n Unwavering dedication to integrity and professionalism\n Bonus Points For:\n Background in technical applications, familiarity with OSS is a big plus\n Experience leading an Commerical Growth team in DACH\n Compensation & Rewards\n In the UK, the OTE compensation range for this role is EUR 250,000 - EUR 275,000. Actual compensation may vary based on level, experience, and skillset as assessed throughout the interview process. All of our roles include Restricted Stock Units (RSUs), giving every team member ownership in Grafana Labs' success. We believe in shared outcomes\u2014RSUs help us stay aligned and invested as we scale globally.\u00a0 \n *Compensation ranges are country specific. If you are applying for this role from a different location than listed above, your recruiter will discuss your specific market\u2019s defined pay range & benefits at the beginning of the process. \n Why You\u2019ll Thrive at Grafana Labs: \n 100% Remote, Global Culture -\u00a0 As a remote-only company, we bring together talent from around the world, united by a culture of collaboration and shared purpose.\n Scaling Organization \u2013 Tackle meaningful work in a high-growth, ever-evolving environment.\n Transparent Communication \u2013 Expect open decision-making and regular company-wide updates.\n Innovation-Driven \u2013 Autonomy and support to ship great work and try new things.\n Open Source Roots \u2013 Built on community-driven values that shape how we work.\n Empowered Teams \u2013 High trust, low ego culture that values outcomes over optics.\n Career Growth Pathways \u2013 Defined opportunities to grow and develop your career.\n Approachable Leadership \u2013 Transparent execs who are involved, visible, and human.\n Passionate People \u2013 Join a team of smart, supportive folks who care deeply about what they do.\n In-Person onboarding - We want you to thrive from day 1 with your fellow new \u2018Grafanistas\u2019 to learn all about what we do and how we do it.\u00a0\n Balance is Key - We operate a global annual leave policy of 30 days per annum. 3 days of your annual leave entitlement are reserved for Grafana Shutdown Days to allow the team to really disconnect. *We will comply with local legislation where applicable. \n Equal Opportunity Employer: Grafana Labs is an equal opportunities employer. We welcome applications from everyone regardless of race, colour, nationality, origin, caste, sex, gender reassignment identity or expression, sexual orientation, age, religion or belief, disability, veteran status, genetic information, pregnancy, maternity, marital, family or carer status, or any other characteristic which is protected by local law. We believe that equality and diversity build a strong organisation, and we work hard to ensure that is the foundation of our organisation as we grow. \n Grafana Labs may utilize AI tools in its recruitment process to assist in matching information provided in CVs to job postings. The recruitment team will continue to review inbound CVs manually to identify alignment with current openings. \n #LI-Remote\n For information about how your personal data is used once you\u2019ve applied to a job, check out our privacy policy .",
+   "salary": "",
+   "apply_url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6267105004",
+   "company_meta": {
+    "funding": "$270M",
+    "industry": "DevTools",
+    "founded": "2015",
+    "website": "https://grafana.com/",
+    "tagline": "Open observability cloud.",
+    "gallery_url": "https://startups.gallery/companies/grafana-labs",
+    "department": "Sales (EMEA)",
+    "ats": "greenhouse"
+   },
+   "sources": [
+    "Startup Gallery"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 26.0,
+   "reasons": [
+    "sales/BD-led role",
+    "junior band (2+ yrs)",
+    "abroad, visa unknown",
+    "abroad (Germany (Remote)), JD silent on visa"
+   ],
+   "family": "Growth",
+   "extra_links": {},
+   "key": "d675905f46283a4a"
+  }
+ ],
+ "rejects": {
+  "wrong_role": [
+   "Prochant - Head - HR Business Partnering @ Prochant",
+   "Cluster Head - Bank @ Dimensions HRD Consultants",
+   "Zonal Head - Wealth Management @ Dimensions HRD Consultants",
+   "Regional Head - Large Corporate Banking @ Dimensions HRD Consultants",
+   "Head - Marketing - Gems & Jewellery @ Adler Talent Solutions Pvt. Ltd.",
+   "Plant Head - Luxury Apparel @ Zallery",
+   "Business Development Manager - BPO/Retail/eCommerce Sales - US/UK Markets @ Value Lane Consulting",
+   "Regional Manager - Business Development - K-12 Education @ Growth360",
+   "Head - Creative & Visual Storytelling @ HiringBlaze",
+   "Head - Sales & Marketing - Drainage/Sewerage/Rainwater Harvesting Systems @ Talent Leads HR Solutions",
+   "Deputy General Manager - Demand Planning - Manufacturing Business @ HR POTENTIAL SEARCH",
+   "Assistant General Manager - Direct Tax - Telecom @ Corenza",
+   "Relationship Manager/Assistant Relationship Manager - Large Corporates - Banking @ Dimensions HRD Consultants",
+   "Branch Manager - Sales - Bank @ Dimensions HRD Consultants",
+   "Relationship Manager - New Age Economy - Bank @ Dimensions HRD Consultants",
+   "Relationship Manager - Private Banking @ Dimensions HRD Consultants",
+   "Private Banking Relationship Manager - Wealth Management @ Dimensions HRD Consultants",
+   "Senior Relationship Manager - Wealth Management - Bank @ Dimensions HRD Consultants",
+   "Manager/Senior Manager - Technology - Commercial Data - Travel Industry @ Wellspring Consultancy",
+   "Wealth Relationship Manager @ Talent Leads HR Solutions",
+   "Wealth Relationship Manager @ Talent Leads HR Solutions",
+   "Senior Wealth Manager @ Talent Leads HR Solutions",
+   "Manager - Learning & Development @ ProSapiens",
+   "Wealth Relationship Manager @ Talent Leads HR Solutions",
+   "ERP Manager - SAP S/4HANA - Manufacturing @ KBD Talent Forge India Pvt Ltd",
+   "Manager - Corporate Finance - CA @ Fast Career Consultants Pvt Ltd",
+   "Senior Manager  - Marketplaces & Quick Commerce @ Yugn",
+   "Manager - Finance & Accounts - NBFC - CA @ Corenza",
+   "Launch Manager - NPI - Auto/Auto Ancillary @ KBD Talent Forge India Pvt Ltd",
+   "Manager - Corporate Sales - FinTech/Expense Management @ HiringBlaze",
+   "Wealth Relationship Manager - HNI/UHNI Segment - Bank @ Talent Leads HR Solutions",
+   "Associate Director/Manager - Consulting & Operations - Financial Services - IIM/ISB/FMS/MDI/XLRI @ HiringBlaze",
+   "Director - Engineering - Payments @ HiringBlaze",
+   "Wings Pharma - Chief Financial Officer - CA @ WINGS PHARMACEUTICALS PRIVATE LIMITED",
+   "Chief Marketing Officer - B2B Payments & Merchant Solutions @ HiringBlaze",
+   "Institutional Sales Role - Family Office - BFSI @ Talent Leads HR Solutions",
+   "Assistant Manager - Capex Accounting - Infra @ Talent Leads HR Solutions",
+   "Manager - Internal Audit & IFC - CA @ Insight Advisors",
+   "Assistant Manager - Institutional Sales - Electrical Products @ TalentIntegrators",
+   "Account Manager - Client Servicing - IT Services @ Value Lane Consulting",
+   "Relationship Manager/Team Lead - Private Wealth @ Synergy HR Consultancy",
+   "Senior Team Manager - Sales - Real Estate @ Dhruvini Consulting Pvt Ltd",
+   "Senior Manager - Institutional Sales - AIF Private Credit @ Synergy HR Consultancy",
+   "Product Lifecycle Management Manager - Automotive - Auto Ancillary @ KBD Talent Forge India Pvt Ltd",
+   "Wealth Relationship Manager/Private Banker @ Talent Leads HR Solutions",
+   "Project Manager - International Wealth Management Division @ HiringBlaze",
+   "Senior Product Marketing Manager - B2B SaaS - Logistics/Supply Chain @ Corenza",
+   "Credit Policy Manager - LAP/Home Loan @ Impeccable HR Consulting",
+   "Senior Manager - B2B Travel Distribution & Partnerships - Travel/Hospitality @ HiringBlaze",
+   "Campus Recruitment Professional @ Impeccable HR Consulting",
+   "ResMed - HR Transformation & AI Enablement Specialist @ RESMED TECHNOLOGY INDIA PRIVATE LIMITED",
+   "Director of Sales / Head of Sales - B2B SaaS (New Business) | Montreal Hybrid @ FLiiP",
+   "Head of Finance Business Partnering - Civils @ High Speed Two (HS2) Ltd",
+   "Materials Business Unit Head @ SES AI",
+   "Executive Director, Head of Medical Business Excellence & Innovation @ Genentech",
+   "Business Unit Head @ Exclusive Networks",
+   "(Business Solutions) Marketing, Head @ Standard Bank Group",
+   "Head of IT Business Partnering LATAM @ Roche",
+   "Head of Category Construction (small earthmoving machines) @ Kramp",
+   "General Manager- Legend Hotel Lagos Airport, Curio Collection by Hilton @ Hilton",
+   "[Conrad Tokyo] Personal Assistant to General Manager @ Hilton",
+   "General Manager - Hilton Garden Inn Jakarta Taman Palem @ Hilton",
+   "General Sales Manager @ MCCORD'S VANCOUVER AUTO CENTER INC",
+   "Clinic Manager - General Medicine @ Vista Community Clinic",
+   "General Merchandise Assistant Manager @ Walmart Global Tech",
+   "Department Manager General Merchandise - UGA Bookstore @ Follett Higher Education",
+   "Department Manager-General Merchandise - SCAD Ex Libris Bkst @ Follett Higher Education",
+   "Department Manager-General Merchandise @ Follett Higher Education",
+   "Assistant General Meat/Fish Manager @ NetCost Market",
+   "General Accounting and Close Manager @ Maple Leaf Foods Inc.",
+   "Clinical Nurse Manager 3 \u2013 General Medical Division @ Health Service Executive (HSE)",
+   "Senior General Affairs / Office Manager (all genders) @ INNOCEAN (Innocean Worldwide Europe)",
+   "Department Manager- General Merchandise @ Barnes & Noble College",
+   "General Merchandise Manager @ Ridley's Family Markets, Inc.",
+   "Certified Nursing Assistant (CNA) | General Medical Unit | 0.8 FTE | D/PM @ Gundersen Health System",
+   "Campaigns Manager, Penguin General @ Bertelsmann",
+   "Automotive General Sales Manager @ Scranton Motors, Inc.",
+   "Assistant Nurse Manager - LifeFlight, Allegheny General @ Highmark Health",
+   "General Sales Manager @ Red Bull",
+   "Automotive General Sales Manager / GSM @ EasyCare",
+   "GENERAL KITCHEN MANAGER @ Permian Lodging Operating Partners",
+   "General  Manager @ Regency Management Services, LLC",
+   "General Labor | Monday - Friday; 8:00 AM - 4:30 PM @ GCG Companies",
+   "Executive Director, Global Head of Medical AI/Digital Strategy & Enablement @ AstraZeneca",
+   "VP, Head of Medical and Scientific Strategy @ Clario",
+   "Regional Head of Data Strategy, CER & NER Region @ Coface",
+   "Head HR Strategy & Operations, India @ Vanguard",
+   "Executive Director, Global Head of Medical AI/Digital Strategy & Enablement @ AstraZeneca PLC",
+   "Vice President, Head of Regulatory Strategy @ Scholar Rock",
+   "Head of Medical Devices Regulatory Strategy @ Galderma",
+   "Head of GCO Technology & Legal Strategy @ Pinsent Masons",
+   "Head of Collections - Strategy & Analytics @ FairMoney",
+   "Manager, Strategy & Operations, People & Talent @ Airwallex",
+   "Infrastructure & Operations Strategy and Performance Excellence Leader @ BAE Systems, Inc.",
+   "Infrastructure & Operations Strategy and Performance Excellence Leader @ BAE Systems, Inc.",
+   "Infrastructure & Operations Strategy and Performance Excellence Leader @ BAE Systems, Inc.",
+   "Senior Analyst, Sales Strategy & Operations - RubrikX @ Rubrik",
+   "Associate | Regional Strategy & Operations @ F\u00e9lix (felixpago)",
+   "Associate | Regional Strategy & Operations @ F\u00e9lix (felixpago)",
+   "US Medical, Business Strategy & Operations - Sr. Manager, Medical Operations @ Genentech",
+   "Senior Director Medical Affairs, Global Managed Access Programs, Strategy & Operations @ Neurocrine Biosciences",
+   "Member of Product Operations & Strategy Staff @ Abridge AI",
+   "Senior Analyst, Sales Strategy & Operations, Transcatheter Heart Valve @ Edwards Lifesciences",
+   "Director of Business Strategy, Culture & Legal Operations @ The Nature Conservancy",
+   "Member of Operations Staff \u2014 Deployment Strategy @ Causal Labs",
+   "Strategy & Operations Intern, SafetyWing Startups @ SafetyWing",
+   "Chief Of Staff - Client Onboarding & Documents Engineering (C.O.D.E.) @ JPMorganChase",
+   "Sr. Administrative Assistant - Retail Bank, Chief of Staff @ Capital One",
+   "Director Strategic Operations & Chief of Staff - HR Technology @ CVS Health",
+   "Founder's Office Associate - Revenue @ Weekday, Inc.",
+   "Hospitality Lead, Founder's Office @ Karya",
+   "Head of Design Operations @ JPMorganChase",
+   "Operations & Maintenance Head India @ Univers",
+   "IT Infrastructure Ops Head @ Univers",
+   "Assistant Head of Kit and Equipment Operations @ Aston Villa Football Club",
+   "Head of Medical Operations @ Orion Corporation",
+   "Head of Cyber Security Operations @ LGC",
+   "Head of Maintenance & Facilities Management of Dual-Site Manufacturing Operations @ Goodfish Group",
+   "Head of Finance Ops & Treasury @ Prudential plc",
+   "Head of Power Operations & Maintenance @ Black Pearl Consultants",
+   "Head of Digital Portfolio and Operations @ Sanofi",
+   "Head of HR Operations Development & Regional HR Manager EMEA South @ Generix",
+   "Head of Technology Operations & Cyber @ Triple Point",
+   "Senior Director, Country Head Germany, Global Clinical Operations, Region EMEA @ BeiGene",
+   "VP, Head of Identity Access Management Operations @ Wintrust Financial Corporation",
+   "Head of Content & Platform Growth @ INFOMEDIJI d.o.o.",
+   "Head of B2C Marketing & Growth (f/m/d) @ Outdooractive AG",
+   "Head of Growth Engineering @ IntelliPro Group Inc.",
+   "Head of Inventory & Supply Growth @ SASMAR",
+   "Head of Performance & Growth Insights @ Primark",
+   "Country Medical Manager (Respiratory) @ Roche",
+   "TYPO Country Brand Manager, Asia @ Cotton On Group",
+   "Sr Country Marketing Manager THV @ Edwards Lifesciences",
+   "Country Nursing and Quality Manager @ Fresenius Medical Care",
+   "Country Communication Manager | Addis Ababa @ Mercy Corps",
+   "Consultant - Country Engagement Manager for WCA @ World Food Programme",
+   "Country Sales Manager - Turkey @ Ralliant Corporation",
+   "Assistant Site Manager - Hixson 1  New Country Dr (TN0804)  (72840) @ ModWash LLC",
+   "Senior Director Software Engineering - Digital Transformation, AI @ Optum",
+   "AI Digital Transformation Lead @ Turner & Townsend",
+   "AI Digital Transformation Lead @ Turner & Townsend",
+   "AI Digital Transformation Lead @ Turner & Townsend",
+   "Vice President, AI Products, Engineering & Transformation @ BeiGene",
+   "Sr Director, People Transformation & AI @ UKG",
+   "Senior Director \u2013 Cybersecurity Transformation & AI Security @ Tevora",
+   "AI & Digital Transformation intern \u2013 Engineering & Market Support @ Alfa Laval",
+   "Transformation & AI Program Manager, Supplier Security & Privacy Assurance @ Microsoft",
+   "AI & Automation Lead for Plant Transformation - Plant Biology Institute @ Ellison Institute Of Technology, Oxford Limited",
+   "Senior Principal Scientist, Bioanalytical Innovation & AI-Enabled Laboratory Transformation @ Johnson & Johnson",
+   "Workforce AI Transformation Associate @ Verisk",
+   "General Manager of Global Risk Insights @ Dow Jones",
+   "Manager RTR / Responsable Comptable G\u00e9n\u00e9ral (H/F) @ Louvre Hotels Group",
+   "Head of Strategic Initiatives and Global Outreach (F/M) @ Institut Du Cerveau",
+   "Customer Support Strategy & Operations Analyst @ Okta",
+   "Senior Strategy & Operations Associate @ Clio",
+   "V.I.E - Deputy Chief of Staff (Finance & Operations) @ WeWard",
+   "INTERNSHIP - Right-Hand to the CEO - Chief of Staff @ Mercateam",
+   "Head of Revenue Operations @ Funding Circle",
+   "Head of Content Design (Conversion & Growth) @ Ethos Life",
+   "Head of Enterprise B2B Marketing / Growth @ Fermat Commerce",
+   "Workforce Transformation Program Manager @ Anthropic",
+   "Charg\u00e9 de Transformation & Intelligence Artificielle @ Soci\u00e9t\u00e9 G\u00e9n\u00e9rale",
+   "Chef de Projet Transformation F/H @ Safran",
+   "CDI - Responsable de Service Transformation Num\u00e9rique - H/F @ Naval Group [FR]",
+   "AI Transformation Lead - Editorial @ The Economist",
+   "Founding Sales & Operations Lead @ Rudus",
+   "Member of Operations Staff @ Locke",
+   "Founding Operations Lead @ Praxis Robotics",
+   "Product Manager, Communications @ FirstWork",
+   "Business Development Manager @ Mytos",
+   "Communications & Impact Manager @ BLUUMBIO",
+   "Manager, Commercial Sales - UK @ Zip",
+   "Sales Manager - Nashville @ Topline Pro",
+   "Head of Sales @ Kobalt Labs",
+   "Account Executive - Customer Success & Sales @ AveryIQ",
+   "Inbound Sales Representative @ Craftwork",
+   "Material Handler - Weekends Second Shift @ Nox Metals",
+   "Factory Technician - Weekday First Shift @ Nox Metals",
+   "Senior Manufacturing Operations Manager @ Anduril",
+   "Director, Customer Success (Life Sciences) @ Hippocratic AI",
+   "Head of Production, Imaging @ Anduril",
+   "Supervisor, North America Gateway Operations @ Flexport",
+   "Supervisor, North America Gateway Operations @ Flexport",
+   "Supervisor, North America Gateway Operations @ Flexport",
+   "Senior Analyst, Market Strategy @ Saronic",
+   "Head of Global Campaigns @ Asana",
+   "Lead, Cash Planning & Strategic Operations @ OpenAI",
+   "Director, Government Affairs- Department of War @ Shield AI",
+   "B2B Partnerships, Business Development @ OpenAI",
+   "Head of Product Finance and Deal Desk @ Eve",
+   "People & Recruiting Operations Specialist @ Astro Mechanica",
+   "Business Value, Senior Associate | Housing @ EliseAI",
+   "Manager, Strategy & Positioning @ EliseAI",
+   "Revenue Operations (RevOps) @ Raspberry AI",
+   "Senior Manager, Growth Marketing Strategy & Analytics @ Reddit",
+   "VP, Enterprise Partnerships - FL, NC, TX @ Pearl Health",
+   "Head of Program Delivery, Defense @ Applied Intuition",
+   "Head of Program Delivery, Defense @ Applied Intuition",
+   "Capture Team Lead - Greece (X-BAT Programme) @ Shield AI",
+   "Head of Cyber GRC @ Boku"
+  ],
+  "location_blocked": [
+   "Head of Business Development - Defense @ Pacific Fusion [San Leandro, CA, USA] -> JD blocks: eld U.S. government security clearance (DoD TS/SCI or DOE",
+   "Director, Sales Strategy and Operations, Ax @ Galderma [CA; Orange, CA, USA] -> JD blocks: orization This role does not offer sponsorship for work authorizat",
+   "Chief of Staff @ Parameter ai [Parrameser, Chitr\u0101l, Khyber Pakhtunkhwa, PAK] -> JD blocks: tiable) - Parameter does not offer visa sponsorship for this role",
+   "AI Transformation @ JLL [Austin, TX, USA; Chicago, IL, USA] -> JD blocks: plus This position does not provide visa sponsorship. Candidates must be",
+   "Head of Defense Business Development @ Hop Aero [Orange, United States] -> JD blocks: nder ITAR. Hop Aero will not sponsor a visa for this rol",
+   "Growth Director \u2013 U.S. Special Operations Command (SOCOM) @ Rune Technologies [Rosslyn, VA / Arlington, Virginia, United States] -> JD blocks: ecret or Top Secret security clearance. Benefits Rune o",
+   "Senior Director, Business Development - Maritime International @ Anduril [Washington, District of Columbia, United States] -> JD blocks: al and deliverable (ITAR/EAR licensing, rele",
+   "Vice President, Product Monetization & Operations @ Pindrop [US-Remote] -> remote fenced to a non-India region",
+   "Head of Business Development, Life Sciences @ Osmind [San Francisco, CA] -> JD blocks: ited States. Osmind does not sponsor immigration. Nice",
+   "Head of Brokerage Operations @ Savvy Wealth [NYC Office, Remote - US] -> remote fenced to a non-India region",
+   "Director, Strategic Growth @ Savvy Wealth [Remote - US] -> remote fenced to a non-India region",
+   "Senior Cards Operations Manager @ Griffin [London or remote within the UK, Remote] -> remote fenced to a non-India region"
+  ],
+  "too_junior": [
+   "Strategy and Operations Lead, EMEA @ Firstwork (4+ yrs)",
+   "Sales Strategy & Operations @ Base Power Company (2+ yrs)",
+   "Member of Founder's Office @ Artificial Intelligence Underwriting Company (1+ yrs)",
+   "Founder's Office - GTM @ Zamp (3+ yrs)",
+   "AI Architect (Multi-skill) \u2014 AI Transformation Core Team CPG - Remote for Cincinnati, Ohio @ Confisa International Group (2+ yrs)",
+   "Operations Manager @ Axle (1+ yrs)",
+   "Sales Strategy & Operations @ Base Power (2+ yrs)",
+   "Senior Operations Manager @ Atoms (3+ yrs)",
+   "Senior Strategy & Operations Manager, Global Mobility @ Deel (3+ yrs)",
+   "Sales Strategy & Operations @ Base (2+ yrs)",
+   "Senior Operations Manager @ Atoms (3+ yrs)",
+   "Strategy & Operations Manager - Brokerage @ Savvy Wealth (3+ yrs)"
+  ]
+ }
+}
