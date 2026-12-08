@@ -1,0 +1,374 @@
+{
+ "runlog": {
+  "date": "2026-12-08",
+  "ran_at": "2026-12-08T11:05:42.000602+00:00",
+  "stats": {
+   "fetched": 146,
+   "location_blocked": 2,
+   "wrong_role": 133,
+   "too_junior": 2,
+   "cross_portal_dupes": 2,
+   "already_sent": 4,
+   "ai_reviewed": 0,
+   "today": 3,
+   "backlog": 0
+  },
+  "sources": [
+   {
+    "source": "hiring_cafe",
+    "fetched": 0,
+    "error": "ApifyError: memo23/apify-hiring-cafe-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor r",
+    "secs": 0
+   },
+   {
+    "source": "naukri",
+    "fetched": 0,
+    "error": "ReadTimeout: HTTPSConnectionPool(host='api.apify.com', port=443): Read timed out. (read timeout=60)",
+    "secs": 163
+   },
+   {
+    "source": "iimjobs",
+    "fetched": 0,
+    "error": "ApifyError: data_daemon/iimjobs-jobs-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor r",
+    "secs": 0
+   },
+   {
+    "source": "instahyre",
+    "fetched": 0,
+    "error": "ReadTimeout: HTTPSConnectionPool(host='api.apify.com', port=443): Read timed out. (read timeout=60)",
+    "secs": 111
+   },
+   {
+    "source": "wellfound",
+    "fetched": 0,
+    "error": "ApifyError: memo23/wellfound-jobs-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor runs",
+    "secs": 0
+   },
+   {
+    "source": "builtin",
+    "fetched": 0,
+    "error": "ApifyError: solidcode/builtin-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor runs. Pl",
+    "secs": 0
+   },
+   {
+    "source": "wttj",
+    "fetched": 0,
+    "error": "ReadTimeout: HTTPSConnectionPool(host='api.apify.com', port=443): Read timed out. (read timeout=60)",
+    "secs": 236
+   },
+   {
+    "source": "yc",
+    "fetched": 6,
+    "error": "",
+    "secs": 23
+   },
+   {
+    "source": "a16z",
+    "fetched": 106,
+    "error": "",
+    "secs": 64
+   },
+   {
+    "source": "remotive",
+    "fetched": 0,
+    "error": "",
+    "secs": 0
+   },
+   {
+    "source": "startup_jobs",
+    "fetched": 0,
+    "error": "RuntimeError: startup_jobs: all actor runs failed: shahidirfan/Startup-Jobs-Scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"mes | shahidirfan/Startup-Jobs-Scraper: run c6",
+    "secs": 71
+   },
+   {
+    "source": "ventureloop",
+    "fetched": 0,
+    "error": "RuntimeError: ventureloop: every request failed",
+    "secs": 16
+   },
+   {
+    "source": "startups_gallery",
+    "fetched": 25,
+    "error": "",
+    "secs": 15
+   },
+   {
+    "source": "thehub",
+    "fetched": 9,
+    "error": "",
+    "secs": 61
+   }
+  ],
+  "apify_usd": 0.017,
+  "apify_by_actor": {
+   "shahidirfan/Startup-Jobs-Scraper": 0.0002,
+   "clearpath/welcome-to-the-jungle-jobs-api": 0.0031,
+   "valig/naukri-jobs-scraper": 0.0142
+  },
+  "ai_tokens": {
+   "in": 0,
+   "out": 0,
+   "calls": 0
+  }
+ },
+ "today": [
+  {
+   "source": "a16z Jobs",
+   "title": "VP Federal Strategy & Partnership",
+   "company": "Replit",
+   "url": "https://jobs.a16z.com/jobs/repl.it/b29a67f9-3c02-4bea-9658-4cd429715e08--vp-federal-strategy-partnership",
+   "location": "Remote",
+   "remote": true,
+   "posted_at": "2026-12-07T00:00:00+00:00",
+   "description": "Replit is the agentic software creation platform that enables anyone to build applications using natural language. With millions of users worldwide, Replit is democratizing software development by removing traditional barriers to application creation.\n About the Role \n The VP, Federal Strategy & Partnerships will make Replit a trusted, well-known platform across the U.S. government. As Replit's senior representative in Washington, this leader builds the senior relationships, partnerships, and public profile that open federal markets for the company. The VP works with the federal sales team through the full sales cycle, from spotting an opportunity to winning it. The role has no individual revenue quota; sales owns the forecast and the close.\n Responsibilities \n Build relationships with senior government leaders, including the White House, Cabinet officials, military and agency leadership, and technology and AI leaders\n Grow federal pipeline across civilian, defense, and intelligence agencies, from pilots to enterprise-scale programs\n Help shape requirements and pursuit strategy, and lead executive engagement through award\n Build partnerships with cloud providers, SIs, resellers, and national labs, and set up federal buying pathways\n Build Replit's public sector brand through keynotes, op-eds, think tanks, and executive roundtables\n Stand up and lead a federal advisory council of former senior government leaders\n Engage defense, intelligence, and DOE customers on classified mission needs\n Qualifications \n 15+ years of senior experience in or with the federal government\n Existing relationships with senior leaders across the White House, Cabinet, and agencies\n Proven record of shaping and winning large federal programs with industry partners\n Strong knowledge of federal budget, procurement, and acquisition\n Active TS/SCI or DOE Q clearance\n Full-Time Employee Benefits Include: \n \ud83d\udcb0 Competitive Salary & Equity\n \ud83d\udcb9 401(k) Program with a 4% match ( US Only )\n \u2695\ufe0f Health, Dental, Vision and Life Insurance\n \ud83e\ude7c Short Term and Long Term Disability\n \ud83d\udebc Paid Parental, Medical, Caregiver Leave\n \ud83c\udfdd Flexible Time Off (FTO) + Holidays\n \ud83d\ude97 Commuter Benefits ( In-Office & US Only )\n \ud83d\udcf1 Monthly Wellness Stipend\n \ud83e\uddd1\u200d\ud83d\udcbb Autonomous Work Environment\n \ud83d\udda5 In Office Set-Up Reimbursement ( In-Office Only )\n \ud83d\ude80 Quarterly Team Gatherings\n \u2615 In Office Amenities ( In-Office Only )\n Want to learn more about what we are up to? \n Self-driving Company \n Replit Agent at Scale \n AI Adoption \n Build Open-Source Apps \n Interviewing + Culture at Replit \n Operating Principles \n Reasons not to work at Replit \n To achieve our mission of making programming more accessible around the world, we need our team to be representative of the world. We welcome your unique perspective and experiences in shaping this product. We encourage people from all kinds of backgrounds to apply, including and especially candidates from underrepresented and non-traditional backgrounds.\n Explore what\u2019s next at Replit .\n Apply for this role",
+   "salary": "$240K \u2013 $330K \u2022 Offers Equity",
+   "apply_url": "https://jobs.ashbyhq.com/replit/b29a67f9-3c02-4bea-9658-4cd429715e08/application",
+   "company_meta": {
+    "funding": "$400M",
+    "industry": "Consumer, Enterprise",
+    "founded": "2016",
+    "website": "https://replit.com/",
+    "tagline": "Turn your ideas into apps.",
+    "gallery_url": "https://startups.gallery/companies/replit",
+    "department": "Corporate Affairs",
+    "employment_type": "FullTime",
+    "workplace": "Remote",
+    "ats": "ashby",
+    "investors": "Andreessen Horowitz (a16z)",
+    "stage": "Series D",
+    "funding_stage": "Growth",
+    "size": "201-500"
+   },
+   "sources": [
+    "Startup Gallery",
+    "a16z Jobs"
+   ],
+   "loc_tag": "Remote",
+   "score": 72.0,
+   "reasons": [
+    "pay $240K \u2013 $330K \u2022 Offers Equity",
+    "remote, no region fence found"
+   ],
+   "family": "BizOps",
+   "extra_links": {
+    "a16z Jobs": "https://jobs.a16z.com/jobs/repl.it/b29a67f9-3c02-4bea-9658-4cd429715e08--vp-federal-strategy-partnership",
+    "Startup Gallery": "https://jobs.ashbyhq.com/replit/b29a67f9-3c02-4bea-9658-4cd429715e08"
+   },
+   "key": "6905761e355eae79"
+  },
+  {
+   "source": "a16z Jobs",
+   "title": "GTM Strategy & Operations \u2013 Specialist Ops Manager",
+   "company": "OpenAI",
+   "url": "https://jobs.a16z.com/jobs/openai/dba4155b-700d-43da-b838-57e7d551f8c0--gtm-strategy-operations-specialist-ops-manager",
+   "location": "San Francisco / San Francisco, California, United States / New York City / New York, New York, United States",
+   "remote": null,
+   "posted_at": "2026-12-08T00:23:57.855000+00:00",
+   "description": "About the Team \n The Specialist Ops team within GTM Strategy & Operations helps OpenAI\u2019s Government, Education, and Cyber businesses grow. We work with business leaders to set revenue and customer success goals, shape go-to-market strategy, and turn that strategy into operating plans. We also lead GTM diligence and integration for acquisitions.\n About the Role \n We\u2019re hiring a GTM strategy and operations generalist who can take on high-priority work across Government, Education, Cyber, and M&A as business needs evolve. In this individual contributor role, you might design how Cyber specialists partner with core account teams, build a coverage and capacity plan for Education, or define how an acquired product will be sold and supported after close.\n You\u2019ll own projects from defining the problem through implementation and measurement. You\u2019ll work closely with Sales, Technical Success, Product, Finance, Marketing, and Corporate Development, bringing in the right partners for each project.\n In this role, you will: \n Shape GTM strategy. Size market opportunities, evaluate customer segments, and recommend how to cover accounts, deploy specialists, and bring new offerings to market.\n Turn strategy into operating plans. Partner with business leaders and Finance on revenue targets, headcount, and capacity. Translate decisions into clear roles, rules of engagement, and field processes.\n Build and improve how teams operate. Define success metrics, partner with Data Science on reporting, and set up forecasting and business reviews that help leaders spot risks and act on them.\n Launch and test new GTM motions. Coordinate cross-functional execution and use results to recommend what to scale or change.\n Drive GTM diligence and integration. Partner with Corporate Development to assess acquisition targets\u2019 commercial opportunities and risks. Lead assigned integration workstreams, from Day 1 readiness through post-close execution, and track results.\n You might thrive in this role if you: \n Have 7+ years of experience in GTM strategy and operations, revenue operations, business operations, management consulting, or a related field, with experience working with B2B go-to-market teams.\n Have designed or improved a GTM motion, coverage model, planning process, or operating cadence and stayed involved through rollout and measurement.\n Can get up to speed quickly in an unfamiliar business, identify the decisions that matter, and make a clear recommendation with imperfect information.\n Are comfortable analyzing pipeline and performance data, building business cases, and explaining tradeoffs to senior leaders.\n Have led cross-functional work through execution by aligning stakeholders, clarifying ownership, and adapting as priorities change.\n Bring experience launching a new product, segment, or sales motion, or supporting commercial due diligence or post-acquisition integration. These experiences are a plus.\n Workplace & Location \n This role is based in San Francisco or New York City. We use a hybrid work model of three days in the office per week and offer relocation assistance as applicable for new employees.\n About OpenAI \n OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.\u00a0\n We are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic. \n For additional information, please see OpenAI\u2019s Affirmative Action and Equal Employment Opportunity Policy Statement .\n Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.\n To notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form . No response will be provided to inquiries unrelated to job posting compliance.\n We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link .\n OpenAI Global Applicant Privacy Policy \n At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.",
+   "salary": "$239K \u2013 $265K \u2022 Offers Equity",
+   "apply_url": "https://jobs.ashbyhq.com/openai/dba4155b-700d-43da-b838-57e7d551f8c0/application",
+   "company_meta": {
+    "investors": "Andreessen Horowitz (a16z)",
+    "stage": "Series D",
+    "funding_stage": "Growth",
+    "size": "1K-5K",
+    "industry": "Enterprise, Infra",
+    "department": "Go To Market",
+    "workplace": "Hybrid",
+    "employment_type": "FullTime"
+   },
+   "sources": [
+    "a16z Jobs"
+   ],
+   "loc_tag": "Visa/Relocation",
+   "score": 58.6,
+   "reasons": [
+    "manager-level title",
+    "pay $239K \u2013 $265K \u2022 Offers Equity",
+    "office per week and offer relocation assistance as applicable for n"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "cfaa8659c8654433"
+  },
+  {
+   "source": "a16z Jobs",
+   "title": "Head of Demand Growth",
+   "company": "Highstock",
+   "url": "https://jobs.a16z.com/jobs/highstock/01a253fc-0eac-7222-9450-fbcfe8ec8891--head-of-demand-growth",
+   "location": "New York",
+   "remote": false,
+   "posted_at": "2026-12-08T04:49:17.470000+00:00",
+   "description": "Head of Demand Growth\n New York Full-Time 8+ years Growth $220,000 \u2013 $300,000 / year\n About Highstock\n Highstock is a B2B marketplace connecting brands with surplus inventory to high quality bulk buyers. Highstock uses technology to maximize value and ensure that transactions are not brand dilutive for brands. We're fast-growing and committed to reducing waste at scale by injecting technology into the age-old off-price industry. Highstock is backed by Andreessen Horowitz and Greylock Partners.\n About the Role\n Highstock is looking for a Head of Demand Growth to build and own the buyer-acquisition engine that fuels our marketplace. You'll be responsible for growing our base of vetted wholesale buyers across beauty, personal care, and our newer apparel vertical. This is a hands-on, builder role at an early-stage company: you'll set strategy, run point on execution, and report directly to the CEO & Founder.\n Responsibilities\n Own the buyer demand pipeline end to end: sourcing, qualifying, and converting wholesale buyers across existing and new verticals\n Build repeatable processes and a measurement framework for pipeline, conversion, and buyer lifetime value\n Partner with Engineering to improve buyer onboarding, retention, and reorder rates\n Work closely with brand growth team to align demand growth with brand positioning and discretion requirements\n Hire, manage, and scale a demand growth team\n Report on demand growth metrics to the CEO and leadership, informing growth planning\n Qualifications\n 8+ years in growth, demand generation, or B2B sales leadership, ideally in marketplaces\n Track record of building a buyer or customer acquisition function from the ground up\n Comfortable operating with limited resources at an early-stage startup\n Strong analytical skills; fluent in building and reading pipeline/conversion metrics\n Excellent communicator who can work directly with brand partners and represent Highstock externall\n Highstock, Inc. is an equal opportunity employer. We celebrate diversity and are committed to creating an inclusive environment for all employees.\n Explore what\u2019s next at Highstock .\n Apply for this role",
+   "salary": "$220,000 \u2013 $300,000 / year",
+   "apply_url": "mailto:camille@highstock.com?subject=Application%3A%20Head%20of%20Demand%20Growth",
+   "company_meta": {
+    "investors": "Andreessen Horowitz (a16z)",
+    "stage": "Series A",
+    "funding_stage": "Venture",
+    "size": "11-50",
+    "industry": "Consumer",
+    "employment_type": "FullTime"
+   },
+   "sources": [
+    "a16z Jobs"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 46.8,
+   "reasons": [
+    "pay $220,000 \u2013 $300,000 / year",
+    "abroad, visa unknown",
+    "abroad (New York), JD silent on visa"
+   ],
+   "family": "Growth",
+   "extra_links": {},
+   "key": "af443c76fc16036f"
+  }
+ ],
+ "backlog": [],
+ "rejects": {
+  "location_blocked": [
+   "Director of Operations and Transformation @ Prolific [New York, New York, United States / 1 Phipp St, London EC2A 4PS / Remote (US)] -> remote fenced to a non-India region",
+   "VP Operations @ ICEYE [(Remote)] -> JD blocks: to undergo a German security clearance. Fluent German and"
+  ],
+  "wrong_role": [
+   "Founding Operations @ Onlook",
+   "Founding Sales & Operations Lead @ Rudus",
+   "Member of Operations Staff @ Locke",
+   "Founding Operations Lead @ Praxis Robotics",
+   "Product Manager, Communications @ FirstWork",
+   "In-country Partner Payroll Specialist II @ Deel",
+   "Head of International @ Highstock",
+   "Growth Marketing Manager, Lifecycle @ Stripe",
+   "Sr. Manager, Sales Operations @ Hadrian",
+   "Sr. Manager, Revenue Operations @ Hadrian",
+   "Sr. Manager, Growth Operations @ Hadrian",
+   "Global Operations Associate @ Flexport",
+   "Partner 20, Speedrun Growth @ Andreessen Horowitz",
+   "Delivery Finance & Operations Manager @ Tessera Labs",
+   "Growth Marketing Specialist @ Lightspark",
+   "Support Delivery Lead @ OpenAI",
+   "Head of Partnerships @ Raspberry AI",
+   "Production Operations Analyst @ Anduril",
+   "Head of Workplace @ Abridge",
+   "Growth Marketing Manager - Figma Weave (New York, United States) @ Figma",
+   "Director of Strategic Accounts- Mid-Market St. Louis/Indiana @ Tanium",
+   "Director of Litigation @ Flock",
+   "Recruiting Business Operations Analyst @ Stripe",
+   "Division Operations Associate, Maritime @ Anduril",
+   "Employee Relations Business Partner @ Box",
+   "Manager, Business Development @ Forward",
+   "Talent Partner (Technical Operations) @ Base Power",
+   "Strategic Finance Lead, GTM @ OpenAI",
+   "Director of Product Management, Safety @ Pinterest",
+   "Marketing Technology & Operations Lead, EMEA @ OpenAI",
+   "Head of Security @ Rillet",
+   "Head of Commercial Legal @ Decagon",
+   "M&A People Strategy Manager @ Hadrian",
+   "People Business Partner @ Lyft",
+   "AI Visibility & Agent Experience Manager, Marketing Growth @ Temporal",
+   "VP Cyber and Cloud Security @ Cross River Bank",
+   "Sales Manager, Provider Growth @ Headway",
+   "Team Lead, Legal Operations @ Deel",
+   "Senior Business Technology Analyst @ Okta",
+   "Applied AI Delivery Lead @ OpenAI",
+   "Strategic Account Director - S\u00e3o Paulo @ Decagon",
+   "Outbound Business Representative (Inside Sales) @ Box",
+   "Senior Manufacturing Operations Manager @ Anduril",
+   "Director, Customer Success (Life Sciences) @ Hippocratic AI",
+   "Head of Production, Imaging @ Anduril",
+   "Enterprise Account Manager @ Bounce",
+   "B2B Marketing - India @ ElevenLabs",
+   "GTM Program Manager, Pricing & Product Changes @ Stripe",
+   "Customer Activation Manager (Seoul, South Korea) @ Figma",
+   "Account Executive, Strategic (Seoul, South Korea) @ Figma",
+   "Manager, Workforce Planning @ Instacart",
+   "Manager, Workforce Planning @ Instacart",
+   "Executive Engagement Manager, Office of the CRO @ OpenAI",
+   "Program Manager, Learning Management Systems (LMS) @ Reddit",
+   "Named Account Executive, Technology and Telecommunications @ Eclypsium",
+   "Manager, TAM Team @ Socket",
+   "Manager, Government Rates - Timekeeping & Labor Distribution @ Anduril",
+   "Senior Staff Deal Strategist @ Shield AI",
+   "Staff Curriculum Manager @ Shield AI",
+   "Manufacturing EHS Manager @ Skydio",
+   "Workplace Sustainability Project Manager @ Okta",
+   "Mid-Market Customer Success Manager (LATAM - Portuguese Speaking) @ Harvey",
+   "Technical Account Manager @ Box",
+   "Manager, Sales Development @ Socket",
+   "Customer Success Manager, Enterprise @ Harvey",
+   "Account Executive, Startups (Grower - France) @ Stripe",
+   "Senior Manager, Financial Reporting @ OpenAI",
+   "People Partner @ Hadrian",
+   "Homes Project Manager @ Opendoor",
+   "Member of Technical Staff, Embedded Algorithms @ XDOF",
+   "Program Manager, Workforce Planning & Vendor Management @ Lyft",
+   "Member of Technical Staff, Embedded Systems @ XDOF",
+   "Gen AI Contractor @ Earnin",
+   "Lifecycle Marketing Manager @ Kindred",
+   "Strategic Finance Associate @ Atoms",
+   "Performance Marketing Manager @ Mirage",
+   "Staff Technical Program Manager @ Okta",
+   "Support Process Program Manager @ Stripe",
+   "Customer Success Executive (Cleveland) @ Hippocratic AI",
+   "Account Executive, Enterprise (Grower) @ Stripe",
+   "Open Application @ Covenant",
+   "Partnership Valuation @ Kalshi",
+   "Strategic Enterprise Account Executive @ Databricks",
+   "Senior Training Delivery Manager, EMEA @ Tanium",
+   "Creative Strategist @ Base Power",
+   "Product Manager [IC5] @ Sourcegraph",
+   "BI Program Manager @ gooddata.ai",
+   "Client Account Manager, Mid-Market, Benelux (Acquisitions) @ Reddit",
+   "Manager, Mid-Market Sales (DACH) @ Reddit",
+   "Manager, Mid-Market Sales (Benelux) @ Reddit",
+   "Product Manager, Vibe @ Mistral",
+   "EMEA Product Marketing Manager, ChatGPT @ OpenAI",
+   "People Experience Manager @ Lio",
+   "Account Executive, China (Grower) @ Stripe",
+   "Senior Manager, Production @ Shield AI",
+   "Account Executive, Mid-Market - ANZ @ Harvey",
+   "GTM Product Enablement Manager @ Harvey",
+   "GTM Product Enablement Manager @ Harvey",
+   "Homes Project Manager @ Opendoor",
+   "Senior Production Manager @ Anduril",
+   "Deployment Strategist (Payor) @ Hippocratic AI",
+   "Sr  Client Account Manager (Entertainment App) - Greater China Region @ Pinterest",
+   "Senior Client Account Manager  (eCommerce) - Greater China Region @ Pinterest",
+   "Director of Social @ Tin Can",
+   "Head of Talent @ Render",
+   "Head of Security @ Rillet",
+   "Head of Strategic Finance @ Hark",
+   "Head of Commercial Legal @ Decagon",
+   "Head of Cloud Alliances @ Langchain",
+   "Head of Compliance Data Science & Technology @ Moonpay",
+   "Founding Talent Lead (m/f/x) @ Cortea",
+   "Strategic Account Director - S\u00e3o Paulo @ Decagon",
+   "Head of Global Safety & Security @ Baseten",
+   "Business Development Representative (Austin TX) @ TigerData",
+   "Talent Partner (Technical Operations) @ Base",
+   "Senior People Business Partner @ Bunch",
+   "HR Business Partner @ Cohere",
+   "Strategic Finance Associate @ Atoms",
+   "Senior Customer Success Manager (Strategic) @ Scribe",
+   "M&A People Strategy Manager @ Hadrian",
+   "Talent Acquisition Specialist, GTM & Business @ Peec AI",
+   "Commercial Account Executive, Australia @ Rogo",
+   "Commercial Account Executive, Singapore @ Rogo",
+   "AI Visibility & Agent Experience Manager, Marketing Growth @ Temporal",
+   "Revenue Operations Manager, Post-Sales @ Synthesia",
+   "IT Operations Manager @ AMI Labs",
+   "Co-founder (CCO): Du ejer salget, vi har produktet klar @ Tivedo",
+   "Commercial Associate @ Francis",
+   "(Jr.) Business Development Representative - Berlin @ NORNORM",
+   "(Jr) Business Development Representative - Circular/Impact Scale-up - Amsterdam @ NORNORM",
+   "Product Revenue Manager @ Fount AS",
+   "Channel Operations Specialist @ Rokoko",
+   "Manager, Revenue Operations @ Qarma"
+  ],
+  "too_junior": [
+   "Billing Operations Manager @ ElevenLabs (2+ yrs)",
+   "Operations Manager, Autonomous Vehicle Support @ Lyft (2+ yrs)"
+  ]
+ }
+}
