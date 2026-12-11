@@ -1,0 +1,1535 @@
+{
+ "runlog": {
+  "date": "2026-12-11",
+  "ran_at": "2026-12-11T15:31:21.657280+00:00",
+  "stats": {
+   "fetched": 874,
+   "wrong_role": 727,
+   "too_junior": 7,
+   "location_blocked": 74,
+   "cross_portal_dupes": 4,
+   "already_sent": 29,
+   "ai_reviewed": 0,
+   "today": 27,
+   "backlog": 6
+  },
+  "sources": [
+   {
+    "source": "hiring_cafe",
+    "fetched": 400,
+    "error": "",
+    "secs": 441
+   },
+   {
+    "source": "naukri",
+    "fetched": 0,
+    "error": "ApifyError: valig/naukri-jobs-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor runs. Pl",
+    "secs": 0
+   },
+   {
+    "source": "iimjobs",
+    "fetched": 118,
+    "error": "",
+    "secs": 32
+   },
+   {
+    "source": "instahyre",
+    "fetched": 0,
+    "error": "ApifyError: getascraper/instahyre-jobs-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor",
+    "secs": 0
+   },
+   {
+    "source": "wellfound",
+    "fetched": 3,
+    "error": "",
+    "secs": 11
+   },
+   {
+    "source": "builtin",
+    "fetched": 0,
+    "error": "ApifyError: solidcode/builtin-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor runs. Pl",
+    "secs": 0
+   },
+   {
+    "source": "wttj",
+    "fetched": 27,
+    "error": "",
+    "secs": 149
+   },
+   {
+    "source": "yc",
+    "fetched": 10,
+    "error": "",
+    "secs": 26
+   },
+   {
+    "source": "a16z",
+    "fetched": 195,
+    "error": "",
+    "secs": 130
+   },
+   {
+    "source": "remotive",
+    "fetched": 1,
+    "error": "",
+    "secs": 0
+   },
+   {
+    "source": "startup_jobs",
+    "fetched": 0,
+    "error": "RuntimeError: startup_jobs: all actor runs failed: shahidirfan/Startup-Jobs-Scraper: run Y7JC5BilcdVX0v81f ended FAILED | shahidirfan/Startup-Jobs-Scraper: run ySXRy7o9yc4SpINn4 ended FAILED | shahidirfan/Startup-J",
+    "secs": 11
+   },
+   {
+    "source": "ventureloop",
+    "fetched": 0,
+    "error": "RuntimeError: ventureloop: every request failed",
+    "secs": 16
+   },
+   {
+    "source": "startups_gallery",
+    "fetched": 111,
+    "error": "",
+    "secs": 62
+   },
+   {
+    "source": "thehub",
+    "fetched": 9,
+    "error": "",
+    "secs": 63
+   }
+  ],
+  "apify_usd": 0.724,
+  "apify_by_actor": {
+   "memo23/wellfound-jobs-scraper": 0.01,
+   "shahidirfan/Startup-Jobs-Scraper": 0.0001,
+   "data_daemon/iimjobs-jobs-scraper": 0.461,
+   "clearpath/welcome-to-the-jungle-jobs-api": 0.0453,
+   "blackfalcondata/hiringcafe-scraper": 0.2075
+  },
+  "ai_tokens": {
+   "in": 0,
+   "out": 0,
+   "calls": 0
+  }
+ },
+ "today": [
+  {
+   "source": "Hiring Cafe",
+   "title": "General Manager - Technology Commercial Support Growth",
+   "company": "Vodafone (VOIS)",
+   "url": "https://hiring.cafe/job/eaj2l759614sufng",
+   "location": "Pune, Maharashtra, India",
+   "remote": false,
+   "posted_at": "2026-12-11T09:32:49+00:00",
+   "description": "Who we are\nVOIS (Vodafone Intelligent Solutions) is a strategic arm of Vodafone Group Plc, creating value for customers by delivering intelligent solutions through Talent, Technology & Transformation.As the largest shared services organisation in the global telco industry with 30,000 FTE, our portfolio of next-generation solutions and services are designed in partnership with customers across Vodafone Group, local markets, and partner markets to simplify and drive growth. With our strategic partner Accenture, we work alongside our Vodafone customers, other Telco and tech companies to drive transformation, meet the challenges of our industry and ensure we stay relevant and resilient. This partnership is a unique, industry-first model which brings together the best of in-house and 3rd party capability.We work with customers across 28 countries from 10 VOIS locations: Albania, Egypt, Hungary, India, Romania, Spain, Turkey, UK, Germany, Ireland, and with a network of teams in Czech Republic, Italy, Greece, and Portugal.#VOIS #BeUnrivalled #CreateTheFutureAbout this Role\nWe are seeking an experienced commercial and bid leadership professional to drive complex technology growth opportunities across VOIS, VCI, and Digital & IT. This role is responsible for leading the end-to-end commercial design and bid strategy for high-value technology opportunities, typically exceeding \u20ac20m TCV, ensuring solutions are commercially competitive, governable, value-led, and aligned with customer requirements. The individual will work closely with senior stakeholders, Technology Account Managers, service owners, finance teams, pricing specialists, and executive leaders to shape opportunities, develop compelling commercial propositions, and support successful contract conversion and transition into business-as-usual delivery.What you\u2019ll do\nLead end-to-end commercial bid management for complex technology opportunities, from qualification through contract closure. Define winning bid strategies, value propositions, and commercial positioning to maximize business growth and competitiveness. Develop and govern pricing models, commercial constructs, profitability assessments, and risk management frameworks. Ensure compliance with commercial governance, contractual, quality, risk, and approval requirements throughout the bid lifecycle. Lead cross-functional teams across Sales, Technology, Finance, Pricing, Legal, and Delivery to drive successful pursuits. Represent the commercial function during customer negotiations, contract discussions, and executive governance forums. Partner with account and business leaders to shape, prioritize, and convert strategic pipeline opportunities into revenue. Build strong relationships with customers and senior stakeholders to support account growth and long-term partnerships. Ensure seamless handover of won opportunities to delivery teams with clear commercial guardrails and contractual obligations. Provide strategic commercial leadership, continuous process improvement, and coaching to support business performance and team capability development.Who you are\nExtensive experience in enterprise pre-sales, commercial leadership, IT services, telecommunications, or systems integration environments.Demonstrated success leading large, complex, multi-tower technology bids and commercial pursuits.Expert capability in commercial and financial modelling.Strong understanding of contract structures, risk management, and deal economics.Experience with Time & Materials, Managed Services, Output-based, and Gain-share commercial constructs.Advanced negotiation skills and executive stakeholder management capability.Strong strategic thinking and structured problem-solving skills.Ability to lead and influence multi-disciplinary teams in a matrix environment.Strong understanding of market dynamics, customer needs, and competitor positioning.Excellent written and verbal communication skills tailored to senior audiences.Demonstrated alignment with Vodafone Spirit behaviours.Not a perfect fit?\nConcerned you may not meet every requirement? Vodafone is committed to creating an inclusive workplace where everyone can thrive. If you are excited about this role but your experience does not align exactly with every aspect of the job description, you are encouraged to apply. You may be the right candidate for this or another opportunity, and the recruitment team will support you in exploring where your skills fit best.What's in it for you\nOpportunity to lead strategically important technology pursuits with significant commercial impact.Exposure to executive-level stakeholders, including CIO-level leadership.Involvement in complex international opportunities across multiple markets and customer environments.Ability to influence growth strategy, commercial innovation, and long-term customer success.Broad collaboration across technology, commercial, finance, and delivery functions.Opportunity to shape high-value deals that contribute directly to organisational growth and profitability.What skills you will learn\nAdvanced bid leadership and pursuit management techniques.Executive stakeholder engagement and negotiation strategies.Commercial innovation and complex pricing model development.Governance, risk assessment, and commercial approval processes.Multi-market opportunity shaping and strategic growth planning.Leadership of large cross-functional teams in a matrix environment.Enterprise-scale technology deal structuring and commercial solution design.VOIS Equal Opportunity Employer Commitment\nVodafone recognises and celebrates the value of diversity in building a workforce that reflects the customers and communities it serves. No form of discrimination is tolerated. This includes, but is not limited to, discrimination based on race, colour, age, veteran status, gender identity, gender expression, sexual orientation, pregnancy, maternity or parental status, ethnicity, disability, religion or belief, political affiliation, trade union membership, nationality, citizenship, indigenous status, medical condition, HIV status, neurodiversity, social origin, cultural background, marital or civil partnership status, or socio-economic background. Join Us\nAt Vodafone, we\u2019re working hard to build a better future. A more connected, inclusive and sustainable world. As a dynamic global community, it's our human spirit, together with technology, that empowers us to achieve this. We challenge and innovate in order to connect people, businesses, and communities across the world. Delighting our customers and earning their loyalty drive us, and we experiment, learn fast and get it done, together. With us, you can truly be yourself and belong, share inspiration, embrace new opportunities, thrive, and make a real difference.Alert \nApply for Vodafone jobs only through the official Vodafone Careers website to avoid job scams and fraud. #JDEnhancedByTARAFollow us on social media",
+   "salary": "",
+   "apply_url": "https://hiringcafe.com/applyclick/0/eaj2l759614sufng",
+   "company_meta": {
+    "visa_sponsorship": false,
+    "relocation": false,
+    "worldwide_ok": false,
+    "workplace_countries": [
+     "IN"
+    ],
+    "workplace_type": "Onsite",
+    "seniority": "Senior Level",
+    "role_type": "People Manager",
+    "job_category": "Business Operations",
+    "stage": "Post-IPO Debt",
+    "size": 91000,
+    "industry": "Telecommunications, Internet Platforms & Digital Services, Software & SaaS, Broadcasting & Streaming",
+    "funding": {
+     "type": "Post-IPO Debt",
+     "amount": 700000000,
+     "year": 2025
+    },
+    "hq_country": "GB",
+    "founded": 1984,
+    "tagline": "A strategic arm of Vodafone Group delivering intelligent solutions through talent, technology, and transformation.",
+    "website": "vodafone.com",
+    "requirements_summary": "Extensive experience in enterprise pre-sales, commercial leadership, IT services, telecommunications, or systems integration; demonstrated success leading large complex technology bids; expert commercial and financial modelling; advanced negotiation and stakeholder management."
+   },
+   "sources": [
+    "Hiring Cafe"
+   ],
+   "loc_tag": "India",
+   "score": 70.4,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "8076d629e48e64b8"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "Business Head - D2C & Marketplace - eCommerce",
+   "company": "Ethos HR Management & Projects",
+   "url": "https://www.iimjobs.com/j/business-head-d2c-marketplace-ecommerce-1751809",
+   "location": "Mumbai",
+   "remote": false,
+   "posted_at": "2026-12-11T08:38:01.324000+00:00",
+   "description": "Experience: 8-15 Yrs\nAbout the role:\n\nWe are a fast-growing consumer brand that sells across India's leading marketplaces and its own D2C website. We build products customers love, source them well and get them to customers fast. We are now looking for a Business Head to own the brand's commercial engine end to end and take it into its next stage of scale.\n\nThis is a senior leadership role. As Business Head, you will own the company's top line and contribution margin. You will lead the teams across growth, e-commerce operations, sourcing and marketplaces, and turn them into one connected business rather than four separate functions. You will work directly with the founders on strategy, annual planning and capital allocation, and you will be the person accountable for how the business performs week to week.\n\nThis is a hands-on leadership role. You should be as comfortable reviewing an ad account or a purchase order as you are presenting a quarterly business review.\n\nKey Responsibilities:\n\n- Direct the end-to-end P&L management to ensure financial health, revenue growth, and operational efficiency across all D2C channels.\n\n- Architect and execute high-impact growth marketing strategies to scale customer acquisition, improve retention rates, and maximize lifetime value.\n\n- Lead and mentor high-performing teams across marketing, sales, and operations to foster a culture of accountability and innovation.\n\n- Analyze market trends and consumer data to identify new business opportunities and refine our product-market fit.\n\n- Business & P&L ownership\n\n- Growth (D2C & performance marketing)\n\n- Marketplaces\n\n- E-commerce operations\n\n- Sourcing & supply\n\n- People & leadership\nSkills: Business Head, P&L, P&L Head, D2C, Sales, Marketing, Marketing Head",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "rating": 3.6,
+    "domain": "ethoshr.in",
+    "recruiter": "None (Founder)",
+    "applicants": 140
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 70.4,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "b53d90c1ac3e0fbb"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "Category Head - Cleaners - FMCG",
+   "company": "Paramount Pioneers",
+   "url": "https://www.iimjobs.com/j/category-head-cleaners-fmcg-1752060",
+   "location": "Gurgaon/Gurugram",
+   "remote": false,
+   "posted_at": "2026-12-11T12:57:33.343000+00:00",
+   "description": "Experience: 8-10 Yrs\nPosition Title: Category Head - Cleaners (India Business)\n\nLocation: Gurgaon\n\nReporting To: Head - Marketing\n\nDesired Candidate's profile:\n\n1. Experience: 8 - 10 years of FMCG experience\n\n2. Education: Full time MBA from a Tier 1 B School\n\n3. Age: Not above 35 years\n\n4. Key Competencies (Must Haves):\n\n- Highly self motivated and energetic\n\n- Strong strategic thinking and intellectual\n\n- Demonstrates ownership and accountability\n\n- Courage to challenge the status quo\n\n- Creative mindset\n\n- Strong leadership and stakeholder management skills\n\nCategory Size and Brand Performance:\n\n- About Home Cleaning Portfolio: Home cleaning is a 6000 crore category overall and growing @15% CAGR including surface and specialized cleaners.\n\n- The Brand portfolio for which we are hiring is a global brand operating over more than 50 countries and is a leading home cleaning brand in many countries. It is among the fastest growing and highest potential brand within the organization.\n\n- Key Wins in the portfolio: Revamping of the entire portfolio - from modernized, premium packaging to enhanced, benchmarked formulations - ensuring consumers receive best in class performance and sensorial experience across every product.\n\n- Key segments in the portfolio: Kitchen Cleaner, Toilet Cleaner, Glass Cleaner, and Floor Cleaner. The brand today holds leadership position in some segment and the breadth of the portfolio gives us substantial headroom for expansion in emerging and under penetrated segments.\n\n- Key expectations from Category Head for Cleaners: Responsible for shaping and driving the strategic, commercial, and innovation roadmap for this portfolio. Build this category into the company's key growth engine and lead the brand vision of becoming the superior home cleaning brand in the country. This is a pivotal leadership role that blends brand strategy, category development, innovation, P&L ownership, and cross functional leadership.\n\n- Other premium brands Cat Head Cleaners will be responsible for: Drain Cleaner and Shoe Polish\n\n- About Drain Cleaner: It is a legacy brand in Drain cleaning segment and has huge potential to grow. The category has more than doubled in last 3 years and is expected to grow at the same pace, given the increasing need for Quick cleaning solutions. As a leading brand we want to lead the category growth and drive penetration of this category.\n\n- About Shoe Polish: It is more than 100 year old brand in the Shoe care segment and amongst the Top 2 brand in the country. As the Category Head, the person will be responsible for reimagining and accelerating the brand's next phase of growth, modernizing its relevance for today's consumers while building upon its strong equity in leather care segment.\n\nKey Facts: All brands put together this role handles 16% of the India business and has been the fastest growth Contributor to the organization.\n\n1. Cleaners ( Approx 100 Cr brand NR ):\n\n1. Kitchen cleaner - Market leader\n\n2. Floor cleaner / Toilet cleaner / Glass cleaner ( 4 - 5% MS in select market and channels )\n\n2. Drain Cleaner (90 Cr brand NR): Market Leader\n\n3. Shoe Care ( 100 Cr + brand NR ): Amongst top 2 brands in Shoe care segment\n\n2. Reporting Structure: There will be two managerial positions reporting into Cat Head Cleaners.\n\n1. Brand Manager - This position will be hired at a later stage around 1 year down the line.\n\n2. Brand Manager - Shoe Care & Drain Cleaner. There is a person handling this. The Cat Head is expected to handle the team of capable Brand Managers with maturity and coach them. Expectation is to groom both the Brand Managers as a successor to Cat Head which requires transformational leadership.\nSkills: Category Management, Marketing, FMCG Marketing, Brand Management, Product Management, P&L, Business Head, P&L Head, Marketing Head",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "domain": "paramountpioneers.com",
+    "recruiter": "None (Co-Founder)",
+    "applicants": 27
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 70.4,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "caf27330018800ad"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "Category Head - West India - B2B eCommerce",
+   "company": "HR LOBBY",
+   "url": "https://www.iimjobs.com/j/category-head-west-india-b2b-ecommerce-1751774",
+   "location": "Mumbai, Pune, Nasik, Maharashtra",
+   "remote": false,
+   "posted_at": "2026-12-11T06:05:56.058000+00:00",
+   "description": "Experience: 7-15 Yrs\nRole Overview:\n\nLead regional category strategy, assortment, pricing, and supplier/commercial execution across West India for a B2B e-commerce platform serving unorganized retail. You will tailor category selection and trade economics to Western Indian buying habits, regional brands, and local retail dynamics.\n\nKey Responsibilities:\n\n- Regional Category & Assortment Strategy: Curate category mix, pack sizes, and regional vs. national assortment across West India to match local retail demand and margins.\n\n- Pricing, Margin & Trade Schemes: Manage regional pricing, margin structures, and trade promotions to drive strong merchant conversion and repeat purchasing.\n\n- Supplier & Brand Partnerships: Build and manage relationships with regional manufacturers, distributors, and brand partners across the West zone to secure sharp terms and supply reliability.\n\n- Market Intelligence & Execution: Track local competitor moves, price shifts, and seasonal demand spikes across Western markets, partnering with Regional Sales and Operations on execution.\n\n- Inventory & Availability Alignment: Partner with Operations and Supply Chain on regional demand forecasts, stock placement, and fill rates across West India.\n\nKey KPIs / Success Metrics:\n\n- West India category GMV, revenue growth, and gross/contribution margin\n\n- Regional SKU fill rate, assortment depth in top-moving items, and repeat buyer rate\n\n- Supplier commercial terms, promotional ROI, and regional stock health\n\nQualifications & Experience:\n\n- Around 10 years of experience in category management, buying/merchandising, or retail store/category operations within high-volume value/grocery/retail chains in India.\n\n- Deep understanding of regional retail merchandising, high-turn SKU economics, pricing discipline, and vendor negotiations in West India.\n\n- Strong commercial judgment, analytical fluency, and comfort with regular regional travel across West India.\n\n- Bachelor's degree required; relevant post-graduation/MBA a plus.\nSkills: Category Management, Category Head, Retail Operations, Merchandising, eCommerce",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "domain": "izestglobal.com",
+    "recruiter": "None (Senior Talent Acquisition Specialist)",
+    "applicants": 57
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 70.4,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "113f748c683be28b"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "Westbury Sportswear - General Manager - Shop-in-Shop  - IIM/MDI/ISB",
+   "company": "Westbury Sportswear",
+   "url": "https://www.iimjobs.com/j/westbury-sportswear-general-manager-shop-in-shop-iimmdiisb-12-18-yrs-1751955",
+   "location": "Bangalore",
+   "remote": false,
+   "posted_at": "2026-12-11T09:28:10.309000+00:00",
+   "description": "Experience: 12-18 Yrs\nAbout Westbury Sportswear:\n\nWestbury Sportswear Pvt Ltd is the licensed partner for the global leader in Sportswear across E-commerce, Large Format Retail (LFR), and Shop-in-Shop (SIS) channels in India. As a digital-first e-commerce and distribution powerhouse, Westbury is part of the esteemed RK Group (established 1980, Bangalore). We drive end-to-end operations across major market platforms including Amazon, Flipkart, Myntra, Nykaa Fashion, Tata Cliq, Ajio, and leading offline retail chains, backed by RK Group's financial strength and multi-billion-dollar revenue base.\n\nRole Overview:\n\nWe are seeking an experienced and visionary senior leader to build and scale our offline retail business across India's leading department stores and Shop-in-Shop (SIS) partners. The General Manager will take full commercial and operational ownership of the channel, driving sustainable growth, strategic partnerships, and P&L performance.\n\nKey Responsibilities:\n\n- Growth Strategy & Expansion: Develop and execute multi-year channel growth plans and build a robust pipeline for new door openings across key regions.\n\n- Commercial Management: Formulate and direct partner commercial frameworks across outright, Sale-or-Return (SOR), and consignment models.\n\n- Channel P&L Ownership: Take complete end-to-end accountability for the channel P&L, managing full lifecycle metrics from sell-in to full-price sell-through.\n\n- Strategic Partner Relationships: Build joint business plans and cultivate strong, strategic C-level and senior executive relationships with national retail partners.\n\n- Operational & Team Leadership: Maintain optimal inventory health, drive revenue collections, and inspire and lead a high-performing team of Cluster Managers and Key Account Managers (KAMs).\n\nRequirements & Qualifications:\n\n- Education: MBA from a premier business school or recognized institution.\n\n- Channel Expertise: 12 - 18 years of rich experience in offline distribution, Large Format Retail (LFR), and SIS channels.\n\n- Industry Background: Proven, successful track record with leading sportswear, footwear, or premium apparel brands.\n\n- P&L Track Record: Hands-on, demonstrated experience taking full ownership of a business unit or channel P&L.\n\n- National Network: Established senior-level relationships across key national LFR account partners.\nSkills: Sales, Retail Sales, Sales Head, Key Account Management",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "domain": "westburysportswear.com",
+    "recruiter": "None (HR executive)",
+    "applicants": 58
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 70.4,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "1259d51d83f73e30"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "General Manager - New Technology - Facility Management",
+   "company": "Hashtag-HR",
+   "url": "https://www.iimjobs.com/j/general-manager-new-technology-facility-management-1751877",
+   "location": "Gurgaon/Gurugram",
+   "remote": false,
+   "posted_at": "2026-12-11T11:09:47.095000+00:00",
+   "description": "Experience: 14-19 Yrs\nJob Description - General Manager - New Technology\n\n- Department: DLF 5 Operations - Facilities Management\n\n- Position: General Manager - New Technology\n\n- Experience: 14+ Years\n\n- Budget: Up to 50 LPA\n\n- Educational Qualification: BE - Electrical / Electronics / Mechanical\n\nKey Responsibilities:\n\n1. Smart Building MEP Automation & IoT Integration:\n\n- Drive integration of AV systems, HVAC controls, advanced plumbing systems, AQI monitoring, smart elevators, lighting controls and digital energy meters.\n\n- Modernize legacy Building Management Systems (BMS) into integrated, cloud-based smart building platforms.\n\n- Design and implement IoT sensor networks across high-rise buildings to monitor asset health, indoor air quality, vibration and real-time equipment performance.\n\n- Ensure seamless communication and data exchange between various building automation and MEP systems.\n\n2. Advanced Fire, Life Safety & Security Technology:\n\n- Introduce and implement next-generation fire and life safety technologies, including smart smoke detectors, video analytics and automated fire detection systems.\n\n- Integrate fire alarm systems with BMS, access control and other building safety infrastructure.\n\n- Oversee implementation of advanced surveillance systems, AI-powered Automatic Number Plate Recognition (ANPR) and biometric/facial recognition access control systems.\n\n- Drive technology-led improvements in building security, safety and operational efficiency.\n\n3. Predictive Maintenance & Technology Implementation:\n\n- Implement predictive maintenance solutions using data analytics, IoT and machine learning to identify potential equipment failures and minimize downtime.\n\n- Leverage real-time equipment monitoring and smart analytics to improve asset reliability and operational performance.\n\n- Identify and evaluate emerging technologies that can enhance facility management operations.\n\n- Drive automation initiatives to improve efficiency, reduce operational costs and optimize asset performance.\n\n4. Energy Management & Sustainability:\n\n- Implement smart energy management solutions, digital monitoring systems and automated demand-response mechanisms.\n\n- Drive energy optimization initiatives to reduce utility consumption and overall operational expenditure.\n\n- Integrate smart technologies to improve sustainability, energy efficiency and carbon footprint reduction.\n\n- Monitor building performance through digital dashboards, analytics and automated reporting systems.\n\n5. Project Handover, Operations & Proof of Concept (PoC) Management:\n\n- Work closely with project, engineering, fire compliance and facility management teams to ensure seamless technology handover from projects to operations.\n\n- Lead Proof of Concept (PoC) initiatives, technology trials and commissioning of new equipment and systems.\n\n- Identify operational defects, validate system performance and ensure successful implementation before final handover.\n\n- Ensure comprehensive technical documentation, standard operating procedures and training of operations and maintenance teams.\n\n- Oversee the transition of technology-enabled properties and experience centres into fully functional operations.\n\nDesired Candidate Profile:\n\n- 14+ years of relevant experience in New Technology, Facilities Management, Building Automation, BMS and Smart Building Solutions.\n\n- Strong experience in implementing and integrating BMS, IoT, MEP automation and intelligent building management systems.\n\n- Exposure to AI-based surveillance, smart fire detection, access control and advanced security technologies.\n\n- Experience in technology implementation, project commissioning, PoCs and operational handovers.\n\n- Strong understanding of HVAC, electrical systems, elevators, lighting automation and energy management.\n\n- Ability to drive digital transformation, technology adoption and operational excellence across large-scale real estate assets.\n\n- BE in Electrical / Electronics / Mechanical Engineering is mandatory.\nSkills: Operations Head, Facilities Management, Internet of Things, Process Automation",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "rating": 4.8,
+    "domain": "hashtag-hr.com",
+    "recruiter": "None (Director)",
+    "applicants": 33
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 70.4,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "9a9bcf3950c1a996"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "Deputy General Manager - Consumer Insights - FMCG",
+   "company": "Its All About People (ITAAP)",
+   "url": "https://www.iimjobs.com/j/deputy-general-manager-consumer-insights-fmcg-10-15-yrs-1751945",
+   "location": "Mumbai",
+   "remote": false,
+   "posted_at": "2026-12-11T08:47:47.149000+00:00",
+   "description": "Experience: 10-15 Yrs\nCONFIDENTIAL SEARCH\n\nDeputy General Manager, Consumer Insights\n\nLeading FMCG Organisation\n\nFUNCTION: Category Marketing\n\nLOCATION: Mumbai\n\nREPORTING TO: Director, Consumer Insights\n\nABOUT THE OPPORTUNITY:\n\nA leading FMCG organisation with a strong portfolio of well-known brands and a wide national reach is looking for a Deputy General Manager, Consumer Insights. The role sits within Category Marketing and partners closely with category, innovation and brand teams to turn syndicated data and consumer research into decisions that grow the business.\n\nROLE AT A GLANCE:\n\n- Type of role: Individual Contributor\n\n- Direct reports: 0 (1 matrix report)\n\n- Geography: India\n\n- Travel: Yes\n\n- Complexity: Multi - product, multi - brand FMCG portfolio across 20+ categories\n\n- Key stakeholders: Category and Innovation teams, market research agencies, Brand Equity team, R&D, Quality, Business Finance and Sales\n\nKEY DELIVERABLES:\n\nInsights on Business Performance:\n\n- Manage reporting and insighting of Nielsen RMS, Numerator World Panel, Brand Health Track and other syndicated tracks.\n\n- Run business specific analyses that give fact - based inputs for decisions, including category metrics and their movement against various actions, for forward planning.\n\n- Manage insights for 20+ categories, with detailed consumer insighting required for at least 5 to 7 of them.\n\nInsights for Innovation:\n\n- Work closely with the innovation team on whitespace and opportunity identification, idea and concept development, testing and sizing, using a combination of primary and secondary data.\n\n- Provide post launch evaluation and inputs for new launches.\n\n- Find optimum ways to test the elements of the mix so that speed to market improves.\n\n- Build deep consumer insight that enables renovation and relaunches across categories.\n\nBusiness Partnering through Data and Analytics:\n\n- Partner with the business on CMI interventions such as monthly share opportunity analyses, Brand Health review days, market share analysis, ad hoc analyses on motivations and barriers, benchmark tests and consumer connect initiatives.\n\n- Prepare and disseminate insights from periodic syndicated research reports to enable critical business decisions.\n\n- Design and lead custom research based on requirements shared by brand teams.\n\n- Leverage data to help category teams understand what competitors are doing and how consumers perceive them, identifying gaps and opportunities for differentiation.\n\nNPD Pipeline Support:\n\n- Partner on the innovation funnel through insight, concept and product development research.\n\n- Use Usage and Attitude (U&A) studies to surface disruptive insights for the business.\n\nInternal Processes:\n\n- Provide high quality everyday insight, along with process for insight: the quality and cost of research and the right research to do in an optimised way (packaging research, communication research and so on).\n\n- Work with marketing across the communication development and testing journey, from idea development and testing to tracking evaluation, as the organisation invests behind its brands through multi - media communication.\n\n- Build a stronger partnership with agencies to bring in the right consumer perspective, and steer business presentations on findings and recommendations to senior executives and stakeholders, translating complex data into actionable insight.\n\n- Work closely with marketing teams to develop data - driven marketing strategies that resonate with target audiences.\n\nInnovation and Learning:\n\n- Stay current with the latest consumer research tools and technologies and assess their potential to improve insight and decision - making.\n\n- Stay current with best - in - class providers and research methodologies.\n\nCRITICAL SUCCESS FACTORS:\n\n- MBA in General Management or Marketing, with a minimum of 10+ years of experience, preferably with a mainline market research agency and/or client - side experience.\n\n- Knowledge and experience of market research methodology, consumer insight generation tools and brand health metrics, with the ability to drive, evaluate and optimise spends.\n\n- Strong data analytics capability, including tool, technology and vendor partnership.\n\n- Strong stakeholder engagement that enables business growth.\n\n- Curious and consumer focused, with a passion for using data and facts to grow the business.\n\nDESIRABLE SUCCESS FACTORS:\n\n- Familiarity with market research fundamentals and the consumer goods industry.\n\n- Marketing and sales domain knowledge (brand, category, innovation, data) and an understanding of its challenges and opportunities.\nSkills: Marketing, Consumer Insights, Market Research, FMCG Marketing, Marketing Analytics, Category Management",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "domain": "itaap.in",
+    "recruiter": "None (HR)",
+    "applicants": 299
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 70.4,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "d6cdd5d517ba3c00"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "Vice President - Business & Strategy - Government/BFSI",
+   "company": "Synapsys Mentors",
+   "url": "https://www.iimjobs.com/j/vice-president-business-strategy-governmentbfsi-1752070",
+   "location": "Delhi, Delhi NCR",
+   "remote": false,
+   "posted_at": "2026-12-11T13:31:34.922000+00:00",
+   "description": "Experience: 15-20 Yrs\nJob Title: Vice President - Head of Business & Strategy\n\nDepartment: Sales & Business Development\n\nLocation: Delhi NCR\n\nReporting To: Director & CEO\n\nRole Overview:\n\nThe Vice President - Head of Business & Strategy will lead and scale up business operations across Government and BFSI segments nationwide. This role carries end-to-end responsibility for revenue growth, P&L ownership, strategic partnerships, and long-term market positioning. The incumbent must possess deep expertise in government procurement ecosystems, bid management, policy and requirement shaping, and the ability to build and lead high-performing sales and pre-sales teams.\n\nKey Roles & Responsibilities:\n\nA. Revenue & Business Growth:\n\n- Own annual revenue targets and full P&L accountability for the company\n\n- Design and execute a comprehensive B2G sales and growth strategy\n\n- Drive large-ticket IT and technology solution sales across Central Government, State Governments, and PSUs\n\n- Lead bid strategy and execution for RFPs, tenders, GeM, and empanelment\n\n- Build and sustain a predictable revenue pipeline with a minimum 10x coverage model\n\n- Drive multi-year framework agreements and long-term contracts\n\n- Ensure revenue generation across all company solutions and partner portfolios\n\nB. Government Market Strategy:\n\n- Identify and prioritize key ministries, departments, states, and nodal agencies\n\n- Build and maintain senior-level institutional relationships with key decision-makers\n\n- Proactively shape client requirements from need identification through RFP finalization\n\n- Develop, negotiate, and manage strategic OEM and technology partnerships\n\n- Position the company as a long-term digital transformation and solution partner\n\nC. Strategy & Business Planning:\n\n- Define and execute a 5-year growth and expansion roadmap\n\n- Identify and develop new solution verticals including AI, Law Enforcement, Defense, and emerging technologies\n\n- Drive geographic expansion into new states and regions\n\n- Analyse competitive landscape and define differentiation strategies\n\n- Formulate pricing and margin strategies aligned with company policies\n\nD. Team Leadership & Performance Management:\n\n- Build, lead, and scale regional Sales and Pre-Sales teams across India\n\n- Define KRAs, performance metrics, and structured review mechanisms\n\n- Mentor and develop regional sales heads and high-potential leaders\n\n- Foster a high-performance, accountability-driven culture\n\n- Ensure clear ownership, responsibility, and delivery across all teams\n\nE. Execution & Governance:\n\n- Travel extensively to regional offices (12 - 15 days per month) to oversee on-ground execution and accelerate closures\n\n- Conduct weekly pipeline, forecast, and performance reviews\n\n- Enforce bid qualification discipline and strengthen organizational credentials\n\n- Define and execute closure strategies for high-value and strategic accounts\n\n- Reduce sales cycle timelines through frequent senior-level client engagement\n\nF. Pre-Sales, OEM & Bid Management:\n\n- Ensure seamless coordination between Sales and Pre-Sales teams to eliminate delays in lead progression\n\n- Streamline Pre-Sales operations including task delegation, workload management, and weekly performance reporting\n\n- Ensure timely and high-quality delivery of presentations, proposals, demos, agreements, and RFP responses\n\n- Ensure compliance with all certifications, test reports, statutory requirements, and partner obligations\n\n- Drive empanelment with Central, State, and Nodal agencies with complete and accurate documentation\n\n- Oversee RFP drafting, daily tender identification, and reactive bidding activities\n\n- Spearhead strategic participation in high-impact national and international expos, industry forums, and sector-specific events. Own end-to-end execution including opportunity assessment, approvals, planning, logistics, branding, stakeholder engagement, and cross-functional coordination to ensure impactful presence and measurable outcomes.\n\n- Lead OEM ecosystem management by identifying niche technologies and global innovations aligned with the company's strategic vision. Drive exclusive partnerships, OEM onboarding, commercial negotiations, solution positioning, and structured introductions to target clients while ensuring minimal operational dependency on OEMs for timely execution.\n\n- Establish and enforce strict confidentiality protocols across Sales, Pre-Sales, and inter-departmental functions to safeguard sensitive commercial, technical, pricing, and strategic information.\n\nQualifications & Experience:\n\n- Graduate in Engineering / Business Management preferred.\n\n- 15 - 20 years of experience in government or institutional sales; at least 5 years in leadership role.\n\n- Experience in lighting, power solutions, defense, safety, or mobility solutions preferred.\n\n- Proven track record of achieving high-value government tenders or projects.\nSkills: Sales, IT Sales, Sales Head, Business Head, P&L, P&L Head, Solutions Sales, Govt Sales, Bid Management",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "domain": "SYNAPSYSMENTORS.COM",
+    "recruiter": "None (HR)",
+    "applicants": 9
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 68.8,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "63410f24fcdf3d56"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "Intas Pharmaceuticals - Deputy General Manager - Portfolio Management",
+   "company": "Intas Pharmaceuticals",
+   "url": "https://www.iimjobs.com/j/intas-pharmaceuticals-deputy-general-manager-portfolio-management-1751854",
+   "location": "Ahmedabad, Gujarat",
+   "remote": false,
+   "posted_at": "2026-12-11T07:45:34.311000+00:00",
+   "description": "Experience: 8-12 Yrs\nJob Title: Deputy General Manager - Portfolio Management (BioPharma / Plasma).\n\nPortfolio Strategy works closely with regional portfolio teams to develop the growth strategy and collaborate with teams to implement the strategy.\n\nWork with key leaders across functions (regional commercial teams, R&D, Finance, RA, Intellectual property, etc.) and define the product road map for selected products right from development to commercialization.\n\nProvide support in portfolio restructuring, optimization, and prioritization.\n\nPortfolio Selection & Project Discontinuation:\n\n- Conduct in-depth analysis of market data to understand opportunities and identify new products which will contribute to future growth and align with the portfolio and organizational strategy.\n\n- Work closely with cross-functional teams to quantitatively define the potential and timeline required for the development of selected products.\n\n- Build detailed business cases and TPP documents for all selected products.\n\n- Lead the ideation and selection of candidate biosimilar products by screening the overall universe and innovator pipeline for opportunities.\n\n- Provide recommendations on in-house development versus in-licensing options.\n\n- Work on the business cases of selected projects and products.\n\n- Finalize the development site, expansion, or setup plan based on capacity versus load assessment of existing and new portfolios.\n\n- Evaluate white spaces in our portfolio and provide recommendations.\n\nPortfolio Governance:\n\n- Work with the portfolio leadership team to organize and run portfolio governance meetings such as pre-PST, PST, NPD, etc.\n\n- Facilitate effective discussion and decision making in various governance forums.\n\n- Provide insights and management reports.\n\n- Develop and maintain key documents such as TTP for the products and portfolio dashboard.\n\nPortfolio Execution:\n\n- Actively work with project managers to track in-house and in-licensed product development.\n\n- Track innovator activity for existing portfolios of products for any life cycle extension activities.\n\n- Work with CFT and project managers to assess the implication of innovator actions on the overall product strategy.\n\n- Prioritize the discussions on the same within the organization.\n\n- Review LCM ideas from marketing/commercial teams and include in ideation lists as per feasibility assessment.\n\nGlobal Development:\n\n- Work closely with country teams and evaluate the commercial interest and timeline requirements of the products selected by US, EU, EM, and India.\n\n- Participate in global product selection and ensure requirements are built into the overall development plan.\n\n- Work with commercial/marketing teams for collecting and analyzing competitive intelligence.\nSkills: Portfolio Management, Corporate Strategy",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "domain": "intaspharma.com",
+    "recruiter": "None (HR)",
+    "applicants": 12
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 68.8,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "cf751094f1fcb70e"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "Strategic Business Lead - Robot & Robot Welding Portfolio",
+   "company": "Cucumber Consultants",
+   "url": "https://www.iimjobs.com/j/strategic-business-lead-robot-robot-welding-portfolio-1751791",
+   "location": "Pune",
+   "remote": false,
+   "posted_at": "2026-12-11T07:08:13.695000+00:00",
+   "description": "Experience: 15-20 Yrs\nHiring: Strategic Business Lead, Robot and Robot Welding Portfolio - India\n\nOur client, a global leader in industrial automation and robotics, is strengthening the business ownership of its robot portfolio in India. We are looking for a Strategic Business Lead: the Mini-CEO of the small, low and medium payload robot portfolio, including arc welding applications.\n\nYou will turn customer needs, market opportunities and new technology into winning offers, and take them from strategy to commercial success in the Indian market.\n\nWhat you will do:\n\n- Define the long-term strategy, roadmap and growth plan for the portfolio in India.\n\n- Own the portfolio from product vision to market success and lifecycle management.\n\n- Lead market, customer and competitor analysis; build differentiated value propositions.\n\n- Shape go-to-market, pricing, channel and partnership strategies, including system integrators.\n\n- Steer cross-functional execution with R&D, engineering, sales, marketing and operations.\n\n- Track the portfolio through KPIs and report to senior leadership.\n\nCore requirements:\n\n- Experience in the industrial robotics or automation industry, such as robot manufacturers, welding automation companies or robot system integrators.\n\n- Business ownership: roadmaps, business cases and portfolio growth.\n\n- Depth in the Indian market.\n\n- Technical credibility with customers and engineering teams.\n\nAlso valued:\n\n- Master's in robotics, automation, mechanical or mechatronics engineering, plus an MBA.\n\n- Arc welding application knowledge.\n\n- Experience with the system integrator ecosystem in India.\n\n- Leadership in global and matrix organisations.\n\nLocation:\n\nIndia market, hybrid. Competitive package, discussed with shortlisted candidates.\n\nContact:\n\nS. Krishnan, 8309618146\nSkills: Industrial Sales, Go To Market, Business Head, Business Alliances",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "domain": "cucumberconsultants.com",
+    "recruiter": "None (Vice President)",
+    "applicants": 26
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 68.8,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "c4d05142d6226bbb"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "Knya - Head of Operations",
+   "company": "Knya",
+   "url": "https://www.iimjobs.com/j/knya-head-of-operations-1751773",
+   "location": "Mumbai",
+   "remote": false,
+   "posted_at": "2026-12-11T05:59:13.635000+00:00",
+   "description": "Experience: 6-12 Yrs\nHead of Operations\n\nOperations | Mumbai, Worli | On-site | Full-time\n\nAbout Knya:\n\nKnya is a funded, fast-growing D2C brand redefining healthcare apparel for modern professionals, backed by DSG Consumer Partners. We combine functionality, comfort, and aesthetics to serve a community that deserves more from their workwear. Our culture values ownership, experimentation, speed, and customer obsession.\n\nWhat Are You Entering Into:\n\nKnya is one of India's fastest-growing healthcare apparel brands and we're just getting started. When you join us, you're not filling a seat. You're stepping into a company that is actively being built, where the work you do today shapes what Knya looks like tomorrow. We're a team of driven people who care deeply about what we're building, move with purpose, and back each other to grow. If you're looking for a place where your contribution is visible, your growth is real, and your work actually matters to the people who wear what we make, this is it.\n\nRole Overview:\n\nWe're looking for a Head of Operations to own how Knya moves product. From the moment stock leaves our factories to the moment it reaches a doctor's doorstep or a store shelf, it's yours. Warehousing, inventory, logistics, fulfilment and returns across our website, app, marketplaces, retail stores and B2B. You'll report to the founders and build an operations engine that can keep up with where we're headed: more stores, new categories, bigger B2B volumes and international markets. This is a builder role. You'll fix what's broken, set up what doesn't exist yet, and make sure it all runs smoothly every single day.\n\nKey Responsibilities:\n\nWarehouse and Inventory:\n\n- Own end-to-end warehouse operations: inbound, storage, picking, packing, dispatch and returns\n\n- Drive inventory accuracy through regular cycle counts, audits and clear stock reconciliation\n\n- Plan warehouse capacity, layout and manpower ahead of growth, sale events and new launches\n\n- Build tight controls on shrinkage, damage and ageing stock\n\nLogistics and Fulfilment:\n\n- Own D2C fulfilment SLAs so every order ships fast and lands right the first time\n\n- Manage courier and 3PL partners: selection, rate negotiation, performance reviews and escalations\n\n- Run replenishment and stock movement to our retail stores and B2B customers, on time and in full\n\n- Bring down RTO, delivery failures and returns turnaround, and own reverse logistics\n\nChannel and Business Operations:\n\n- Make sure operations work seamlessly across website, app, marketplaces, retail and B2B\n\n- Partner with Retail to support new store openings with stock, fixtures and launch readiness\n\n- Work with Production and Merchandising on inward planning, factory dispatches and quality at receipt\n\n- Set up the ops groundwork for new categories and international expansion\n\nSystems, Data and Cost:\n\n- Work with the Tech team to strengthen our WMS, OMS and integrations so systems talk to each other\n\n- Define and track ops KPIs: fulfilment TAT, order accuracy, cost per order, inventory health, RTO\n\n- Own the operations budget and find real savings without hurting the customer experience\n\n- Write SOPs that make the work repeatable and less dependent on any one person\n\nPeople and Leadership:\n\n- Lead, hire and grow the operations, warehouse and logistics teams\n\n- Build a culture of ownership, speed and accountability on the floor and at the desk\n\n- Be the go-to person for founders on anything ops: surface risks early and come with solutions\n\nMust Haves:\n\n- 6+ years in operations, supply chain or logistics, currently working with a D2C brand\n\n- Hands-on experience running warehouses and D2C fulfilment at scale\n\n- Has managed multichannel ops covering D2C, marketplaces and offline retail\n\n- Strong track record managing 3PL and courier partners, including commercials and SLAs\n\n- Comfortable with data: builds and lives by dashboards, KPIs and cost metrics\n\n- Has worked with WMS and OMS tools and can push for system improvements with tech teams\n\n- Proven people leader who can manage both on-ground and office teams\n\nGood to Have:\n\n- Background in fashion, apparel or footwear D2C\n\n- Experience scaling operations through a phase of rapid growth (2x to 3x)\n\n- Exposure to B2B or institutional order fulfilment\n\n- Experience setting up operations for international markets, especially the UAE\n\n- Has set up a warehouse or fulfilment centre from scratch\nSkills: Operations, Supply Chain, Warehouse Operations, Logistics, D2C, Operations Head, Supply Chain Head, Logistics Head",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "domain": "knya.in",
+    "recruiter": "None (Talent Acquisition Partner)",
+    "applicants": 66
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 68.8,
+   "reasons": [],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "9bd4b121a1f7705f"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "Director - Partnerships & Operations - NGO/Social Service",
+   "company": "Crossover Catalyst",
+   "url": "https://www.iimjobs.com/j/director-partnerships-operations-ngosocial-service-1751967",
+   "location": "Delhi NCR, Bangalore, Mumbai, Delhi",
+   "remote": true,
+   "posted_at": "2026-12-11T10:03:47.954000+00:00",
+   "description": "Experience: 15-25 Yrs\nDirector - Partnerships & Operations (Fulltime Leadership Role)\n\nLocation: Remote, with preference for candidates based in Delhi, Bengaluru or Mumbai.\n\nReporting to: Dr Ruha Shadab, Founder & CEO; with accountability to the Board of Directors.\n\nAbout LedBy Foundation:\n\nLedBy Foundation is India's first and only leadership incubator focused on Indian Muslim women. Our mission is to enhance the employability, leadership and agency of women from underrepresented communities through programmes that integrate research-backed curricula, mentorship, corporate partnerships and thought leadership. At our core, we are building an integrated, inclusive India where every woman, regardless of identity, has an equal opportunity to thrive.\n\nWhy This Role?:\n\nLedBy has reached a critical inflection point. Having established the credibility and demonstrated the potential of its model in its first 6 years, the organisation is now poised for its next phase of growth and impact.\n\nWe are looking for an entrepreneurial, strategic and execution-oriented person to lead this next chapter - expanding our partnerships, strengthening our institutional capabilities, driving organisational growth and ensuring long-term sustainability.\n\nThis role will be both the external face (along with Dr Ruha) and internal anchor of LedBy, responsible for building and nurturing strategic relationships, driving resource mobilisation, strengthening the organisation's positioning and influence, and ensuring operational and organisational excellence.\n\nThis is an opportunity to lead a high-credibility, high-potential organisation and shape its evolution into a leading institution advancing women's leadership, employability and inclusion in India.\n\nWe welcome applications from across sectors, particularly corporate, consulting and entrepreneurial professionals looking to leverage their leadership experience to drive meaningful social change.\n\nKey Responsibilities:\n\nStrategic Partnerships, Resource Mobilisation & External Relations - individual contributor:\n\n- Nurture, and sustain strategic relationships with donors (e.g., HNIs, effective altruists).\n\n- Drive resource mobilisation and fundraising across philanthropic foundations, corporate CSR, bilateral and multilateral institutions etc.\n\n- Forge strategic partnerships with corporations, academic institutions, think tanks and policy bodies to advance LedBy's mission and growth (e.g., research pipeline, or hiring pipeline).\n\nStrategic Leadership, Thought Leadership & Advocacy - individual contributor:\n\n- Partner with the CEO to shape LedBy's long-term strategic vision, translate it into actionable priorities and organisational plans, and drive execution to deliver measurable outcomes.\n\n- Continuously refine organisational priorities in response to sectoral shifts (e.g., AI skills needed in early career) and emerging opportunities (e.g., working with recruiting firms for hiring) and execute these (strategic) priorities.\n\nOrganisational Leadership & Operations Oversight - team management:\n\n- Take overall accountability for the quality, effectiveness and impact of LedBy's programmes and employer engagement initiatives, along with overseeing impact measurement and evaluation and communicating impact effectively.\n\n- Oversee organisational functions including finance, HR, governance, compliance, risk management and reporting.\n\n- Lead and develop a high-performing team that leverages AI effectively, and foster accountability, collaboration and ownership.\n\nIdeal Candidate Profile:\n\nWe are looking for someone who brings an entrepreneurial, 'can-do, will-do' mindset, deeply resonates with LedBy's mission, and is passionate about advancing intersectional gender equity, diversity and social justice.\n\nThe ideal candidate will have:\n\n- 15+ years of professional experience, including 5 - 7 years in senior leadership roles with responsibility for organisational outcomes.\n\n- Proven ability to build strategic partnerships and nurture relationships with international stakeholders, CXOs and senior decision makers.\n\n- Experience in business development, sales, client acquisition or strategic account management (an advantage).\n\n- Strong leadership skills, with the ability to lead dispersed teams, navigate complexity and drive performance; experienced in building AI-fluent teams.\n\n- Financial and operational acumen, including budget management and resource optimisation.\n\n- Excellent influencing, public speaking, presentation and storytelling skills.\n\n- Comfort in 'getting hands dirty' in a fast paced, ambiguous environment.\n\nWe offer competitive, experience-based compensation aligned with social sector benchmarks.\nSkills: Business Head, P&L, P&L Head, Strategy Consulting, Corporate Strategy, Client Engagement, Operations Head",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "domain": "crossovercatalyst.com",
+    "recruiter": "None (HR)",
+    "applicants": 11
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 67.2,
+   "reasons": [],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "226177450905b194"
+  },
+  {
+   "source": "Hiring Cafe",
+   "title": "DeepTech Co-Founder / Head of Growth (100 % remote) (m/f/d)",
+   "company": "EWOR GmbH",
+   "url": "https://hiring.cafe/job/mhl92dzim8dilyq9",
+   "location": "Indore, Madhya Pradesh, India (Remote)",
+   "remote": true,
+   "posted_at": "2026-12-11T08:30:35+00:00",
+   "description": "Join us and build a \u20ac1B+ company with us!\n\nJob description\nWe are looking to hire ambitious entrepreneurs to start and scale their own startups.We are serial entrepreneurs, for example Paul M\u00fcller (founder Adjust, \u20ac1.2B exit) and Petter Made (founder SumUp, \u20ac8B) who are eager to support outlier personalities and serial entrepreneurs to build \u20ac1B+ companies.Our offer:A salary while you build your startup as you will directly be employed by us. Alternatively, you can opt for up to \u20ac500k in funding.1:1 sparring with unicorn founders on a weekly basisCommunity: Access to the top 0.1% of founders, peers and investorsTeam building: Hiring top notch talent supported through our network (over 50,000 professionals)Distribution: Support in reaching product-market-fit and building up a sales force / marketing machineFunding support for securing a multi-million euro funding round within 12 months (on average, EWOR Fellows raise > \u20ac2M after our Grand Pitch)One of our fellows set a record for Europe\u2019s largest pre-seed round by a first-time founder, securing a \u20ac12M pre-seed investment.TasksYou will own, build, and run your startup in fields such as DeepTechYou will embark on an extensive personal development journey crafted by unicorn founders and follow a fully customised programme enhancing your goal, time, and energy managementYou will receive support in hiring through our network to over 50,000 professionals and advice as well as best practices from serial entrepreneursYou will receive intensive coaching to make your startup ready to raise millions in fundingYou will iterate your product with us until having reached product-market-fit and receive support in building up a sales force or creating a marketing engine respectively\n\nJob requirements\nYou are based in Europe or the Americas or open to relocateYou are willing to take full responsibility for your own startup and scale it to \u20ac100M+ in revenuesYou have excellent communication skills in the English language",
+   "salary": "",
+   "apply_url": "https://hiringcafe.com/applyclick/0/mhl92dzim8dilyq9",
+   "company_meta": {
+    "visa_sponsorship": false,
+    "relocation": false,
+    "worldwide_ok": false,
+    "workplace_countries": [
+     "IN"
+    ],
+    "workplace_type": "Remote",
+    "seniority": "No Prior Experience Required",
+    "role_type": "Individual Contributor",
+    "job_category": "Business Development",
+    "stage": "Seed",
+    "size": 50,
+    "industry": "Management Consulting, Education Services & Tutoring, Private Equity & Venture Capital",
+    "funding": {
+     "type": "Seed",
+     "amount": 3000000,
+     "year": 2023
+    },
+    "hq_country": "DE",
+    "founded": 2020,
+    "tagline": "A platform supporting entrepreneurs to build and scale their own startups.",
+    "website": "ewor.com",
+    "requirements_summary": "Based in Europe or the Americas or open to relocate; willing to take full responsibility for a startup and scale it to \u20ac100M+ revenues; excellent English communication skills."
+   },
+   "sources": [
+    "Hiring Cafe"
+   ],
+   "loc_tag": "India",
+   "score": 64.8,
+   "reasons": [],
+   "family": "Growth",
+   "extra_links": {
+    "Hiring Cafe": "https://hiring.cafe/job/g3iroszvznnfclvz"
+   },
+   "key": "a434e1d2530afb5c"
+  },
+  {
+   "source": "Hiring Cafe",
+   "title": "Clean Energy Co-Founder / Head of Growth (100 % remote) (m/f/d)",
+   "company": "Ewor",
+   "url": "https://hiring.cafe/job/k5wxrnd8hs57cjw3",
+   "location": "Mumbai, Maharashtra, India",
+   "remote": false,
+   "posted_at": "2026-12-11T09:31:17.120000+00:00",
+   "description": "We are looking to hire ambitious entrepreneurs to start and scale their own startups.We are serial entrepreneurs, for example Paul M\u00fcller (founder Adjust, \u20ac1.2B exit) and Petter Made (founder SumUp, \u20ac8B) who are eager to support outlier personalities and serial entrepreneurs to build \u20ac1B+ companies.Our offer:A salary while you build your startup as you will directly be employed by us. Alternatively, you can opt for up to \u20ac500k in funding.1:1 sparring with unicorn founders on a weekly basisCommunity: Access to the top 0.1% of founders, peers and investorsTeam building: Hiring top notch talent supported through our network (over 50,000 professionals)Distribution: Support in reaching product-market-fit and building up a sales force / marketing machineFunding support for securing a multi-million euro funding round within 12 months (on average, EWOR Fellows raise > \u20ac2M after our Grand Pitch)One of our fellows set a record for Europe\u2019s largest pre-seed round by a first-time founder, securing a \u20ac12M pre-seed investment.We are looking to hire ambitious entrepreneurs to start and scale their own startups.We are serial entrepreneurs, for example Paul M\u00fcller (founder Adjust, \u20ac1.2B exit) and Petter Made (founder SumUp, \u20ac8B) who are eager to support outlier personalities and serial entrepreneurs to build \u20ac1B+ companies.Our offer:A salary while you build your startup as you will directly be employed by us. Alternatively, you can opt for up to \u20ac500k in funding.1:1 sparring with unicorn founders on a weekly basisCommunity: Access to the top 0.1% of founders, peers and investorsTeam building: Hiring top notch talent supported through our network (over 50,000 professionals)Distribution: Support in reaching product-market-fit and building up a sales force / marketing machineFunding support for securing a multi-million euro funding round within 12 months (on average, EWOR Fellows raise > \u20ac2M after our Grand Pitch)One of our fellows set a record for Europe\u2019s largest pre-seed round by a first-time founder, securing a \u20ac12M pre-seed investment.We are looking to hire ambitious entrepreneurs to start and scale their own startups.\nWe are serial entrepreneurs, for example Paul M\u00fcller (founder Adjust, \u20ac1.2B exit) and Petter Made (founder SumUp, \u20ac8B) who are eager to support outlier personalities and serial entrepreneurs to build \u20ac1B+ companies.\nOur offer:\nA salary while you build your startup as you will directly be employed by us. Alternatively, you can opt for up to \u20ac500k in funding.\n1:1 sparring with unicorn founders on a weekly basis\nCommunity: Access to the top 0.1% of founders, peers and investors\nTeam building: Hiring top notch talent supported through our network (over 50,000 professionals)\nDistribution: Support in reaching product-market-fit and building up a sales force / marketing machine\nFunding support for securing a multi-million euro funding round within 12 months (on average, EWOR Fellows raise > \u20ac2M after our Grand Pitch)\nOne of our fellows set a record for Europe\u2019s largest pre-seed round by a first-time founder, securing a \u20ac12M pre-seed investment.\nTasksYou will own, build, and run your startup in fields such as Clean EnergyYou will embark on an extensive personal development journey crafted by unicorn founders and follow a fully customised programme enhancing your goal, time, and energy managementYou will receive support in hiring through our network to over 50,000 professionals and advice as well as best practices from serial entrepreneursYou will receive intensive coaching to make your startup ready to raise millions in fundingYou will iterate your product with us until having reached product-market-fit and receive support in building up a sales force or creating a marketing engine respectivelyRequirementsYou are based in Europe or the Americas or open to relocateYou are willing to take full responsibility for your own startup and scale it to \u20ac100M+ in revenuesYou have excellent communication skills in the English languageJoin us and build a \u20ac1B+ company with us!",
+   "salary": "",
+   "apply_url": "https://hiringcafe.com/applyclick/0/k5wxrnd8hs57cjw3",
+   "company_meta": {
+    "visa_sponsorship": false,
+    "relocation": false,
+    "worldwide_ok": false,
+    "workplace_countries": [
+     "IN"
+    ],
+    "workplace_type": "Hybrid",
+    "seniority": "No Prior Experience Required",
+    "role_type": "Individual Contributor",
+    "job_category": "Business Operations",
+    "stage": "Seed",
+    "size": 50,
+    "industry": "Management Consulting, Education Services & Tutoring, Private Equity & Venture Capital",
+    "funding": {
+     "type": "Seed",
+     "amount": 3000000,
+     "year": 2023
+    },
+    "hq_country": "DE",
+    "founded": 2020,
+    "tagline": "A startup incubator supporting entrepreneurs to build and scale their own companies.",
+    "website": "ewor.com",
+    "requirements_summary": "Based in Europe or the Americas or open to relocate; willing to take full responsibility for a startup and scale it to \u20ac100M+ in revenues; excellent English communication skills."
+   },
+   "sources": [
+    "Hiring Cafe"
+   ],
+   "loc_tag": "India",
+   "score": 64.8,
+   "reasons": [],
+   "family": "Growth",
+   "extra_links": {},
+   "key": "d32439b801d49ff4"
+  },
+  {
+   "source": "Hiring Cafe",
+   "title": "General Manager",
+   "company": "Hyatt Regency Chennai",
+   "url": "https://hiring.cafe/job/80x0tbyz64v2vkqk",
+   "location": "Chennai, Tamil Nadu, India",
+   "remote": false,
+   "posted_at": "2026-12-10T12:00:00+00:00",
+   "description": "This leader cultivates a culture that blends care with curiosity and genuine connection. They drive performance through disciplined execution, teamwork, and a commitment to thoughtful service. They uphold the promise of dependable and welcoming hospitality across every interaction to achieve service excellence, colleague engagement, profitability and brand reputationOperational Excellence & Guest Experience :Ensure the hotel delivers seamless, high-quality, and service-focused experiences across a broad range of full-service operations, including rooms, F&B, meetings and events that reflect Hyatt\u2019s brand standards.Talent Development : Lead a people-first culture that attracts, develops, engages and retains top talent so they can be their best.Owner Relations : Build and maintain strong relationships with ownership, ensuring transparency, trust, and alignment on strategic direction and financial outcomes.Financial Leadership : Own the hotel\u2019s full P&L with direct accountability for key metrics such as revenue, GOP etc. Lead the annual budget and rolling forecast, actively manage variances and lead team in proactively taking timely actions to deliver financial targets.Brand Integrity : Ensure the hotel delivers reliable, welcoming, and high-quality experiences across all colleague and guest touchpoints in line with the brand standards and positioningCommercial Strategy : Drive market positioning, brand recognition, and revenue growth through innovative strategies and brand-centric leadership.Compliance & Sustainability : Ensure adherence to all operational, safety, and sustainability standards, protecting the wellbeing of colleagues and guests. Ensure compliance with Hyatt\u2019s ethics and compliance policy.\nProven leadership in full-service / upper-upscale hotels known for operational excellence, service consistency, and guest satisfactionStrong financial acumen with a demonstrated ability to balance operational efficiency and guest experience.Success in elevating guest satisfaction, brand sentiment, and owner relationsAdditional leadership experience from taskforce, project hotel openings, rebranding or repositioning within the full-service segment is an advantageExperience across multiple disciplines, brands and sizes of hotels, demonstrating strategic agility and cultural sensitivity is highly preferredGlobal exposure through leading in diverse cultural contexts with fluency in local relevance and international standards is highly preferredJob Details\nPrimary Location: IN-TN-Chennai, Hyatt Regency Chennai\nJob Level: General Manager, Full-time\nPay Basis: Monthly, Indian Rupee (INR)",
+   "salary": "",
+   "apply_url": "https://hiringcafe.com/applyclick/0/80x0tbyz64v2vkqk",
+   "company_meta": {
+    "visa_sponsorship": false,
+    "relocation": false,
+    "worldwide_ok": false,
+    "workplace_countries": [
+     "IN"
+    ],
+    "workplace_type": "Onsite",
+    "seniority": "Senior Level",
+    "role_type": "People Manager",
+    "job_category": "Business Operations",
+    "stage": "IPO",
+    "size": 50000,
+    "industry": "Hotels & Resorts, Restaurants, Real Estate",
+    "funding": {
+     "type": "IPO",
+     "year": 2009
+    },
+    "hq_country": "US",
+    "founded": 1957,
+    "tagline": "A full-service hotel delivering dependable and welcoming hospitality with a focus on service excellence and guest satisfaction.",
+    "website": "hyatt.com",
+    "requirements_summary": "Proven leadership in full-service/upper-upscale hotels, strong financial acumen, success in elevating guest satisfaction and owner relations, and experience across multiple disciplines and hotel sizes."
+   },
+   "sources": [
+    "Hiring Cafe"
+   ],
+   "loc_tag": "India",
+   "score": 64.8,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "7e98316d4e5760f5"
+  },
+  {
+   "source": "Hiring Cafe",
+   "title": "Deputy General Manager - India Operations, New Rollouts and Automation",
+   "company": "Tata Communications",
+   "url": "https://hiring.cafe/job/ixyv6bcv5uznyfg3",
+   "location": "Mumbai, Maharashtra, India",
+   "remote": false,
+   "posted_at": "2026-12-10T02:00:24+00:00",
+   "description": "About the CompanyTata Communications Redefines Connectivity with Innovation and IntelligenceDriving the next level of intelligence powered by Cloud, Mobility, Internet of Things, Collaboration, Security, Media services and Network services, we at Tata Communications are envisaging a New World of Communications\nJob InformationBroad outline of the RoleResponsible for planning and implementation of projects related to network or large infrastructure installations, for example wireline, wireless, IP services, ATM deployment etc. in line with the business requirements. This is a tactical role which contributes in defining the direction of the operating plans based on the business strategy, with a significant mid-term impact on business unit overall results.Minimum Qualifications & ExperienceBachelors degree in engineering or equivalent qualification7-12 years relevant experience in infrastructure project management and on field experienceOther Knowledge & SkillsNetwork technology awarenessInfrastructure knowledgeGood knowledge of network and infrastructure related project analysis and Planning.Experience in Project Monitoring and ControlAgile project management skillsKey ResponsibilitiesPlan, design and implement projects within the allocated budget, defined scope, and timelines as per the required processes and procedures.Review and assess business requirements shared by Product teams and guide team to evaluate the design implications along with relevant engineering team.Define project tasks and resource requirements and track project deliverables.Plan and coordinate site preparation for readiness related to ramp up of resources and infrastructure (i. e. , power, construction, back haul, colocation etc. )Monitor progress of site deployment through detailed activity plan for each site.Liaise with relevant teams to discuss service impacting event schedules to seek sign off.Review site audits from time to time and ensure compliance including site commercial terms with respective sites or parties.Interact with vendors, construction contractors, logistics firms, Govt. authorities as appropriate to get requisite permits for deployment or installation.Constantly monitor and report on project progress and status to all stakeholdersProactively manage changes in project scope and ensure timely approvals through a predefined process or mechanism.Ensure compliance with internal or external standards and compliance requirements and ensure readiness for audit all the time.The role may lead a large team.\nResponsibilities\nLeadership Behaviours We\u2019re Looking ForTata Communications, culture is represented by our leadership signature- DRIVE AHEAD. It is how we lead, collaborate, and live our values every day. It is defined through six core behaviours:Accountability & OwnershipCollaborationAgilityCan-Do Attitude & Growth MindsetInnovation & Problem-SolvingContinuous Learning & Skill Transformation.\nWhy Join UsAt Tata Communications, you\u2019ll work on real problems and help build solutions that support businesses and communities around the world. Here, we support your growth through meaningful career opportunities, learning, hands-on experience, and the freedom to explore new ideas.With us, you can build a career with purpose and impact.",
+   "salary": "",
+   "apply_url": "https://hiringcafe.com/applyclick/0/ixyv6bcv5uznyfg3",
+   "company_meta": {
+    "visa_sponsorship": false,
+    "relocation": false,
+    "worldwide_ok": false,
+    "workplace_countries": [
+     "IN"
+    ],
+    "workplace_type": "Onsite",
+    "seniority": "Senior Level",
+    "min_yoe": 7,
+    "role_type": "People Manager",
+    "job_category": "Project and Program Management",
+    "stage": "Debt Financing",
+    "size": 6046,
+    "industry": "Telecommunications, Data Centers & Cloud Infrastructure, IT Services & Consulting",
+    "funding": {
+     "type": "Debt Financing",
+     "amount": 31360000,
+     "year": 2026
+    },
+    "hq_country": "IN",
+    "founded": 1986,
+    "tagline": "A global communications company driving intelligence through cloud, mobility, IoT, collaboration, security, media, and network services.",
+    "website": "tatacommunications.com",
+    "requirements_summary": "Bachelor's degree in engineering or equivalent; 7-12 years relevant experience in infrastructure project management; network technology awareness; project monitoring and control; agile project management skills."
+   },
+   "sources": [
+    "Hiring Cafe"
+   ],
+   "loc_tag": "India",
+   "score": 64.8,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "731d10836aad3bd0"
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "title": "Head of Operations",
+   "company": "Infleqtion",
+   "url": "https://www.welcometothejungle.com/en/companies/infleqtion/jobs/head-of-operations_oxford_2c24tcnj",
+   "location": "Oxford, GB",
+   "remote": false,
+   "posted_at": "2026-12-11T00:06:47+00:00",
+   "description": "Infleqtion is hiring a Head of Operations to shape and improve operational strategy and processes as the company grows. You will lead cross-functional planning and delivery, build an operations team, manage budgets and performance metrics, and ensure compliance across programmes and departments. Candidates should bring extensive operations or programme leadership experience, strong stakeholder and team skills, and a track record of scaling processes in technology; deep-tech experience is advantageous. Benefits include paid parental leave, unlimited time off, insurance, stock options, and relocation assistance.\n\nWe are looking for a Head of Operations who will be responsible for leading and optimising Infleqtion\u2019s operational strategy to support the company\u2019s growth, efficiency, and scalability\n This role oversees the design, implementation, and continuous improvement of operational processes across the organisation, ensuring alignment with Infleqtion\u2019s strategic objectives and technology roadmap\n The Head of Operations will work cross-functionally with leadership across engineering, product, finance, and commercial teams to drive operational excellence, improve delivery efficiency, and support the successful deployment of Infleqtion\u2019s quantum and advanced technology solutions\n Develop and implement the company\u2019s operational strategy aligned with Infleqtion\u2019s overall business objectives\n Translate strategic priorities into scalable operational processes and frameworks\n Drive operational planning to support company growth and international expansion\n Evaluate and improve internal workflows, systems, and operational processes\n Implement operational best practices to increase efficiency, quality, and reliability\n Introduce data-driven performance metrics and reporting frameworks\n Partner with engineering, product, commercial, and finance teams to ensure operational alignment\n Support coordination between technical and business functions to enable efficient project delivery\n Lead operational planning for major programmemes, product releases, and partnerships\n Establish governance frameworks for programme and project delivery\n Monitor progress against operational goals, timelines, and budgets\n Identify operational risks and implement mitigation strategies\n Build and lead a high-performing operations team\n Provide leadership, mentorship, and performance management\n Foster a culture of accountability, collaboration, and continuous improvement\n Work closely with finance to manage operational budgets and forecasting\n Ensure efficient allocation of resources across programmemes and departments\n Track operational KPIs and drive improvements in cost efficiency\n Ensure operational compliance with regulatory, contractual, and internal governance requirements\n Maintain operational documentation, policies, and procedures\n Benefits\n Paid Parental Leave - Eligible employees will receive 12 weeks of Parental Leave paid at 100% of the employee\u2019s regular wages\n Unlimited Time Off - We encourage employees to take time away from work to promote balance in their lives\n 100% Paid Insurance Premium - Infleqtion pays for 100% of the employee premiums costs for Health, Dental, and Vision Insurance & pays 90% for dependents\n Additional Paid Time Off - 11 paid holidays per year, plus bereavement leave, paid jury duty, paid time off to vote, and more!\n Stock Options\n Student Loan Repayment - $100 per month match in student loan repayment\n Retirement - 401(k) contributions with a 3% employer match\n Employee Assistance Program to all team members\n Relocation Assistance\n\nExcellent stakeholder management and communication skills\n Extensive experience in operations, programme management, or business operations leadership roles\n Leadership and team development skills\n Strategic thinking and execution, with a focus on operational excellence\n Familiarity with programme management methodologies (Agile, Lean, PMP, etc.) would be advantageous\n Data-driven decision making and change management skills\n Strong leadership experience managing cross-functional teams\n Demonstrated ability to implement operational improvements and drive measurable outcomes\n Proven experience scaling operational frameworks in technology or deep-tech environments\n Experience working in quantum technology, advanced computing, defence, or deep-tech sectors would be advantageous\n Experience working in high-growth or venture-backed technology companies would be advantageous\n An MBA or advanced degree in business, engineering, or a related field would be advantageous\n Studies reveal that while men apply for jobs when they meet an average of 60% of the requirements, women and other groups tend to apply only when they meet all the criteria. If you believe you have the potential but don\u2019t meet every single point in our job advertisement, please don\u2019t hesitate to contact us! We would love to chat with you and see how you could bring great value to our team",
+   "salary": "",
+   "apply_url": "https://apply.workable.com/coldquanta/j/6467BF2A23/",
+   "company_meta": {
+    "industry": "Software",
+    "size": 214,
+    "contract_type": "full_time",
+    "experience": 5,
+    "language": "en",
+    "remote_policy": "punctual",
+    "hq_country": "US",
+    "company_website": "https://www.infleqtion.com/"
+   },
+   "sources": [
+    "Welcome to the Jungle"
+   ],
+   "loc_tag": "Visa/Relocation",
+   "score": 64.0,
+   "reasons": [
+    "stock options, and relocation assistance. We are looking fo"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "2610cd9242eb6360"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "General Manager - Sales - Solar/Renewable Energy",
+   "company": "Nfinity Consultants",
+   "url": "https://www.iimjobs.com/j/general-manager-sales-solarrenewable-energy-1751822",
+   "location": "Chennai",
+   "remote": false,
+   "posted_at": "2026-12-11T08:46:20.119000+00:00",
+   "description": "Experience: 12-15 Yrs\nDesignation: General Manager - Sales\n\nExperience: 12+ years in the Solar Industry\n\nQualification: MBA from a reputed institution\n\nKey Responsibilities:\n\n- Strategic Leadership & P&L Ownership: Develop and execute comprehensive sales strategies to achieve revenue targets, market share growth, and profitability across B2B and B2C verticals.\n\n- Team Management: Lead, mentor, and manage a large sales team of 40+ field and inside sales professionals, setting clear KPIs, conducting performance reviews, and driving a culture of high accountability.\n\n- B2B & B2C Channel Expansion: Build and scale enterprise partnerships, dealer/distributor networks, and direct-to-consumer sales channels.\n\n- Autonomous Execution: Operate as a self-starter who takes proactive initiative to solve bottlenecks, identify new business opportunities, and drive closures without micromanagement.\n\n- Market Intelligence & Forecasting: Monitor industry trends, competitor activities, and customer feedback to refine pricing, product positioning, and sales forecasting.\n\n- Cross-Functional Collaboration: Work closely with operations, marketing, and finance teams to ensure seamless order fulfillment, customer satisfaction, and timely collections.\n\nCandidate Requirements:\n\n- Experience: Minimum 12+ years of proven sales leadership experience in the Solar or Renewable Energy industry.\n\n- Previous Designation: Must have served as a Zonal Sales Manager (ZSM), State Head, or Assistant General Manager (AGM) - Sales.\n\n- Team Handling: Proven track record of directly managing and scaling a sales team of at least 40+ sales personnel.\n\n- Channel Expertise: Hands-on experience managing both B2B and B2C sales models.\n\n- Education: MBA or equivalent postgraduate degree in Business/Management from a reputed institution.\n\n- Language Proficiency: Fluency in English, Hindi, and Tamil is mandatory. Knowledge of additional regional languages is a plus.\n\n- Core Traits: Exceptional leadership presence, strong negotiation skills, high emotional intelligence, and an ownership mindset.\n\n- Note: Candidates with background in Education, IT, or FMCG are not required for this role.\nSkills: Sales, Sales Head, B2B Sales, P&L, Business Head, Energy Product Sales",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "domain": "nfinityconsultants.com",
+    "recruiter": "None (HR Manager)",
+    "applicants": 16
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 63.2,
+   "reasons": [
+    "sales/BD-led role"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "ea9f940806b49a27"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "Incedo - Senior Director - AI Transformation - Banking",
+   "company": "Incedo Technology Solutions Ltd.",
+   "url": "https://www.iimjobs.com/j/incedo-senior-director-ai-transformation-banking-1752006",
+   "location": "Hyderabad",
+   "remote": false,
+   "posted_at": "2026-12-11T11:45:36.705000+00:00",
+   "description": "Experience: 15-20 Yrs\nWe are seeking a Senior Director to lead end-to-end execution of AI-led transformation, data modernization, and digital engineering programs across Retail Banking, Retail Lending, and Risk & Compliance.\n\nYou will own multi-account delivery, P&L performance, regulatory alignment, and the transition from traditional IT services delivery to AI-augmented engineering and operations.\n\nKey Responsibilities:\n\n1. Portfolio Delivery & P&L Ownership:\n\n- Own end-to-end delivery, SLA adherence, gross margins, and resource utilization across a multi-account Retail Banking, Lending, and Risk portfolio.\n\n- Manage distributed onshore/offshore squads, demand forecasting, and outcome-based or managed-services commercial models.\n\n- Act as the senior executive escalation point for complex program turnarounds, regulatory audits, and scope evolution.\n\n2. Domain-Specific AI Transformation Execution:\n\n- Retail Banking: Lead AI-driven customer hyper-personalization, omnichannel conversational banking, churn prediction, and intelligent service operations.\n\n- Retail Lending: Oversee AI/ML modernization across the loan lifecycle - digital onboarding, automated KYC/document extraction, AI credit underwriting, straight-through processing (STP), and predictive collections.\n\n- Risk & Compliance: Deliver AI-powered fraud detection, transaction monitoring (AML/CFT), regulatory reporting automation, and credit/operational risk analytics.\n\n- Delivery Modernization: Embed AI-assisted SDLC tools (code generation, automated QA, AIOps) across engineering pods to accelerate release cycles and reduce delivery costs.\n\n3. Client Partnership & Practice Growth:\n\n- Serve as a trusted advisor to client CIOs, Chief Risk Officers (CROs), Chief Credit Officers, and Heads of Retail/Digital Banking.\n\n- Partner with Sales and Pre-Sales on large deal shaping, RFP responses, solution reviews, and executive client pitches.\n\n- Build and mentor cross-functional leaders (Delivery Managers, Lending Domain Consultants, Data/AI Architects) while upskilling teams on GenAI, agentic workflows, and MLOps/LLMOps.\n\nRequired Qualifications & Skills:\n\n- Experience: 15+ years in IT services delivery, with 8+ years leading large-scale Retail Banking, Lending, or Risk & Compliance portfolios ($15M+ revenue or 150+ FTEs).\n\n- Domain Mastery: Deep working knowledge of retail core banking, Loan Origination/Management Systems (LOS/LMS), credit scoring, fraud/AML workflows, and regulatory reporting.\n\n- AI & Data Fluency: Proven experience taking ML, GenAI, document AI, and cloud data platforms from PoC to regulated production environments.\n\n- Regulatory & Risk Acumen: Hands-on familiarity with RBI/global banking compliance, model validation, data governance, and audit controls.\n\n- Education: Bachelor's degree in Engineering, Computer Science, or Finance/Quantitative discipline; MBA or equivalent advanced degree preferred.\nSkills: IT Program Management, Delivery Management, IT Jobs in BFSI, Delivery Head, Digital Transformation, IT Strategy, AI Transformation, Service Delivery",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "rating": 2.9,
+    "domain": "incedoinc.com",
+    "recruiter": "None (Talent Acquisition Role)",
+    "applicants": 23
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 62.4,
+   "reasons": [],
+   "family": "AI Ops",
+   "extra_links": {},
+   "key": "bde16a41a8cfbe56"
+  },
+  {
+   "source": "Hiring Cafe",
+   "title": "Chief of Staff",
+   "company": "Alteon",
+   "url": "https://hiring.cafe/job/1u3kepza5e25n2lm",
+   "location": "Bengaluru, Karnataka, India",
+   "remote": false,
+   "posted_at": "2026-12-10T12:32:16.574000+00:00",
+   "description": "About the Role:We're looking for an engineering-first Chief of Staff to partner closely with the founders and translate the company\u2019s long term ambitions into near-term organizational priorities.This is a high-ownership role at the intersection of engineering, business and organisational execution. You will work across functions to translate the founders' vision and strategic priorities into clear plans, coordinated action and measurable outcomes.The role requires someone who can engage with complex engineering problems, think beyond individual functions and take ownership of getting things done. You should be equally comfortable in a technical review, an operational discussion and a strategic conversation with the founders.What You'll Do:Partner with the founder to drive company-wide priorities and strategic initiatives.Build and maintain a company-wide execution roadmapIdentify dependencies between technical development, commercial objectives and organisational capacityDrive coordination across engineering, testing, procurement, operations and other functions.Drive special projects that fall outside the ownership of any one functionHelp translate complex technical progress into clear business priorities and leadership-level decisions.Ideal Background:The ideal candidate would have spent few years solving hard engineering problemsEngineering/science degree with 8 to 10 years of experience.Experience in manufacturing, aerospace, automotive, EV, robotics, drones, industrial automation, or other deep-tech environments.Strong track record of driving complex cross-functional programs in fast-paced organizations.You'll Thrive Here If YouBring structure without bureaucracy.Are comfortable working across factory floors, test sites, and leadership discussions.Have strong ownership, bias for action, and exceptional execution rigor.Enjoy solving hard problems where the playbook doesn't exist yet.",
+   "salary": "",
+   "apply_url": "https://hiringcafe.com/applyclick/0/1u3kepza5e25n2lm",
+   "company_meta": {
+    "visa_sponsorship": false,
+    "relocation": false,
+    "worldwide_ok": false,
+    "workplace_countries": [
+     "IN"
+    ],
+    "workplace_type": "Onsite",
+    "seniority": "Senior Level",
+    "min_yoe": 8,
+    "role_type": "Individual Contributor",
+    "job_category": "Business Operations",
+    "stage": "Private",
+    "size": 13,
+    "industry": "Aerospace & Defense Manufacturing",
+    "hq_country": "IN",
+    "founded": 2023,
+    "tagline": "An engineering-first company operating in deep-tech manufacturing environments.",
+    "website": "alteon.aero",
+    "requirements_summary": "Engineering/science degree with 8-10 years of experience in deep-tech environments; strong cross-functional program management; ability to work across factory floors, test sites, and leadership discussions."
+   },
+   "sources": [
+    "Hiring Cafe"
+   ],
+   "loc_tag": "India",
+   "score": 60.0,
+   "reasons": [],
+   "family": "Chief of Staff",
+   "extra_links": {},
+   "key": "6dd28618cf22f1e1"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "Head - Online Growth - Online Education",
+   "company": "HR LOBBY",
+   "url": "https://www.iimjobs.com/j/head-online-growth-online-education-1751778",
+   "location": "Mumbai",
+   "remote": false,
+   "posted_at": "2026-12-10T06:18:20.104000+00:00",
+   "description": "Experience: 8-15 Yrs\nRole Overview:\n\nWe are looking for an aggressive, revenue-obsessed Head - Online Growth to scale the online degree vertical into a high-velocity, category-leading admissions and growth engine. Operating with the speed, experimentation, and commercial urgency of high-growth modern online education programs, this leader will own full-funnel enrolment growth - from demand generation and brand positioning to admissions conversion, counselling velocity, cohort fill rates, and revenue/ROAS accountability across undergraduate and postgraduate online programs.\n\nKey Responsibilities:\n\n- Enrolment & Revenue Ownership: Own cohort-by-cohort admission targets, net revenue, marketing ROI/ROAS, cost per enrolment (CPE), and funnel conversion across online degree programs (such as MBA, MCA, BBA, BCA, B.Com, M.Sc., and M.A.).\n\n- High-Velocity Performance & Demand Engine: Scale paid acquisition across Meta, Google, YouTube, affiliates, marketplaces/aggregators, and partner channels while building high-intent organic/SEO and creator/community acquisition loops.\n\n- Admissions Funnel & Sales Alignment: Partner tightly with admissions, inside sales/counselling, and CRM/automation teams to compress lead-to-application and application-to-fee-payment cycles, improve lead quality, and lift cohort conversion.\n\n- Brand, Positioning & Cohort Storytelling: Craft sharp, outcome-led positioning for working professionals, graduates, and career switchers - highlighting industry relevance, faculty, flexibility, and career outcomes without relying on slow institutional marketing.\n\n- Experimentation, Pricing & Martech: Run continuous A/B tests across hooks, landing pages, creatives, offers/payment plans, and nurture journeys (WhatsApp, email, tele/CRM triggers) backed by clean funnel attribution and cohort analytics.\n\n- Team & Agency Leadership: Build, mentor, and hold accountable a high-output growth, performance, content/creative, and analytics team alongside external agencies and channel partners.\n\nIdeal Candidate Profile:\n\n- Experience: 8 - 14+ years in high-velocity B2C/B2B2C growth, performance marketing, or admissions/enrolment growth across online degrees, EdTech, upskilling/executive programs, or high-consideration consumer/fintech funnels.\n\n- Commercial & Hustle Mindset: Proven track record scaling top-line revenue and unit economics under aggressive targets, moving fast on data, and fixing funnel leaks end to end.\n\n- Full-Funnel Fluency: Strong command of paid media, funnel CRO, CRM/marketing automation, lead scoring, and sales-marketing alignment - not just top-of-funnel impressions or vanity leads.\n\n- Executive Readiness: Comfortable owning a 1 Cr compensation charter tied to hard enrolment and revenue outcomes, operating with founder-like speed inside a major university ecosystem.\nSkills: Marketing, Digital Marketing, Performance Marketing, Growth Marketing, Marketing Analytics, Education Marketing, Business Head, P&L Head, Campaign Management, Brand Management, Marketing Head",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "domain": "izestglobal.com",
+    "recruiter": "None (Senior Talent Acquisition Specialist)",
+    "applicants": 108
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 58.4,
+   "reasons": [],
+   "family": "Growth",
+   "extra_links": {
+    "IIMJobs": "https://www.iimjobs.com/j/head-online-growth-online-education-1751778"
+   },
+   "key": "167aa5bdd058529f"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "Growth Head - Internet/Online",
+   "company": "HyrMe",
+   "url": "https://www.iimjobs.com/j/growth-head-internetonline-8-15-yrs-1751810",
+   "location": "Bangalore",
+   "remote": false,
+   "posted_at": "2026-12-10T13:25:13.456000+00:00",
+   "description": "Experience: 8-15 Yrs\nKey Responsibilities:\n\n- Own the complete growth strategy and full-funnel user journey.\n\n- Drive acquisition across crypto-native and traditional trader segments.\n\n- Build growth through KOLs, creators, communities, referrals, incentives, partnerships, SEO, UGC, PR, and content.\n\n- Develop and manage strategic partnerships and external vendors.\n\n- Lead a 3-member team across SEO, UGC, and Content.\n\n- Own growth budgets, P&L, KPIs, experimentation, and ROI.\n\n- Build scalable growth processes, dashboards, automation, and experimentation frameworks.\n\n- Work directly with the Founder on high-impact growth initiatives.\n\nCandidate Profile:\n\n- 8+ years of experience in Growth / Growth Marketing / User Acquisition, preferably in consumer startups.\n\n- Experience in Fintech, Crypto, Trading, Web3, Consumer Internet, or Financial Products.\n\n- Proven track record of scaling users and delivering measurable business outcomes.\n\n- Strong experience with crypto-native distribution, KOLs, communities, creators, partnerships, and referral programs.\n\n- Experience managing significant budgets or P&L.\n\n- Prior experience as a Founder, Founding Team Member, First Growth Hire, or Early-Stage Operator is preferred.\n\n- Strong hands-on execution, experimentation, analytics, and AI/automation skills.\n\n- Comfortable working in a fast-paced, ambiguous startup environment.\nSkills: Digital Marketing, Marketing, Marketing Head",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "domain": "hyrme.in",
+    "recruiter": "None (Partner)",
+    "applicants": 725
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 58.4,
+   "reasons": [],
+   "family": "Growth",
+   "extra_links": {},
+   "key": "4c4aa0b7ef42b512"
+  },
+  {
+   "source": "Hiring Cafe",
+   "title": "AI Transformation Program Manager",
+   "company": "Nokia",
+   "url": "https://hiring.cafe/job/ax8yjh1plid74dax",
+   "location": "Bangalore or Gurgaon or Noida",
+   "remote": false,
+   "posted_at": "2026-12-11T04:59:49+00:00",
+   "description": "As Program Manager for the AI Transformation Sales workstream, you will own end-to-end delivery of the workstream. You will orchestrate the program plan and dependencies, partner with the BGs to shape the agents and skills roadmap from pilot through scale, and connect the workstreams where they intersect. You will also govern security and data-access approvals for agents, measure agent impact on business outcomes, and keep leadership informed on progress, risks and decisions.ResponsibilitiesOwn the workstream end to end, including the program plan, dependencies and RAID log (risks, assumptions, issues, dependencies), and coordinate with all workstream owners to keep delivery aligned and on schedule.Work with the BGs to define the persona taxonomy and prioritize use cases for the agents and skills roadmap.Define the target-state workflow and own the central Playbook.Track progress across the agent prioritization, creation, pilot and scaling phases, surface roadmap risks early and drive mitigation.Triage and resolve cross-team issues where the Integrations, Security and Platform workstreams intersect.Act as the connecting point across the Governance, Skills & Agent Roadmap, Integrations, Security & Data Governance and Platform workstreams.Own and orchestrate the approval workflow for security and data-access requests tied to agents, ensuring all agent-related requests align with data governance policy.Produce regular program status updates for leadership covering progress, risks and decisions needed, and track agent impact on business outcomes to steer priorities accordingly.QualificationsYou have:15+ years in program or portfolio management, ideally leading cross-functional technology or transformation programs.A track record of taking initiatives from pilot to scaled rollout across multiple business units.Working knowledge of enterprise data governance, data privacy and information security practices (e.g. access controls, data classification, GDPR or similar regulations).Exposure to AI/GenAI, agentic platforms or automation initiatives.Nice to have :Strong executive communication skills, including writing leadership updates, decision papers and steering committee materials.Company\n Advancing connectivity to secure a brighter world.\n\n Nokia is a global leader in connectivity for the AI era. With expertise across fixed, mobile and transport networks, powered by the innovation of Nokia Bell Labs, we\u2019re advancing connectivity to secure a brighter world. \n\n Learn more about life at Nokia.\n\n Our recruitment process\n We act inclusively and respect the uniqueness of people. Our employment decisions are made regardless of race, color, national or ethnic origin, religion, gender, sexual orientation, gender identity or expression, age, marital status, disability, protected veteran status or other characteristics protected by law. We are committed to a culture of inclusion built upon our core value of respect.\n If you\u2019re interested in this role but don\u2019t meet every listed requirement, we still encourage you to apply. Unique backgrounds, perspectives, and experiences enrich our teams, and you may be just the right candidate for this or another opportunity.\n The length of the recruitment process may vary depending on the specific role's requirements. We strive to ensure a smooth and inclusive experience for all candidates. Discover more about the recruitment process at Nokia.",
+   "salary": "",
+   "apply_url": "https://hiringcafe.com/applyclick/0/ax8yjh1plid74dax",
+   "company_meta": {
+    "visa_sponsorship": false,
+    "relocation": false,
+    "worldwide_ok": false,
+    "workplace_countries": [
+     "IN"
+    ],
+    "workplace_type": "Hybrid",
+    "seniority": "Senior Level",
+    "min_yoe": 15,
+    "role_type": "Individual Contributor",
+    "job_category": "Project and Program Management",
+    "stage": "Post-IPO Debt",
+    "size": 78005,
+    "industry": "Telecommunications, Software & SaaS, Electronics Manufacturing, Data Centers & Cloud Infrastructure",
+    "funding": {
+     "type": "Post-IPO Debt",
+     "year": 2026
+    },
+    "hq_country": "FI",
+    "founded": 1865,
+    "tagline": "A global leader in connectivity for the AI era, advancing connectivity to secure a brighter world.",
+    "website": "nokia.com",
+    "requirements_summary": "15+ years in program or portfolio management, track record of scaling initiatives, knowledge of data governance and privacy, exposure to AI/GenAI, strong executive communication."
+   },
+   "sources": [
+    "Hiring Cafe"
+   ],
+   "loc_tag": "India",
+   "score": 55.0,
+   "reasons": [
+    "manager-level title"
+   ],
+   "family": "AI Ops",
+   "extra_links": {},
+   "key": "5168d333bb937a93"
+  },
+  {
+   "source": "Wellfound",
+   "title": "Chief of Staff",
+   "company": "Garner Health",
+   "url": "https://wellfound.com/jobs/5303659-chief-of-staff",
+   "location": "New York City",
+   "remote": false,
+   "posted_at": "2026-12-11T11:15:33+00:00",
+   "description": "",
+   "salary": "$224k \u2013 $288k",
+   "apply_url": "",
+   "company_meta": {
+    "stage": "Scale Stage",
+    "size": "501-1000 employees",
+    "tagline": "A smarter doctor search",
+    "badges": [
+     "Actively Hiring",
+     "B2B",
+     "Scale Stage",
+     "Top Investors",
+     "Valuation $1B+"
+    ],
+    "company_url": "https://wellfound.com/company/garner-health"
+   },
+   "sources": [
+    "Wellfound"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 49.2,
+   "reasons": [
+    "pay $224k \u2013 $288k",
+    "abroad, visa unknown",
+    "abroad (New York City), JD silent on visa"
+   ],
+   "family": "Chief of Staff",
+   "extra_links": {},
+   "key": "7f42f02cdc7ae6e0"
+  },
+  {
+   "source": "Y Combinator",
+   "title": "Chief of Staff",
+   "company": "Uplane",
+   "url": "https://www.ycombinator.com/companies/uplane/jobs/8Gr7NH1-chief-of-staff",
+   "location": "San Francisco, CA, US",
+   "remote": null,
+   "posted_at": "2026-12-10T23:41:02+00:00",
+   "description": "About Uplane\n\nUplane is building an AI marketing operating system that brings ad creation, landing pages and campaign optimization together, replacing disconnected tools and manual processes. Our ambition is to build the best marketing firm in the world: delivering relevant, engaging and entertaining marketing, with the right message for the right audience.\n\nWe are backed by Y Combinator, 20VC, Rebelfund and Play Ventures.\n\nAbout the role\n\nAs Chief of Staff, you will work directly with the CEO on the commercial and operational priorities that shape Uplane\u2019s growth. You will take ownership of projects across the business and build the structures, processes and team behind the company.\n\nResponsibilities\n\n* Strategic projects: investigate business questions, prepare recommendations and lead projects from initial scoping through completion.\n* AI-native operations: use AI to improve workflows, reduce repetitive work and make the company more effective.\n* Legal and finance operations: coordinate contracts, accounting, billing and reporting with internal owners and external specialists.\n* Hiring and HR operations: help recruit and onboard exceptional people and establish reliable people processes.\n* Clients and go-to-market: develop proposals, support client relationships and execute growth initiatives, from outbound campaigns to partnerships.\u00a0\n\nRequirements\n\n* Around two years of experience in consulting, startups or a comparable dynamic environment with early responsibility.\n* Excellent academic results and exceptional achievements during and beyond your studies, whether in work, entrepreneurship, sport or another pursuit.\n* Resourcefulness and strong analytical judgment. You bring structure to unfamiliar problems and find practical solutions.\n* Strong people skills, clear communication and a team-first approach. You are organized, exercise discretion and manage parallel priorities without losing attention to detail.\n\nWhy join\n\nLearn how a company gets built by working directly with the CEO and contributing to decisions across the business. You will have substantial responsibility, see the impact of your work and help shape how an AI-native marketing company operates and delivers for its clients.",
+   "salary": "$100K - $150K",
+   "apply_url": "https://www.workatastartup.com/jobs/129605",
+   "company_meta": {
+    "investors": "Y Combinator",
+    "batch": "F25",
+    "one_liner": "Replace marketing agencies with AI",
+    "size": 26,
+    "industry": "SaaS, B2B, Analytics, Advertising, AI",
+    "visa": "Will sponsor",
+    "min_experience": "1+ years",
+    "job_type": "Full-time",
+    "role": "Operations"
+   },
+   "sources": [
+    "Y Combinator"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 49.2,
+   "reasons": [
+    "pay $100K - $150K",
+    "abroad, visa unknown",
+    "abroad (San Francisco, CA, US), JD silent on visa"
+   ],
+   "family": "Chief of Staff",
+   "extra_links": {},
+   "key": "563c43b2200b3150"
+  },
+  {
+   "source": "a16z Jobs",
+   "title": "Chief of Staff, Technology",
+   "company": "Ambience Healthcare",
+   "url": "https://jobs.a16z.com/jobs/ambience-healthcare/67f75c93-a356-4b08-b03c-e08a41001d9e--chief-of-staff-technology",
+   "location": "San Francisco / San Francisco, California, United States",
+   "remote": false,
+   "posted_at": "2026-12-10T22:46:50.606000+00:00",
+   "description": "About Us: \n Here at Ambience, we never set out to be just another scribe. We\u2019re building the AI intelligence platform that restores humanity to healthcare and drives meaningful ROI for health systems across the country.\n Our technology helps providers focus on delivering great care by removing the administrative burden that pulls them away from patients and away from their most impactful work. Ambience delivers real-time coding-aware documentation and clinical workflow support across ambulatory, emergency and inpatient settings at the top health systems in North America.\n Our teams operate relentlessly with extreme ownership to build the best solutions for our health system partners. We value candor, positivity and deep thought \u2014 and we expect a lot from each other because we know the problems we\u2019re solving truly matter.\n Ambience was ranked #1 for Improving the Clinician Experience in the KLAS Research Emerging Solutions Top 20 Report, recognized by Fast Company as one of the Next Big Things in Tech, named one of the best AI companies in healthcare by Inc., and selected as a LinkedIn Top Startup in 2024 and 2025. We\u2019re backed by Oak HC/FT, Andreessen Horowitz (a16z), OpenAI Startup Fund, and Kleiner Perkins \u2014 and we\u2019re just getting started. \n The Role: \nAmbience is hiring a Chief of Staff, Technology to partner with our SVP of Technology as we scale the organization behind our healthcare AI products.\n Your mandate is to help Technology make better decisions and execute its most important priorities. You\u2019ll help shape where we invest, lead high-priority work across teams, and improve how the organization operates.\n This is a hands-on role with direct access to Technology leadership and ownership of important, open-ended problems.\n Required: Willing to work hybrid 3 days a week from the San Francisco office.\n What You'll Own: \n Lead high-priority initiatives. Partner with the SVP of Technology to identify and lead work that spans teams or needs a dedicated owner.\n Drive Technology planning and reporting. Own planning, business reviews, board materials, and budget and headcount plans.\n Keep critical work moving. Partner with Engineering and Product Ops to surface risks, resolve dependencies, and drive decisions that keep major initiatives on track.\n Be a thought partner to Technology leadership. Pressure-test plans, connect information across teams, and raise issues others may not see.\n Build leverage with AI. Create tools and workflows that eliminate recurring work and help the organization scale without unnecessary process.\n What You'll Bring: \n Technical credibility. You\u2019ve worked as a software engineer or technical program manager within an engineering organization. You can engage with engineers on systems and tradeoffs and recognize when deeper expertise is needed.\n Independent execution. You bring 5+ years of relevant experience, including time at a scaling startup. You\u2019ve taken ambiguous problems, decided how to approach them, and delivered meaningful results.\n Analytical strength. You can work directly with data, build useful models and tools, and turn findings into clear recommendations.\n Cross-functional influence. You build trust, secure commitments, and follow through. You\u2019re comfortable challenging assumptions and pushing back when priorities or deadlines don\u2019t add up.\n An AI-native approach. You use AI to change how work gets done, not just draft faster. You have a track record of building and automating, not just adopting tools.\n You\u2019re excited to apply these strengths to building AI that improves healthcare.\n Pay Transparency: \nWe offer a base compensation range that varies by location tier, exclusive of equity: Every offer at Ambience includes both base salary and an equity grant. The base salary ranges below vary by location tier:\n Tier 1 (SF Bay Area, NY, LA, Seattle): approximately $182,000 - $228,000 per year\n If you have a question about which tier you fall into please connect directly with your recruiter.\n These intentionally broad ranges provide flexibility for candidates to tailor their cash and equity mix based on individual preferences. Our compensation philosophy prioritizes meaningful equity grants, enabling team members to share directly in the impact they help create.\n Are you outside of the range? We encourage you to still apply: we take an individualized approach to ensure that compensation accounts for all of the life factors that matter for each candidate.\n Life at Ambience \n Working at Ambience means opting into a high-ownership, high-trust environment built for people who want to grow fast, operate decisively and focus on work that matters. This could be the right place for you if you want to\n Work on mission-critical AI technology that directly improves clinicians\u2019 day-to-day lives and health system financial health across some of the most complex, high-stakes workflows in the world.\n Join a \u201cdream team\u201d culture where we hire exceptional people, expect exceptional outcomes and invest deeply in feedback and continuous growth. We operate as a championship team, and that means being ok with hard, uncomfortable, ambiguous problems that lead to real greatness.\n Operate with real ownership and accountability in an environment where there are no bystanders: If something is broken, we fix it! You will have meaningful autonomy and be expected to drive work to completion.\n To help you do your best work, we pair these expectations with benefits intentionally designed to help you feel supported and safe at Ambience and beyond. Some of our key benefits include\n Comprehensive medical, dental, and vision coverage for you and your dependents\n 401(k) with a company match of up to 3% of base salary\n A remote-friendly culture (with a San Francisco HQ) and full equipment provisioning to ensure you can work effectively from wherever you\u2019re based.\n Parental leave to support your family needs\n Annual company-wide off-sites, team off-sites and regular team lunches and all-hands gatherings, with travel, lodging and meals covered\n Flexible time off with no annual cap, company-wide holidays and an annual holiday shutdown from December 24\u2013January 1 designed to support real rest and long-term sustainability.\n Ambience Healthcare is an equal opportunity employer and is committed to building a diverse and inclusive workplace. We do not discriminate on the basis of race, color, religion, sex, gender identity or expression, sexual orientation, national origin, age, disability, veteran status, genetic information, or any other legally protected status. We encourage applicants from all backgrounds to apply. \n Ambience is committed to supporting every candidate\u2019s ability to fully participate in our hiring process. If you need any accommodations during your application or interviews, please reach out to our Recruiting team at accommodations@ambiencehealthcare.com . We\u2019ll handle your request confidentially and work with you to ensure an accessible and equitable experience for all candidates. \n Ambience Healthcare has become aware of scams targeting jobseekers with fake jobs and even interviewing people. Our emails will always come from @ambiencehealthcare.com. We would never our ask candidates to download apps or make any form of payment(s). If you are contacted through WhatsApp, Telegram, similar but fake email domains, or asked to make a payment, these contacts are not legitimate. Report the issue immediately to LinkedIn and the FBI . \n Explore what\u2019s next at Ambience Healthcare .\n Apply for this role",
+   "salary": "$182K \u2013 $228K \u2022 Offers Equity",
+   "apply_url": "https://jobs.ashbyhq.com/ambiencehealthcare/67f75c93-a356-4b08-b03c-e08a41001d9e/application",
+   "company_meta": {
+    "investors": "Andreessen Horowitz (a16z)",
+    "stage": "Series C",
+    "funding_stage": "Growth",
+    "size": "201-500",
+    "industry": "Bio + Health, CLF",
+    "department": "Engineering",
+    "employment_type": "FullTime"
+   },
+   "sources": [
+    "a16z Jobs"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 49.2,
+   "reasons": [
+    "pay $182K \u2013 $228K \u2022 Offers Equity",
+    "abroad, visa unknown",
+    "abroad (San Francisco / San Francisco, Californi), JD silent on visa"
+   ],
+   "family": "Chief of Staff",
+   "extra_links": {},
+   "key": "093be57dfcd400c0"
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "title": "Country Manager Italie",
+   "company": "Beetween",
+   "url": "https://www.welcometothejungle.com/en/companies/beetween/jobs/country-manager-italie_milan",
+   "location": "Milan, IT",
+   "remote": false,
+   "posted_at": "2026-12-11T14:04:02+00:00",
+   "description": "Beetween recrute un Country Manager Italie pour piloter sa croissance et d\u00e9velopper sa business unit depuis Milan. Vous dirigerez les \u00e9quipes locales, g\u00e9rerez le cycle de vente et les d\u00e9ploiements clients, d\u00e9velopperez les partenariats et adapterez l\u2019offre au march\u00e9 italien. Le poste requiert au moins 8 ans d\u2019exp\u00e9rience en vente B2B et management dans la tech, ainsi qu\u2019un fran\u00e7ais, un italien et un anglais courants. R\u00e9mun\u00e9ration fixe et variable.\n\nD\u00e9finir, mettre en \u0153uvre et ajuster la strat\u00e9gie de croissance et le business plan pour l'Italie, en accord avec la strat\u00e9gie du groupe\n Encadrer et animer les \u00e9quipes locales commerciales, account management et Customer Success / services, en veillant \u00e0 l'excellence op\u00e9rationnelle et au d\u00e9veloppement de chacun\n Superviser les projets de mise en \u0153uvre des clients cl\u00e9s, en pilotant les d\u00e9ploiements et les migrations des clients italiens pour garantir une prise en main et une adoption fluides du logiciel\n Prospecter, d\u00e9velopper et signer de nouveaux comptes (new logos), tout en fid\u00e9lisant et en d\u00e9veloppant le portefeuille clients existant, aupr\u00e8s d'entreprises priv\u00e9es comme d'organismes publics\n Piloter l'ensemble du cycle de vente : g\u00e9n\u00e9ration de leads, d\u00e9couverte des besoins, d\u00e9monstrations, propositions commerciales, n\u00e9gociation et signature\n Comprendre les enjeux recrutement et RH des clients et les traduire en solutions adapt\u00e9es, en jouant un r\u00f4le de conseiller de confiance aupr\u00e8s des DRH, des responsables Talent Acquisition et des dirigeants\n Construire un r\u00e9seau de partenaires en Italie : cabinets de conseil RH, int\u00e9grateurs, \u00e9diteurs de SIRH et de paie, jobboards, associations professionnelles\n Adapter l'offre, le discours et la politique tarifaire de Beetween au march\u00e9 italien, et faire remonter les besoins locaux (int\u00e9grations, jobboards, conformit\u00e9) aux \u00e9quipes Produit et Marketing\n Repr\u00e9senter Beetween dans les \u00e9v\u00e9nements RH, salons et webinaires pour d\u00e9velopper la notori\u00e9t\u00e9 de la marque en Italie\n Travailler en \u00e9troite collaboration avec les \u00e9quipes Marketing, Avant-vente, Customer Success et les \u00e9quipes pays en France et en Espagne, afin de garantir un haut niveau de satisfaction client et le respect des standards du groupe\n Fournir \u00e0 la direction des pr\u00e9visions et un reporting fiables, et tenir \u00e0 jour le CRM (opportunit\u00e9s et indicateurs de performance)\n\nAu moins 8 ans d'exp\u00e9rience en vente B2B et en management d'\u00e9quipe dans la tech (SaaS, logiciels ou solutions digitales), avec des objectifs atteints ou d\u00e9pass\u00e9s sur le march\u00e9 italien\n Une exp\u00e9rience confirm\u00e9e du management d'\u00e9quipes commerciales et Customer Success / services\n Une exp\u00e9rience du pilotage de projets de d\u00e9ploiement logiciel, d'onboarding client ou de migration\n Une connaissance approfondie du march\u00e9 italien, de sa culture d'entreprise et de ses processus de d\u00e9cision, et un solide r\u00e9seau dans le monde des affaires italien, id\u00e9alement aupr\u00e8s des d\u00e9cideurs RH\n L'habitude des cycles de vente complexes et des comptes cl\u00e9s, avec une approche consultative\n Une exp\u00e9rience de la vente aux directions RH (HR Tech, ATS, SIRH, paie, solutions de recrutement) est un vrai plus\n Un esprit entrepreneurial et l'exp\u00e9rience du management dans une scale-up et dans un groupe international\n Orient\u00e9(e) r\u00e9sultats, organis\u00e9(e) et data-driven, vous ma\u00eetrisez les outils CRM (Salesforce, HubSpot\u2026)\n La connaissance des processus RH et du RGPD / AI Act est un plus\n Bac+3 minimum, de pr\u00e9f\u00e9rence en \u00e9cole de commerce, en \u00e9conomie ou en \u00e9cole d'ing\u00e9nieurs\n Fran\u00e7ais, italien et anglais courants (\u00e9crit et oral) : ce triple profil fera la diff\u00e9rence\n Disponible pour des d\u00e9placements r\u00e9guliers en Italie, et de temps en temps en France et en Espagne\n Ce que nous proposons \n Un poste strat\u00e9gique, rattach\u00e9 \u00e0 la direction, avec un impact direct sur la croissance de Beetween en Italie\n Une \u00e9quipe, des clients et une pr\u00e9sence locale d\u00e9j\u00e0 en place : vous ne partez pas de z\u00e9ro\n Une vraie autonomie pour construire et d\u00e9velopper la business unit italienne\n L'environnement d'une scale-up, avec les moyens d'un groupe international et des \u00e9quipes pays en France et en Espagne\n Une r\u00e9mun\u00e9ration fixe + variable, selon votre profil\n Poste bas\u00e9 \u00e0 Milan",
+   "salary": "",
+   "apply_url": "https://app.beetween.com/WeaselWeb/p/#/apply/job/yp03xov1xt5q/country-manager-italie",
+   "company_meta": {
+    "industry": "Software, SaaS / Cloud Services, Recruitment",
+    "size": 104,
+    "founded": 2007,
+    "contract_type": "full_time",
+    "language": "fr",
+    "remote_policy": "punctual",
+    "hq_country": "FR",
+    "company_website": "https://beetween.fr/"
+   },
+   "sources": [
+    "Welcome to the Jungle"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 45.6,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (Milan, IT), JD silent on visa"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "77759abf451c658f"
+  }
+ ],
+ "backlog": [
+  {
+   "source": "Hiring Cafe",
+   "title": "DevTools Co-Founder / Head of Growth (100 % remote) (m/f/d)",
+   "company": "Ewor",
+   "url": "https://hiring.cafe/job/ibde4lp49hv7hz8l",
+   "location": "Aurangabad, Maharashtra, India (Remote)",
+   "remote": true,
+   "posted_at": "2026-12-11T09:31:16.609000+00:00",
+   "description": "We are looking to hire ambitious entrepreneurs to start and scale their own startups.We are serial entrepreneurs, for example Paul M\u00fcller (founder Adjust, \u20ac1.2B exit) and Petter Made (founder SumUp, \u20ac8B) who are eager to support outlier personalities and serial entrepreneurs to build \u20ac1B+ companies.Our offer:A salary while you build your startup as you will directly be employed by us. Alternatively, you can opt for up to \u20ac500k in funding.1:1 sparring with unicorn founders on a weekly basisCommunity: Access to the top 0.1% of founders, peers and investorsTeam building: Hiring top notch talent supported through our network (over 50,000 professionals)Distribution: Support in reaching product-market-fit and building up a sales force / marketing machineFunding support for securing a multi-million euro funding round within 12 months (on average, EWOR Fellows raise > \u20ac2M after our Grand Pitch)One of our fellows set a record for Europe\u2019s largest pre-seed round by a first-time founder, securing a \u20ac12M pre-seed investment.We are looking to hire ambitious entrepreneurs to start and scale their own startups.We are serial entrepreneurs, for example Paul M\u00fcller (founder Adjust, \u20ac1.2B exit) and Petter Made (founder SumUp, \u20ac8B) who are eager to support outlier personalities and serial entrepreneurs to build \u20ac1B+ companies.Our offer:A salary while you build your startup as you will directly be employed by us. Alternatively, you can opt for up to \u20ac500k in funding.1:1 sparring with unicorn founders on a weekly basisCommunity: Access to the top 0.1% of founders, peers and investorsTeam building: Hiring top notch talent supported through our network (over 50,000 professionals)Distribution: Support in reaching product-market-fit and building up a sales force / marketing machineFunding support for securing a multi-million euro funding round within 12 months (on average, EWOR Fellows raise > \u20ac2M after our Grand Pitch)One of our fellows set a record for Europe\u2019s largest pre-seed round by a first-time founder, securing a \u20ac12M pre-seed investment.We are looking to hire ambitious entrepreneurs to start and scale their own startups.\nWe are serial entrepreneurs, for example Paul M\u00fcller (founder Adjust, \u20ac1.2B exit) and Petter Made (founder SumUp, \u20ac8B) who are eager to support outlier personalities and serial entrepreneurs to build \u20ac1B+ companies.\nOur offer:\nA salary while you build your startup as you will directly be employed by us. Alternatively, you can opt for up to \u20ac500k in funding.\n1:1 sparring with unicorn founders on a weekly basis\nCommunity: Access to the top 0.1% of founders, peers and investors\nTeam building: Hiring top notch talent supported through our network (over 50,000 professionals)\nDistribution: Support in reaching product-market-fit and building up a sales force / marketing machine\nFunding support for securing a multi-million euro funding round within 12 months (on average, EWOR Fellows raise > \u20ac2M after our Grand Pitch)\nOne of our fellows set a record for Europe\u2019s largest pre-seed round by a first-time founder, securing a \u20ac12M pre-seed investment.\nTasksYou will own, build, and run your startup in fields such as DevToolsYou will embark on an extensive personal development journey crafted by unicorn founders and follow a fully customised programme enhancing your goal, time, and energy managementYou will receive support in hiring through our network to over 50,000 professionals and advice as well as best practices from serial entrepreneursYou will receive intensive coaching to make your startup ready to raise millions in fundingYou will iterate your product with us until having reached product-market-fit and receive support in building up a sales force or creating a marketing engine respectivelyRequirementsYou are based in Europe or the Americas or open to relocateYou are willing to take full responsibility for your own startup and scale it to \u20ac100M+ in revenuesYou have excellent communication skills in the English languageJoin us and build a \u20ac1B+ company with us!",
+   "salary": "",
+   "apply_url": "https://hiringcafe.com/applyclick/0/ibde4lp49hv7hz8l",
+   "company_meta": {
+    "visa_sponsorship": false,
+    "relocation": false,
+    "worldwide_ok": false,
+    "workplace_countries": [
+     "IN"
+    ],
+    "workplace_type": "Remote",
+    "seniority": "No Prior Experience Required",
+    "role_type": "Individual Contributor",
+    "job_category": "Business Operations",
+    "stage": "Seed",
+    "size": 50,
+    "industry": "Management Consulting, Education Services & Tutoring, Private Equity & Venture Capital",
+    "funding": {
+     "type": "Seed",
+     "amount": 3000000,
+     "year": 2023
+    },
+    "hq_country": "DE",
+    "founded": 2020,
+    "tagline": "A startup incubator supporting entrepreneurs to build and scale their own companies.",
+    "website": "ewor.com",
+    "requirements_summary": "Based in Europe or the Americas or open to relocate; willing to take full responsibility for a startup and scale it to \u20ac100M+ in revenues; excellent English communication skills."
+   },
+   "sources": [
+    "Hiring Cafe"
+   ],
+   "loc_tag": "India",
+   "score": 64.8,
+   "reasons": [],
+   "family": "Growth",
+   "extra_links": {},
+   "key": "3901d29c26270ed9"
+  },
+  {
+   "source": "Hiring Cafe",
+   "title": "Artificial Intelligence Co-Founder / Head of Growth (100 % remote) (m/f/d)",
+   "company": "Ewor",
+   "url": "https://hiring.cafe/job/omemtacd7fm8qpah",
+   "location": "Sholapur, Maharashtra, India (Remote)",
+   "remote": true,
+   "posted_at": "2026-12-11T09:02:55.304000+00:00",
+   "description": "We are looking to hire ambitious entrepreneurs to start and scale their own startups.We are serial entrepreneurs, for example Paul M\u00fcller (founder Adjust, \u20ac1.2B exit) and Petter Made (founder SumUp, \u20ac8B) who are eager to support outlier personalities and serial entrepreneurs to build \u20ac1B+ companies.Our offer:A salary while you build your startup as you will directly be employed by us. Alternatively, you can opt for up to \u20ac500k in funding.1:1 sparring with unicorn founders on a weekly basisCommunity: Access to the top 0.1% of founders, peers and investorsTeam building: Hiring top notch talent supported through our network (over 50,000 professionals)Distribution: Support in reaching product-market-fit and building up a sales force / marketing machineFunding support for securing a multi-million euro funding round within 12 months (on average, EWOR Fellows raise > \u20ac2M after our Grand Pitch)One of our fellows set a record for Europe\u2019s largest pre-seed round by a first-time founder, securing a \u20ac12M pre-seed investment.We are looking to hire ambitious entrepreneurs to start and scale their own startups.We are serial entrepreneurs, for example Paul M\u00fcller (founder Adjust, \u20ac1.2B exit) and Petter Made (founder SumUp, \u20ac8B) who are eager to support outlier personalities and serial entrepreneurs to build \u20ac1B+ companies.Our offer:A salary while you build your startup as you will directly be employed by us. Alternatively, you can opt for up to \u20ac500k in funding.1:1 sparring with unicorn founders on a weekly basisCommunity: Access to the top 0.1% of founders, peers and investorsTeam building: Hiring top notch talent supported through our network (over 50,000 professionals)Distribution: Support in reaching product-market-fit and building up a sales force / marketing machineFunding support for securing a multi-million euro funding round within 12 months (on average, EWOR Fellows raise > \u20ac2M after our Grand Pitch)One of our fellows set a record for Europe\u2019s largest pre-seed round by a first-time founder, securing a \u20ac12M pre-seed investment.We are looking to hire ambitious entrepreneurs to start and scale their own startups.\nWe are serial entrepreneurs, for example Paul M\u00fcller (founder Adjust, \u20ac1.2B exit) and Petter Made (founder SumUp, \u20ac8B) who are eager to support outlier personalities and serial entrepreneurs to build \u20ac1B+ companies.\nOur offer:\nA salary while you build your startup as you will directly be employed by us. Alternatively, you can opt for up to \u20ac500k in funding.\n1:1 sparring with unicorn founders on a weekly basis\nCommunity: Access to the top 0.1% of founders, peers and investors\nTeam building: Hiring top notch talent supported through our network (over 50,000 professionals)\nDistribution: Support in reaching product-market-fit and building up a sales force / marketing machine\nFunding support for securing a multi-million euro funding round within 12 months (on average, EWOR Fellows raise > \u20ac2M after our Grand Pitch)\nOne of our fellows set a record for Europe\u2019s largest pre-seed round by a first-time founder, securing a \u20ac12M pre-seed investment.\nTasksYou will own, build, and run your startup in fields such as Artificial IntelligenceYou will embark on an extensive personal development journey crafted by unicorn founders and follow a fully customised programme enhancing your goal, time, and energy managementYou will receive support in hiring through our network to over 50,000 professionals and advice as well as best practices from serial entrepreneursYou will receive intensive coaching to make your startup ready to raise millions in fundingYou will iterate your product with us until having reached product-market-fit and receive support in building up a sales force or creating a marketing engine respectivelyRequirementsYou are based in Europe or the Americas or open to relocateYou are willing to take full responsibility for your own startup and scale it to \u20ac100M+ in revenuesYou have excellent communication skills in the English languageJoin us and build a \u20ac1B+ company with us!",
+   "salary": "",
+   "apply_url": "https://hiringcafe.com/applyclick/0/omemtacd7fm8qpah",
+   "company_meta": {
+    "visa_sponsorship": false,
+    "relocation": false,
+    "worldwide_ok": false,
+    "workplace_countries": [
+     "IN"
+    ],
+    "workplace_type": "Remote",
+    "seniority": "No Prior Experience Required",
+    "role_type": "Individual Contributor",
+    "job_category": "Business Operations",
+    "stage": "Seed",
+    "size": 50,
+    "industry": "Management Consulting, Education Services & Tutoring, Private Equity & Venture Capital",
+    "funding": {
+     "type": "Seed",
+     "amount": 3000000,
+     "year": 2023
+    },
+    "hq_country": "DE",
+    "founded": 2020,
+    "tagline": "A startup incubator supporting entrepreneurs to build and scale their own companies.",
+    "website": "ewor.com",
+    "requirements_summary": "Based in Europe or the Americas or open to relocate; willing to take full responsibility for a startup and scale it to \u20ac100M+ in revenues; excellent English communication skills."
+   },
+   "sources": [
+    "Hiring Cafe"
+   ],
+   "loc_tag": "India",
+   "score": 64.8,
+   "reasons": [],
+   "family": "Growth",
+   "extra_links": {},
+   "key": "06a65320e4aea71b"
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "title": "Chief of Staff",
+   "company": "Skello",
+   "url": "https://www.welcometothejungle.com/en/companies/skello/jobs/chief-of-staff_paris_SKELL_KbWpYb2",
+   "location": "Paris, FR",
+   "remote": false,
+   "posted_at": "2026-12-11T09:44:59+00:00",
+   "description": "Skello is hiring a Chief of Staff to work directly with the CEO and Executive team, driving company strategy, OKRs, cross-functional initiatives, fundraising and Board preparation, communications, and internal governance. Candidates need 5+ years in top-tier consulting or strategic or operational roles at a fast-growing scale-up, strong project and analytical skills, B2B SaaS knowledge, and fluency in French and English. The role offers a competitive salary, BSPCE, and is based in Paris.\n\n\ud83d\udc4b About Skello \n At Skello, we build the go-to HR solution for planning and managing frontline teams. \n In Europe, frontline teams make up 50% of the workforce, but only 20% of digital solutions are truly designed for them. Skello was built to fill this gap: a collaborative, intuitive and AI-native platform that simplifies daily operations for managers and employees, by optimising and automating key HR tasks. \n Our ambition is to become the go-to HR solution for every frontline team in Europe. \ud83d\ude80 \n \ud83d\udcca Skello by the numbers \n 7 key sectors \n 25,000 companies trust Skello today. \n 600,000 employees use Skello every day. \n The Skello team has over 400 people. \n 3 European hubs: Paris, Lille and Barcelona \n \ud83c\udf1f Our culture \n We know that to reach our mission, we need to live our values every day: SHIFT. \n \ud83d\udca1 Set the bar higher everyday \n \ud83e\udd1d Have each other's back \n \ud83c\udf05 Imagine tomorrow, start today \n \ud83c\udfaf Focus on customers first \n \ud83d\ude04 Take work seriously, not ourselves \n \ud83d\udd2d Focus on the Exec team \n The Chief of Staff sits at the heart of Skello: reporting directly to the CEO, you work alongside the Executive team to align strategic decisions, streamline internal and external communication, and drive key initiatives forward. You are both Quitterie\u2019s right hand and the guarantor of flawless execution at the highest level of the organization \n \u270d\ufe0f What you'll do \ud83d\udc47 \n Drive the company strategy and key initiatives \n Advise and inform the leadership team on strategic directions and key company initiatives. \n Own the full OKR process: define, track and challenge company-level objectives and ensure alignment with team-level OKRs across the organization. \n Lead cross-functional strategic projects from conception to delivery, working closely with teams across the organization. \n Support fundraising and Board preparation: investor decks, strategic board meetings, data room coordination. \n Manage internal & external communications \n Develop supporting materials for discussions with the Board and investors. \n Organize and facilitate monthly all-hands and internal forums. \n Produce a weekly synthesis of key achievements and metrics. \n Drive internal governance \n Own the agenda and content of executive team meetings and ensure PMO on key decisions and resulting projects. \n Partner with HR and management teams to develop organizational policies and foster a high-performance culture. \n Mentor and support team members to develop their leadership capabilities. \n Embody Skello\u2019s culture along with the entire executive team. \n \ud83c\udfaf What we're looking for \n 5+ years in a top-tier consulting firm or in strategic/operational roles in a fast-growing scale-up. \n Proven track record in managing cross-functional projects and driving organizational impact. \n Strong analytical skills and experience working on strategic topics. \n Excellent oral and written communication skills in both French and English. \n Comfortable building relationships and interacting with senior stakeholders. \n Strong understanding of the B2B SaaS business model. \n Fluent in French and English. \n \ud83e\udd1d Recruitment process \n Interview with Antoine, ex-Chief of Staff \u2014 45 min \n Business case with Paul, VP Strategy & International \u2014 1h \n Interview with Quitterie, co-founder and CEO \u2014 1h\n \ud83c\udf81 What you'll find here \n \ud83d\ude80 A high-impact role at the heart of Skello's strategic expansion. \n \ud83d\udcb0 Competitive salary package + BSPCE. \n \ud83c\udfe2 An amazing office in the heart of Paris. \n \ud83c\udf7d\ufe0f Swile meal vouchers, SideCare health insurance, group fitness classes, Happy Pal CSE platform. \n \ud83d\uddd3\ufe0f 8 days of RTT per year \n \ud83d\udc76 An inclusive parental policy.",
+   "salary": "",
+   "apply_url": "https://skello.teamtailor.com/jobs/8755652-chief-of-staff?utm_source=welcometothejungle",
+   "company_meta": {
+    "industry": "Mobile Apps, SaaS / Cloud Services, Human Resources",
+    "size": 415,
+    "founded": 2016,
+    "contract_type": "full_time",
+    "language": "en",
+    "remote_policy": "partial",
+    "hq_country": "FR",
+    "company_website": "https://www.skello.io/"
+   },
+   "sources": [
+    "Welcome to the Jungle"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 42.0,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (Paris, FR), JD silent on visa"
+   ],
+   "family": "Chief of Staff",
+   "extra_links": {},
+   "key": "984395512135c7f1"
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "title": "Chief of Staff",
+   "company": "Homaio",
+   "url": "https://www.welcometothejungle.com/en/companies/homaio/jobs/chief-of-staff_paris",
+   "location": "Paris, FR",
+   "remote": false,
+   "posted_at": "2026-12-10T17:07:13+00:00",
+   "description": "Homaio is hiring a Chief of Staff to work with the CEO and take ownership of company operations, from vendors, finance and board reporting to compliance processes and the B2B client journey. The role suits someone with strong academic credentials and around five years in investment banking, top-tier consulting or a scaleup, with excellent numerical, writing and project-management skills and fluency in English and French. Compensation includes salary and BSPCE; hours, holidays and remote work are flexible.\n\nThis is as much exposure to company building as you can get at this stage of a career. You work next to me on everything that matters: the compliance process, the B2B push, the operating machinery, the board reporting. Fast-paced, high stakes, nothing abstract. You own problems end to end from month one.\n I founded Homaio as a sole founder in 2023. The company has reached the point where one head is no longer enough to manage operations, and I would rather grow the second one than buy it. For the right person, this is the antechamber to a COO seat . That is a conversation I would expect to have in 18 to 24 months.\n You work across the whole company and own the operations. You make sure everything runs smoothly. Concretely, that means:\n Vendors, contracts, renewals, deadlines: owns, from day one\n Compliance: responsible, not accountable\n Finance, treasury, board reporting: builds the model, tracks the numbers, prepares the reports\n Operations and client journey: owns, documents, fixes, automates\n Internal control and risk: learns the framework, drafts the procedures\n People, recruiting, internal organisation: coordinates\n Commercial development and clients: supports on key accounts\n The perimeter grows as you prove you can hold it. Every initiative goes through you so it systematically shifts from a cool idea to a disciplined routine .\n Your first year\n Take running the machine off my desk. Vendor contracts with their renewal windows, regulatory and filing deadlines, board reporting rhythm, onboarding processes, KPI reviews, OKR definitions. You bring the discipline and the rituals.\n Keep the ball rolling. Work with third parties, chase the open questions, assemble the internal data, keep the timeline honest. You will learn how a regulated financial business is actually built, end to end. Few people your age get to see this from the inside.\n Own the reporting models and management accounts. Build them, keep them current, present parts of them. Within a year you should be able to answer any question about this company\u2019s numbers faster than I can.\n Industrialise the B2B client journey. From onboarding to settlement, on an architecture that is already built. Find what breaks, fix it, automate it.\n Make yourself redundant on everything you fix. The test of this role is not how much you carry. It is how much runs without you afterwards.\n Grow the perimeter. As each area becomes solid, you take the next one. How fast that goes is the main thing we will both be watching.\n What this role is not\n An assistant role. You are not managing my calendar or my inbox. You own problems end to end.\n A strategy role. There is strategic exposure, but the work is operational. If you want to produce recommendations rather than outcomes, stay in consulting.\n A compliance role. You will learn the framework and draft the procedures, but the compliance function is separate and will be filled separately.\n A representation role. Press, conferences and industry presence stay with the CEO.\n What we offer\n Exposure you cannot buy. The board, the regulator, the investors, the clients, the numbers. You will be in rooms most people reach ten years later, and you will be expected to contribute in them.\n Compensation: fixed salary depending on experience, plus a meaningful grant of BSPCE (one year cliff, 3 year vesting).\n The basics: comprehensive health insurance, commuter costs covered at 100%, meal plan.\n Freedom. We value independence and individual responsibility. As long as we are aligned on values and goals, we are flexible on hours, holidays and remote work.\n Equipment: monitor, top-of-range laptop, mouse, keyboard, noise-cancelling headphones. If you need something else to deliver, we make it happen.\n Learning: a training and development budget, any book you want added to the library, subscriptions to the journals you read.\n A company still being built. You get a say in how Homaio is built, and that includes challenging this list if you think it needs changing.\n\nIt is built for someone with excellent academic credentials combined with one strong professional experience in a demanding environment . Concretely, that means around five years in tier-one investment banking, consulting or a scaleup. You have learned how things are done properly and now want to learn how a business actually gets built and run.\n Required\n Excellent academic credentials.\n Roughly five years in investment banking, a leading consulting firm, or a scaleup. What matters is that you were held to a real standard and learned to deliver under pressure .\n Genuine command of numbers . You build the model yourself, you find the error in someone else\u2019s, and you know what the output means. You\u2019re tech savvy, AI fluent, data driven.\n You write well. A large part of this job is producing documents that commit the company: board material, procedures, regulatory files, client terms.\n Project management across people who do not report to you, whose motivation you understand, and that you can influence: counsel, auditors, vendors, engineers.\n Fluent in English, French, and numbers.\n What would set you apart\n Exposure to a regulated financial environment, from any angle: audit, structuring, compliance, a fintech\u2019s operations.\n Having already been the person who owned complex operations and processes.\n A technical or quantitative background alongside business acumen. If you\u2019re an engineer, absolutely don\u2019t hesitate to apply .\n What we don\u2019t ask for:\n Knowledge of carbon markets. It takes a few months, the team already has it, and it changes all the time.\n The pair\n You work with the CEO day to day. Worth being straight about what you would find across the table, because it decides whether this works.\n I move fast, I like novelty and risk, I have little patience for rules as rules, and I would far rather build something new than maintain something that works. That is what created the company. It is not what will hold it as we grow, which is the whole reason this role exists.\n I am looking for someone who complements my personality rather than mirrors it:\n You take real satisfaction in things that hold. A deadline met, a contract renewed on time, a process that runs without you. You don\u2019t stop at the system: you know each cog. If that bores you, this role will bore you.\n Your authority won\u2019t come from the title. It comes from being the person who knows where everything stands and has been right before.\n You speak more under pressure, not less. Bad news arrives early. Silence is the only disqualifying way of working.\n You disagree with me out loud. I don\u2019t yield to hierarchy and I don\u2019t expect you to defer to it either. A Chief of Staff who only reflects the founder back is worth nothing to either of us.",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Software, FinTech / InsurTech, SocialTech / GreenTech",
+    "size": 8,
+    "founded": 2023,
+    "contract_type": "full_time",
+    "experience": 4,
+    "language": "en",
+    "remote_policy": "punctual",
+    "hq_country": "FR",
+    "company_website": "homaio.com"
+   },
+   "sources": [
+    "Welcome to the Jungle"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 42.0,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (Paris, FR), JD silent on visa"
+   ],
+   "family": "Chief of Staff",
+   "extra_links": {},
+   "key": "1d7eb4147c698616"
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "title": "Vice President of Go-to-Market Strategy, Operations, and Analytics",
+   "company": "Formlabs",
+   "url": "https://www.welcometothejungle.com/en/companies/formlabs/jobs/vice-president-of-go-to-market-strategy-operations-and-analytics_somerville_rrcar7xm",
+   "location": "Somerville, US",
+   "remote": null,
+   "posted_at": "2026-12-11T00:11:27+00:00",
+   "description": "The company is seeking a Vice President of Go-to-Market Strategy, Operations, and Analytics to set the sales and service organization\u2019s strategic direction and lead its GTM operations team. You\u2019ll use data and business insight to identify growth and efficiency opportunities, deliver quarterly objectives, and guide complex cross-functional projects while mentoring the team. Candidates should have 4+ years in sales operations or a related role, B2B experience, strong analytical and executive communication skills, and a relevant degree; an MBA is preferred.\n\nWe are looking for somebody who is excited to set the strategic direction and design of the sales & service organization\n You should be able to leverage data, strong business acumen, & operational rigor to create systems and design programs that will help transform the GTM organization\n You\u2019ll work across stakeholders teams across the company (GTM, product, operations, etc) and lead our Go-To-Market operations team to ensure the delivery of high quality initiatives to increase sales results & team efficiency\n If these ideas excite you, join our team as a VP, Go-to-Market Strategy, Operations, and Analytics\n Deliver on quarterly Objectives & Key Results (OKRs) in a timely fashion with demonstrated leadership and impact\n Lead complex sales and services operations projects by analyzing requirements, defining project scope, developing project approach and timeline & collaborating with diverse stakeholders and departments to deliver results\n Help define the strategic direction of the GTM organization by identifying opportunities for us to implement new strategies to drive growth and/or efficiency\n Provide leadership and mentorship to the Go-To-Market operations team\n\nSense of ownership and urgency with objectives & priorities\n Demonstrated ownership of ambiguous projects and self-defining objectives/priorities\n Experience with B2B business models (SaaS or hardware)\n Strong analytical skills with the ability to pull together your own data to generate insights\n Experience presenting to and influencing C-level executives\n Able to operate on their own with high autonomy in ambiguous situations\n Degree in Engineering, Economics, Operations, Physics, Math or related field\n 4+ years of experience as sales operations manager or related role\n MBA preferred, but not required\n Knowledge of SQL and/or data visualization tools",
+   "salary": "USD 120000-250000 yearly",
+   "apply_url": "https://careers.formlabs.com/job/8457244/apply/?gh_jid=8457244",
+   "company_meta": {
+    "industry": "Software",
+    "size": 698,
+    "contract_type": "full_time",
+    "experience": 3,
+    "language": "en",
+    "remote_policy": "unknown",
+    "hq_country": "US",
+    "company_website": "https://formlabs.com/"
+   },
+   "sources": [
+    "Welcome to the Jungle"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 37.7,
+   "reasons": [
+    "junior band (4+ yrs)",
+    "abroad, visa unknown",
+    "abroad (Somerville, US), JD silent on visa"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "065dcf47abca4790"
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "title": "Director of Revenue Intelligence (Sales AI Strategy & Operations)",
+   "company": "Veeam",
+   "url": "https://www.welcometothejungle.com/en/companies/veeam-1/jobs/director-of-revenue-intelligence-sales-ai-strategy-operations_us_3nadjej5",
+   "location": "US",
+   "remote": true,
+   "posted_at": "2026-12-10T00:21:37+00:00",
+   "description": "Veeam is hiring a Director of Revenue Intelligence to shape AI strategy and improve revenue performance across its global go-to-market organization. You\u2019ll own a portfolio of AI agents, lead high-impact initiatives from business case through rollout and measurement, and guide senior program managers while partnering with executives and technical teams. Candidates need 8+ years in revenue or GTM-related roles, including 3+ years delivering AI, automation, or analytics solutions; a bachelor\u2019s degree or equivalent is required.\n\nAs the Director, Revenue Intelligence (Sales AI Strategy & Operations), you will shape how AI and automation improve revenue performance across Veeam\u2019s global Go-to-Market organization\n You will identify opportunities across sales, renewals, and revenue operations where AI can improve efficiency and business outcomes, then translate those opportunities into compelling business cases and a prioritized roadmap\n As a senior individual contributor, you will own a global portfolio of AI agents serving thousands of internal users, personally lead the highest-impact initiatives, and guide Senior Program Managers across the broader portfolio\n You will partner closely with executive stakeholders, Engineering, IT, Data, Security, and GTM leaders to turn revenue priorities into scalable AI solutions with measurable business impact\n Lead the Sales AI strategy and roadmap, managing a global portfolio of AI agents as products with defined users, business value, success measures, and lifecycles across Sales, Pre-Sales, Post-Sales, Channel, and Revenue Operations\n Identify friction and opportunities across planning, pipeline, forecasting, renewals, and expansion, prioritizing AI and automation initiatives that can improve win rates, cycle time, retention, expansion, and rep productivity\n Build and defend business cases for AI investments, including expected ROI, cost to serve, adoption risk, and build-versus-buy recommendations for COO- and SVP-level stakeholders\n Lead flagship AI agents from business case and requirements through production rollout, adoption, measurement, and scale, while redesigning or retiring solutions that do not deliver expected results\n Partner with Engineering and IT to advance shared agent platforms, standards, CRM integrations, and data capabilities that make AI solutions faster and more cost-effective to build, deploy, and support\n Guide Senior Program Managers across pre-sales, post-sales, and sales operations initiatives, helping strengthen AI fluency, business rigor, execution, and measurable impact across the portfolio\n Establish governance and success measures across the portfolio while partnering with GTM, IT, Data, Security, and Product leaders to resolve dependencies and ensure solutions can scale globally\n Benefits\n Paid parental leave: 8 weeks for all parents, 16 weeks for birthing parents\n Unlimited paid time off, plus 3 global VeeaMe Days for self-care\n Medical, dental, and vision coverage from day one\n Fertility, adoption, and surrogacy support through Maven, plus paid volunteer time\n Mental health support, therapy sessions, and digital wellness tools via SupportLinc EAP\n 401(k) retirement plan with matching contributions up to annual limits\n Legal services, identity protection, and supplemental health insurance options\n AirVet: 24/7 virtual veterinary care at no cost\n Professional training and education, including courses and workshops, internal meetups, and unlimited access to our online learning platforms (LinkedIn Learning, Athena, O\u2019Reilly) and mentoring through our MentorLab program\n Tax-advantaged spending accounts for healthcare, dependent care, and commuting\n\nProven experience building business cases, quantifying expected impact and ROI, and presenting investment recommendations to finance and executive leadership\n Experience leading through influence across complex, global organizations and mentoring senior individual contributors or program leaders\n Excellent written and verbal communication skills, with the ability to translate business priorities into clear technical requirements, investment decisions, and measurable outcomes\n Bachelor\u2019s degree in Business, Information Systems, Engineering, or a related field, or equivalent relevant experience\n Strong understanding of revenue operations, including pipeline and forecasting, renewal and expansion economics, sales productivity, and performance measurement across Pre-Sales, Post-Sales, Channel, and Revenue Operations\n Hands-on experience with AI coding and agent-building tools such as Claude Code, Cursor, or Codex to prototype workflows, test concepts, and collaborate effectively with engineering teams\n 8+ years of experience in Revenue Operations, Sales Operations, GTM strategy, product management, or a related discipline within SaaS or technology organizations, including 3+ years delivering AI, automation, or analytics solutions that changed how sales teams work\n MBA or other relevant advanced degree\n Experience managing internal AI tools, platforms, or enterprise technology solutions as products\n Experience evaluating emerging AI capabilities and applying best practices in revenue operations\n Experience defining adoption, behavior-change, and business-impact metrics for AI or automation products\n Experience designing AI solutions for large, globally distributed sales organizations",
+   "salary": "USD 187137-479280 yearly",
+   "apply_url": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/5056190101",
+   "company_meta": {
+    "industry": "Software, Big Data",
+    "size": 6400,
+    "contract_type": "full_time",
+    "experience": 5,
+    "language": "en",
+    "remote_policy": "fulltime",
+    "hq_country": "US",
+    "company_website": "https://www.veeam.com/"
+   },
+   "sources": [
+    "Welcome to the Jungle"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 29.6,
+   "reasons": [
+    "sales/BD-led role",
+    "junior band (3+ yrs)",
+    "abroad, visa unknown",
+    "abroad (US), JD silent on visa"
+   ],
+   "family": "AI Ops",
+   "extra_links": {},
+   "key": "c3239fb8a640dca4"
+  }
+ ],
+ "rejects": {
+  "wrong_role": [
+   "Space Tech Co-Founder / Head of Sales (100 % remote) (m/f/d) @ EWOR GmbH",
+   "DeepTech Co-Founder / Head of Sales (100 % remote) (m/f/d) @ Ewor",
+   "Artificial Intelligence Co-Founder / Head of Sales (100 % remote) (m/f/d) @ Ewor",
+   "Industrial Tech Co-Founder / Head of Sales (100 % remote) (m/f/d) @ Ewor",
+   "Renewable Energy Co-Founder / Head of Engineering (100 % remote) (m/f/d) @ Ewor",
+   "Mobility Co-Founder / Head of Engineering (100 % remote) (m/f/d) @ Ewor",
+   "MedTech Co-Founder / Head of Engineering (100 % remote) (m/f/d) @ Ewor",
+   "Logistics Co-Founder / Head of Engineering (100 % remote) (m/f/d) @ Ewor",
+   "Supply Chain Co-Founder / Head of Product (100 % remote) (m/f/d) @ Ewor",
+   "Fintech Co-Founder / Head of Product (100 % remote) (m/f/d) @ Ewor",
+   "AI Research Lab Co-Founder / Head of Product (100 % remote) (m/f/d) @ Ewor",
+   "Branch:Branch Head @ Axis Bank",
+   "Branch:Branch Operations Head @ Axis Bank",
+   "Vice President | Head of Corporate Actions @ Macquarie Group",
+   "Head of Indirect Procurement Operations @ Roche",
+   "Divisional Head - Professional Services @ Computacenter",
+   "EA-Site Head (Dighi Port) @ Adani Ports and Special Economic Zone Ltd",
+   "Service Regional Head @ ABB",
+   "Accounts & Finance Head @ Cell Tech Inc",
+   "Area Head-Trade @ IDFC FIRST Bank",
+   "Head of Procurement, Zone India @ Siemens Healthineers",
+   "Head of HR Technology @ Rolls-Royce",
+   "Head of Credit Research, Fixed Income @ Franklin Templeton",
+   "Department Leader @ Essity",
+   "Manager-Corporate Employee Solutions_CORPORATE EMPLOYEE SOLUTIONS-Area Head's Office_Gurugram @ Kotak Mahindra Bank Ltd",
+   "Financial Accounting Specialist @ HSBC",
+   "Global Head of AI, Data and Martech @ Nokia",
+   "Key Account Executive - PRO @ Unilever",
+   "Project Manager - Power Projects @ Worley",
+   "Assistant General Manager - Operations - Ports & Terminals - Nhava Sheva @ DP World",
+   "Deputy General Manager - Procurement - SCO @ DP World",
+   "Generative AI Solution Architect @ Vodafone (VOIS)",
+   "RB-LS:Sales Manager-CASA @ Axis Bank",
+   "RB-LS:Sales Manager-SA @ Axis Bank",
+   "RB-LS:Business Development Manager-SA @ Axis Bank",
+   "Area Sales Manager - Railway Transit- Gurgaon @ Paytm",
+   "AI ENGINEERING LEAD - Python @ Happiest Minds",
+   "Consultant, Data Science @ Dell",
+   "SCC Bangalore | Production | Chicken | Chicken Team | A04 @ Jubilant Corporate",
+   "RB-LS: Assistant Manager Sales - Corporate Salary Relationship @ Axis Bank",
+   "Assistant General Manager @ Cadila Pharmaceuticals Ltd",
+   "Senior Technical Supervisor @ Cadila Pharmaceuticals Ltd",
+   "Manager, Internal Audit @ Thomson Reuters",
+   "IN__Executive Director \u2013 Salesforce (Telecom/Network) _SFDC_Advisory_Bangalore @ PwC",
+   "AI Concierge, Platforms, Associate, Wealth Management @ Morgan Stanley",
+   "Agentic AI Engineering Manager, Req 1513 @ ePlus Technology, inc.",
+   "Field Marketing Manager @ MariaDB",
+   "MSM-SALES MANAGER - IL5 @ IndusInd General Insurance",
+   "Manager - Engineering @ Schneider Electric",
+   "Track Lead - AWS IAC, Terraform,Python @ HCL Technologies Limited",
+   "Track Lead - IT General Controls (ITGC), SAP S/4HANA Security (204746) @ HCLTech",
+   "SeniorAdministrator - IT General Controls (ITGC), SAP S/4HANA Security (204741) @ HCLTech",
+   "SeniorAdministrator - IT General Controls (ITGC), SAP S/4HANA Security (204744) @ HCLTech",
+   "Principal Project Manager @ DHL Information Services (India) LLP",
+   "Operations Lead, Sellside Delivery @ Google",
+   "Sr Technical Lead (Support & Operations) @ HCL Technologies Limited",
+   "Deputy Manager - Risk Analytics - Actuarial @ Gallagher",
+   "Manager - MarTech @ Swiggy",
+   "Unit Sales Manager - Branch Banking (180584) @ ICICI Lombard",
+   "Channel Sales Manager - HOM Virtual Office (56944) @ TATA AIG",
+   "Associate Manager - Administration @ Adani Power",
+   "Relationship Officer.Direct Banking Center-General Insurance @ Mashreq",
+   "GA Analyst Castrol @ Castrol",
+   "Assistant Manager - AI COE @ Tata Communications",
+   "Manager Technical Project or Program Management @ Optum",
+   "Assistant General Manager - Planning @ Tata Projects Limited",
+   "Assistant General Manager - Construction @ Tata Projects Limited",
+   "Assistant General Manager - Quality @ Tata Projects Limited",
+   "Group Product Manager - General Medicine - Mumbai @ Abbott Laboratories",
+   "Group Product Manager - General Medicine - Mumbai @ Abbott",
+   "IS SERVICE MANAGER @ ABB",
+   "External Hiring|Assistant Manager- Operations|Domestic|30012027 @ Teleperformance",
+   "Senior Manager-Business Development @ nCircle Tech",
+   "Measurement and Report Associate Manager @ Accenture",
+   "LLM Full Stack Engineer @ Accenture",
+   "Associate Manager, Financial Accounting and Control @ LSEG",
+   "Associate Manager, Financial Accounting and Control @ LSEG",
+   "Responsable Performance Fournisseur ( Composants M\u00e9caniques) \u2013 H/F @ Arabelle Solutions",
+   "Supervisor - Waste Management - Site Supervision @ Saahas Waste Management",
+   "Generative AI Solution Architect @ Vodafone Procurement Company S.a.r.l.",
+   "Senior AI ML Applications Developer - Assistant Vice President @ Citi",
+   "Senior Technical Analyst @ APM Terminals",
+   "Revenue Operations Manager @ Practice by Numbers",
+   "Territory Sales Executive @ B. Braun Melsungen AG",
+   "Space Tech Co-Founder / Head of Sales (100 % remote) (m/f/d) @ Ewor",
+   "Strategic Partner Manager, Pixel for Business, Devices and Services @ Google",
+   "Senior Associate - Strategy & Operations @ BrowserStack",
+   "SEVP \u2013 Head of People & Intellectual Capital, India @ Mashreq",
+   "Global Head of Customer Marketing @ Nokia",
+   "Global Head of Delivery Studio @ Nokia",
+   "Head - Warehouse @ Essar Oil and Gas Exploration and Production Limited",
+   "Head of People Experience, Delivery & Compliance @ Grab",
+   "Global Head of Laboratory Management and Operational Quality Core Model @ Opella",
+   "Director, Client Partnership, Enterprise @ Randstad Sourceright",
+   "Managing Director, MEISA @ FedEx Logistics AMEA",
+   "Country Sales Leader - India @ Baker Hughes",
+   "Research Manager @ Precision Development",
+   "Regional Contracting & Procurement Manager, Asia @ Nutrition International",
+   "Country Customs Specialist I @ Ingka External",
+   "Manager- People Services @ Chubbfiresecurity",
+   "Deputy Manager - PVT @ Mahindra & Mahindra",
+   "Manager, People Intelligence International HR @ Danaher",
+   "Strategic Programs Associate Manager @ Accenture",
+   "Deputy Director, Regions & Mayoral Engagement (Parental Cover) @ C40 Cities",
+   "People & Culture Lead AMEA @ Siemens Healthineers",
+   "Manager \u2013 International Logistics & Supply Chain | Own Global D2C Shipping Across 9 Countries @ nHRMS",
+   "Regional Director Asia, Pacific & Europe @ British Broadcasting Corporation",
+   "Senior Product Manager - Social Trading @ Trust Wallet",
+   "Consultant - Finance AI, Automation & Analytics @ SYSCORT MENA FZCO",
+   "Design Consultant @ Tata Consultancy Services",
+   "AI/ML Engineer (Q-4 -2026) @ eSparkBiz Technologies",
+   "Customer Success Specialist @ Ecolab Inc.",
+   "Customer Success Manager @ Ecolab Inc.",
+   "CTO AP - Global Technology Partners @ Lenovo",
+   "Data Scientist - GenAI Developer @ Merck KGaA, Darmstadt, Germany",
+   "Associate Director, AI Product Owner @ Novartis",
+   "Developer - Digital Transformation @ Rain Industries Limited",
+   "Product Manager - AI Products & Platforms @ Mahindra & Mahindra Limited",
+   "Research Excellence Program Lead @ eBay",
+   "Head of Anthropic Partnership Channel (446-US) @ Sparq Holdings, Inc.",
+   "Head of Performance & Incentive Management (f/m/d) @ Siemens",
+   "Clean Energy Co-Founder / Head of Sales (100 % remote) (m/f/d) @ EWOR GmbH",
+   "Renewable Energy Co-Founder / Head of Sales (100 % remote) (m/f/d) @ EWOR GmbH",
+   "Industrial Tech Co-Founder / Head of Sales (100 % remote) (m/f/d) @ EWOR GmbH",
+   "Space Tech Co-Founder / Head of Sales (100 % remote) (m/f/d) @ EWOR GmbH",
+   "Logistics Co-Founder / Head of Product (100 % remote) (m/f/d) @ EWOR GmbH",
+   "Head of the Buildings Academy Americas Hub @ Siemens",
+   "Head of Shared Services Mobility Customer Services @ Siemens Mobility, Inc",
+   "FACILITIES SUSTAINMENT BRANCH HEAD @ Commander, Navy Installations Command",
+   "Facility Support Contracts Branch Head @ Commander, Navy Installations Command",
+   "Marketing Head - DI Pipes @ FyerX",
+   "Head of Sales & Marketing - DI Pipes @ FyerX",
+   "Executive Director, Head of Data @ Fortrea",
+   "Head of Strategic Alliances and Chief Administrative Officer @ University of California, San Francisco",
+   "Head of Mission Programs @ TRM Labs",
+   "Head of Revenue Enablement @ Superhuman",
+   "Head of E-Commerce @ Deako",
+   "Head of Product, Productivity & Protection @ ZAGG Inc",
+   "Head of Product Management @ PCS Software, Inc.",
+   "Head, Supply Chain Management @ Corden Pharma Colorado",
+   "Head, Operational Excellence @ Corden Pharma Colorado",
+   "Associate Head of School for Institutional Advancement @ Sinai Akiba Academy",
+   "Head of Laboratory Operations & Facilities @ Proxima",
+   "Head of Procurement @ Omterra, Inc.",
+   "Head of Services Risk @ Citi",
+   "Global Head of Sales Compensation @ Cognizant",
+   "GROCERY-NITE/DEPARTMENT HEAD @ The Kroger Co.",
+   "Head of Commercial Excellence @ Pierre Fabre",
+   "Director Head of Partnerships (Quantum Computing) @ Northrop Grumman",
+   "Head of Public Sector @ QTS Data Centers",
+   "Head of Marketing @ Avem Health Partners",
+   "Head of Network Sales, West @ Maersk",
+   "Hyatt Place Allentown General Manager @ TKO Employment Services Delaware LLC",
+   "Head of Large Market Sales @ TASC",
+   "Director, Head of  Southeast Region @ American College of Education",
+   "Head of Service @ Allworth Financial",
+   "Head Soccer Coach @ TOCA Football",
+   "Head of FP&A and Strategic Finance @ Formlabs",
+   "Director, Housekeeping - InterContinental San Francisco @ InterContinental San Francisco",
+   "Head of Commercial @ UpDoc",
+   "Head of Marketing @ AIM",
+   "Facilities and Public Works Manager @ EagleVail Metropolitan District",
+   "Waste Processing Team Lead @ Enviri Corporation",
+   "Technical Program Manager Electrical Commissioning Lead, Capacity Delivery Global Data Centers @ Google",
+   "Product Manager I @ Google",
+   "Senior Product Manager, Search Serving Infrastructure Reliability Lead @ Google",
+   "Program Manager II, Engineering and Technical Program Management, General Supply Chain @ Google",
+   "RN Supervisor TCC @ Cherokee Indian Hospital Authority",
+   "PAYROLL MANAGER @ Navy Exchange Service Command",
+   "ASSISTANT DISTRICT HUMAN RESOURCES MGR @ Navy Exchange Service Command",
+   "Vending Manager ($2M-5M) FT w/Benefits @ Navy Exchange Service Command",
+   "NHG GENERAL MGR (101-250 RMS & >$3M) @ Navy Exchange Service Command",
+   "Highway Maintenance Worker IV - Section Shed Supervisor (61035497) @ State of South Carolina",
+   "Highway Maintenance Worker III- Crew Leader ( 61035712) @ South Carolina Department of Transportation",
+   "Highway Maintenance Worker III - Crew Leader (61033415) @ South Carolina Department of Transportation",
+   "Highway Maintenance Worker IV - Crew Foreman (61034049) @ South Carolina Department of Transportation",
+   "CREW LEADER @ City of Dover",
+   "Assistant General Manager @ Freddy's Frozen Custard & Steakburgers",
+   "Journeyman Management Analyst @ Firebird AST",
+   "Senior Manager, Operations @ Xcel Energy",
+   "Manager Operations @ Xcel Energy",
+   "Chief Administrative Superintendent of Building & Grounds, Level 5 (Provisional) @ City University of New York",
+   "Assistant General Manager I @ Hampton Chocolate Factory",
+   "Division Lead @ City of Snohomish",
+   "Operator-Rig @ Ranger Energy Services",
+   "Supervisor, Operations I - ABF Freight @ ABF Freight",
+   "Street Tree Supervisor @ City of Santa Barbara",
+   "Wingstop Restaurant Supervisor II (Kallison Ranch) @ Wingstop",
+   "Wingstop Restaurant Supervisor I; Oak Hill $17.5-$19 @ Wingstop",
+   "Litigation Attorney @ Foley & Mansfield",
+   "Psychiatrist @ Horizon Behavioral Health",
+   "Assistant General Manager @ The Inn at Little Washington",
+   "Supervisor @ AeroMag",
+   "Senior Account Executive - Corporate Field - Public Services - Northeast @ SAP",
+   "Engineering Manager @ Thermo Systems",
+   "Area Manager - Edmond, OK @ Stake Center Locating",
+   "STORE MANAGER @ Houchens Food Group",
+   "Harvest Assistant Manager @ Phat Panda",
+   "Unit Director - 7A General Rehab/7E Spinal Cord Injury Rehab @ UPMC Mercy",
+   "Maintenance & Operations Foreman - Utilities @ City of Rosenberg"
+  ],
+  "too_junior": [
+   "Country Manager (m/f/d) | Remote @ Gusti Leder GmbH (1+ yrs)",
+   "Operations Manager | APAC @ Deel (1+ yrs)",
+   "Sales Strategy & Operations Manager, WEMEA & CEE @ Okta (3+ yrs)",
+   "Agent Strategy Manager - Spanish Speaking @ Decagon (4+ yrs)",
+   "Enterprise Operations Manager | EMEA @ Deel (4+ yrs)",
+   "Growth Lead, Website @ Profound (4+ yrs)",
+   "Strategy & Operations Manager - Brokerage @ Savvy Wealth (3+ yrs)"
+  ],
+  "location_blocked": [
+   "Clean Energy Co-Founder / Head of Growth (100 % remote) (m/f/d) @ EWOR GmbH [Boulder, Colorado, United States (Remote)] -> JD blocks: portal flag: no visa sponsorship",
+   "DeepTech Co-Founder / Head of Growth (100 % remote) (m/f/d) @ EWOR GmbH [New Orleans, Louisiana, United States (Remote)] -> JD blocks: portal flag: no visa sponsorship",
+   "DevTools Co-Founder / Head of Growth (100 % remote) (m/f/d) @ EWOR GmbH [Seattle, Washington, United States (Remote)] -> JD blocks: portal flag: no visa sponsorship",
+   "Quantum Computing Co-Founder / Head of Growth (100 % remote) (m/f/d) @ EWOR GmbH [Rochester, New York, United States (Remote)] -> JD blocks: portal flag: no visa sponsorship",
+   "Semiconductor Co-Founder / Head of Growth (100 % remote) (m/f/d) @ EWOR GmbH [Boise, Idaho, United States (Remote)] -> JD blocks: portal flag: no visa sponsorship",
+   "Head of Operations @ LANXESS Corporation [Fords, New Jersey, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Head of Business Development @ Roadway Moving [United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Regional Head of Operations, Travel - Americas @ Allianz Partners [Richmond, Virginia, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "VP Global Operations (Sincro) @ Easyship [Chicago, Illinois, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Head of Global Business Recruiting @ Asana [San Francisco, California, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Head of Fiduciary Operations @ U.S. Bank National Association [Saint Paul or Tempe or Cincinnati] -> JD blocks: portal flag: no visa sponsorship",
+   "Head of New Business, Professional Subscriptions (Managing Director) @ Politico [Arlington, Virginia, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Head of Ops, Open Science @ Astera Institute [Emeryville, California, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Head of Growth Strategies Training, Mariner Academy @ Mariner Wealth Advisors [Overland Park, Kansas, United States (Remote)] -> JD blocks: portal flag: no visa sponsorship",
+   "Head of Operations-GoFi @ GoFi LLC [Fort Worth, Texas, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager (Sur La Table) @ Sur La Table [Newport Beach, California, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Papa John's - Lottsa Cheese [Sumter, South Carolina, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Courtyard Los Angeles Pasadena/Old Town [Pasadena, California, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Director, Digital Strategy, Marketing Technology & Analytics - Marketing General @ Rady Children's Health [San Diego, California, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Starbird Chicken [Campbell, California, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Bridgeton (MO) [Saint Ann, Missouri, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager | PepperJax Elkhorn @ PepperJax Grill [Omaha, Nebraska, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Multi-Unit General Manager | PepperJax Grill Omaha @ PepperJax Grill [Omaha, Nebraska, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Operations Manager - Denver, CO @ Xcel Energy [Denver, Colorado, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Raines Co. [Columbus, Mississippi, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Freeland Group Restaurants [Beloit, Wisconsin, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Domino's [Sandersville or Milledgeville or Gray or Greensboro] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager(03521) - 14909 Northern Blvd @ Domino's [Flushing, New York, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager in Training - Retail @ Love's Travel Stops & Country Stores [Troy, Texas, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager in Training - Retail @ Love's Travel Stops & Country Stores [Des Moines, Iowa, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ 24 Hour Fitness USA, LLC [Jacinto City, Texas, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Wingstop General Manager @ Wingstop [Victoria, Texas, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Taco Time NW [Everett, Washington, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Arby's [Urbana, Ohio, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Fast Track General Manager @ Arby's [Gahanna, Ohio, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager - Mobile, AL @ Cummins Inc. [Mobile, Alabama, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Qdoba General Manager, Olympia Ave, Tulsa, OK @ Qdoba Mexican Eats [Tulsa, Oklahoma, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Arbys General Manager @ Arby's [Verona, Pennsylvania, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Freddy's Frozen Custard & Steakburgers [Pensacola, Florida, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager - Southern Yellow Pine - Forth Worth, Texas @ Hampton Lumber [Fayetteville, Georgia, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Justice Grown [Chicago, Illinois, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager - HOLT Industrial Systems @ HOLT Industrial Systems [Houston, Texas, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Victra [Mountain Home, Idaho, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Compass Group USA [Tampa, Florida, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Chipotle Mexican Grill [Warrenton, Oregon, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ RAM Montgomery Hospitality Two LLC [Montgomery, Alabama, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager in Training @ Pizza Ranch Ames [Ames, Iowa, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Roseville General Manager - Chili's @ Chili's [Roseville, Minnesota, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager, Disney Accelerator @ The Walt Disney Company [Glendale, California, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager - Greater Las Vegas, NV Area @ Petco [Las Vegas, Nevada, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager - Columbus, OH @ Petco [Columbus, Ohio, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager - Aggregates @ Heidelberg Materials [Duluth, Georgia, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ FirstService Residential [La Quinta, California, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Chickie's & Pete's General Manager @ Grand Sierra Resort [Reno, Nevada, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Dual General Manager @ Atrium Hospitality [Goodlettsville, Tennessee, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Lincoln Property Company [Dania Beach, Florida, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Travel Center General Manager @ Pilot Company [Knoxville, Tennessee, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Andre-Boudin Bakeries [San Francisco, California, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Travel Center General Manager @ Pilot Company [Gardner, Illinois, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager - Christmas Mountain Village @ Hilton Grand Vacations [Wisconsin Dells, Wisconsin, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager 2 Food - Schools (Enrollment < 2,500) @ Sodexo [Oklahoma City, Oklahoma, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager 2 - Food @ Sodexo [Eglin Air Force Base, Florida, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager 5 - Environmental Services / Custodial @ Sodexo [Olathe, Kansas, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager 5 - Food @ Sodexo [Chicago, Illinois, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager - Mobile, AL @ Cummins Inc. [Mobile, Alabama, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Associate General Manager @ Via [Elmira, New York, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Papa John's - VQ Hawaii [Honolulu, Hawaii, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Campers Inn RV [Ocala, Florida, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Technology Training & AI Adoption Specialist @ Rubin Rudman [Boston, Massachusetts, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Pura Vida Miami [Aventura, Florida, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Director, Test Operations Strategy @ Anduril [Costa Mesa, California, United States] -> JD blocks: Active U.S. Secret security clearance, or eligibility to",
+   "Head of Brokerage Operations @ Savvy Wealth [NYC Office, Remote - US] -> remote fenced to a non-India region",
+   "Director, Strategic Growth @ Savvy Wealth [Remote - US] -> remote fenced to a non-India region",
+   "Senior Program Manager, Business Operations @ Campus [Campus NYC] -> JD blocks: fortunately, we are unable to offer new H-1B visa sponsorship for this position."
+  ]
+ }
+}
