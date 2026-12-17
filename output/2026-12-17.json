@@ -1,0 +1,1173 @@
+{
+ "runlog": {
+  "date": "2026-12-17",
+  "ran_at": "2026-12-17T06:18:50.453091+00:00",
+  "stats": {
+   "fetched": 710,
+   "wrong_role": 621,
+   "too_junior": 13,
+   "location_blocked": 6,
+   "cross_portal_dupes": 7,
+   "already_sent": 36,
+   "ai_reviewed": 0,
+   "today": 20,
+   "backlog": 7
+  },
+  "sources": [
+   {
+    "source": "hiring_cafe",
+    "fetched": 0,
+    "error": "ApifyError: memo23/apify-hiring-cafe-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor r",
+    "secs": 1
+   },
+   {
+    "source": "naukri",
+    "fetched": 0,
+    "error": "ApifyError: valig/naukri-jobs-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor runs. Pl",
+    "secs": 0
+   },
+   {
+    "source": "iimjobs",
+    "fetched": 99,
+    "error": "",
+    "secs": 31
+   },
+   {
+    "source": "instahyre",
+    "fetched": 300,
+    "error": "",
+    "secs": 692
+   },
+   {
+    "source": "wellfound",
+    "fetched": 0,
+    "error": "ApifyError: memo23/wellfound-jobs-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor runs",
+    "secs": 0
+   },
+   {
+    "source": "builtin",
+    "fetched": 0,
+    "error": "ApifyError: solidcode/builtin-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor runs. Pl",
+    "secs": 0
+   },
+   {
+    "source": "wttj",
+    "fetched": 0,
+    "error": "",
+    "secs": 3
+   },
+   {
+    "source": "yc",
+    "fetched": 9,
+    "error": "",
+    "secs": 26
+   },
+   {
+    "source": "a16z",
+    "fetched": 200,
+    "error": "",
+    "secs": 127
+   },
+   {
+    "source": "remotive",
+    "fetched": 0,
+    "error": "",
+    "secs": 0
+   },
+   {
+    "source": "startup_jobs",
+    "fetched": 0,
+    "error": "RuntimeError: startup_jobs: all actor runs failed: shahidirfan/Startup-Jobs-Scraper: run wWMuW82OLDC0LIln7 ended FAILED | shahidirfan/Startup-Jobs-Scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-ru",
+    "secs": 11
+   },
+   {
+    "source": "ventureloop",
+    "fetched": 0,
+    "error": "RuntimeError: ventureloop: every request failed",
+    "secs": 15
+   },
+   {
+    "source": "startups_gallery",
+    "fetched": 94,
+    "error": "",
+    "secs": 49
+   },
+   {
+    "source": "thehub",
+    "fetched": 8,
+    "error": "",
+    "secs": 54
+   }
+  ],
+  "apify_usd": 1.398,
+  "apify_by_actor": {
+   "shahidirfan/Startup-Jobs-Scraper": 0.0002,
+   "data_daemon/iimjobs-jobs-scraper": 0.406,
+   "getascraper/instahyre-jobs-scraper": 0.9916
+  },
+  "ai_tokens": {
+   "in": 0,
+   "out": 0,
+   "calls": 0
+  }
+ },
+ "today": [
+  {
+   "source": "IIMJobs",
+   "title": "Toppersnotes - Business Head - Non-Digital Business",
+   "company": "Toppersnotes",
+   "url": "https://www.iimjobs.com/j/toppersnotes-business-head-non-digital-business-1753153",
+   "location": "Jaipur, Rajasthan",
+   "remote": false,
+   "posted_at": "2026-12-17T05:32:46.551000+00:00",
+   "description": "Experience: 10-15 Yrs\nJob Description - Business Head - Non-Digital Business\n\nCompany: Sierra Innovations Pvt. Ltd.\n\nBrands: ToppersNotes\n\nLocation: Jaipur (Work from Office)\n\nReporting To: Founder & CEO\n\nExperience: 10+ Years\n\nEmployment Type: Full-Time\n\nRole Overview:\n\nWe are looking for a dynamic and commercially driven Business Head to lead and scale the non-digital business of ToppersNotes. The individual will work directly with the Founder to identify new business opportunities, develop go-to-market strategies, establish revenue channels and build scalable business operations. The role will have end-to-end ownership of the non-digital business, including sales, distribution, business development, team building and overall P&L management.\n\nKey Responsibilities:\n\n1. Business Development & Growth:\n\n- Identify and develop new business opportunities and revenue channels.\n\n- Formulate and execute go-to-market strategies for both brands.\n\n- Drive market expansion through institutional sales, B2B partnerships and distribution networks.\n\n- Build strategic relationships with schools, colleges, coaching institutes, retailers, distributors and business partners.\n\n2. New Business Vertical Development:\n\n- Establish and scale the following business divisions:\n\n1. Offline experience centres.\n\n2. Retail outlets and retail chain expansion.\n\n3. B2B retail and distribution networks.\n\n4. B2B printing business.\n\n5. Institutional and institute sales.\n\n- Take ownership of each vertical from business planning and launch to revenue generation and operational stabilisation.\n\n3. Sales & Distribution:\n\n- Develop and execute sales and distribution strategies across identified channels.\n\n- Drive revenue growth, customer acquisition and market penetration.\n\n- Build and manage distributor, dealer, retailer and institutional networks.\n\n- Establish sales targets, channel performance metrics and review mechanisms.\n\n4. P&L and Business Operations:\n\n- Own the overall P&L of the non-digital business across both brands.\n\n- Prepare business plans, budgets, revenue forecasts and profitability projections.\n\n- Monitor sales, costs, margins and operational performance.\n\n- Ensure business divisions achieve sustainable growth and profitability.\n\n5. Team Building & Leadership:\n\n- Design the organisational structure and identify manpower requirements.\n\n- Lead hiring and build teams across sales, distribution, retail and operations.\n\n- Define responsibilities, performance targets and accountability.\n\n- Build a high-performance culture focused on execution and business outcomes.\n\n6. Founder Collaboration:\n\n- Work directly with the Founder on business strategy and growth initiatives.\n\n- Translate business vision into actionable plans and measurable outcomes.\n\n- Independently drive execution and provide regular updates on business performance.\n\nDesired Candidate Profile:\n\n- 10+ years of experience in sales, distribution, business development or business leadership.\n\n- Strong experience in building and scaling distribution-led businesses.\n\n- Prior experience in publishing, educational products, learning media, books, stationery, or retail will be preferred.\n\n- Demonstrated experience in B2B sales, institutional sales and channel development.\n\n- Experience in managing business P&L, revenue targets and profitability.\n\n- Strong market network, negotiation and relationship-building capabilities.\n\n- Proven ability to build and lead teams.\n\n- Entrepreneurial mindset with strong commercial acumen and execution capabilities.\n\nKey Performance Indicators:\n\n- Growth in overall non-digital business revenue.\n\n- Successful launch and scaling of new business verticals.\n\n- Expansion and productivity of distribution and retail channels.\n\n- Growth in institutional and B2B business.\n\n- Achievement of P&L and profitability targets.\n\n- Team productivity and operational effectiveness.\n\nSuccess Expectation:\n\nThe individual should be capable of taking a business opportunity from concept to execution, establishing the required team and operating model, generating sustainable revenue and eventually building it into a profitable business vertical.\n\nThe mandate is to build, scale and own the non-digital business of ToppersNotes.\nSkills: Business Head, P&L, P&L Head, Sales, Sales Head, Distribution, B2B Sales, Institutional Sales",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "rating": 3.9,
+    "domain": "toppersnotes.com",
+    "recruiter": "None (HR Manager)",
+    "applicants": 25
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 70.4,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "9bd5786a490250c1"
+  },
+  {
+   "source": "Instahyre",
+   "title": "Deputy General Manager - Head Digital & Analytics",
+   "company": "Piramal Pharma",
+   "url": "https://www.instahyre.com/job-610472-deputy-general-manager-head-digital-analytics-at-piramal-pharma-mumbai/",
+   "location": "Mumbai",
+   "remote": false,
+   "posted_at": "2026-12-17T06:18:52.607000+00:00",
+   "description": "Experience: 8-12 Yrs\nWe are looking for an AI Solution Architect who can bridge business/manufacturing needs and enterprise IT capabilities to identify, design, and drive high-value AI use cases. The person will work closely with manufacturing, quality, supply chain, R&D and IT teams, converting business problems into practical AI solutions using Generative AI, Agentic AI, machine learning and advanced analytics. Experience in pharma/life sciences manufacturing is preferred.\nKey Responsibilities: AI Use-Case Discovery: Partner with business and manufacturing teams to identify problems where AI can deliver measurable value.\nSolution Architecture: Translate use cases into end-to-end AI architectures covering data, models, LLMs, agents, applications, integration, security and deployment.\nGenAI & Agentic AI: Design solutions using LLMs, RAG, knowledge grounding, AI agents, workflow orchestration and multimodal AI.\nAI + Manufacturing: Apply AI to areas such as: Process and yield optimization\nDeviation investigation and root-cause analysis\nPredictive quality\nPredictive maintenance\nManufacturing knowledge assistants\nSOP/document intelligence\nProduction and supply-chain optimization\nComputer vision-based use cases\nEnterprise AI Integration: Architect AI solutions integrating with SAP, MES/eBMR, LIMS, data platforms, IoT/historians and other enterprise applications, without needing to be the functional expert for each system.\nAI Platform Architecture: Work with technologies such as Azure AI Foundry, Azure OpenAI, Fabric/Databricks, APIs and enterprise data platforms.\nPoC to Production: Rapidly architect PoCs and ensure successful use cases can be industrialized into secure, scalable enterprise solutions.\nResponsible AI & Governance: Incorporate security, privacy, access controls, responsible AI, model governance and, where relevant, GxP/regulated-environment requirements.\nTechnology Evaluation: Evaluate AI models, platforms, frameworks and emerging technologies and recommend the right technology for each business problem.\nCross-functional Leadership: Act as the technology bridge between business SMEs, manufacturing teams, IT, data/AI engineers, enterprise architects and technology partners.\nIdeal Candidate Profile:\nMust Have: 8-12 years overall IT/technology experience with strong recent experience in AI/ML/GenAI solution architecture.\nStrong understanding of LLMs, RAG, Agentic AI, ML, APIs, data architecture and cloud AI services.\nAbility to understand a business problem and independently create an AI solution blueprint.\nGood understanding of enterprise IT architecture, integration, security and cloud.\nExposure to manufacturing processes and manufacturing data.\nHands-on understanding sufficient to guide AI engineers and developers, rather than necessarily being the primary coder.\nPreferred: Experience in pharma/life sciences or process manufacturing.\nExposure to SAP, MES/MOM, LIMS, eBMR/EBR, historians and IoT.\nUnderstanding of GxP and regulated systems.\nExperience taking AI initiatives from ideation -> PoC -> production -> scale.\nAdditional Requirements: AI Skill: Strong recent experience in AI/ML/GenAI solution architecture.\nStrong understanding of LLMs, RAG, Agentic AI, ML, APIs, data architecture and cloud AI services.\nAbility to understand a business problem and independently create an AI solution blueprint\nSkills: AI, Architecture, Gen AI, LLM, ML, RAG",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "size": 1000,
+    "founded": 2020,
+    "tagline": "Advancing healthcare",
+    "category": "Data Science & Analytics"
+   },
+   "sources": [
+    "Instahyre"
+   ],
+   "loc_tag": "India",
+   "score": 70.4,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "5b0b79bd39db6707"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "Beverly Hills Polo Club - Business Head - Watches",
+   "company": "Beverly Hills Polo Club",
+   "url": "https://www.iimjobs.com/j/beverly-hills-polo-club-business-head-watches-1753168",
+   "location": "Delhi",
+   "remote": false,
+   "posted_at": "2026-12-16T12:54:29.108000+00:00",
+   "description": "Experience: 12-18 Yrs\nAbout the Organization:\n\nBeverly Hills Polo Club is expanding its India accessories business with Watches positioned as a high-margin, high-visibility lifestyle category. As we scale distribution across EBO, MBO, and SIS formats, we require structured category leadership with strong commercial ownership.\n\nThe Role:\n\nWe are hiring a Category Head - Watches to lead the business end-to-end. This role operates as a Category P&L Owner, responsible for strategy, sourcing, pricing, planning, and profitability. You will build and scale the watch portfolio as a standalone business within the brand.\n\nScope & Responsibilities:\n\n1. Business P&L Ownership:\n\n- Own topline, gross margin, sell-through, and inventory productivity targets\n\n- Deliver annual and seasonal category budgets\n\n- Drive GMROI, stock turns, and working capital efficiency\n\n- Manage markdown exposure and ageing risk\n\n2. Category Strategy & Portfolio Architecture:\n\n- Define positioning across price tiers (entry, mid, premium)\n\n- Build line plans and SKU architecture with clear roles\n\n- Balance fashion, core, and evergreen SKUs\n\n- Create seasonal drop calendars aligned with retail moments\n\n3. Buying, Planning & Inventory Control:\n\n- Approve seasonal buys and depth planning\n\n- Lead demand forecasting and intake planning\n\n- Align sell-in vs sell-out to prevent overstock\n\n- Own replenishment and exit strategies\n\n4. Vendor & Sourcing Leadership:\n\n- Identify and develop global/domestic suppliers\n\n- Negotiate cost, MOQs, lead times, and margins\n\n- Oversee quality standards and product reliability\n\n- Drive cost engineering to protect profitability\n\n5. Channel & Retail Performance:\n\n- Define format-wise assortments (EBO/MBO/SIS)\n\n- Drive productivity per door and per sq ft\n\n- Partner with VM/Marketing for launches and storytelling\n\n- Monitor door-level performance and course-correct quickly\n\n6. Team & Governance:\n\n- Lead merchandisers and planners within the category\n\n- Establish weekly trading reviews and seasonal retrospectives\n\n- Build processes and accountability frameworks\n\nExperience & Qualification:\n\n- 12 - 18+ years in watches/accessories category leadership\n\n- Demonstrated P&L ownership\n\n- Strong sourcing and vendor negotiation skills\n\n- Retail-first commercial mindset\n\nWhat You Will Get:\n\n- Full business ownership\n\n- High visibility with leadership\n\n- Freedom to build and scale a category like an entrepreneur\nSkills: Category Management, Business Head, P&L, P&L Head, Merchandising, Buying, Retail Operations, Sourcing, Pricing Strategy, Inventory Management",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "domain": "bhpoloclub.com",
+    "recruiter": "None (HR Manager)",
+    "applicants": 46
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 68.8,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "44dc3b985e2e1fff"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "Regional Head - Gold Loan Business - North East",
+   "company": "Premier Consultants",
+   "url": "https://www.iimjobs.com/j/regional-head-gold-loan-business-north-east-1753059",
+   "location": "Guwahati, Assam",
+   "remote": false,
+   "posted_at": "2026-12-16T13:05:26.232000+00:00",
+   "description": "Experience: 10-16 Yrs\nWE ARE HIRING - REGIONAL HEAD - GOLD LOAN BUSINESS\n\nJoin one of India's Leading NBFC!!\n\nWe are looking for an experienced and dynamic Regional Head - Gold Loan Business to lead business operations, drive regional growth, and strengthen our market presence across the North East region.\n\nLocation: Guwahati\n\nIndustry: NBFC / Banking / Financial Services\n\nDepartment: Gold Loan Business\n\nReporting To: Zonal Business Head\n\nExperience: 10+ Years\n\nKey Responsibilities:\n\nBusiness Growth & Strategy: Drive regional business growth, AUM, disbursement, revenue, and profitability targets while expanding market share.\n\nSales & Leadership: Lead and motivate Branch Managers, Cluster Managers, Area Managers, and field sales teams to achieve business objectives.\n\nBranch Operations: Ensure operational efficiency, process excellence, customer satisfaction, and timely loan processing and disbursements.\n\nRisk & Compliance: Ensure adherence to RBI guidelines, KYC/AML norms, internal policies, gold valuation standards, and security protocols.\n\nPortfolio Management: Monitor portfolio quality, overdue accounts, collections, renewals, and recovery performance.\n\nMarket Development: Identify new business opportunities, strengthen market penetration, and drive customer acquisition and retention.\n\nPerformance Monitoring: Review branch-wise performance, MIS, business dashboards, productivity, and profitability to ensure achievement of regional targets.\n\nPeople Development: Build high-performing teams through effective leadership, coaching, talent development, and performance management.\n\nCandidate Profile:\n\n- Graduate in any discipline; MBA/PGDM in Finance, Marketing, or Business Management preferred.\n\n- 10+ years of experience in Banking/NBFC/Financial Services.\n\n- Strong and proven experience in the Gold Loan business is essential.\n\n- Prior experience handling multiple branches, clusters, or regional operations.\n\n- Proven track record in achieving business targets, driving AUM growth, and managing large teams.\n\n- Strong understanding of gold appraisal, branch operations, risk management, compliance, and gold security practices.\n\n- Excellent leadership, analytical, communication, and stakeholder management skills.\n\n- Willingness to travel extensively across the assigned region.\n\nWhat We Are Looking For:\n\nA result-oriented business leader with strong Gold Loan domain expertise, the ability to lead large teams, drive regional business expansion, improve branch productivity, and maintain high standards of operational control and portfolio quality.\nSkills: Banking, Business Head, P&L, P&L Head, BFSI Sales, Sales Head, Sales",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "rating": 3.5,
+    "domain": "thepremierconsultants.com",
+    "recruiter": "None (Partner)",
+    "applicants": 14
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 68.8,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "689f1570bae00f26"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "Head - Innovation and Strategy - Skincare/Beauty",
+   "company": "Bridge Associates",
+   "url": "https://www.iimjobs.com/j/head-innovation-and-strategy-skincarebeauty-1753271",
+   "location": "Pune",
+   "remote": false,
+   "posted_at": "2026-12-17T06:12:31.698000+00:00",
+   "description": "Experience: 7-15 Yrs\nJob Title: Head - Innovation and Strategy (NPD)\n\nLocation: Pune\n\nAbout the Company:\n\nFast-growing Direct-to-Consumer (D2C) consumer brand focused on beauty and personal care, solving unmet problems in the skincare space with innovative, natural ingredient-led products.\n\nRole Overview:\n\nWe are seeking a forward-thinking, insight-driven leader to drive Innovation and Strategy across a core skincare category. In this high-impact role, you will uncover white-space opportunities, shape future-facing product concepts, and oversee end-to-end execution from ideation to launch - building a scalable innovation pipeline aligned with our brand vision, digitally native audience, and commercial growth goals.\n\nKey Responsibilities:\n\n- Define and execute a long-term strategic vision for product innovation within the category.\n\n- Identify market gaps and whitespace opportunities through consumer insights, trend forecasting, competitive benchmarking, and market analysis.\n\n- Build and manage a 12 - 36 month innovation pipeline aligned with commercial targets and brand priorities.\n\n- Lead end-to-end new product development from concept ideation, variants, and formulation briefs through testing and pre-launch readiness.\n\n- Partner closely with R&D, packaging, regulatory, and operations teams to ensure timely, compliant product delivery.\n\n- Track post-launch performance, consumer feedback, and category shifts to refine future innovation plans.\n\n- Recommend strategic pivots and roadmap updates based on data, consumer insights, and emerging trends.\n\nRequired Qualifications & Skills:\n\n- Minimum of 7 - 10 years of experience in product innovation and category strategy within a D2C skincare, beauty, or wellness brand.\n\n- Proven track record of taking new products from concept to commercialization.\n\n- Strong grasp of the D2C ecosystem, e-commerce consumer behavior, and collaboration with digital marketing teams.\n\n- Ability to translate consumer data and insights into clear innovation strategies.\n\n- Deep passion for skincare, ingredient innovation, and consumer-centric brand building.\n\n- Strong consumer insights expertise and hands-on experience building product pipelines and innovation roadmaps.\nSkills: Product Management, Product Development, New Product Development, Corporate Strategy, Consumer Insights, D2C",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "domain": "thebridgeassociates.com",
+    "recruiter": "None (Co-Founder)",
+    "applicants": 0
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 68.8,
+   "reasons": [],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "287b1df536718471"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "General Manager - Liaisoning - Real Estate",
+   "company": "MRG Global",
+   "url": "https://www.iimjobs.com/j/general-manager-liaisoning-real-estate-1753208",
+   "location": "Gurgaon/Gurugram",
+   "remote": false,
+   "posted_at": "2026-12-17T04:48:31.530000+00:00",
+   "description": "Experience: 15-22 Yrs\nJob Purpose:\n\nTo lead and manage the liaisoning function for the organization by ensuring timely statutory approvals, regulatory clearances, and coordination with government authorities for real estate projects. The role is responsible for driving approval strategies, managing external stakeholder relationships, ensuring compliance with applicable regulations, and facilitating smooth project execution across residential, commercial, mixed-use, villa, plotted, and redevelopment projects.\n\nKey Responsibilities:\n\nStatutory Approvals & Regulatory Coordination:\n\n- Lead end-to-end liaisoning activities for obtaining project-related approvals, permissions, NOCs, licenses, and clearances from various statutory authorities\n\n- Coordinate with Government Departments, Municipal Corporations, Development Authorities, Revenue Departments, Fire, Pollution Control Board, Electricity, Water, Airport Authority, HSVP, DHBVN, and other regulatory bodies\n\n- Ensure timely submission, follow-up, and closure of statutory approval processes for ongoing and upcoming projects\n\n- Track approval timelines, dependencies, and compliance requirements to ensure smooth project execution\n\nGovernment & External Stakeholder Management:\n\n- Build and maintain strong working relationships with government officials, local authorities, consultants, and external agencies\n\n- Represent the organization before government departments and regulatory bodies for project approvals and compliance matters\n\n- Coordinate with external consultants, architects, legal teams, and project stakeholders for documentation and approvals\n\nCompliance & Documentation:\n\n- Ensure compliance with statutory regulations, development norms, zoning requirements, and approval conditions\n\n- Review and monitor project-related documents, applications, approvals, and compliance records\n\n- Maintain systematic records and trackers related to approvals, licenses, permits, and statutory submissions\n\n- Support internal and external audits related to project approvals and compliance documentation\n\nProject Coordination & Execution Support:\n\n- Coordinate closely with Design, Legal, Projects, Planning, Business Development, and Sales teams for approval-related requirements\n\n- Support land acquisition, due diligence, feasibility studies, and project planning activities from a liaisoning and regulatory perspective\n\n- Identify approval risks, bottlenecks, and regulatory challenges and recommend practical mitigation strategies\n\nLeadership & Strategic Support:\n\n- Drive approval planning and regulatory strategies aligned with project timelines and business objectives. Ensuring launch related approvals as per signed off AOP\n\n- Provide management with regular updates on approval status, risks, escalations, and regulatory developments\n\n- Mentor and guide liaisoning team members and ensure process discipline and operational efficiency within the function\n\nQualifications and Work Experience:\n\n- Bachelor's Degree in Engineering, Architecture, Planning, Law, or related discipline preferred\n\n- 15 - 22 years of relevant experience in Liaisoning, Statutory Approvals, Regulatory Coordination, or Project Approvals within real estate industry\n\n- Strong experience in handling approvals for residential, commercial, mixed-use, township, villa, and redevelopment projects preferred\n\n- Strong exposure to local development regulations, zoning laws, and approval processes in Gurgaon / NCR preferred\n\n- Experience working with reputed real estate developers or infrastructure companies preferred\n\nKnowledge, Skills and Competencies:\n\n- Strong understanding of statutory approval processes and regulatory frameworks\n\n- Excellent government liaisoning and stakeholder management skills\n\n- Good understanding of real estate development processes and project lifecycle\n\n- Strong coordination, negotiation, and relationship management abilities\n\n- Good knowledge of zoning regulations, land approvals, and statutory compliance requirements\n\n- Strong problem-solving and escalation management capability\n\n- Excellent communication and presentation skills\n\n- Ability to manage multiple projects and approval timelines effectively\n\n- High ownership, integrity, and execution focus\nSkills: Legal Head, Legal Jobs in Real Estate, Liaisoning, Regulatory Compliance, Real Estate Operations, LLB, Govt Relations",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "domain": "mrgglobal.com",
+    "recruiter": "None (Business Director)",
+    "applicants": 1
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 68.8,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "ee2e3fc645cfd00c"
+  },
+  {
+   "source": "Instahyre",
+   "title": "Head - Foil Mill Operations",
+   "company": "Masters India",
+   "url": "https://www.instahyre.com/job-609922-head-foil-mill-operations-at-masters-india-palghar/",
+   "location": "Palghar",
+   "remote": false,
+   "posted_at": "2026-12-17T06:18:52.607000+00:00",
+   "description": "Experience: 6-10 Yrs\nMasters India, 44-year-old group, which is into Manufacturing, Healthcare, Hospitality and IT with an aggregate turnover of INR 1000+ crores. We are expanding rapidly and are, therefore, looking for leaders to help the company achieve its goals. We are expanding rapidly and are, therefore, looking for leaders to help company achieve its goals.\nRole Objective: To lead and optimize end-to-end foil mill operations, ensuring high productivity, quality consistency, cost control, safety, and on-time delivery, while driving continuous improvement across rolling, slitting, finishing, and dispatch processes.\nScope of Operations: Foil Mill\nAnnealing furnaces\nSlitters, separators, rewinders\nQuality inspection and packing\nScrap generation and recovery control\nCoordination with casting, QC, maintenance, and dispatch\nKey Responsibilities:\n1. Production & Throughput Management: Plan and execute daily, weekly, and monthly production targets\nOptimize mill schedules for: Gauge changes\nAlloy mix\nSlitting and packing efficiency\nMaximize output while minimizing downtime and rejects\nEnsure adherence to customer delivery timelines\n2. Quality & Process Control: Ensure consistent foil quality across: Gauge tolerance\nSurface finish\nPinholes\nOil residue\nTensile and elongation properties\nReduce rejections, downgrades, and customer complaints\nWork closely with QC to improve first-pass yield\nImplement root cause analysis for defects and breakdowns\n3. Cost, Yield & Scrap Control: Monitor and improve: Yield %\nEdge trim and process scrap\nDowngrade material\nControl rolling oil consumption, consumables, and spares\nDrive cost per kg reduction initiatives\nCoordinate scrap segregation, recovery, and recycling\n4. Equipment & Maintenance Coordination: Ensure optimal availability and performance of: Rolling mills\nSlitters\nAnnealing furnaces\nCoordinate preventive and predictive maintenance\nReduce unplanned breakdowns and bottlenecks\nSupport upgrades, retrofits, and new equipment commissioning\n5. Manpower & Shift Management: Manage supervisors, operators, technicians, and helpers\nDefine shift structures, skill matrices, and operator deployment\nDrive productivity per man-shift\nIdentify training needs and develop shop-floor capability\nEnforce discipline, SOP adherence, and safety culture\n6. Safety, Compliance & Housekeeping: Ensure compliance with safety standards and statutory norms\nDrive zero-accident culture\nImplement SOPs, LOTO, and safe operating practices\nMaintain high housekeeping and 5S standards across the mill\n7. Continuous Improvement & Digitalization: Lead Lean / TPM / Six Sigma initiatives\nReduce changeover time, downtime, and wastage\nSupport digital tools for: Production reporting\nOEE tracking\nQuality traceability\nCollaborate with IT / systems teams on MES or ERP adoption\n8. Cross-Functional Coordination: Coordinate with: Casting / Rolling upstream teams\nQuality and R&D\nMaintenance and utilities\nStores and logistics\nSales and planning\nAct as the single operational owner for foil mill performance\nRequired Skills & Experience:\nMust-Have: Strong hands-on experience in aluminium foil or cold rolling operations\nDeep understanding of foil defects, rolling parameters, and annealing\nProven leadership in managing large shop-floor teams\nStrong production planning and execution capability\nCost, yield, and efficiency mindset\nGood to Have: Experience with high-speed foil mills and thin gauges\nExposure to Lean / TPM / Six Sigma\nFamiliarity with ERP / MES systems\nExperience in export-quality foil standards\nSkills: Aluminium, Aluminum, Annealing, Foil, Production, Rolling",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "size": 50,
+    "founded": 2016,
+    "tagline": "A Leading GST Suvidha Provider offering GST Compliance Solution and GST APIs",
+    "category": "Operations"
+   },
+   "sources": [
+    "Instahyre"
+   ],
+   "loc_tag": "India",
+   "score": 67.2,
+   "reasons": [],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "5d338434ae2d757c"
+  },
+  {
+   "source": "Instahyre",
+   "title": "Founder's Office",
+   "company": "Trail",
+   "url": "https://www.instahyre.com/job-610120-founders-office-at-trail-bangalore/",
+   "location": "Bangalore",
+   "remote": false,
+   "posted_at": "2026-12-17T06:18:52.607000+00:00",
+   "description": "Experience: 5-9 Yrs\nThis is a builder's role. You'll work closely with the leadership and sales teams to identify high-potential opportunities, run GTM experiments and unlock new channels for growth. From testing a new customer segment to experimenting with account-based marketing or exploring an untapped channel, you'll own initiatives end-to-end and turn what works into repeatable growth engines.\nWe're looking for someone smart, driven, and entrepreneurial - someone who takes initiative, moves fast, and is comfortable figuring things out without a playbook. Founder experience is a strong plus.\nWhat you'll do:\n1. Run GTM experiments: Identify promising customer segments, use cases, and GTM approaches for Trail and its products.\nDesign and execute experiments to test new messaging, ICPs, outreach strategies, and conversion levers.\nAnalyse results, identify what works, and rapidly iterate to improve qualified pipeline generation.\n2. Build and scale outbound motions: Develop targeted outbound strategies for enterprise accounts across relevant industries.\nExperiment with prospecting approaches, account prioritisation, messaging, and outreach tools.\nWork closely with AEs to turn insights from customer conversations into more effective prospecting and pipeline generation.\n3. Create new GTM channels: Identify and test new ways to reach enterprise buyers through conferences, events, account-based marketing, partnerships, communities, content-led acquisition, and emerging GTM tools.\nTake new initiatives from idea to execution, measure outcomes, and scale the channels that demonstrate traction.\nExplore unconventional approaches to reaching decision-makers and generating qualified opportunities.\n4. Own outcomes end-to-end: Track funnel performance, identify bottlenecks, and use data to make decisions.\nBuild lightweight processes and repeatable playbooks around successful experiments.\nWork directly with leadership, bringing structure to ambiguous problems and taking ownership from strategy through execution.\nWho we're looking for: 5+ years with an undergraduate degree from a Tier 1 institute\nFounder or early-stage startup experience is strongly preferred. You've built something, taken an idea to market, or worked in an environment where you had to create your own playbook.\nYou can break down ambiguous problems, identify the highest-impact opportunities, and turn ideas into action.\nYou don't wait for instructions or perfect information. You take initiative, experiment quickly, and follow through.\nYou understand how businesses buy, what drives customer decisions, and how to translate a product's value into demand.\nCurious about new AI and GTM tools and willing to use them to move faster and work smarter.\nCan engage with different stakeholders, articulate ideas clearly, and build conviction around new initiatives.\nSkills: GTM",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "size": 50,
+    "founded": 2026,
+    "tagline": "Context graphs for your AI agents",
+    "category": "General Management"
+   },
+   "sources": [
+    "Instahyre"
+   ],
+   "loc_tag": "India",
+   "score": 64.0,
+   "reasons": [],
+   "family": "Chief of Staff",
+   "extra_links": {},
+   "key": "d040e74647f77fb7"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "CEO/Business Head - AI Venture - AI/Voice/Sales-Tech",
+   "company": "JOBNOC",
+   "url": "https://www.iimjobs.com/j/ceobusiness-head-ai-venture-aivoicesales-tech-1752887",
+   "location": "Gurgaon/Gurugram",
+   "remote": false,
+   "posted_at": "2026-12-16T07:59:59.689000+00:00",
+   "description": "Experience: 10-15 Yrs\nRole Overview:\n\nThis is a founding leadership role for our client's new AI-first business. They are building it from the ground up, backed by an established brand, large customer base and rich transaction data.\n\nYou will own the new AI business end to end: strategy, P&L, product, technology, go-to-market and operations. All pods (product, engineering, data/AI, sales, customer operations) will report to you.\n\nWe are looking for a technologist turned business leader. This person has built AI products in the last couple of years hands-on, has since moved into a business or general-management role, and can move comfortably between an architecture review and a revenue review in the same day.\n\nKey responsibilities:\n\n- Own the full P&L of the AI business: strategy, revenue, unit economics and path to profitability.\n\n- Lead all pods (product, engineering, data/AI, sales and customer operations) as the single point of accountability.\n\n- Drive AI-led products across selling, voice agents and call centres from pilot to scale.\n\n- Make build-vs-buy-vs-partner calls on technology and partnerships.\n\n- Take quick, well-reasoned decisions in ambiguous situations and own the outcomes.\n\nWho we're looking for:\n\n- Must have 10 - 15 years of experience, starting in engineering or a technical role and moving into product, business or general-management roles.\n\n- Proven record of building and scaling a tech product or business line with clear revenue outcomes.\n\n- Experience leading multi-functional teams across product, tech and business.\n\n- Strong problem solving and comfort with P&L ownership and senior stakeholders.\n\nGood to have:\n\n- Exposure to AI, voice, contact-centre automation or sales-tech products.\n\n- Background in consumer internet, marketplaces, automotive or fintech.\n\n- Founder or early-team startup experience.\n\nWhy join:\n\n- Build and lead an AI business from day one, with our scale, data and brand behind you.\n\n- Full ownership across tech and business, with direct access to group leadership.\n\n- Highly competitive compensation, including meaningful long-term incentives.\n\nReports to:\n\n- Group leadership\nSkills: CEO, Business Head, P&L, P&L Head, Sales Head",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "domain": "jobnoc.com",
+    "recruiter": "None (Practice Lead)",
+    "applicants": 48
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 63.2,
+   "reasons": [
+    "sales/BD-led role"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "3ea472dfbb56ceac"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "Head - Marketing AI Transformation",
+   "company": "Mancer Consulting Services",
+   "url": "https://www.iimjobs.com/j/head-marketing-ai-transformation-1753013",
+   "location": "Gurgaon/Gurugram, Pune, Bangalore",
+   "remote": false,
+   "posted_at": "2026-12-16T07:45:33.948000+00:00",
+   "description": "Experience: 12-16 Yrs\nPrimary Responsibilities:\n\n- Lead the marketing AI transformation strategy by anticipating emerging market trends and identifying opportunities to differentiate the brand and customer experience.\n\n- Lead the development of an AI-powered agentic workforce operating model, establishing the governance, capabilities, and adoption strategy required to scale transformation, data requirements, accelerate execution, and drive business growth.\n\n- Own Marketing AI transformation roadmap, KPIs, and executive reporting.\n\n- Partner with leaders to identify, prioritize, and document AI use cases aligned to marketing and business goals (point solutions through platform/orchestration solutions).\n\n- Lead CBA and business case development to obtain AI related business sponsorship and associated funding.\n\n- Support the development of AI adoption plans (org change mgmt.), implementation timelines, training materials, and knowledge and communication resources.\n\n- Help Marketing teams use approved AI tools responsibly to improve productivity, speed, consistency, and decision-making.\n\n- Coordinate pilots, feedback loops, and adoption efforts across Marketing and partner teams.\n\n- Track progress, adoption, risks, dependencies, and business value for Marketing AI initiatives.\n\n- Create repeatable templates and playbooks for AI intake, prioritization, adoption, and value measurement.\n\nTotal Experience: 12 - 16 years\n\nRequired Qualifications:\n\n- 7+ years of experience in AI transformation.\n\n- 5+ years of experience in marketing, marketing operations, business transformation, program management, change management, analytics, or technology enablement.\n\n- Experience supporting cross-functional initiatives in a matrixed environment.\n\n- Experience creating CBAs, project plans, adoption materials, presentations, status updates, or business cases.\n\n- Strong communication, organization, stakeholder management, and problem-solving skills.\n\n- Ability to translate marketing needs into practical plans, workflows, and measurable outcomes.\n\n- Proficiency with Microsoft Office tools, including PowerPoint, Excel, Word, Teams, and SharePoint.\n\n- Proficiency in Microsoft CoPilot, Claude, Google, Adobe, and Microsoft based tools.\nSkills: AI Transformation, Digital Transformation, Marketing, Marketing Analytics, AI Strategy",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "rating": 4.5,
+    "domain": "mancerconsulting.com",
+    "recruiter": "None (Consultant)",
+    "applicants": 75
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 62.4,
+   "reasons": [],
+   "family": "AI Ops",
+   "extra_links": {},
+   "key": "a066ca76e74669ac"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "Evoke Technologies - Director - AI Transformation",
+   "company": "Evoke Technologies Pvt. Ltd.",
+   "url": "https://www.iimjobs.com/j/evoke-technologies-director-ai-transformation-1753240",
+   "location": "Hyderabad",
+   "remote": false,
+   "posted_at": "2026-12-17T05:32:37.419000+00:00",
+   "description": "Experience: 15-18 Yrs\nWe are looking for a Director - AI Transformation to lead enterprise - wide AI adoption and digital transformation initiatives.\n\nThe candidate will be responsible for defining AI strategy, identifying business opportunities, driving AI implementation and delivering measurable business outcomes through emerging technologies.\n\nKey Responsibilities:\n\n- Define and execute enterprise AI transformation strategies.\n\n- Identify opportunities for AI, Generative AI and intelligent automation.\n\n- Lead AI adoption across business functions and technology platforms.\n\n- Drive development and deployment of enterprise AI solutions.\n\n- Oversee AI/ML, LLM and automation initiatives.\n\n- Establish AI governance, security and responsible AI practices.\n\n- Collaborate with business leaders to identify transformation opportunities.\n\n- Manage AI transformation roadmaps, budgets and delivery outcomes.\n\n- Build and lead cross - functional AI and technology teams.\n\n- Evaluate emerging AI technologies and industry trends.\n\nRequired Skills & Qualifications:\n\n- 15 - 18 years of experience in technology leadership and digital transformation.\n\n- Strong understanding of AI, Machine Learning and Generative AI.\n\n- Experience implementing enterprise AI transformation initiatives.\n\n- Knowledge of LLMs, NLP, intelligent automation and AI architectures.\n\n- Exposure to cloud AI platforms such as Azure AI, AWS Bedrock or Google Vertex AI.\n\n- Understanding of enterprise technology architecture and integration.\n\n- Experience managing large - scale technology programmes.\n\n- Strong business strategy, stakeholder management and leadership skills.\nSkills: AI Transformation, Digital Transformation, AI Strategy, Artificial Intelligence, Machine Learning, IT Transformation, AI Governance, IT Governance",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "rating": 3.7,
+    "domain": "evoketechnologies.com",
+    "recruiter": "None (Senior Manager Talent Acquisition)",
+    "applicants": 4
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 62.4,
+   "reasons": [],
+   "family": "AI Ops",
+   "extra_links": {},
+   "key": "117f7a80fef70f42"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "Sodexo - Project Management Officer - Digital & AI Transformation",
+   "company": "SODEXO INDIA SERVICES PRIVATE LIMITED",
+   "url": "https://www.iimjobs.com/j/sodexo-project-management-officer-digital-ai-transformation-1753262",
+   "location": "Mumbai",
+   "remote": false,
+   "posted_at": "2026-12-17T05:59:26.539000+00:00",
+   "description": "Experience: 10-15 Yrs\nAbout the role:\n\nWe are looking for an experienced Digital & AI PMO Manager to join Sodexo France's Digital & AI organization.\n\nIn this role, you will support the execution of strategic Digital & AI initiatives by driving project governance, vendor management, budget oversight, and workforce planning across the Digital & AI portfolio.\n\nYou will work closely with Digital & AI leaders, Finance, Procurement, HR, and external partners to ensure projects are delivered effectively, budgets are controlled, suppliers are managed efficiently, and squads are appropriately staffed to meet business priorities.\n\nKey Responsibilities:\n\n- Monitor and track the progress of Digital & AI initiatives and provide visibility through project KPIs and governance reporting.\n\n- Consolidate portfolio metrics and collaborate with global PMO teams to ensure alignment across transformation programs.\n\n- Manage strategic vendor relationships, supplier performance, and procurement-to-payment (P2P) processes.\n\n- Support supplier contracting activities, including MSAs, SOWs, NDAs, and other vendor agreements.\n\n- Monitor budgets, expenses, forecasts, resource allocation, and cost-center spending across Digital & AI projects.\n\n- Coordinate time-tracking, purchase orders, invoice validation, and financial governance activities.\n\n- Drive squad staffing and workforce planning to ensure the right skills and capacity are available across projects.\n\n- Partner with HR and external recruitment partners to support hiring and resource planning needs.\n\nRequired Experience:\n\n- 10+ years of experience in PMO, Project Management, Transformation Office, or Portfolio Management roles.\n\n- Strong experience in project planning, governance, reporting, and portfolio monitoring.\n\n- Experience managing vendors, contracts, supplier performance, and procurement processes.\n\n- Proven experience in budget management, forecasting, and financial tracking.\n\n- Strong stakeholder management skills with the ability to work across business, finance, HR, procurement, and technology teams.\n\n- Experience supporting Digital Transformation, Technology, or AI-led initiatives.\n\nPreferred Qualifications:\n\n- Master's degree in engineering, Business Administration, or a related discipline.\n\n- Experience working in global and matrixed organizations.\n\n- Knowledge of PMO methodologies, project governance frameworks, and portfolio management practices.\n\nKey Skills:\n\n- PMO & Portfolio Management\n\n- Digital Transformation\n\n- AI Program Governance\n\n- Vendor & Contract Management\n\n- Procurement-to-Pay (P2P)\n\n- Financial Planning & Budget Management\n\n- Resource & Capacity Planning\n\n- Stakeholder Management\n\n- Project Reporting & KPI Management\n\n- Cross-Functional Collaboration\n\nWhy Join Sodexo?:\n\nJoin a high-impact Digital & AI organization where you'll help shape and govern strategic transformation initiatives at scale.\n\nYou'll collaborate with global leaders, drive operational excellence, influence key business decisions, and contribute to the successful delivery of innovative Digital & AI programs.\n\nInterested? Apply now or reach out directly to learn more.\n\nNote: We are specifically seeking professionals based in Mumbai who can effectively collaborate with local and global stakeholders in a hybrid working environment.\n\nOnly Mumbai-based candidates should apply.\nSkills: IT Program Management, IT Project Management, Digital Transformation, IT Transformation, PMO, Vendor Management, Budgeting",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "domain": "sodexo.com",
+    "recruiter": "None (Talent Acquisition Partner)",
+    "applicants": 1
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 60.8,
+   "reasons": [],
+   "family": "AI Ops",
+   "extra_links": {},
+   "key": "2a7b0eef2cd7581b"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "Antier - Director of Business Development - US Healthcare RCM",
+   "company": "Antier Solutions",
+   "url": "https://www.iimjobs.com/j/antier-director-of-business-development-us-healthcare-rcm-1753244",
+   "location": "Mohali, Punjab",
+   "remote": false,
+   "posted_at": "2026-12-17T05:35:29.769000+00:00",
+   "description": "Experience: 8-15 Yrs\nDirector of Business Development - US Healthcare RCM\n\nRole type: Full-time, based in India (Mohali), working US business hours overlap\n\nReports to: Founder / CEO\n\nKey responsibilities\n\nStrategy and market\n\n- Define the ideal customer profile: specialty, practice size (5 - 50 providers), geography and payer mix.\n\n- Build the go-to-market plan, pricing model (percentage of collections, flat fee or hybrid) and service packages with the founder.\n\n- Track competitors and position us against established billing companies on specialty expertise, transparency and results.\n\nPipeline and lead generation\n\n- Build and run outbound programs: target lists from NPPES, LinkedIn Sales Navigator and Apollo, plus email, LinkedIn and phone outreach.\n\n- Develop referral and channel partners: medical CPAs, healthcare attorneys, practice management and EHR consultants, medical societies and specialty associations.\n\n- Pursue white-label and subcontracting partnerships with larger RCM firms and management service organizations.\n\n- Design the free claims and revenue audit that opens client conversations.\n\n- Represent the company at virtual events, webinars and online industry communities (MGMA, HFMA, specialty groups) and work with marketing on content.\n\nSales and closing\n\n- Run the full cycle: discovery, audit, proposal, pilot, negotiation, contract and BAA.\n\n- Present to practice owners, administrators, CFOs and revenue cycle directors, and explain denial and A/R problems in business terms.\n\n- Hand off signed clients to Operations and Client Success with a clean onboarding brief.\n\nTeam and process\n\n- Set up the CRM, sales process, forecasting and weekly pipeline reporting.\n\n- Hire and manage SDRs and a future sales team.\n\n- Share client feedback with Operations to improve service.\n\nRequired qualifications\n\n- 8+ years in B2B sales or business development, with at least 4 years selling RCM, medical billing, healthcare IT or other services to US provider groups, whether from an India-based team or in the US.\n\n- A track record of closing deals with practices or groups, with examples of revenue won and sales cycles managed.\n\n- Working knowledge of the revenue cycle: claims, denials, A/R days, coding, payer contracting and clearinghouses.\n\n- An existing network among practice administrators, physician owners, healthcare consultants or RCM partners.\n\n- Comfort building from zero: no existing playbook, marketing team or brand, and you create the process.\n\n- Strong consultative selling, presentation, and negotiation skills, and clear written communication.\n\n- Experience with a CRM and outbound tools (HubSpot or Salesforce, Apollo, Sales Navigator).\n\n- Based in India and comfortable working US business hours (evening or night shifts in IST) for client calls.\n\nPreferred qualifications\n\n- Experience selling on a performance or percentage-of-collections model.\n\n- Experience selling an India-based delivery model to US clients and addressing their HIPAA and data security concerns.\n\n- Prior startup or founding-team experience, or experience launching a new service line.\n\n- Membership or involvement in MGMA, HFMA, AAPC or specialty associations.\n\n- A bachelor's degree in business, healthcare administration or a related field.\n\nSuccess metrics in the first 12 months\n\nProposed targets, to be agreed with the founder.\n\nPeriod: Expected outcome\n\nFirst 90 days: Ideal customer profile, pricing and sales process defined. CRM live. Target list built. Two or more referral or channel partner conversations running. First free audits delivered.\n\nBy month 6: First 1 - 2 clients signed or in pilot. A steady pipeline of qualified opportunities. At least one white-label or partner agreement under discussion.\n\nBy month 12: 4 - 6 active clients. One published client case study with measured gains (denial rate, A/R days). A repeatable outbound and referral engine, and an SDR in place.\nSkills: IT Sales, Sales, B2B Sales, Sales Head, Healthcare Sales, Lead Generation",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "rating": 3,
+    "domain": "antech.in",
+    "recruiter": "None (Managing Director)",
+    "applicants": 2
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 54.9,
+   "reasons": [
+    "sales/BD-led role",
+    "junior band (4+ yrs)"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "51114ae5ec63f211"
+  },
+  {
+   "source": "Instahyre",
+   "title": "Service Operations Manager / Service Laboratory",
+   "company": "Fortive",
+   "url": "https://www.instahyre.com/job-610076-service-operations-manager-service-laboratory-at-fortive-bangalore/",
+   "location": "Bangalore",
+   "remote": false,
+   "posted_at": "2026-12-17T06:18:52.607000+00:00",
+   "description": "Experience: 10-14 Yrs\nPosition Title\nIndia Service Operations Manager / India Service Laboratory Manager\nLocation: Bangalore, India Reporting To: Director, Service APAC Direct Reports: India Service Team (Estimated 8-12 employees) Work Mode: Full-time Onsite\nPosition Summary:\nThe India Service Operations Manager is responsible for leading Fluke's service operations in India, including calibration, repair, technical support, customer service delivery, laboratory management, business development, and team leadership.\nThis role will drive operational excellence, customer satisfaction, revenue growth, and capability expansion while establishing India as a strategic service hub supporting Fluke's long-term growth in the region.\nThe successful candidate will manage daily service operations, develop local service capabilities, maintain quality and accreditation compliance, and lead a high-performing team focused on delivering world-class customer experience.\nThe ideal candidate combines strong service operations leadership with technical understanding of Test & Measurement equipment and calibration services.\nKey Responsibilities:\n1. Service Operations Leadership: Lead all repair, calibration, and technical support activities within India.\nEnsure achievement of Service KPIs including:\nTurn Around Time (TAT)\nOn Time Delivery (OTD)\nCustomer Satisfaction (CSAT)\nBacklog Management\nService Revenue\nOperating Profit\nDevelop and execute annual operating plans and growth strategies.\nEstablish scalable service processes supporting business growth.\n2. Business Growth & Commercial Development: Develop strategies to grow service revenue and operating profit.\nPartner with Sales teams to promote calibration contracts, repair services, and service agreements.\nIdentify market opportunities to expand local service capabilities.\nSupport key customer engagements and strategic service initiatives.\nDrive service attachment rate improvement and recurring service revenue growth.\n3. Laboratory & Quality Management: Responsible for operation of the India calibration and repair laboratory.\nEnsure compliance with:\nISO 17025\nNABL requirements\nFluke Quality Management System\nLocal regulatory requirements\nManage laboratory capacity planning.\nDrive continuous improvement of calibration and repair processes.\nSupport introduction of new service capabilities and NPI service readiness.\n4. Customer Experience & Service Excellence: Establish and maintain high customer satisfaction standards.\nResolve major customer escalations.\nEnsure consistent communication with customers and channel partners.\nDevelop service offerings that increase customer confidence and loyalty.\nImplement Voice of Customer (VOC) improvements.\n5. Financial & Business Management: Own service P&L performance for India service operations.\nManage operating budget, CapEx planning, and resource allocation.\nMonitor service productivity and utilization.\nDevelop forecasts and business reviews.\nIdentify cost reduction and efficiency improvement opportunities.\n6. People Leadership: Recruit, coach, mentor, and develop service professionals.\nBuild a high-performance and customer-focused culture.\nEstablish succession planning and talent development processes.\nDrive employee engagement and retention.\nConduct performance management and career development discussions.\n7. Cross Functional Collaboration: Partner closely with:\nSales\nProduct Management\nQuality\nEngineering\nSupply Chain\nGlobal Service Teams\nLead cross-functional initiatives supporting business growth and customer success.\nAct as the India service representative in regional and global programs.\nRequired Qualifications:\nEducation: Bachelor's degree in:\nElectronics Engineering\nElectrical Engineering\nInstrumentation Engineering\nMechanical Engineering\nIndustrial Engineering\nRelated Technical Discipline\nExperience: Minimum 10 years of experience in service operations, calibration, repair, technical support, or laboratory management.\nMinimum 5 years leading teams and managing people.\nProven track record managing service operations and customer-facing organizations.\nExperience owning operational and financial performance.\nTechnical Competencies: Strong understanding of calibration and measurement principles.\nKnowledge of Test & Measurement equipment.\nUnderstanding of:\nISO17025\nNABL accreditation\nQuality Management Systems\nTraceability requirements\nExperience with calibration laboratory operations.\nLeadership Competencies: Strategic thinking\nBusiness acumen\nCustomer focus\nChange leadership\nCross-functional influence\nTalent development\nData-driven decision-making\nPreferred Qualifications: Experience in Test & Measurement industry.\nExperience establishing new service centers or laboratory capabilities.\nExperience managing Authorized Service Providers.\nExperience supporting service business growth in India market.\nExposure to multinational organizations.\nKnowledge of Fluke, Tektronix, Keysight, Rohde & Schwarz or similar calibration/service environments.\nLean, Six Sigma or FBS experience preferred.\nSkills: Calibration, ISO 17025, NABL",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "size": 1000,
+    "founded": 2001,
+    "tagline": "Essential technology to accelerate progress",
+    "category": "Operations"
+   },
+   "sources": [
+    "Instahyre"
+   ],
+   "loc_tag": "India",
+   "score": 50.6,
+   "reasons": [
+    "manager-level title"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "b888d947c1079b1c"
+  },
+  {
+   "source": "Instahyre",
+   "title": "Senior Workplace Operations Manager",
+   "company": "Wise",
+   "url": "https://www.instahyre.com/job-610057-senior-workplace-operations-manager-at-wise-2-hyderabad/",
+   "location": "Hyderabad",
+   "remote": false,
+   "posted_at": "2026-12-17T06:18:52.607000+00:00",
+   "description": "Experience: 8-12 Yrs\nWe're looking for a Senior Workplace Operations Manager to own the operational delivery and employee experience of our Hyderabad office. You'll run one of our most complex and largest workplaces, lead the team that delivers it, and work side by side with the Regional Manager to set the standard for how our workplaces operate. You'll be a trusted partner to functions across Wise and the go-to expert for workplace operations in your location.\nBuilding operations: Be accountable for end-to-end facilities management of your site, ensuring minimum or zero downtime.\nOwn the proactive building infrastructure and equipment maintenance programme, including medium- and long-term lifecycle planning.\nWork alongside Real Estate to develop capex budget estimates and long-term site plans.\nOwn helpdesk performance and service levels, and drive root-cause fixes for recurring issues by identifying and automating repeatable workplace processes (for example, service requests, space bookings, reporting and vendor check-ins) using Wise's approved tools.\nOwn the accuracy of lease information, asset registers and floor plans for your site.\nOwn the full operational budget for your location, including forecasting, variance analysis, accruals and reconciliations. Contribute to wider Global Workplace budget planning.\nLead the strategy for workplace vendors and landlords, including commercial negotiations (vendors), performance reviews and major contract decisions.\nLead cost optimisation and vendor rationalisation to move us closer to Mission Zero.\nIdentify key operational and workplace risks, then create and oversee action plans to correct issues and mitigate them.\nDevelop and continuously improve standard operating procedures to drive operational excellence.\nEstablish, monitor and report metrics, OKRs and KPIs. Use trends to drive corrective action and align with strategic Workplace initiatives.\nWorkplace experience: Own the workplace experience at your location, setting hospitality and service standards for office and workplace events.\nOwn the workplace community communication strategy and channels, ensuring consistent, timely information for Wisers.\nCreate playbooks and guidelines that lead change management for new ways of working, including office moves and premises changes.\nHealth and safety: Work together with Risk and Compliance Lead to ensure the delivery of Health & Safety programmes for your site, ensuring compliance with local laws and codes, including appropriate health and safety training for the team.\nOwn compliance responsibilities for your location and ensure your team understands and meets its obligations. Anticipate compliance risks from regulatory change or company events, and escalate them early.\nWork with the Risk and Compliance Lead to set safety standards and drive a strong safety culture.\nTeam management: Lead the workplace operations team (internal) and IFM team (external) at your location, setting direction and objectives, and managing performance, coaching and development.\nDo regular reviews of your organisation to ensure effective delivery.\nDevelop Wisers for current and long-term function needs, building succession and capability across the team.\nDrive accountability through your team and deliver through others, while still rolling up your sleeves to solve difficult problems side by side.\nBe a role model and champion best practice in workplace experience, hospitality, operations and events, aligning with other People leads on best practices in the region/office, mentor and support junior People team members.\nChampion \"working smart\" in the team: build a shared library of prompts, templates and playbooks so good work is reused rather than rebuilt.\nOther: Lead cross-functional collaboration with IT, AV, People Partners, People Operations, Finance and Procurement, resolving problems and aligning priorities.\nMain POC for senior stakeholders in location.\nLead or sponsor workplace projects and safety initiatives that affect your site, and take responsibility for their delivery.\nOwn workplace sustainability reporting for your site and deliver on initiatives identified.\nContribute to half-yearly planning and OKRs for the Global Workplace Team, and lead planning for workplace operations at your location.\nNetwork with workplace leaders across the industry to bring new best practice to Wise, and assess its fit with our culture.\nMust have: 8 years (or more) experience leading (internal and external) workplace or facilities operations for large, complex offices, ideally in fast-growing tech organisations.\nProven people leadership experience, including recruiting, coaching and performance management.\nDemonstrable financial and data literacy, including ownership of operational budgets, forecasting and variance analysis.\nExperience negotiating with and managing vendors, landlords and major contracts.\nWorking knowledge of workplace health and safety legislation and EHS compliance.\nExcellent influencing, negotiation and stakeholder management skills, including with senior audiences.\nStrong verbal and written communication skills. Fluent in English.\nStrong problem-solving skills, a continuous improvement mindset and the ability to think big picture.\nSome extra skills that would be awesome: Proven track record in automating processes and utilising AI in day-to-day work.\nExperience leading office moves or new premises, working closely together with Real Estate / Project Managers, or interior designers, overseeing CAPEX budgets.\nExperience with change management initiatives.\nExperience with sustainability and reporting.\nProficiency in Google Suite and Slack, and experience with workplace management tools.\nPassion for entrepreneurial or tech communities.\nSkills: EHS, Facility Management, Workplace Operations",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "size": 1000,
+    "founded": 2011,
+    "tagline": "Money for here, there and everywhere",
+    "category": "Administration & Facilities"
+   },
+   "sources": [
+    "Instahyre"
+   ],
+   "loc_tag": "India",
+   "score": 50.6,
+   "reasons": [
+    "manager-level title"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "5ffc276b1af4f49a"
+  },
+  {
+   "source": "Y Combinator",
+   "title": "Director - Growth & Demand Generation",
+   "company": "Outset",
+   "url": "https://www.ycombinator.com/companies/outset/jobs/NPhBEzV-director-growth-demand-generation",
+   "location": "San Francisco",
+   "remote": null,
+   "posted_at": "2026-12-16T20:39:59+00:00",
+   "description": "Outset pioneered AI-moderated interviews, so teams can hear from hundreds of people in depth instead of a handful. Today that technology powers a platform for customer research, customer experience, and simulations grounded in real interviews, helping companies learn what people need and decide what to build next.\n\nMicrosoft, Nestl\u00e9, Google, and Uber use Outset to understand their customers. We've raised $131M, including an $80M Series C led by Scale Venture Partners, with customers Dropbox, Figma, and HubSpot investing through their venture arms.\n\nWe're a collaborative team with a lot of autonomy, working to make learning from customers as fast as building for them.\n\nWe\u2019re looking for a Director of Growth & Demand Generation to own our entire inbound demand engine and lead its next stage of growth. You\u2019ll be accountable for the strategy, team, channels, and performance that turn awareness and interest into qualified enterprise pipeline.\n\nYour mandate is to substantially grow pipeline while making our approach to generating it more sophisticated, efficient, and predictable. You\u2019ll identify where we can get more from existing programs, build new ways to reach and convert our ideal customers, and connect our channels into a coordinated growth strategy.\n\nYou\u2019ll initially lead a team of direct reports and their teams across inbound SDR, field marketing and events, customer marketing, EMEA events, and account-based marketing. You\u2019ll also manage contractors and our paid advertising agency. This role calls for an experienced leader who can develop managers, make clear investment decisions, and stay close enough to the work to improve it.\n\nResponsibilities\n\n- Own inbound pipeline. Set the demand generation strategy and take accountability for pipeline targets, quality, and efficiency. Translate company revenue goals into clear channel plans, budgets, forecasts, and team priorities.\n\n- Lead and develop the demand gen org. Coach managers and individual contributors, establish clear ownership and expectations, and build the team\u2019s ability to execute as the business grows. Align employees, contractors, and agency partners around shared outcomes.\n\n- Run integrated campaigns. Bring paid media, organic acquisition, website conversion, email and nurture, webinars, events, customer marketing, and ABM into an integrated plan. Partner with Content, Brand, and Product Marketing to bring the right messages and campaigns to market.\n\n- Build a sophisticated enterprise ABM motion. Partner with Sales to prioritize accounts, engage buying committees, and create coordinated programs across digital, events, and personalized experiences. Measure their contribution to new opportunities and deal progression.\n\n- Own the inbound SDR function. Improve how we respond to, qualify, nurture, and convert inbound demand. Establish clear follow-up standards and feedback loops with Sales so strong interest becomes qualified pipeline.\n\n- Grow the impact of field and customer marketing. Guide field programs and events, including our EMEA activity, with clear goals for account engagement, pipeline creation, and acceleration. Partner with Customer Success and Sales to turn customer advocacy and relationships into referrals and expansion opportunities.\n\n- Direct paid media strategy and investment. Manage our paid advertising agency, set priorities for audiences, creative, and testing, and hold performance accountable to pipeline quality and acquisition efficiency. Allocate budget based on results and growth potential.\n\n- Strengthen measurement and forecasting. Partner with RevOps + Marketing Ops to improve attribution, funnel visibility, segmentation, scoring, and routing. Build a reliable view of what is working, where conversion breaks down, and which investments will drive the next stage of growth.\n\n- Establish a disciplined approach to experimentation. Test new channels, offers, audiences, and conversion paths. Scale successful programs, stop ineffective ones, and use automation and AI where they improve speed, relevance, or execution quality.\n\nQualifications\n\n- A record of scaling pipeline in enterprise B2B SaaS. You\u2019ve owned substantial demand generation targets and can point to measurable improvements in pipeline, conversion, and revenue contribution.\n\n- Experience operating through exceptional growth. You\u2019ve helped a company scale rapidly and understand how to evolve its programs, systems, and team while continuing to deliver ambitious near-term results.\n\n- Proven leadership of a sizable team, including managers. You\u2019ve hired, coached, and developed people across multiple functions and know how to drive performance through other leaders.\n\n- Strong enterprise marketing judgment. You understand complex buying committees, long sales cycles, and the coordination required to win large accounts. A demonstrated record of building and scaling ABM programs is especially valuable.\n\n- Breadth across the demand generation mix. You can assess performance across paid acquisition, organic, lifecycle, website conversion, events, and SDR follow-up\u2014and understand how those activities work together.\n\n- Analytical depth and commercial judgment. You\u2019re comfortable with funnel data, forecasting, attribution, and budget allocation. You can explain what the numbers mean and turn that understanding into decisions.\n\n- Experience managing agencies and contractors. You know how to set a strong brief, challenge recommendations, evaluate quality, and hold external partners accountable.\n\n- The ability to pair strategy with execution. You can set direction for a large team and get into the details when a campaign, funnel, or process needs attention. You move quickly, communicate clearly, and build strong partnerships with Sales and RevOps.",
+   "salary": "$230K - $260K",
+   "apply_url": "https://www.workatastartup.com/jobs/131277",
+   "company_meta": {
+    "investors": "Y Combinator",
+    "batch": "S23",
+    "one_liner": "The AI platform for understanding and simulating customers",
+    "size": 120,
+    "industry": "SaaS, B2B, Market Research, Enterprise Software, AI",
+    "visa": "US citizen/visa only",
+    "min_experience": "5+ years",
+    "job_type": "Full-time",
+    "role": "Operations"
+   },
+   "sources": [
+    "Y Combinator"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 46.8,
+   "reasons": [
+    "pay $230K - $260K",
+    "abroad, visa unknown",
+    "abroad (San Francisco), JD silent on visa"
+   ],
+   "family": "Growth",
+   "extra_links": {
+    "Y Combinator": "https://www.ycombinator.com/companies/outset/jobs/1p49zFA-director-growth-demand-generation"
+   },
+   "key": "2477cb5cb985158b"
+  },
+  {
+   "source": "Startup Gallery",
+   "title": "Health System Partnerships (GM), Northeast",
+   "company": "Hera",
+   "url": "https://jobs.ashbyhq.com/hellohera/805917be-bbc9-4a42-8254-11d54f0f08ac",
+   "location": "New York, New York",
+   "remote": false,
+   "posted_at": "2026-12-16T00:00:00+00:00",
+   "description": "The gap no one has filled\n Every complex system in America has a profession whose job it is to be your trusted guide. A lawyer for legal. An accountant for taxes. A financial advisor for your money. Healthcare, a trillion-dollar industry that touches every single family, leaves us on our own.\n 99% of care happens when someone steps outside the four walls of a doctor's office. Hera is creating a new profession in healthcare to fill that last mile gap: the Hero, a dedicated senior care expert for your family. Our Heroes educate, coordinate, and advocate for the most vulnerable population. We\u2019re covered by insurance, so we can serve every family in America.\n Building healthcare's most trusted interface\n We are in the business of trust.\n We're designing for the most emotionally charged moments of our customers' lives. Hera's brand promise is simple: care worthy of our parents. This promise is our moat. It's what physicians refer to, families buy, what Heroes deliver, and what the product must unlock and enforce at every touchpoint.\n Our founding team\n We've raised 34M from Accel and Bain Capital Ventures and 10\u2019xed revenue over the last 6 months organically through close partnerships with Weill Cornell, NYU Langone, UCSF, USC, and Mount Sinai. Chief of Geriatrics at Weill Cornell and Director of Geriatrics at NYU Langone have joined us as clinical advisors. CFO of Mount Sinai has invested in us.\n The customer feedback is the most positive our team has seen in our careers. Along the way, we threw an art show for an 88 year old artist that went viral https://ny1.com/nyc/all-boroughs/news/2026/02/19/88-year-old-brooklyn-painter-sells-art-for-the-first-time and a talent show https://www.instagram.com/reel/DZi3YmESZ6Q/?igsh=MTR3cjg4ZmJvb2NyZQ%3D%3D where every act is over 65.\n You\u2019ll build Hera alongside co-founders Jenny https://www.linkedin.com/in/jennydlee/ , Myles https://www.linkedin.com/in/mylesnovick/ & Connie https://www.linkedin.com/in/jingyi-connie-kang/ and a team from Palantir and Headway. We are in person in NYC. Read our story and watch our launch video here https://hellohera.com/about .\n The role\n We're hiring a Northeast health-system partnerships leader who has already run the playbook: sold into health systems, mapped the account, and taken a pilot from first meeting to scale. This isn't conventional. We're convincing geriatricians, social workers, nurses, population health leaders, and health system executives to entrust us with their most vulnerable patients. The only way that works is if the person across the table believes, in their bones, that we will care for those patients better than anyone else. The work is half conviction, half craft.\n From day 1, you own the health system referral engine. This is an IC-first role. That means mapping out the ecosystem of partners: who refers, who champions, and what each persona cares about. You'll build and run outreach to new health systems in New York, New Jersey, and in our national expansion.\n You'll build the playbook ... and invent what hasn't been done. Some of what works will look like classic BD: stakeholder mapping, in-services, executive relationships. But some of the most powerful things we've done don't look like sales at all. This summer we're throwing a talent show called Encore where every performer is over 75, a community event that's also a partnership wedge. We want someone who can think from first principles and find creative ways to stand out and scale. The best ideas in this role probably aren't in any sales playbook you've read.\n Who you are\n You've sold into health systems and know how they work without a guide. You can map an account, find the real decision-makers, and take a pilot from first meeting to scale.\n Partners trust you fast. You genuinely give a damn about this mission and people can feel that. Partners refer to us because they believe we'll take care of their patients; that belief lives in you first.\n You are relentless, and you build trust that lasts and still get deals over the line. You play the long game. You'll engineer an introduction over weeks or find the most unconventional way in. You treat \"no\" as information, not an answer. But every move is in service of building trust that lasts. Partners trust you because they can feel that you care about the relationship, not just the deal.\n You can deeply read people. You have a strong read on what someone actually wants or the hesitation they haven't said out loud and find the right thread to pull. You move people not by pushing harder but by understanding them better.\n You're a builder. You thrive bringing clarity to ambiguity. You're rigorous about what's working and what's not. You track your own metrics and iterate without being told.\n You bring energy into the room, you're growing fast, and you want a role with no ceiling.\n Low ego, high grit. You'll do the day-to-day work yourself while we build the plane.\n Based in NYC or willing to relocate.\n What we value\n Worthy of our parents: We don\u2019t leave the 20% behind, because that applies to someone\u2019s mother. Quality isn\u2019t a constraint we tolerate on the path to growth. Quality is the strategy.\n Collaboration must be an accelerant. Not everything will be collaborated on and that's fine. We assume good intent always and push the ball forward.\n Celebrate human. Humans are at the heart of everything we do: every product decision, every Hero we choose to hire, every person we bring onto the team. For us, empathy is fuel to move with urgency because we know every single day matters for those we serve. We look for missionaries not mercenaries.\n Enjoy the uphill. Wrestling problems this hard, in an industry this broken, is a privilege most people never get. We\u2019re excited for the summit but the joy is in the climb: figuring out how to take down the beast, one foot in front of the other. If the hard part isn't what's pulling you, this might be the wrong climb.\n Attack. Nothing is created in this world without an extraordinary amount of effort. In order to will the change we want to see in the world, we attack problems and play offense. We\u2019re here to win to ensure our customers get the world they deserve.\n Our promise is we will stretch your limits and trust you to own unreasonably substantial outcomes. If this speaks to you, let's talk: jenny@hellohera.com",
+   "salary": "$100K - $250K",
+   "apply_url": "https://jobs.ashbyhq.com/hellohera/805917be-bbc9-4a42-8254-11d54f0f08ac/application",
+   "company_meta": {
+    "funding": "$27M",
+    "industry": "Healthcare",
+    "founded": "2024",
+    "website": "https://hellohera.com/",
+    "tagline": "Building healthcare's most trusted interface.",
+    "gallery_url": "https://startups.gallery/companies/hera",
+    "department": "Founding Team",
+    "employment_type": "FullTime",
+    "workplace": "OnSite",
+    "ats": "ashby"
+   },
+   "sources": [
+    "Startup Gallery"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 46.8,
+   "reasons": [
+    "pay $100K - $250K",
+    "abroad, visa unknown",
+    "abroad (New York, New York), JD silent on visa"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "efdc9746d16dae0a"
+  },
+  {
+   "source": "a16z Jobs",
+   "title": "Head of TA Planning & Strategy, Delivery",
+   "company": "Anduril",
+   "url": "https://jobs.a16z.com/jobs/anduril-industries/5329349007--head-of-ta-planning-strategy-delivery",
+   "location": "Seattle, Washington, United States",
+   "remote": false,
+   "posted_at": "2026-12-16T21:20:25+00:00",
+   "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n About the Role\n Anduril is growing fast, and so is the hiring behind it. Talent Delivery is the part of Talent Acquisition that delivers every hire for all Divisional Engineering, Production, G&A and Corporate Functions, Leadership & Executive recruiting, International, and Sourcing & Recruiting Coordination. All six functions run to one standard: the same definitions, the same pacing by target start date, and the same weekly rhythm.\nThis role is the strategic partner to the leader of Talent Delivery. You'll take the weekly inputs from our Divisions and Platform teams and turn them into one clear, decision-ready story for TA and company leadership. You'll ensure we're on pace and operating in a rhythm that keep the leaders moving together, and you'll make sure every commitment lands.\nYou'll work day to day with the Demand Planning & Strategy leads embedded in each Eng, Prod, and G&A TA function, the business operations (BizOps and DivOps) teams in the Eng, Prod, and G&A functions, Finance, and TA Operations, so that the plan, the capacity behind it and the narrative all line up.\nRoughly half of the role is strategic operational work. About a third is demand and capacity integration, and the rest is building and running the operating system behind it. It's an individual contributor role reporting to the leader of Talent Delivery for all of Anduril, and part of TA's Demand Planning & Strategy Center of Excellence. Each Eng, Prod, and G&A TA function has its own Demand Planning & Strategy lead who owns the demand signal. This role is a Head of Delivery TA, Planning & Strategy for Talent Delivery as a whole, with a chief of staff focus.\n What You'll Do\n Narrative, rhythm and follow-through \n Own the Talent Delivery narrative. Draft the weekly update to TA leadership, the quarterly business review and strategy review materials, and executive updates. Make sure the data behind them is right and the recommendation is aligned across the team.\n Run the operating rhythm. Weekly / Monthly / Quarterly: Set the agenda, prepare the pre-read, drive decisions, keep the decision log and agree what goes back to teams. Run the weekly written-update cycle across the major functions, including quality checks and follow-ups.\n Align goal to the roadmap. Lead annual and quarterly goal setting with the Talent Delivery leaders, track progress, and flag slippage early, with options.\n Drive follow-through. Keep commitments moving across the delivery leaders, embedded partners and cross-functional teams, and close the loop.\n Projects and events. Help lead cross-functional initiatives, leadership offsites and Delivery All Hands.\n Demand and capacity integration \n One Talent Delivery view. Bring the Division\u2019s views and those of the major functions Production, G&A, International and Executive together into one picture of demand and delivery. Use the Center of Excellence's shared methods, building on the TA leads' work rather than redoing it.\n Partner with the business. Work with your TA Ops team and BizOps / DivOps and Finance Teams on plan changes, demand that lands above plan, and what counts as a hire and when. Turn the findings into decisions: capacity moves, trade-offs and priorities, each with a data-backed rationale.\n Spot signals early. See patterns across areas that no single team sees, such as programs competing for the same talent, capacity that needs to move, or a plan that won't make its dates. Raise them before they become escalations.\n Track the cost and productivity plan. Work with your TA Operations (TA Systems & Workforce Planning & Analytics) partners on productivity, level mix and cost goals, and show progress in the regular reporting.\n Operations and systems \n Run the operating system. Own the tools and integration workstreams behind the rhythm: the decision, action and risk log, the reporting templates and the leadership deck. Keep them simple and current.\n Move manual work into systems. With TA Systems, define what Talent Delivery's dashboards need to answer, check that the data holds up, and retire manual trackers as the systems catch up.\n Raise the data standard. Help every team keep the data the plan depends on clean, such as every open role having a division and a target start date.\n Required Qualifications\n 7\u201310 years in strategy and operations, BizOps, management consulting, chief of staff, or workforce or talent planning roles at a high-growth or large-scale company.\n You've run the operating rhythm for a senior leader and their leadership team: agendas, pre-reads, decision logs and follow-through.\n Exceptional writing and slide craft. You can turn a messy week into five sentences and a few executive slides that carry a clear recommendation.\n Fluency in workforce and capacity math, including headcount, ramp time, hires per recruiter per month and pacing against start dates. You can tell when a plan won't work and say what it would take to make it work.\n Strong data skills: advanced Excel or Google Sheets, and comfort pulling data with SQL, a BI tool or AI tools when the dashboard doesn't have the answer yet.\n You influence senior leaders and peer teams who don't report to you, including business operations, Finance and other functions.\n You build structure where none exists, make prioritization calls with limited guidance, and adjust quickly.\n Sound judgment with confidential information, including organizational changes and people topics.\n Must be a U.S. Person due to required access to U.S. export-controlled information or facilities.\n Preferred Qualifications\n Experience in talent acquisition, recruiting operations or workforce management.\n Previous chief of staff experience to a senior leader.\n Experience in a divisional or matrixed organization with embedded business operations partners.\n Defense, aerospace, hardware or other program-driven environments.\n Familiarity with Greenhouse, Workday, ChartHop or similar HRIS and recruiting systems.\n What Success Looks Like\n 30 days: You run the weekly update cycle and draft the weekly leadership update. You know every Talent Delivery leader and embedded planning partner.\n 90 days: You run the narrative for the Leadership Team end to end, with a live decision log. The quarterly delivery snapshot comes straight from the weekly data with no separate data call. There's one Talent Delivery view of demand against capacity, and a goals and roadmap tracker everyone uses.\n 6 months: The monthly hiring review with TA leadership runs on your preparation. At least two manual workflows have moved into shared systems. Leaders say the weekly story matches what they see.\n 12 months: The business trusts the Talent Delivery narrative. Plan changes reach TA earlier, and the trade-offs leadership makes are framed with data before the decision, not after.\n US Salary Range $183,000 \u2014 $243,000 USD The salary range for this role is an estimate based on a wide range of compensation factors, inclusive of base salary only. Actual salary offer may vary based on (but not limited to) work experience, education and/or training, critical skills, and/or business considerations. Highly competitive equity grants are included in the majority of full time offers; and are considered part of Anduril's total compensation package. Additionally, Anduril offers top-tier benefits for full-time employees, including: \u00a0 \n Benefits \n At Anduril, we invest in our people. Our comprehensive, competitive benefits package (available at little to no cost to employees) ensures you\u2019re supported in health, recovery, and whatever comes next.\u00a0 For more information, Explore Our Benefits . \n Protecting Yourself from Recruitment Scams \n Anduril is committed to maintaining the integrity of our Talent acquisition process and the security of our candidates. We've observed a rise in sophisticated phishing and fraudulent schemes where individuals impersonate Anduril representatives, luring job seekers with false interviews or job offers. These scammers often attempt to extract payment or sensitive personal information.\n To ensure your safety and help you navigate your job search with confidence, please keep the following critical points in mind:\n No Financial Requests:\u00a0 Anduril will never solicit payment or demand personal financial details (such as banking information, credit card numbers, or social security numbers) at any stage of our hiring process. Our legitimate recruitment is entirely free for candidates.\n Please always verify communications: \n Direct from Anduril: If you receive an email from one of our recruiters, it will only come from an @anduril.com address.\n Some candidates may be contacted by our virtual recruiter andi@recruiting.anduril.com .\u00a0\n Via Agency Partner: If contacted by a recruiting agency for an Anduril role, their email will clearly identify their agency. If you suspect any suspicious activity, please verify the agency's authenticity by reaching out to contact@anduril.com .\u00a0\n Exercise Caution with Unsolicited Outreach: \u00a0If you receive any communication that appears suspicious, contains grammatical errors, or makes unusual requests, do not engage. Always confirm the sender's email domain is @anduril.com before providing any personal information or clicking on links.\n What to Do If You Suspect Fraud: \u00a0Should you encounter any questionable or fraudulent outreach claiming to be from Anduril, please report it immediately to\u00a0 contact@anduril.com . Your proactive caution is invaluable in protecting your personal information and upholding the security and trustworthiness of our recruitment efforts.\n Data Privacy \n To view Anduril's candidate data privacy policy, please visit https://anduril.com/applicant-privacy-notice/ . \u00a0 \n By submitting your application, you consent to Anduril Industries using a third-party service provider to conduct pre-employment risk, integrity, and due diligence screening and assessing potential risks as part of your application process. This third-party service provider provides risk-intelligence services that may include analysis of sanctions and watchlists, adverse media, public-record information, and other lawful open-source or commercial data sources. This third-party service provider does not act as a consumer reporting agency. Use of this provider helps to ensure compliance with applicable laws and protect technology, intellectual property, and organizational security. \n Explore what\u2019s next at Anduril .\n Apply for this role",
+   "salary": "USD 183,000\u2013243,000 (US Salary Range)",
+   "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5329349007?gh_jid=5329349007",
+   "company_meta": {
+    "investors": "Andreessen Horowitz (a16z)",
+    "stage": "Series H",
+    "funding_stage": "Growth",
+    "size": "1K-5K",
+    "industry": "American Dynamism, CLF, Enterprise"
+   },
+   "sources": [
+    "a16z Jobs"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 46.2,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (Seattle, Washington, United States), JD silent on visa"
+   ],
+   "family": "BizOps",
+   "extra_links": {
+    "a16z Jobs": "https://jobs.a16z.com/jobs/anduril-industries/5328243007--head-of-ta-planning-strategy-delivery"
+   },
+   "key": "0b7f48e00f69950b"
+  },
+  {
+   "source": "Startup Gallery",
+   "title": "Strategy & Operations Lead, GTM",
+   "company": "Manifest OS",
+   "url": "https://jobs.ashbyhq.com/manifest-os/5529a618-ff58-4abb-83f4-791e1f092347",
+   "location": "New York City",
+   "remote": false,
+   "posted_at": "2026-12-16T00:00:00+00:00",
+   "description": "About Manifest \n AI Agents are transforming the entire legal services industry. Manifest is leading that change. \n Manifest is the largest agent-powered legal services company. We\u2019re building a full agentic orchestration layer for legal teams: multi-agent systems that run long-horizon cases end to end, with persistent memory, live tool use, and real-time communication with attorneys and clients. Our attorneys work entirely inside our systems, so our agents see everything. They guide attorneys through their day, shape how the firm performs and is rewarded, and take the busywork, follow-ups, and mental load off everyone\u2019s plate.\n That gives us something no lab has: a firehose of real-world production data. Every filing, every client message, every attorney decision streams through our system in real time. Agents mine it to trace mistakes back to their source. Competing strategies run head to head in production, and the data picks the winner. Every case makes the system sharper. We believe this will cut the time spent on a case by 10x while pushing client satisfaction past anything the industry has seen.\n We\u2019ve raised $73M, the largest Series A in legal tech history, from Kleiner Perkins, Menlo Ventures, and First Round Capital.\n Legal is where we start. Every service industry is next. Come build the agents with us.\n About the Role \n This is a senior operator role, not a functional head or a chief of staff. You'll take on the highest-priority GTM initiative, own it end-to-end, build it until it runs without you, then move to the next. Upcoming initiatives include product marketing, a 0-to-1 international launch, and brand campaign planning. Each one starts with the same work: defining exactly who we're selling to, what they care about, and how to reach them with messaging that moves them to act. You'll report to the Head of Growth, work close to the CEO, and own 2\u20133 distinct initiatives in your first year, each leaving behind something durable.\n What You\u2019ll Do \n Takes ownership of a high-priority, under-built GTM initiative and drives it from diagnosis through operational build to handoff\n Defines and sizes our ICPs: who the buyer is, who else sits on the buying committee, what problem they're paying to solve, and which segments to go after first\n Builds positioning and messaging for each segment, takes it to market, and iterates based on what the data shows\n Produces concrete deliverables (ICP definitions, positioning docs, launch plans, campaign briefs, performance dashboards), not recommendations\n Works as an individual contributor first; builds or hires resources as the initiative requires\n Moves to the next initiative once the current one is stable and running without them\n Acts as a force multiplier for the Head of Growth \u2014 takes things fully off their plate rather than sharing them.\n What We're Looking For \n Must-haves:\n 7+ years combining strategy and hands-on execution, mostly at B2B companies\n Hands-on B2B GTM experience in product marketing, growth, or strategy and ops\n Owned an ambiguous project from diagnosis through build to handoff\n Strong analytical skills: SQL, spreadsheets, market sizing, segmentation, launch metrics\n Taken something from 0 to 1: a product, segment, or market\n Nice-to-haves:\n International expansion experience\n Experience in regulated or trust-intensive categories, or in B2B2C or mixed sales motions\n This is for you if.... \n You're energized by walking into a messy situation, finding what's actually wrong, and building the fix. You start from the data, write your own playbooks, and measure yourself by what you've shipped rather than what you've recommended. You want proximity to leadership and variety in your work more than a narrow, well-defined lane.\n This is not for you if.... \n You want to specialize deeply in one channel or function for the long term, or you need a large team and established infrastructure to do your best work. You'll also struggle if \"strategic\" means staying above the execution, writing the memo without running the thing. The early months here are hands-on and unstructured.",
+   "salary": "$200K - $250K",
+   "apply_url": "https://jobs.ashbyhq.com/manifest-os/5529a618-ff58-4abb-83f4-791e1f092347/application",
+   "company_meta": {
+    "funding": "$60M",
+    "industry": "Productivity",
+    "founded": "2024",
+    "website": "https://manifestos.com/",
+    "tagline": "The company behind the legal revolution.",
+    "gallery_url": "https://startups.gallery/companies/manifest-os",
+    "department": "Marketing",
+    "employment_type": "FullTime",
+    "workplace": "OnSite",
+    "ats": "ashby"
+   },
+   "sources": [
+    "Startup Gallery"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 45.6,
+   "reasons": [
+    "pay $200K - $250K",
+    "abroad, visa unknown",
+    "abroad (New York City), JD silent on visa"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "61062f2d2c0fe94e"
+  },
+  {
+   "source": "a16z Jobs",
+   "title": "Business Operations Lead",
+   "company": "Treeline",
+   "url": "https://jobs.a16z.com/jobs/treeline/7688ffa4f84a--business-operations-lead",
+   "location": "San Francisco, CA",
+   "remote": null,
+   "posted_at": "2026-12-16T23:41:26.382000+00:00",
+   "description": "Treeline \u2013 Business Operations Lead \n About Treeline: \n Treeline is building the future of IT. As AI and technology reshape how businesses operate, managing IT, security, and compliance is becoming increasingly complex. We believe every business deserves a team of exceptional people in their corner, helping them navigate that complexity and see what\u2019s possible. \n Today, companies are faced with two imperfect options: build an in-house IT department with the cost, headcount, and risk that comes with it, or rely on a legacy managed service provider (MSP) struggling to keep pace with how quickly technology and customer expectations are evolving. \n We\u2019re building a better way. Treeline brings together experienced IT professionals and our own software and AI platform to operate as our customers\u2019 full IT department. By automating routine work, we give our people more time to do what they do best: build meaningful relationships, solve complex challenges, and help our customers move their businesses forward. Our model gives companies access to an incredible range and depth of expertise, with the flexibility to adapt as their needs evolve. \n Founded by a team of accomplished Silicon Valley technology operators and seasoned IT veterans, Treeline recently raised a $25 million Series A led by a16z. IT services is a $500 billion global industry at a pivotal moment of change. We believe its future lies in bringing out the best in both people and technology, and we\u2019re excited to be building that future alongside our customers. We\u2019re just getting started. \n Job Summary: \n Treeline is hiring a senior operator to lead Business Operations and serve as the operational backbone of a high-growth, AI-native company. This is a foundational leadership role that will build the systems, processes, and organizational infrastructure that allow Treeline to scale. \n This role will work across every function of the business - engineering, GTM, finance, and our growing teams of IT professionals - to drive operational excellence, standardization, and efficiency. Success in this role means translating high-level strategy into repeatable, scalable execution: building the playbooks, tooling, and metrics that let Treeline scale efficiently. The right candidate is someone who combines strong business and technical instincts with a bias for action, thrives in ambiguity, and wants to be a key architect of a company at an inflection point. \n Responsibilities include: \n Build scalable systems by defining, implementing, and continuously improving the processes, tools, and metrics that run the company. \n Create operational playbooks that turn how we work into repeatable standards, so new teams, customers, and initiatives can ramp quickly and consistently. \n Own performance management : define KPIs, build reporting infrastructure, and hold teams accountable to consistent standards. \n Drive best-in-class unit economics : partner with finance to define, measure, and improve the unit economics of the business, from customer profitability to service delivery efficiency. \n Lead adoption of the Treeline platform across internal teams and customers, making sure the software is rolled out, used, and improved based on what we learn in the field. \n Lead strategic initiatives from planning through execution, partnering with leadership on the company\u2019s highest-priority projects. \n Build and lead a team as Business Operations grows, hiring and developing operators who raise the bar. \n Partner closely with finance & accounting, go-to-market, and engineering to align priorities, automate manual work, and unlock scale. \n Develop a long-term roadmap for how Treeline operates as it grows. \n Job Requirements: \n 5+ years of experience in operations, strategy, or consulting, including leading an operations function at a high-growth technology or services company \n Experience building, hiring, and managing teams, and working closely with an executive team \n Data-driven mindset, with expertise in performance metrics and analysis \n Outstanding project management and organizational skills \n Strong business acumen, with the ability to think and plan strategically while also being able to execute on lower-level, tactical initiatives \n Empathetic relationship management skills, being able to build relationships both internally and externally with respect, trust, and a desire to create win/win outcomes \n Self-starter personality with a strong work ethic and desire to win \n Benefits \n Competitive compensation \n Healthcare + Vision + Dental benefits \n Flexible time-off policy \n Transparent, flat culture \n Interested applicants please email resume to Peter Doyle (peter@treeline.ai) \n Explore what\u2019s next at Treeline .\n Apply for this role",
+   "salary": "",
+   "apply_url": "https://treeline.breezy.hr/p/7688ffa4f84a-business-operations-lead",
+   "company_meta": {
+    "investors": "Andreessen Horowitz (a16z)",
+    "stage": "Series A",
+    "funding_stage": "Venture",
+    "size": "11-50",
+    "industry": "Enterprise",
+    "department": "Operations",
+    "workplace": "Hybrid",
+    "employment_type": "FullTime"
+   },
+   "sources": [
+    "a16z Jobs"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 45.0,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (San Francisco, CA), JD silent on visa"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "b85d2ef99f07c15c"
+  }
+ ],
+ "backlog": [
+  {
+   "source": "Startup Gallery",
+   "title": "Chief of Staff, Marketing",
+   "company": "Profound",
+   "url": "https://jobs.ashbyhq.com/Profound/daada488-ef9a-488e-bb5d-6cdd4104ffcc",
+   "location": "New York, New York",
+   "remote": false,
+   "posted_at": "2026-12-16T00:00:00+00:00",
+   "description": "Profound is the fastest-growing AI marketing platform, used by 20% of the Fortune 500 including Comcast, Est\u00e9e Lauder, and Walmart, and innovators like Ramp, MongoDB, and Figma. It is where marketing teams do the work: research, briefs, content, campaigns, reporting, all in one place, alongside agents that carry the load with them. \n Built on 2B+ real user prompts and growing, Profound\u2019s data shows you what people ask AI and what the models say back. Profound's AI Marketer joins that data with deep context about our customers to find the opportunities worth acting on, and then puts agents to work: automating reporting, drafting content, auditing pages for readability, running competitive research. It measures what works and gets better every day.\n As Chief of Staff, Marketing, you'll work side by side with our Head of Marketing and the marketing leads to drive the team's most critical initiatives forward. You'll be a thought partner to all of them and a force multiplier for the team, helping shape our marketing strategy and turning it into growth.\n \u00a0 What you\u2019ll do \n Partner with the Head of Marketing and the marketing leads on strategy and priorities, and run annual and quarterly planning with them, including which bets to make\n Work with finance on the marketing budget, and keep an honest view of spend against plan so we can move money to what's working\n Drive the biggest cross-team initiatives and special projects, like opening a new growth channel or helping to project manage a large scale launch\n Build the OS for marketing, so planning and team rituals help us move fast\n Figure out what's actually driving growth and bring clear recommendations on where to invest more or less\n Make our leads more effective by clearing blockers, getting them better data, and taking cross-team work off their plates\n Prepare the Head of Marketing for exec and board conversations, and write the updates that go to them\n Serve as a hub between marketing, sales, product, and finance\n Who you are \n 5+ years at a fast-growing B2B software or AI company, with a background in marketing, growth, BizOps, strategy, or consulting\n A practitioner's understanding of marketing and pipeline. You know how marketing turns into revenue.\n You've driven big, cross-team initiatives from start to finish and can show what changed because of you. Running annual planning or a budget cycle is a plus.\n Sharp communicator who can form a point of view from messy data and defend it with senior people\n Strong strategic and marketing instincts. You know which bets are worth making, and you can build the systems to back them.\n Low ego and trusted by leads and peers. You make the people around you better and you'll do the unglamorous work too.\n Comfortable in a fast-changing environment, defaulting to action\n Location \n This is an on-site role based in our NYC office, designed for builders who thrive on speed, iteration, and meaningful impact.\n For this role, the expected base salary range is $170,000 to $215,000 . Profound\u2019s total compensation package is designed to be competitive and includes base salary, equity, and a full range of benefits and perks. Final compensation will depend on factors such as your skills, experience, qualifications, and location, and will be determined during the interview process. Our recruiting team will share more details about the full compensation package and benefits as you move through hiring.\n Note: All official communication from Profound will come from a @tryprofound.com email address. If you're contacted by anyone using a different domain, please disregard and report it as spam.",
+   "salary": "$170K - $215K",
+   "apply_url": "https://jobs.ashbyhq.com/Profound/daada488-ef9a-488e-bb5d-6cdd4104ffcc/application",
+   "company_meta": {
+    "funding": "$180M",
+    "industry": "Productivity",
+    "founded": "2024",
+    "website": "https://www.tryprofound.com/",
+    "tagline": "Be more visible in AI Search.",
+    "gallery_url": "https://startups.gallery/companies/profound",
+    "department": "Marketing",
+    "employment_type": "FullTime",
+    "workplace": "OnSite",
+    "ats": "ashby"
+   },
+   "sources": [
+    "Startup Gallery"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 44.4,
+   "reasons": [
+    "pay $170K - $215K",
+    "abroad, visa unknown",
+    "abroad (New York, New York), JD silent on visa"
+   ],
+   "family": "Chief of Staff",
+   "extra_links": {},
+   "key": "6304c50910c6afe3"
+  },
+  {
+   "source": "a16z Jobs",
+   "title": "Staff Strategic Supply Chain, Business Operations",
+   "company": "Anduril",
+   "url": "https://jobs.a16z.com/jobs/anduril-industries/5329466007--staff-strategic-supply-chain-business-operations",
+   "location": "Costa Mesa, California, United States",
+   "remote": false,
+   "posted_at": "2026-12-16T23:20:12+00:00",
+   "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n ABOUT THE TEAM \n Anduril Industries is seeking an exceptional individual for an opportunity within our Production Strategy & Operations team. This position offers a unique chance to move from advising on strategy to owning and executing it inside a high-growth, mission-driven company. You will be joining the new home for Special Projects in one of Anduril\u2019s largest, most critical functions. Production at Anduril is responsible for the end-to-end processes of procuring, manufacturing, and delivering hardware to our customers. Our team is dedicated to staffing heavy-hitters against the highest-priority problems in the organization to help deliver hardware On-time, with Quality, at Cost.\n WHAT YOU'LL DO \n You will lead some of the most consequential strategic work at the company \u2014 building the analytical foundation and forward-looking strategy that de-risks our supply chain as we scale production across a growing portfolio of products. You will partner directly with executives across Supply Chain, Manufacturing, Finance, Engineering, and Program Management to translate ambiguous, high-stakes problems into structured analyses and executable strategies.\n Sharpen Our View of Demand: Build models, frameworks, and processes provide a clear, defensible picture of future demand across products and programs. Pressure-test assumptions, quantify uncertainty, and translate demand signals into actionable inputs for procurement, manufacturing, and capacity planning.\n Quantify and De-risk Commodity Exposure: Develop a deep, first-principles understanding of commodities, sub-tier suppliers, and geopolitical dynamics that drive risk in our supply chain. Build analytics to size exposure, monitor leading indicators, and inform investment decisions on inventory, dual-sourcing, vertical integration, and long-term agreements.\n Build the Strategy, Then Drive It: Synthesize analyses into a coherent production strategy and bring it to life through executive recommendations. Own work end-to-end \u2014 from problem definition, to quantitative modeling, to exec-ready synthesis, to cross-functional implementation.\n Collaborate with Executives: Structure and lead working sessions with senior leaders to frame decisions and drive alignment on trade-offs that materially shape the cost, schedule, and resilience of our production base. Translate complex findings into crisp narratives enabling rapid decision-making.\n Go Deep in Data and Systems: Master our ERP, MRP, and supply chain data. Build scrappy analyses on short timelines and develop tooling / dashboards that let functional teams continuously measure and act on critical metrics.\n REQUIRED QUALIFICATIONS \n You have 12+ years of experience in management consulting, investment banking, internal operations, a business analyst role, or some other experience where you just had to figure out how to get stuff done.\n Must be a U.S. Person due to required access to U.S. export controlled information or facilities.\n PREFERRED QUALIFICATIONS \n You are self-driven and relentlessly proactive. You don\u2019t need someone to tell you to \u201cmove\u201d. You just move. We\u2019d rather have to tell you to slow down than to speed up.\n You don\u2019t wait on others to solve problems. You proactively step into the gap to offer solutions yourself.\n You don\u2019t have to be told what to do or how to do it - you\u2019re the first one to bring forward solutions and ideas, and then receptively take feedback on them and iterate with the team. You enjoy the idea of seeing your team as \u201cguardrails\u201d to keep you on track, but not the engine pushing you forward. You are that engine!\n You have an appetite to build clear frameworks to structure problems. Hardware startups are messy - bringing clarity and structured-thinking to the table is a huge asset.\n You lean into acknowledging your weaknesses and take the idea of feedback and growth seriously.\n You get energy from being a thought partner for others and it excites you to spend time translating operational problems into data problems, and to then going and executing on them.\n You enjoy working at a place where no one minds if you leave early one day to go to an appointment or run an errand, but you also don\u2019t mind responding to Slacks in the evening while you\u2019re watching Netflix.\n You have an appetite to build clear frameworks to structure problems.\n You have strong analytical aptitude. You intuitively think about problems in terms of numbers and data-models, and you are able to quickly execute analyses in Excel or other tools.\n You are comfortable communicating broadly and having a lot of eyes on your work. This role can at-times require comms to large groups and senior leadership. This should excite you!\n US Salary Range $183,000 \u2014 $243,000 USD The salary range for this role is an estimate based on a wide range of compensation factors, inclusive of base salary only. Actual salary offer may vary based on (but not limited to) work experience, education and/or training, critical skills, and/or business considerations. Highly competitive equity grants are included in the majority of full time offers; and are considered part of Anduril's total compensation package. Additionally, Anduril offers top-tier benefits for full-time employees, including: \u00a0 \n Benefits \n At Anduril, we invest in our people. Our comprehensive, competitive benefits package (available at little to no cost to employees) ensures you\u2019re supported in health, recovery, and whatever comes next.\u00a0 For more information, Explore Our Benefits . \n Protecting Yourself from Recruitment Scams \n Anduril is committed to maintaining the integrity of our Talent acquisition process and the security of our candidates. We've observed a rise in sophisticated phishing and fraudulent schemes where individuals impersonate Anduril representatives, luring job seekers with false interviews or job offers. These scammers often attempt to extract payment or sensitive personal information.\n To ensure your safety and help you navigate your job search with confidence, please keep the following critical points in mind:\n No Financial Requests:\u00a0 Anduril will never solicit payment or demand personal financial details (such as banking information, credit card numbers, or social security numbers) at any stage of our hiring process. Our legitimate recruitment is entirely free for candidates.\n Please always verify communications: \n Direct from Anduril: If you receive an email from one of our recruiters, it will only come from an @anduril.com address.\n Some candidates may be contacted by our virtual recruiter andi@recruiting.anduril.com .\u00a0\n Via Agency Partner: If contacted by a recruiting agency for an Anduril role, their email will clearly identify their agency. If you suspect any suspicious activity, please verify the agency's authenticity by reaching out to contact@anduril.com .\u00a0\n Exercise Caution with Unsolicited Outreach: \u00a0If you receive any communication that appears suspicious, contains grammatical errors, or makes unusual requests, do not engage. Always confirm the sender's email domain is @anduril.com before providing any personal information or clicking on links.\n What to Do If You Suspect Fraud: \u00a0Should you encounter any questionable or fraudulent outreach claiming to be from Anduril, please report it immediately to\u00a0 contact@anduril.com . Your proactive caution is invaluable in protecting your personal information and upholding the security and trustworthiness of our recruitment efforts.\n Data Privacy \n To view Anduril's candidate data privacy policy, please visit https://anduril.com/applicant-privacy-notice/ . \u00a0 \n By submitting your application, you consent to Anduril Industries using a third-party service provider to conduct pre-employment risk, integrity, and due diligence screening and assessing potential risks as part of your application process. This third-party service provider provides risk-intelligence services that may include analysis of sanctions and watchlists, adverse media, public-record information, and other lawful open-source or commercial data sources. This third-party service provider does not act as a consumer reporting agency. Use of this provider helps to ensure compliance with applicable laws and protect technology, intellectual property, and organizational security. \n Explore what\u2019s next at Anduril .\n Apply for this role",
+   "salary": "USD 183,000\u2013243,000 (US Salary Range)",
+   "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5329466007?gh_jid=5329466007",
+   "company_meta": {
+    "investors": "Andreessen Horowitz (a16z)",
+    "stage": "Series H",
+    "funding_stage": "Growth",
+    "size": "1K-5K",
+    "industry": "American Dynamism, CLF, Enterprise"
+   },
+   "sources": [
+    "a16z Jobs"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 36.6,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (Costa Mesa, California, United States), JD silent on visa"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "28f4be03f745703e"
+  },
+  {
+   "source": "a16z Jobs",
+   "title": "Senior Strategic Supply Chain, Business Operations",
+   "company": "Anduril",
+   "url": "https://jobs.a16z.com/jobs/anduril-industries/5329465007--senior-strategic-supply-chain-business-operations",
+   "location": "Costa Mesa, California, United States",
+   "remote": false,
+   "posted_at": "2026-12-16T23:17:54+00:00",
+   "description": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century\u2019s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril\u2019s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years.\n ABOUT THE TEAM \n Anduril Industries is seeking an exceptional individual for an opportunity within our Production Strategy & Operations team. This position offers a unique chance to move from advising on strategy to owning and executing it inside a high-growth, mission-driven company. You will be joining the new home for Special Projects in one of Anduril\u2019s largest, most critical functions. Production at Anduril is responsible for the end-to-end processes of procuring, manufacturing, and delivering hardware to our customers. Our team is dedicated to staffing heavy-hitters against the highest-priority problems in the organization to help deliver hardware On-time, with Quality, at Cost.\n WHAT YOU'LL DO \n You will lead some of the most consequential strategic work at the company \u2014 building the analytical foundation and forward-looking strategy that de-risks our supply chain as we scale production across a growing portfolio of products. You will partner directly with executives across Supply Chain, Manufacturing, Finance, Engineering, and Program Management to translate ambiguous, high-stakes problems into structured analyses and executable strategies.\n Sharpen Our View of Demand: Build models, frameworks, and processes provide a clear, defensible picture of future demand across products and programs. Pressure-test assumptions, quantify uncertainty, and translate demand signals into actionable inputs for procurement, manufacturing, and capacity planning.\n Quantify and De-risk Commodity Exposure: Develop a deep, first-principles understanding of commodities, sub-tier suppliers, and geopolitical dynamics that drive risk in our supply chain. Build analytics to size exposure, monitor leading indicators, and inform investment decisions on inventory, dual-sourcing, vertical integration, and long-term agreements.\n Build the Strategy, Then Drive It: Synthesize analyses into a coherent production strategy and bring it to life through executive recommendations. Own work end-to-end \u2014 from problem definition, to quantitative modeling, to exec-ready synthesis, to cross-functional implementation.\n Collaborate with Executives: Structure and lead working sessions with senior leaders to frame decisions and drive alignment on trade-offs that materially shape the cost, schedule, and resilience of our production base. Translate complex findings into crisp narratives enabling rapid decision-making.\n Go Deep in Data and Systems: Master our ERP, MRP, and supply chain data. Build scrappy analyses on short timelines and develop tooling / dashboards that let functional teams continuously measure and act on critical metrics.\n REQUIRED QUALIFICATIONS \n You have 8+ years of experience in management consulting, investment banking, internal operations, a business analyst role, or some other experience where you just had to figure out how to get stuff done.\n Must be a U.S. Person due to required access to U.S. export controlled information or facilities.\n PREFERRED QUALIFICATIONS \n You are self-driven and relentlessly proactive. You don\u2019t need someone to tell you to \u201cmove\u201d. You just move. We\u2019d rather have to tell you to slow down than to speed up.\n You don\u2019t wait on others to solve problems. You proactively step into the gap to offer solutions yourself.\n You don\u2019t have to be told what to do or how to do it - you\u2019re the first one to bring forward solutions and ideas, and then receptively take feedback on them and iterate with the team. You enjoy the idea of seeing your team as \u201cguardrails\u201d to keep you on track, but not the engine pushing you forward. You are that engine!\n You have an appetite to build clear frameworks to structure problems. Hardware startups are messy - bringing clarity and structured-thinking to the table is a huge asset.\n You lean into acknowledging your weaknesses and take the idea of feedback and growth seriously.\n You get energy from being a thought partner for others and it excites you to spend time translating operational problems into data problems, and to then going and executing on them.\n You enjoy working at a place where no one minds if you leave early one day to go to an appointment or run an errand, but you also don\u2019t mind responding to Slacks in the evening while you\u2019re watching Netflix.\n You have an appetite to build clear frameworks to structure problems.\n You have strong analytical aptitude. You intuitively think about problems in terms of numbers and data-models, and you are able to quickly execute analyses in Excel or other tools.\n You are comfortable communicating broadly and having a lot of eyes on your work. This role can at-times require comms to large groups and senior leadership. This should excite you!\n US Salary Range $147,000 \u2014 $196,000 USD The salary range for this role is an estimate based on a wide range of compensation factors, inclusive of base salary only. Actual salary offer may vary based on (but not limited to) work experience, education and/or training, critical skills, and/or business considerations. Highly competitive equity grants are included in the majority of full time offers; and are considered part of Anduril's total compensation package. Additionally, Anduril offers top-tier benefits for full-time employees, including: \u00a0 \n Benefits \n At Anduril, we invest in our people. Our comprehensive, competitive benefits package (available at little to no cost to employees) ensures you\u2019re supported in health, recovery, and whatever comes next.\u00a0 For more information, Explore Our Benefits . \n Protecting Yourself from Recruitment Scams \n Anduril is committed to maintaining the integrity of our Talent acquisition process and the security of our candidates. We've observed a rise in sophisticated phishing and fraudulent schemes where individuals impersonate Anduril representatives, luring job seekers with false interviews or job offers. These scammers often attempt to extract payment or sensitive personal information.\n To ensure your safety and help you navigate your job search with confidence, please keep the following critical points in mind:\n No Financial Requests:\u00a0 Anduril will never solicit payment or demand personal financial details (such as banking information, credit card numbers, or social security numbers) at any stage of our hiring process. Our legitimate recruitment is entirely free for candidates.\n Please always verify communications: \n Direct from Anduril: If you receive an email from one of our recruiters, it will only come from an @anduril.com address.\n Some candidates may be contacted by our virtual recruiter andi@recruiting.anduril.com .\u00a0\n Via Agency Partner: If contacted by a recruiting agency for an Anduril role, their email will clearly identify their agency. If you suspect any suspicious activity, please verify the agency's authenticity by reaching out to contact@anduril.com .\u00a0\n Exercise Caution with Unsolicited Outreach: \u00a0If you receive any communication that appears suspicious, contains grammatical errors, or makes unusual requests, do not engage. Always confirm the sender's email domain is @anduril.com before providing any personal information or clicking on links.\n What to Do If You Suspect Fraud: \u00a0Should you encounter any questionable or fraudulent outreach claiming to be from Anduril, please report it immediately to\u00a0 contact@anduril.com . Your proactive caution is invaluable in protecting your personal information and upholding the security and trustworthiness of our recruitment efforts.\n Data Privacy \n To view Anduril's candidate data privacy policy, please visit https://anduril.com/applicant-privacy-notice/ . \u00a0 \n By submitting your application, you consent to Anduril Industries using a third-party service provider to conduct pre-employment risk, integrity, and due diligence screening and assessing potential risks as part of your application process. This third-party service provider provides risk-intelligence services that may include analysis of sanctions and watchlists, adverse media, public-record information, and other lawful open-source or commercial data sources. This third-party service provider does not act as a consumer reporting agency. Use of this provider helps to ensure compliance with applicable laws and protect technology, intellectual property, and organizational security. \n Explore what\u2019s next at Anduril .\n Apply for this role",
+   "salary": "USD 147,000\u2013196,000 (US Salary Range)",
+   "apply_url": "https://boards.greenhouse.io/andurilindustries/jobs/5329465007?gh_jid=5329465007",
+   "company_meta": {
+    "investors": "Andreessen Horowitz (a16z)",
+    "stage": "Series H",
+    "funding_stage": "Growth",
+    "size": "1K-5K",
+    "industry": "American Dynamism, CLF, Enterprise"
+   },
+   "sources": [
+    "a16z Jobs"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 36.6,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (Costa Mesa, California, United States), JD silent on visa"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "6050143fa36460b7"
+  },
+  {
+   "source": "a16z Jobs",
+   "title": "Business Operations",
+   "company": "ModernFi",
+   "url": "https://jobs.a16z.com/jobs/modernfi/32529d10-d028-4d5b-b700-a0ffe3049881--business-operations",
+   "location": "New York / New York, New York, United States",
+   "remote": false,
+   "posted_at": "2026-12-16T19:42:52.388000+00:00",
+   "description": "The Opportunity \n ModernFi is seeking a founding member of our Business Operations team to own and build upon the systems and processes that run our deposit network. You will both operate and continuously improve the tools our team and partner institutions rely on every day, and your work will directly shape how ModernFi scales through a period of rapid growth.\n In this role, you will sit at the center of a network that serves more than 1,100 financial institutions. You will own our core operating processes, responsible for allocating billions of dollars across the network each day, and will be charged with improving the proprietary systems that make it possible. You will work cross-functionally with Product, Institution Success, and Forward Deployed Engineering to keep the platform running smoothly and making it more efficient and resilient as it grows.\n You will build and optimize core financial infrastructure from the ground up, with real ownership from day one at a high growth company. This is an operator role with high autonomy, high output, and designed for someone who executes with precision. We are hiring across seniority levels, and your level will be determined during the interview process.\n Responsibilities \n Manage daily deposit network operations to ensure seamless execution and platform reliability\n Help design and build internal platforms and automation (using AI tools and partnering with Product & Engineering) to streamline processes and deliver an improved experience for clients and teammates\n Take ownership of the internal systems and processes that run our deposit network, helping set the roadmap for how they evolve as the network scales\n Oversee daily money movement and ensure timely, accurate settlement of transactions, reconciling activity and resolving discrepancies as needed\n Act as the first line of response for operational issues, exceptions, or failed transactions, working cross-functionally with others to ensure timely resolution\n Become a subject matter expert across the operational surface area of the firm in order to accelerate both our clients and teammates\n Operate with urgency, integrity, and attention to detail. Every decision you make should reflect our role as systemically-important infrastructure\n About You \n Excellent written and verbal communication skills; ability to collaborate effectively with cross-functional teams\n Desire for impact: you have a proactive, ownership-driven mindset, and a hunger to improve systems and outcomes\n A strong analytical toolkit: you are fluent with data and comfortable building your own analyses to answer hard questions\n A builder's mindset: you look to leverage technology and implement processes to simplify your work, and you reach for AI tools or SQL over repeating manual steps\n Proven ability to manage time-sensitive processes and thrive under pressure\n Experience with Python, SQL, or building with LLMs and agents is a plus but not required\n Familiarity with finance and accounting is a plus but not required\n About Us \n The caliber and character of the ModernFi team set us apart.\n We value competence and drive over experience and seek compassionate people with diverse backgrounds. We appreciate technical ability, dedication, and humble confidence. Above all, we value respect \u2013 respect for our colleagues, clients, partners, and ourselves.\n Our team pushes each other to be better every day, supports each other when challenges arise, and grows together on this journey. Because we are a close-knit team, we are selective and considerate with every hire.\n The people at ModernFi could be doing anything in the world, yet they choose to be here.\n Benefits \n We offer a generous salary, unlimited PTO, and premium health, dental, and vision insurance. As an early hire, you will have access to significant equity at a critical stage of the company\u2019s growth.\n The Process \n If you\u2019d like to learn more, please email us at careers@modernfi.com. During the recruitment process, you\u2019ll meet the Product and Engineering team and leaders.\n We are excited to get to know you, learn about what motivates you, and ensure that we can accelerate your personal and professional growth.\n Salary Range: $140,000 - $200,000 + Equity\n Explore what\u2019s next at ModernFi .\n Apply for this role",
+   "salary": "",
+   "apply_url": "https://jobs.ashbyhq.com/modernfi/32529d10-d028-4d5b-b700-a0ffe3049881/application",
+   "company_meta": {
+    "investors": "Andreessen Horowitz (a16z)",
+    "stage": "Series B",
+    "funding_stage": "Venture",
+    "size": "51-200",
+    "industry": "Fintech",
+    "department": "Strategy & Operations",
+    "workplace": "OnSite",
+    "employment_type": "FullTime"
+   },
+   "sources": [
+    "a16z Jobs"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 36.6,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (New York / New York, New York, United St), JD silent on visa"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "b67006a939f288e7"
+  },
+  {
+   "source": "Startup Gallery",
+   "title": "BizOps (Apollo Unit)",
+   "company": "Hera",
+   "url": "https://jobs.ashbyhq.com/hellohera/c56bf9b0-0f8a-4b36-a911-51a9511c164d",
+   "location": "New York, New York",
+   "remote": false,
+   "posted_at": "2026-12-16T00:00:00+00:00",
+   "description": "The gap no one has filled\n Every complex system in America has a profession whose job it is to be your trusted guide. You have a lawyer for legal. An accountant for taxes. A financial advisor for your money. Healthcare, a trillion-dollar industry that's arguably the most complex and touches every single family, leaves us on our own.\n 99% of care happens when someone steps outside the four walls of a doctor's office. Hera is creating a new profession in healthcare to fill that gap: the Hero, a dedicated senior care expert for your family. Our Heroes educate, coordinate, and advocate for the most vulnerable population in the healthcare system. We\u2019re covered by insurance, so we can serve every family in America.\n Building the most trusted interface of healthcare\n We are in the business of trust.\n We're designing for the most emotionally charged moments of our customers' lives; the bar isn't just delight, it's trust. Hera's brand promise is simple: care worthy of our parents. This promise is our moat.\n It's what physicians refer to, families buy, what Heroes deliver, and what the product must unlock and enforce at every touchpoint.\n Our product challenge\n The bottleneck isn't demand, it's supply. There aren't enough experts to serve every family who needs us. To scale to all of America, we have to unbundle expertise from the human so that anyone who can foster human connection can become a Hero. \n The problem is that this expertise is tribal knowledge. One social worker knows how to expedite Medicaid in New York, another knows which home-visiting PT families actually love. It's trapped in people's heads. \n To solve this, our platform captures every interaction and turns it into compounding intelligence that makes every user smarter. Think Waymo: expert humans do the driving today, and every mile they log trains the system so that tomorrow, anyone \u2014 even with zero healthcare background \u2014 can perform like a 20-year veteran. The hard part is building a system that knows what to trust, what's gone stale, what's local versus universal, and how to surface the right insight at the right moment. Get it right and you've scaled healthcare expertise beyond the lucky few who know the right person.\n We wrote more on why and how we are building this technology here. \n Our founding team\n We've raised $34M from Accel and Bain Capital Ventures and 10x'd revenue over the last 6 months organically through close partnerships with Weill Cornell, NYU Langone, UCSF, USC, and Mount Sinai. Chief of Geriatrics at Weill Cornell and Director of Geriatrics at NYU Langone have joined us as clinical advisors. CFO of Mount Sinai has invested in us. \nThe customer feedback is the most positive our team has seen in our careers. Along the way, we threw an art show for an 88 year old artist that went viral and a talent show where every act is over 65.\nYou\u2019ll build Hera alongside co-founders Jenny , Myles & Connie and a team from Palantir and Headway. We are in person in NYC. Read our story and watch our launch video here .\n Join our Apollo Unit to do hard things with us \n We are looking for an ambitious and relentless generalist problem solver to join us on this mission. At other companies this role is often called Business Operations and Strategy. We call it the Apollo Unit: surgical execution, relentless truth seeking, and obsession with greatness. You will go where Hera needs you the most, often into unknown terrains, and figure things out. Build the Hero growth engine. Launch new markets. Design systems to uphold quality. Build technology that feels human when humans are getting displaced by technology.\n When you solve a hard problem, you will know that you\u2019ve empowered some of the most selfless members of our society to tangibly impact the lives of some of those most in need. You will also be rewarded with harder problems. Our promise is we will stretch your limits, and trust you to own unreasonably substantial outcomes.\nWhat we value\n Worthy of our parents: We don\u2019t leave the 20% behind, because that applies to someone\u2019s mother. Quality isn\u2019t a constraint we tolerate on the path to growth. Quality is the strategy. \n Collaboration must be an accelerant. Not everything will be collaborated on and that's fine. We assume good intent always and push the ball forward. \n Celebrate human. Humans are at the heart of everything we do: every product decision, every Hero we choose to hire, every person we bring onto the team. For us, empathy is fuel to move with urgency because we know every single day matters for those we serve. We look for missionaries not mercenaries.\n Enjoy the uphill. Wrestling problems this hard, in an industry this broken, is a privilege most people never get. We\u2019re excited for the summit but the joy is in the climb: figuring out how to take down the beast, one foot in front of the other. If the hard part isn't what's pulling you, this might be the wrong climb.\n Attack. Nothing is created in this world without an extraordinary amount of effort. In order to will the change we want to see in the world, we attack problems and play offense. We\u2019re here to win to ensure our customers get the world they deserve.\n If this excites you and these values speak to you, let\u2019s talk: connie@hellohera.com .",
+   "salary": "$100K - $200K",
+   "apply_url": "https://jobs.ashbyhq.com/hellohera/c56bf9b0-0f8a-4b36-a911-51a9511c164d/application",
+   "company_meta": {
+    "funding": "$27M",
+    "industry": "Healthcare",
+    "founded": "2024",
+    "website": "https://hellohera.com/",
+    "tagline": "Building healthcare's most trusted interface.",
+    "gallery_url": "https://startups.gallery/companies/hera",
+    "department": "Founding Team",
+    "employment_type": "FullTime",
+    "workplace": "OnSite",
+    "ats": "ashby"
+   },
+   "sources": [
+    "Startup Gallery"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 36.0,
+   "reasons": [
+    "pay $100K - $200K",
+    "abroad, visa unknown",
+    "abroad (New York, New York), JD silent on visa"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "2801fec189bd5243"
+  },
+  {
+   "source": "Startup Gallery",
+   "title": "GTM AI Systems, Revenue Ops",
+   "company": "TRM Labs",
+   "url": "https://jobs.ashbyhq.com/trm-labs/0cf4cfdf-d2c8-4f28-afb0-9ce21547a4f9",
+   "location": "S\u00e3o Paulo, Brazil, South America, Buenos Aires, Argentina",
+   "remote": true,
+   "posted_at": "2026-12-16T00:00:00+00:00",
+   "description": "Build a Safer World.\n TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure.\n You will join GTM Revenue Operations as an AI systems builder. You build the agents, tools and integrations that our Sales, Customer Success, Marketing and Partnerships teams use every day, so they spend their time with customers. This is an AI engineer who understands revenue operations, not an admin who uses AI on the side.\n The impact you'll have here: \n Ship AI agents and MCP tools (Claude, n8n, Python or TypeScript, SQL) that GTM teams use inside Domus and Slack, each with measured accuracy and hours saved.\n Build product integrations, proactive pipeline, the RFP engine and lead routing with GTM users, from idea to production.\n Build the checks and collectors that keep GTM tools and connections tracked and safe.\n Keep data in sync across Salesforce, ChurnZero, HubSpot and BigQuery, with monitoring that catches breaks before users notice.\n Test every agent against known-good answers, and fix what scores badly. Wrong output is worse than no output.\n What we're looking for: \n You have built and shipped at least one AI agent, AI-powered tool or automation that other people use, and you can show it and explain how you checked the output.\n You use AI coding tools every day to write and debug Python or TypeScript.\n You write solid SQL, and you are comfortable with APIs, Git and pull requests.\n You turn a clear problem into a shipped result, and you ask for help early.\n You write clearly, and you explain tradeoffs to non-technical teammates.\n Nice to have: Salesforce, Terraform or Kubernetes, evals and guardrails for LLM output, Portuguese fluency.\n About the Team: \n Small team, built for speed: a mix of experienced builders and people early in their careers. You work with an experienced partner on scoped projects from day one.\n Distributed and async. We work across the United States and Latin America with updates in Slack and written documentation, plus weekly check-ins on priorities.\n We ship real things for real users, and we measure the result. Every agent has a baseline and a number.\n You will fit well if you like building, learning fast, and showing your work early.\n Operating rhythms: \n Time zones: Expect at least 4 hours overlap with US PT business hours.\n Learn about TRM Speed in this position: \n Within 30 days, you ship your first fix or feature through a full pull request, and you list the top 5 requests from our users.\n By day 60, your first project is live with a few users and an accuracy check against known-good answers.\n By day 90, your first project is in production for the full team with accuracy and hours saved reported, and a second project is in build.\n Application Instructions \n If you\u2019re interested in joining TRM, we encourage you to apply directly. Every application is reviewed by our Talent team.\n Before applying, review the job description carefully and highlight the experience and impact that best demonstrate the required qualifications. Please also provide thoughtful and accurate answers to the application questions, as these will be used to evaluate your skills and qualifications for the role.\n If you send your resume directly to someone at TRM, we can\u2019t guarantee it will reach the appropriate hiring team. Applying directly is the best way to ensure your application will be considered.\n Interviewing with TRM \n Our process is designed to understand how you think, solve problems, and deliver impact, while allowing you to evaluate TRM. Most interview processes include a case study, an AI skills assessment, and a Leadership Principles interview.\n Recruiter Intro: Qualifications, motivations, and alignment with the role.\n Hiring Manager: Deep dive into your relevant experience, skills, and impact.\n First Round: 1\u20132 interviews focused on the skills most critical to the role.\n Final Round: Hands-on case study. This is usually a panel-style session where we go deeper into your craft, problem-solving, and alignment with TRM.\n References: Former colleagues who can provide insight into your work and impact.\n Offer: Congrats! Your recruiter will present the offer and compensation details.\n Welcome to TRM: We're excited to build a safer world with you!\n Your recruiter will share your specific interview plan and preparation guidance along the way.\n AI Fluency at TRM \n AI fluency is a baseline expectation at TRM.\n We believe AI meaningfully changes how top performers operate. We expect every team member to use AI to accelerate and reimagine their craft, not just automate surface tasks.\n At TRM, AI fluency means you are among the top 10 percent of operators in your function in how you apply AI to:\n Accelerate repeatable workflows\n Structure and solve problems\n Improve output quality\n Increase speed and leverage\n You will be evaluated on applied AI fluency during the interview process.\n Life at TRM \n We are building a safer world. That promise shows up in how we work every day.\n TRM moves FAST. We are a high-velocity, high-ownership team that expects clarity, follow-through, and impact. People who thrive here are energized by hard problems, experimentation, and continuous feedback. If something takes months elsewhere, it will ship here in days.\n Our work sits at the intersection of AI, national security, and fighting crime. The problems are complex, the stakes are real, and the environment evolves quickly. The pace and intensity of the work reflect the importance of the mission. As a result, the way we operate requires a high level of ownership, adaptability, collaboration, and creative problem-solving.\n At TRM, you should expect:\n Priorities and targets to change quickly\n Operating with a high degree of ambiguity\n A high level of personal ownership and accountability\n Close collaboration across teams and functions\n Frequent, high-touch communication\n Creative problem-solving and out-of-the-box thinking\n A pace that rewards urgency, adaptability, and outcomes\n This environment is energizing for people who enjoy building, solving hard problems, and making progress in situations that are not always fully defined. It also requires thriving in ambiguity, adjusting course as new information emerges, and maintaining focus and positivity in a fast-moving and intense environment.\n We also recognize that this style of operating is not for everyone. If you are primarily optimizing for predictability or a consistently balanced workload, we encourage you to use the interview process to pressure-test whether this environment is truly the right fit. We want teammates who thrive here, not just survive here.\n If you are excited by meaningful problems, motivated by ambitious goals, and energized by working alongside mission-driven colleagues, there is a good chance you will find TRM to be an exceptional place to grow and contribute. \n Leadership Principles \n We hire and grow against three leadership principles. They\u2019re the standards for how we operate, treat each other, and make decisions.\n Impact-Oriented Trailblazer: We put customers first and move with speed, focus, and adaptability. We treat every plan like an experiment \u2013 test, ship, measure, and iterate quickly.\n Master Craftsperson: We care deeply about our craft. We balance speed with high standards, own outcomes end\u2011to\u2011end, and invest in getting better everyday.\n Inspiring Colleague: We add clarity and energy, not noise. We bring humility, candor, and a one\u2011team mindset \u2014 giving and receiving feedback to make the team stronger.\n Join our Mission \n At TRM, we care deeply about our craft. We are looking for individuals who want their work to matter, who experiment with speed and rigor, and who take pride in building a safer world for billions of people. If you\u2019re excited by TRM\u2019s mission but don\u2019t check every box, we encourage you to apply \u2014 we hire for slope, judgment, and the will to learn fast.\n TRM is a Series C company with $220M in total funding, backed by Goldman Sachs, Bessemer, Y Combinator, Thoma Bravo, and others. Headquartered in San Francisco, TRM operates as a distributed-first company with hubs in Los Angeles, San Francisco, New York, Washington D.C., London, and Singapore. \n Privacy Policy and Additional Information \n By submitting your application, you agree to allow TRM Labs to process your personal information in accordance with our Privacy Policy .\n We collect the information you provide (such as your resume, work history, and contact details) solely for the purpose of evaluating your candidacy for current and future roles at TRM.\n Because our hiring cycles for certain positions may span 24 to 36 months, we retain your personal information for up to 36 months from the date of your application. After that period, your data is deleted unless a different retention period is required or permitted by law.\n If you are located in the European Economic Area, the United Kingdom, or another jurisdiction with applicable data protection laws, you have the right to access, correct, or request deletion of your personal data at any time before that period ends. To exercise any of these rights, contact us at privacy@trmlabs.com .\n To notify TRM Labs that you believe this job posting is non-compliant, please submit a report through this form . No response will be provided to inquiries unrelated to job posting compliance.\n The use of AI tools of any kind (including but not limited to notetakers, interview assistants, and real-time coaching tools such as Otter.ai, Fireflies, Fathom, Cluey, or similar) during TRM interviews is not permitted without prior approval from TRM. TRM uses its own internal tools for note-taking to ensure a consistent and confidential experience for all candidates. \n We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this form .\n Recruitment agencies \n TRM Labs does not accept unsolicited agency resumes. Please do not forward resumes to TRM employees. TRM Labs is not responsible for any fees related to unsolicited resumes and will not pay fees to any third-party agency or company without a signed agreement.",
+   "salary": "",
+   "apply_url": "https://jobs.ashbyhq.com/trm-labs/0cf4cfdf-d2c8-4f28-afb0-9ce21547a4f9/application",
+   "company_meta": {
+    "funding": "$70M",
+    "industry": "Web3",
+    "founded": "2018",
+    "website": "https://www.trmlabs.com/",
+    "tagline": "Helping companies manage financial crime risk.",
+    "gallery_url": "https://startups.gallery/companies/trm-labs",
+    "department": "GTM",
+    "employment_type": "FullTime",
+    "workplace": "Remote",
+    "ats": "ashby"
+   },
+   "sources": [
+    "Startup Gallery"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 35.4,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (S\u00e3o Paulo, Brazil, South America, Buenos), JD silent on visa"
+   ],
+   "family": "AI Ops",
+   "extra_links": {},
+   "key": "040b3cdef696820d"
+  },
+  {
+   "source": "a16z Jobs",
+   "title": "Strategy and Operations Manager | Healthcare",
+   "company": "EliseAI",
+   "url": "https://jobs.a16z.com/jobs/eliseai/39653b5a-226b-4cb3-93db-7791d965ecee--strategy-and-operations-manager-healthcare",
+   "location": "New York City / New York, NY, United States",
+   "remote": false,
+   "posted_at": "2026-12-17T00:06:11.793000+00:00",
+   "description": "About EliseAI \n At EliseAI, we're improving the industries that matter most: housing and healthcare. Everyone needs a place to live and access to quality healthcare, yet both are often harder to secure than they should be. \nBy integrating AI agents deeply into existing workflows, we make them more efficient, reduce costs, and improve the experience for everyone.\n Housing : We simplify how renters tour apartments, sign leases, submit maintenance requests, and stay connected with their property team\u2014bringing everything they need for their home into one place.\n Healthcare : We make it easy to schedule appointments, complete intake forms, and we help patients communicate with providers, so everyone can focus on health instead of paperwork.\n With EliseAI, organizations reduce manual work, improve accessibility, and deliver a seamless experience across essential services. We recently raised a $350 million funding round at a $4 billion valuation led by Andreessen Horowitz (a16z) and Bessemer Venture Partners to accelerate this mission.\nLearn more about our Engineering, Product, and Research teams and how we build at EliseAI here .\n About The Role \n We are looking for a Strategy and Operations Manager to join our new healthcare division. In this critical role, you will drive the launch and scaling of our healthcare products, and will lead both strategic decision-making and operational execution. You will also focus on enhancing our growth trajectory and operational efficiency with a small team, ensuring agility and effectiveness.\n Key Responsibilities \n Develop and execute strategic plans for the healthcare division, with a focus on scalability and operational excellence\n Work closely with engineering and sales teams to enhance product offerings, ensuring they deliver maximum value to clients and address market needs effectively. Experience in product management is a plus\n Collect ideas from clients and other sources to develop a framework to help understand whether they will help us achieve short term and long term goals\n Provide guidance on testing protocols and frameworks, assisting teams in understanding and addressing technical questions to ensure robust, efficient, and compliant product testing processes\n Work across operational post-sales function including implementation and client services to help build processes to sustain growth\n Attract top-tier talent to join our driven team\n Move at rocket speed, build something massive. \n We\u2019re scaling fast, solving real client problems with precision and ambition. Here, you own your impact; full autonomy, no micromanagement, no fluff.\n We hire the best, expect the best, and give you the masterclass of your career. It\u2019s hard, it\u2019s intense, and it\u2019s the most rewarding work you\u2019ll ever do. If you\u2019re hungry, driven, and ready to build something massive, climb aboard.\n Requirements \n 5\u20136 years of experience in management consulting, banking, as a founder, or in an operational/generalist role at an early-stage startup\n Excellent communication, presentation, and interpersonal skills, with the ability to influence and engage stakeholders at all levels\n Willingness to take on a variety of roles\n Ability to prioritize effectively and get things done in an unstructured and ambiguous environment\n Ability to take ownership and accountability\n Willingness to work in person at our office 5 days a week\n Why Join \n Growth and impact. It\u2019s not often that you can get in on the ground floor of a funded ( unicorn! ) startup that\u2019s scaling. That means that instead of following a playbook, you\u2019ll be writing it. Every single day you will be challenged to identify how we can scale and execute on it. You\u2019ll learn what works when you succeed and what doesn\u2019t when you fail. Either way, the rest of the team will be here to support you.\n Benefits \n In addition to the growth and impact you\u2019ll have at EliseAI, we offer competitive salaries along with the following benefits:\n Equity in the company\n Medical, Dental and Vision premiums covered at 100%\n Fully paid parental leave\n Commuter benefits\n 401k benefits\n Fitness & home services stipend to cover part of your expenses so you can focus on what matters\n A collaborative in-office environment with an open floor plan, fully stocked kitchen, and all meals covered in the office\n Unlimited vacation and paid holidays\n We'll cover relocation packages and make the move exciting, not painful!\n Job Compensation Range \n The salary range for this role is $150,000 - $230,000. EliseAI offers a competitive total rewards package which includes base salary, equity, and a comprehensive benefits & perks package. Exact compensation is determined based on a number of factors including experience, skill level, location and qualifications which are assessed during the interview process. Additional details about total compensation and benefits will be provided by our Recruiting Team during the hiring process.\n EliseAI provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any kind without regard to race, color, religion, age, sex, national origin, disability status, genetic information, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by applicable federal, state, or local law.\nEmployment with EliseAI is on an \u201cat-will\u201d basis, meaning that either the employee or the company may terminate the employment relationship at any time, with or without cause or notice, subject to applicable law.\nPursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records. We will also consider qualified applicants in accordance with the Austin Fair Chance Hiring Ordinance.\nIf you need assistance or a reasonable accommodation during the application or recruiting process due to a disability, please contact us at interview.accommodations@meetelise.com .\n Explore what\u2019s next at EliseAI .\n Apply for this role",
+   "salary": "",
+   "apply_url": "https://jobs.ashbyhq.com/EliseAI/39653b5a-226b-4cb3-93db-7791d965ecee/application",
+   "company_meta": {
+    "investors": "Andreessen Horowitz (a16z)",
+    "stage": "Series F",
+    "funding_stage": "Growth",
+    "size": "201-500",
+    "department": "Strategy and Operations",
+    "workplace": "OnSite",
+    "employment_type": "FullTime"
+   },
+   "sources": [
+    "a16z Jobs"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 33.8,
+   "reasons": [
+    "manager-level title",
+    "abroad, visa unknown",
+    "abroad (New York City / New York, NY, United Sta), JD silent on visa"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "fd97f4d39fafeb01"
+  }
+ ],
+ "rejects": {
+  "wrong_role": [
+   "Pax Inn - Business Head - Ecommerce @ Hoi",
+   "Business Development Manager @ PeopleX Ventures",
+   "Business Development Manager - Telecom/Telco - Martech/CX Solutions @ Infinium Associates",
+   "Senior Manager/Deputy General Manager - HR Business Partner @ Embark Pace",
+   "Head - Research & Development - BFSI @ Youth4 Talent Solutions",
+   "Head - Engineering - IIT/NIT/BITS @ Youth4 Talent Solutions",
+   "Cluster Head/Regional Head - Wealth Management - NBFC/Broking @ Talengage",
+   "Business Financial Controller - NBFC - CA @ GAP UP Consultants",
+   "Engineering Head - HFT @ Youth4 Talent Solutions",
+   "Brand Head - Bank @ Dimensions HRD Consultants",
+   "Lead/Head - Sales - Wealth @ Talengage",
+   "Procurement Category Manager - Workspace Design & Construction @ Mirus Opportunities",
+   "Deputy Chief Marketing Officer - Category & Product Strategy - FMCG @ ABC Consultants",
+   "Head - Sales - Wealth Management - NBFC @ Talengage",
+   "Head - Stocks Training @ Youth4 Talent Solutions",
+   "Head - Risk & Compliance @ Youth4 Talent Solutions",
+   "Head - Account Delivery @ JOBNOC",
+   "Head - Manufacturing HR @ ABC Consultants",
+   "Head - Technology Product - WealthTech @ Talengage",
+   "Head - Finance Operations - Manufacturing @ Talent Pursuits",
+   "Head - Consumer Insights/Market Research @ Zealant Consulting Group",
+   "Head - Broking/Equity/PCG @ Talengage",
+   "Head - Quantity Surveying & Contracts @ TalentMine",
+   "Head - People & Culture - Steel Manufacturing @ United HR Solutions",
+   "Head - General Trade Sales - FMCG @ Bridge Associates",
+   "Head - Sourcing & Procurement - Apparel/Technical Textiles @ Good People Consulting",
+   "Regional/Cluster Head - Wealth - NBFC @ Talengage",
+   "Cluster/Regional Head - Wealth Management - NBFC @ Talengage",
+   "Assistant General Manager/Deputy General Manager/General Manager - Technical Advisory Services - Real Estate @ Kanhelp Solutions",
+   "TeamLease EdTech - Assistant General Manager - Sales @ Teamlease Digital",
+   "DRAIPL - Manager/Assistant General Manager - Business Development - IIM/MDI/ISB @ Dineshchandra R. Agrawal Infracon",
+   "General Manager - Design @ Client of Mascon",
+   "General Manager - Legal - Retail @ Uberlife Consulting",
+   "General Manager - QEHS - Manufacturing @ Matrix Corporate Management Services",
+   "General Manager - Legal - Fashion/Apparel/Retail - LLB @ Client of RIVR",
+   "General Manager - Human Resources - Corporate HR @ Uberlife Consulting",
+   "Assistant General Manager - Marketing & Business Development - Biotechnology @ Sampoorna Computer People",
+   "Assistant General Manager - Financial Planning & Analysis - Medical Device Manufacturing - CA @ People Connect",
+   "Senior Manager - IT Security Operations @ Virtuous Advisors and Resources Pvt. ltd.",
+   "Manager - Company Secretary @ Rainbow HR Consulting Services",
+   "Manager - Financial Planning & Analysis - FinTech @ Growth360",
+   "Manager/Senior Manager - Indirect Tax - Consulting @ Contactx Resource Management",
+   "Account Manager @ Youth4 Talent Solutions",
+   "Manager - Wealth - NBFC @ Talengage",
+   "Wealth Manager - NBFC @ Talengage",
+   "Manager - Finance - CA @ MNR Solutions",
+   "Manager - Sales - Diagnostics/Medical Devices @ Sampoorna Computer People",
+   "HR Business Partner - Automobile/Manufacturing R&D @ Impeccable HR Consulting",
+   "Senior Business Development Leader - Legal Services @ Avimukta Consultancy",
+   "Retail Consultant - Business Development - IIT/NIT/BITS @ Ladder of Changes",
+   "Lead - HR Business Partner - R&D - Automobile @ Impeccable HR Consulting",
+   "Head - B2B Digital Products & Distribution - BFSI @ Talengage",
+   "Head - Compliance - BFSI @ Youth4 Talent Solutions",
+   "Chief Financial Officer @ Client of Mascon",
+   "Chief Financial Officer - Manufacturing - CA @ Magen David Search Partners",
+   "Chief Financial Officer - SaaS - CA @ Supersourcing",
+   "Chief Financial Officer - Investment Management - CA @ Saaki, Argus & Averil Consulting",
+   "Chief Financial Officer - IT Software & Services/BPO @ ACH Management Consultants",
+   "Senior Investment Analyst - Wealth Management & Financial Advisory - CFA @ Megma Services",
+   "Institutional Sales Role - Family Office - BFSI @ Talent Leads HR Solutions",
+   "Design Lead - Growth & Activation - Fintech @ TGP GROWTH PARTNERS LLP",
+   "HR Manager - HR Generalist - Manufacturing @ Zallery",
+   "Project Manager - Agritech @ Youth4 Talent Solutions",
+   "Manager - Executive Education @ TGP GROWTH PARTNERS LLP",
+   "Senior Investment Manager @ Youth4 Talent Solutions",
+   "Manager - Compensation & Benefits @ Tyche Jobs Executive Search Consultants",
+   "Manager - SAP FICA - Oil & Gas @ AvenuesHR Consulting",
+   "Manager - Talent Acquisition - BPM/BPO @ Leadway Assurance Company",
+   "Senior Product Manager - B2B SaaS @ GetHyr",
+   "Senior Product Manager - IIT/NIT/BITS @ MantriAI",
+   "Technology Manager - Enterprise Platform @ Hy: Tech & Consulting",
+   "Senior Manager - Collections & Recovery @ Pragvo Advisors LLP",
+   "Senior Manager - Branded Solutions - Media @ Pragvo Advisors LLP",
+   "Senior Key Account Manager - Consulting @ Avimukta Consultancy",
+   "Meragi - Senior Manager - Venue Partnerships @ Meragi Events",
+   "Transition Manager - Program Management - Banking & Finance @ Andor Tech",
+   "Logistics Manager - Warehouse & Transport - FMCG/eCommerce @ Maxdata Solutions",
+   "Senior Manager - Talent Acquisition - Consumer Durables @ MNR Solutions",
+   "Enterprise SAP Sales Account Manager @ Laksh Consultants",
+   "Regional Collection Manager - Two Wheeler - Banking & Financial Services @ Impeccable HR Consulting",
+   "Manager - M&A Deal Execution & Integration - Manufacturing/Industrials @ Saaki, Argus & Averil Consulting",
+   "Antier - Presales AI Solution Architect @ Antier Solutions",
+   "SME - PV Quality Reviewer @ Graph AI",
+   "Product Lead @ Rippling",
+   "Lead Product Manager @ Rippling",
+   "Lead Technical Program Manager @ Arintra",
+   "Customer Success Leader @ Shaadi.com",
+   "Product Leader @ Noise",
+   "Head of Product @ Karbon Card",
+   "Product Lead @ Noise",
+   "Head of Product @ Noise",
+   "Product Outcomes Manager, Inpatient Revenue Cycle @ Pinnacle Infotech",
+   "Territory Manager - International Sales @ Shaadi.com",
+   "Vice President / Associate Vice President @ Kinzy",
+   "Admissions Advising Manager @ University of the People",
+   "Senior Business Analysis Analyst @ MSI Services",
+   "Chief Growth Officer (CGO) @ Kinzy",
+   "Team Lead @ Apptad",
+   "Chief Technology Officer @ Wonderful",
+   "Head of Finance @ SleepyCat",
+   "IT Delivery Manager @ Intel",
+   "Project Manager @ Ergobite",
+   "Senior Technical Program Manager @ FleetPanda",
+   "Delivery Manager @ Hexaware Technologies",
+   "Technical Program Manager @ IDFC FIRST Bank",
+   "Lead Program Manager @ Klimb.io",
+   "Principal Product Manager - AI @ HighLevel",
+   "Head of Marketing @ SleepyCat",
+   "VP of Product @ XEBO.ai",
+   "Legal Manager @ S&P Foundation",
+   "Production Head @ DriveX",
+   "Lead Business Analyst @ Digit Insurance",
+   "Sr. Technical Program Manager @ Arintra",
+   "Senior Product Manager @ Locus.sh",
+   "After Sales Operations @ Aspire & Innovative Advertising",
+   "Logistics Manager @ Climitra",
+   "Order Management @ Accenture",
+   "Senior Director - Performance Marketing @ eloelo",
+   "Senior PM @ Locus.sh",
+   "AVP / DVP - Product Manager, Claims Platform @ Liberty General Insurance",
+   "Finance Controller / Head of Finance @ Symbo",
+   "Product Manager @ InMobi",
+   "Senior Product Manager @ Daloopa",
+   "Senior Closing Acquisitions Manager @ Tesco",
+   "Order Management Specialist @ Accenture",
+   "Senior Revenue Operations Manager @ BlueOptima",
+   "Director - Sales @ IDfy",
+   "IT Manager @ InCred Financial Services",
+   "Product Manager @ IDFC FIRST Bank",
+   "Engineering Delivery Lead @ Tredence Inc",
+   "Senior Program Manager @ Coupang",
+   "Director - Sales @ Truglobal",
+   "Program Manager @ AiDASH",
+   "Admin Manager @ Stance Health",
+   "Director of Sales @ Truglobal",
+   "Delivery & Program Lead - Enterprise AI @ Physarum",
+   "Director of Product @ PayU",
+   "Assistant / Operations Manager @ Pharmapoint Group",
+   "Architecture Lead - Cleanroom HVAC @ Wipro",
+   "Record to Report @ Accenture",
+   "Head of Human Resources @ JindalX",
+   "Director - PM @ Tekion",
+   "Associate Director of Product @ PayU",
+   "Project Control Analyst @ Accenture",
+   "Ecommerce Delivery Lead - AVP @ Accenture",
+   "Portfolio Lead @ Entain India",
+   "Senior Pricing Executive @ Think Global Logistics",
+   "Associate Manager - RTR @ Accenture",
+   "Product Manager @ PhonePe",
+   "Workflow Implementation Manager @ Dify",
+   "Delivery Lead Senior Manager - Commercial Banking Op @ Accenture",
+   "Delivery Lead Manager @ Accenture",
+   "AVP RTR Operation Executive @ Accenture",
+   "Product Manager @ UnitedLayer",
+   "Senior Project / Programmer Manager @ LTIMindtree",
+   "Director of Sales @ Truglobal",
+   "Manager - Projects / Project Management @ GreyOrange",
+   "Technical Project Manager @ Solutionara",
+   "Entrepreneur in Residence @ Source.one",
+   "Senior Product Manager @ AppsForBharat",
+   "Head of Client Technology & Strategic Delivery @ Lentra.ai",
+   "Global Alliance Partner Lead @ Innefu",
+   "Clinical Data Management Executive @ Accenture",
+   "Product Manager @ Tekion",
+   "Head of Product @ SYNTHESIS",
+   "Delivery Manager @ Axi",
+   "Product Manager - AI @ Tekion",
+   "Director - Enterprise Sales @ Moglix",
+   "Senior Manager - Project Management & Execution @ Vedant Technologies",
+   "Manager - Product Management @ Tekion",
+   "Head of Techops and Security @ Sportz Interactive",
+   "Senior Analyst - Project Planning & Control @ Accenture",
+   "Senior Product Manager @ Birla Pivot",
+   "Data Migration Lead @ Accenture",
+   "Delivery Head @ DataNimbus",
+   "Sales Strategy @ CKPC Properties",
+   "Project Digitization Lead @ Prasad Corporation",
+   "Sales Director - Financial Service @ Knack Systems",
+   "COO's Office Associate - Operations & Strategy @ Assurekit",
+   "Junior Purchase Manager @ Vortex Engineering Works India",
+   "Sales Head @ Verloop",
+   "Project Manager @ Modefin",
+   "Manager - Operations Project Management @ Q2",
+   "Founding Product Manager @ Goldcast",
+   "Product Manager (Healthcare RCM) @ Zepto",
+   "Senior Ops Analyst - Record To Report @ Accenture",
+   "Head of Customer Care @ TechXR",
+   "Project Management Manager @ Amazon",
+   "Program Manager @ Unisys",
+   "Order To Cash Manager @ Accenture",
+   "Lead Product Manager @ PagarBook",
+   "Manager of Product Management @ Tekion",
+   "Senior Project Manager @ Zafin",
+   "Financial Planning & Analysis Lead @ Accenture",
+   "Technical Program Project Manager @ Ram Fincorp",
+   "CTO @ Zigly",
+   "Order Management Analyst @ Accenture",
+   "Operation Manager - Purchase Protection @ Assurekit",
+   "Business Analyst @ Indus Towers",
+   "Partner Management Lead @ Zepto"
+  ],
+  "too_junior": [
+   "Founder's Office - CTO @ Innefu (3+ yrs)",
+   "Operations Manager @ DocuPro (2+ yrs)",
+   "Business Operations @ Treeline (1+ yrs)",
+   "Strategic Supply Chain, Business Operations @ Anduril (2+ yrs)",
+   "Product Operations Manager @ Decagon (4+ yrs)",
+   "GTM Business Operations, Manager @ Stripe (3+ yrs)",
+   "Media Operations Manager @ Skydio (4+ yrs)",
+   "Operations Manager @ Flexport (4+ yrs)",
+   "Deal Strategy Manager EMEA @ Okta (3+ yrs)",
+   "Operations Manager @ Deel (1+ yrs)",
+   "Transport - Strategy & Operations @ Atoms (3+ yrs)",
+   "GTM Strategy and Operations, Senior Manager @ Chainguard (3+ yrs)",
+   "Product Operations Manager @ Decagon (4+ yrs)"
+  ],
+  "location_blocked": [
+   "Director of Creative Operations @ Thyme Care [Remote / Remote, United States, United States] -> remote fenced to a non-India region",
+   "Test Operations Manager @ Anduril [Costa Mesa, California, United States] -> JD blocks: on as defined under ITAR (U.S. Citizen, U.S.",
+   "Sales Strategy & Operations Lead (tvScientific) @ Pinterest [New York, NY, US; San Francisco, CA, US; Remote, US] -> remote fenced to a non-India region",
+   "Head of Brokerage Operations @ Savvy Wealth [NYC Office, Remote - US] -> remote fenced to a non-India region",
+   "Director, Strategic Growth @ Savvy Wealth [Remote - US] -> remote fenced to a non-India region",
+   "Director, Product Growth @ OpenRouter [Remote (US)] -> remote fenced to a non-India region"
+  ]
+ }
+}
