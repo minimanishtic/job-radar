@@ -1,0 +1,819 @@
+{
+ "runlog": {
+  "date": "2026-12-20",
+  "ran_at": "2026-12-20T05:27:25.451068+00:00",
+  "stats": {
+   "fetched": 883,
+   "wrong_role": 752,
+   "comp_below_floor": 19,
+   "too_junior": 14,
+   "location_blocked": 6,
+   "cross_portal_dupes": 5,
+   "already_sent": 72,
+   "ai_reviewed": 0,
+   "today": 9,
+   "backlog": 6
+  },
+  "sources": [
+   {
+    "source": "hiring_cafe",
+    "fetched": 0,
+    "error": "ApifyError: memo23/apify-hiring-cafe-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor r",
+    "secs": 1
+   },
+   {
+    "source": "naukri",
+    "fetched": 254,
+    "error": "",
+    "secs": 139
+   },
+   {
+    "source": "iimjobs",
+    "fetched": 0,
+    "error": "ApifyError: data_daemon/iimjobs-jobs-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor r",
+    "secs": 0
+   },
+   {
+    "source": "instahyre",
+    "fetched": 330,
+    "error": "",
+    "secs": 621
+   },
+   {
+    "source": "wellfound",
+    "fetched": 0,
+    "error": "ApifyError: memo23/wellfound-jobs-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor runs",
+    "secs": 0
+   },
+   {
+    "source": "builtin",
+    "fetched": 0,
+    "error": "ApifyError: solidcode/builtin-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor runs. Pl",
+    "secs": 0
+   },
+   {
+    "source": "wttj",
+    "fetched": 30,
+    "error": "",
+    "secs": 128
+   },
+   {
+    "source": "yc",
+    "fetched": 8,
+    "error": "",
+    "secs": 23
+   },
+   {
+    "source": "a16z",
+    "fetched": 190,
+    "error": "",
+    "secs": 112
+   },
+   {
+    "source": "remotive",
+    "fetched": 1,
+    "error": "",
+    "secs": 0
+   },
+   {
+    "source": "startup_jobs",
+    "fetched": 0,
+    "error": "RuntimeError: startup_jobs: all actor runs failed: shahidirfan/Startup-Jobs-Scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"mes | shahidirfan/Startup-Jobs-Scraper: start ",
+    "secs": 11
+   },
+   {
+    "source": "ventureloop",
+    "fetched": 0,
+    "error": "RuntimeError: ventureloop: every request failed",
+    "secs": 16
+   },
+   {
+    "source": "startups_gallery",
+    "fetched": 67,
+    "error": "",
+    "secs": 35
+   },
+   {
+    "source": "thehub",
+    "fetched": 3,
+    "error": "",
+    "secs": 50
+   }
+  ],
+  "apify_usd": 1.07,
+  "apify_by_actor": {
+   "clearpath/welcome-to-the-jungle-jobs-api": 0.0574,
+   "shahidirfan/Startup-Jobs-Scraper": 0.0001,
+   "valig/naukri-jobs-scraper": 0.012,
+   "getascraper/instahyre-jobs-scraper": 1.0006
+  },
+  "ai_tokens": {
+   "in": 0,
+   "out": 0,
+   "calls": 0
+  }
+ },
+ "today": [
+  {
+   "source": "Naukri",
+   "title": "Business Head",
+   "company": "Parviom Technologies",
+   "url": "https://www.naukri.com/job-listings-business-head-parviom-technologies-gurugram-10-to-15-years-191226012769",
+   "location": "Gurugram",
+   "remote": false,
+   "posted_at": "2026-12-19T08:35:51.356000+00:00",
+   "description": "Experience: 10-15 Yrs\nPark+ \n Role & responsibilities \n Role Description\n We are looking for a Business Head B2B to lead and scale one of Park+ B2B business lines, driving sales and operational expansion across India.\n This role will drive national B2B growth, build scalable distribution networks, and ensure strong operational execution across multiple cities. \n Key Responsibilities \n \u2022 Own and drive B2B revenue growth across India and achieve aggressive growth targets. \n Build and scale large B2B distribution networks across key markets and cities.\n \u2022 Oversee multi-city business operations, ensuring operational efficiency and execution. \n Build, lead, and mentor regional sales and operations teams.\n \u2022 Identify new markets and opportunities to expand Park+ B2B footprint. \u2022 Track revenue, distribution growth, and operational performance metrics. Key Skills \n \u2022 Proven experience leading large B2B sales and operations teams\n \u2022Strong expertise in distribution-led business models \n \u2022 Experience managing multi-city or pan-India operations \u2022 Strong business strategy and execution capability \n \u2022 Excellent leadership and stakeholder management skills Good to Have \u2022 Experience in mobility, parking ecosystem, automotive, proptech, or SaaS platforms \n \u2022 Experience scaling technology-enabled platforms or marketplaces \n \u2022 Experience working in high-growth startup environments\n Preferred candidate profile\nProven experience leading large B2B sales and operations teams with expertise in distribution-led business models\nDrive B2B revenue growth, build and scale distribution networks, oversee multi-city operations, and lead regional sales and operations teams\nSkills: Distribution, Sales, Business Development",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Internet",
+    "rating": "2.7",
+    "reviews": "407"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 70.4,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "5bf4d811e9859749"
+  },
+  {
+   "source": "Naukri",
+   "title": "Business Head  Sakal Publications",
+   "company": "Sakal Media Group",
+   "url": "https://www.naukri.com/job-listings-business-head-sakal-publications-sakal-media-group-pune-10-to-15-years-191226010112",
+   "location": "Pune",
+   "remote": false,
+   "posted_at": "2026-12-19T06:01:29.472000+00:00",
+   "description": "Experience: 10-15 Yrs\nBusiness Head - Sakal Publication\n Sakal Publications is the book-publishing arm of a 94-year-old media group, with a multilingual list in Marathi, English and Hindi. The Publisher & Business Head owns the division end to end: what we publish, how much it costs, how it reaches readers, and whether it makes money.\n Key responsibilities \n 1. Business leadership and P&L \n Own the division's annual operating plan, budget and P&L: revenue, gross margin, inventory, receivables and working capital.\n Present monthly performance to group management, including sales by channel, language and title, stock position, and marketing ROI.\n Set title-level economics before acquisition (print run, MRP, discount structure, royalty, break-even) and enforce them.\n Identify new revenue lines, such as institutional sales, corporate gifting, rights income, e-books and audiobooks, and build business cases for them.\n 2. List building and acquisitions \n Define the list strategy by language (Marathi, English, Hindi) and by category. Current strengths include agriculture and rural economy, self-help, biography, children's content and regional literature.\n Run the acquisitions pipeline through the standard book proposal form: sourcing, evaluation, editorial board, contract.\n Build relationships with established authors, new voices, translators, illustrators and literary agents.\n Drive translations in both directions: Marathi to English and Hindi for national reach, and English bestsellers into Marathi.\n Manage rights: buy translation rights, sell Sakal rights to other publishers and formats, and maintain a rights catalogue.\n Carry forward strategic content initiatives, including children's and value-based education content and acquisition partnerships.\n 3. Sales and distribution \n Lead sales across all channels:\n Bookstore and distributor network in Maharashtra and other key states.\n National chains and modern trade.\n Amazon and other marketplaces.\n The Sakal Publications website (sakalpublications.com).\n Institutional sales to libraries, schools, colleges and government purchase schemes.\n Corporate and bulk sales, including festive gifting.\n Run separate sales strategies for Marathi and English titles, since their buyers, channels and price points differ.\n Plan stock: set minimum stock levels per title, track sell-through, and trigger reprints early enough (current assumption: 3-week reprint lead time) that no sale is lost to a stock-out.\n Manage dealer terms, discounts, credit limits, collections and returns.\n Lead Sakal's presence at book fairs and exhibitions, such as the Pune Book Festival: stall planning, title selection, author signings and on-ground sales.\n 4. Digital marketing and brand \n Own the digital and social strategy for Sakal Publications across Instagram, Facebook, Meta ads, Amazon ads and Google.\n Manage the external agency as the accountable client-side owner. Run a weekly tracker, set targets, and stop activities that do not deliver.\n Measure digital ROI on direct online sales (website plus Amazon revenue) against total digital spend.\n Build visibility in AI search and answer engines (AEO/GEO) so Sakal titles surface when readers ask for recommendations.\n Plan festive and seasonal campaigns, plus influencer and creator programmes, reader communities and book combos.\n Oversee offline marketing collateral: print ads, advertorials in Sakal newspapers, standees and event branding. Use group media assets to the division's advantage.\n 5. Production and operations \n Oversee editorial, design, typesetting and print production schedules for all new titles and reprints.\n Negotiate print and paper costs and maintain quality standards.\n Manage warehouse, inventory accuracy, dead-stock reduction and order fulfilment for online and trade orders.\n Ensure accurate and timely royalty statements and payments to authors.\n Maintain compliance: ISBNs, contracts, copyright and legal vetting of sensitive content.\n 6. Author ecosystem and events \n Plan book launches, author tours, signings and reader events.\n Work with the group's events arm on literary programming, including the Sakal Global Lit Fest, so the festival drives book discovery and sales.\n Represent Sakal Publications in the publishing industry, at literary festivals and with government and cultural institutions.\n 7. People leadership \n Lead, hire and develop the publishing team across editorial, sales, marketing and operations.\n Set clear individual targets and a weekly review rhythm.\n Build team capability in data-driven sales, digital marketing and AI-assisted workflows.\n Candidate profile \n Must have \n 10 to 15 years of experience, with at least 5 years in a senior role that carried P&L or revenue responsibility.\n Proven experience in trade publishing, ideally with a regional-language or multilingual list. Alternatively, a strong consumer, media or retail sales background with demonstrated book-industry exposure.\n A track record of growing sales through trade distribution and online marketplaces, with numbers to show for it.\n Fluent Marathi (reading, writing and speaking) and strong English. Hindi is an advantage.\n Working knowledge of digital marketing metrics and of managing agencies against ROI.\n Commercial discipline: title costing, pricing, discounts, inventory and working capital.\n An existing network among Marathi authors, distributors and booksellers.\n Good to have \n Rights and translation deal experience, domestic or international.\n Experience with e-books, audiobooks, children's or educational content.\n Experience running book-fair or event-driven sales.\n Comfort with AI tools for content, marketing and operations.\n An MBA or equivalent in marketing or business. A literature or editorial background is a plus, not a substitute for commercial experience.\n Core competencies \n Commercial judgement: knows which books will sell, at what price and in which channel.\n Execution rhythm: runs weekly reviews, enforces deadlines and acts on data.\n Relationship building: works well with senior authors, the trade, group leadership and agencies.\n Bilingual cultural fluency: understands both the Marathi reading culture and the national English market.\n Team building: develops people, delegates and holds them accountable.\n Interested candidate share their cv on careers@esakal.com\n10-15 years in trade publishing or related sales with P&L responsibility, fluent Marathi and strong English, expertise in title costing and digital marketing ROI\nLead P&L and business strategy, manage acquisitions and author relationships, drive sales across channels, oversee production and marketing, and build publishing team\nSkills: Publishing Business Management, P & L Accountability, trade publishing, author relationship management, Book Publishing, P & L management, regional publication, Editorial & Content, business Strategy",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Film / Music / Entertainment",
+    "rating": "3.7",
+    "reviews": "179"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 68.8,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "d56766dc461184e6"
+  },
+  {
+   "source": "Naukri",
+   "title": "National Head-Brewing Operations (Craft Beer)",
+   "company": "Effingut Brewerkz",
+   "url": "https://www.naukri.com/job-listings-national-head-brewing-operations-craft-beer-effingut-breweries-pvt-ltd-pune-8-to-12-years-191226012895",
+   "location": "Pune",
+   "remote": false,
+   "posted_at": "2026-12-19T08:48:29.612000+00:00",
+   "description": "Experience: 8-12 Yrs\nPreferred candidate profile \nExperience: 8+ years in the brewing industry\nB.E./B.Tech in Chemical/Biotech/Environmental Engineering or Chemistry with formal brewing education, 8+ years brewing industry experience, expertise in brewing technology and beer styles\nManage brewing volumes, costs, and P&L; design and commission microbreweries; develop recipes and ensure quality; lead innovation and collaborations; ensure regulatory compliance; train staff and conduct workshops\nSkills: Brewing Operations, Brew Master, Craft Beer, Microbrewery",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Beverage (Brewery / Distillery)",
+    "rating": "4.3",
+    "reviews": "53"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 68.8,
+   "reasons": [],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "8a930f6d74ee972d"
+  },
+  {
+   "source": "Instahyre",
+   "title": "Principal Lead-Infrastructure Operations",
+   "company": "Ameriprise Financial Services",
+   "url": "https://www.instahyre.com/job-633241-principal-lead-infrastructure-operations-at-ameriprise-financial-services-gurgaon-hyderabad-noida/",
+   "location": "Gurgaon, Hyderabad, Noida",
+   "remote": false,
+   "posted_at": "2026-12-20T05:27:27.927000+00:00",
+   "description": "Experience: 8-12 Yrs\nThe Opportunity:\nThe position will lead the enterprise Application Configuration Management and Drift Governance program supporting regulatory and cyber risk remediation initiatives. This role will be responsible for governing application security baselines, configuration compliance, drift monitoring, enterprise-wide patch governance, exception management and executive reporting.\nThe individual will work closely with Application CDOs, Information Security, Vulnerability Management, Engineering, Cloud, Infrastructure, ServiceNow, CMDB, and Technology Governance teams to drive configuration hardening, baseline compliance, continuous monitoring of application configuration controls, patch compliance oversight, audit evidence readiness, and scalable governance designs for future configuration management processes.\nKey Responsibilities: Lead the Application Configuration Management and Drift Governance program across enterprise applications.\nEstablish governance processes for configuration baseline creation, review, approval, and ongoing compliance monitoring.\nOwn and manage the ongoing enterprise patch audit governance process on a day-to-day basis once the operating model transitions into BAU.\nEstablish and run enterprise-wide patch governance routines, including audit scheduling, compliance tracking, escalation management, evidence collection, and reporting across technology teams.\nPartner with infrastructure, application, vulnerability management, and technology governance teams to ensure patch compliance gaps are reviewed, tracked, remediated, or risk accepted in line with enterprise policy and SLA expectations.\nDevelop governance playbooks and repeatable control designs that can be extended from patch audit governance into future configuration management and configuration drift processes.\nPartner with Application CDOs and Information Security teams to identify applications eligible for configuration drift governance.\nDrive onboarding of applications into Configuration Drift Management phases including Baseline Documentation, Verification Capability, and Compliance Reporting.\nGovern application configuration compliance against approved baselines, enterprise security standards, vendor recommendations, and industry frameworks.\nManage configuration exceptions, risk acceptance reviews, remediation tracking, and issue escalation.\nMonitor configuration drift trends and ensure timely remediation of identified gaps.\nDefine and track KPIs, KRIs, compliance metrics, coverage metrics, and remediation SLAs.\nDefine patch governance KPIs and KRIs covering audit completion, patch compliance, overdue remediation, exception ageing, SLA adherence, and control effectiveness.\nPrepare executive dashboards and governance reports for technology and cyber risk leadership.\nCoordinate regulatory, audit, and compliance evidence requests related to configuration governance.\nCollaborate with ServiceNow, CMDB, Vulnerability Management, and Technology Governance teams to improve governance maturity and reporting automation.\nLead continuous improvement initiatives to strengthen enterprise configuration compliance and cyber resilience.\nRequired Qualifications: Bachelor's degree or equivalent in Computer Science, Engineering or related field; or equivalent work experience.\n8-12 years of relevant experience required.\nAbility to communicate and articulate technical information across various organizational levels.\nStrong thought leadership abilities and a highly innovative problem solver.\nHigh reasoning aptitude and ability to quickly understand a complex operating environment.\nAbility to coach and mentor experienced engineering staff.\nStrong understanding of Application Configuration and Patch Management, Configuration Compliance, and Drift Governance.\nExperience in Cybersecurity Governance, Risk Management, Vulnerability Management, or Technology Controls.\nHands-on experience with ServiceNow, CMDB, Governance Reporting, and Workflow Management.\nKnowledge of SaaS, COTS, Custom Applications, Cloud Platforms, and Enterprise Technology Environments.\nFamiliarity with CIS Benchmarks, NIST Framework, Secure Configuration Standards, and Compliance Monitoring.\nExperience supporting regulatory remediation, audit reviews, and risk governance programs.\nStrong stakeholder management and executive communication skills.\nExperience building dashboards, metrics, KPI/KRI reporting, and governance scorecards.\nKnowledge of automation tools, configuration validation, and drift detection concepts.\nPreferred Qualifications: CISSP, CISM, CRISC or equivalent security certifications.\nServiceNow CSA/ITOM/CMDB certifications preferred.\nAWS Cloud Practitioner, AWS Solutions Architect Associate, Azure Fundamentals (AZ-900), or equivalent cloud certification.\nFull-Time/Part-Time: Full time\nTimings: (2:00p-10:30p)\nSkills: CMDB, Compliance, Cyber Security, Governance, ServiceNow, Vulnerability",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "size": 1000,
+    "founded": 1900,
+    "tagline": "#1 most trusted wealth management company",
+    "category": "IT Operations"
+   },
+   "sources": [
+    "Instahyre"
+   ],
+   "loc_tag": "India",
+   "score": 65.6,
+   "reasons": [],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "b0d67f9fba42fc9e"
+  },
+  {
+   "source": "Naukri",
+   "title": "Head of Food Court Operations",
+   "company": "Talent Corner Hr Services",
+   "url": "https://www.naukri.com/job-listings-head-of-food-court-operations-talent-corner-hr-services-bengaluru-8-to-13-years-191226009394",
+   "location": "Bengaluru",
+   "remote": false,
+   "posted_at": "2026-12-19T05:34:36.587000+00:00",
+   "description": "Experience: 8-13 Yrs\nKannada preferred \nExperience negotiating rent or revenue-share contracts and collecting dues \nWillingness to work weekends and peak meal hours . .\n8+ years in food courts or retail leasing with 3+ years site leadership, experience in rent/revenue-share negotiation, knowledge of FSSAI and local licenses\nSelect and manage food brands, negotiate contracts, oversee site operations and facilities, collect rent and reconcile sales reports\nSkills: Food Court Management, FSSAI, Regulatory Compliance, Retail Leasing, Food & Beverage (F&B) Operations, Food Brand Acquisition, Commercial Negotiation, Facility Management, Stakeholder Management, Commercial Leasing",
+   "salary": "\u20b915-30 LPA",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Facility Management Services",
+    "posted_by": "consultant",
+    "hiring_for": "Leading hospitality and institutional catering company"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 65.4,
+   "reasons": [
+    "junior band (3+ yrs)",
+    "pay \u20b915-30 LPA"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "0ead4ef48ccff602"
+  },
+  {
+   "source": "Naukri",
+   "title": "Cluster Business Head LAP Sales- Lucknow",
+   "company": "Viksit Capital Pvt Ltd",
+   "url": "https://www.naukri.com/job-listings-cluster-business-head-lap-sales-lucknow-viksit-capital-pvt-ltd-lucknow-8-to-12-years-270426003669",
+   "location": "Lucknow",
+   "remote": false,
+   "posted_at": "2026-12-19T08:21:00.068000+00:00",
+   "description": "Experience: 8-12 Yrs\nPosition : Cluster Business Head \n Job Description : \n Responsible for overall Sales target achievement for the assigned area and branches \n Monitoring team's performance and motivating them to reach targets.\n Expertise in day-to- day operational work like loan disbursement & recovery mechanism\n Must be open to travelling. Regular branch visits to understand the ground pulse of both customers and employees. \n Maintain Overall portfolio and deliquency for assigned branches \n Maintain collection efficiency for the area \n Team Management & Productivity \n PDD management and document retrieval management \n Physical verification of customer business and property.\n Setting sales targets for individual reps and team as a whole.\n Coordinating with local advocate for property related reports.\n Coordinating with staff members for smooth flow of loan process.\n Reach the set targets by motivating staff in a right manner.\n Will be responsible for TAT for Customer Service /staff request closures and retention of the existing portfolio.\n Good knowledge of the local area\n Work Experience: \n Minimum experience of 8-12 years in LAP . Preferably from NBFC/ MSME sector \n Must have prior experience of managing a large team \n Educational Qualification: Any Graduate (10+2+3) & or Postgraduate.\n Desired Candidate Profile: \n Language Proficiency: Local Language + Hindi & Or English \n Ability to work in a fast-paced and dynamic environment. \n Good Communication skills with clarity of speech and thought \n Must have knowledge of local area, competitor knowledge/ updates\n Good at stakeholder management and engagement \n Must have a can do attitude and the willingness to learn and grow \n Position Type: Full time on rolls opportunity.\n8-12 years experience in LAP with NBFC/MSME background, graduate or postgraduate, expertise in loan disbursement and recovery, knowledge of local area and stakeholder management\nLead sales target achievement, monitor and motivate team, manage loan disbursement and recovery, conduct branch visits, maintain portfolio and delinquency, ensure collection efficiency, handle PDD and document retrieval, coordinate with advocates and staff, ensure TAT for customer service and retention\nSkills: NBFC, Microfinance, Secured Loan, Loan against Property",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "NBFC (Micro Finance)",
+    "rating": "3.9",
+    "reviews": "212"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 61.6,
+   "reasons": [
+    "sales/BD-led role"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "8e1bf094f0fd7e11"
+  },
+  {
+   "source": "Naukri",
+   "title": "Asst. General Manager / General Manager",
+   "company": "Somani Realtor",
+   "url": "https://www.naukri.com/job-listings-asst-general-manager-general-manager-somani-realtor-kolkata-5-to-10-years-191226013194",
+   "location": "Kolkata",
+   "remote": false,
+   "posted_at": "2026-12-19T09:13:19.489000+00:00",
+   "description": "Experience: 5-10 Yrs\nCandidate Profile . - Graduate in any discipline\n8-10 years in real estate sales with 4-5 years in leadership; strong Kolkata market knowledge; experience in developer relationship management\nLead sales team, develop and execute sales strategies, drive revenue growth, manage client and developer relationships, monitor sales performance, coordinate with departments\nSkills: Real Estate Sales, Residential Sales, Property Sales",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Real Estate",
+    "rating": "3.8",
+    "reviews": "73"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 59.2,
+   "reasons": [
+    "junior band (4+ yrs)"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "2b7b6a9e0c1afc1f"
+  },
+  {
+   "source": "Instahyre",
+   "title": "Area Operations Manager",
+   "company": "Axis Bank",
+   "url": "https://www.instahyre.com/job-633872-area-operations-manager-at-axis-bank-bhavnagar/",
+   "location": "Bhavnagar",
+   "remote": false,
+   "posted_at": "2026-12-20T05:27:27.927000+00:00",
+   "description": "Experience: 7-9 Yrs\nKey Responsibilities: Manage a team of Operations Manager and Customer Service Manager of respective Loan Center\nResponsible for Disbursements of all products in the Loan Center\nResponsible of satisfactory services to Customer at the Loan Centers\nTraining the team to handle activities as per prevailing policies\nMonitoring and Tracking Operations and Customer Service Metrics\nCoordinate with Central Operations during daily course of activities\nCoordinate with Credit & Sales stakeholders ensuring smooth flow of Operational Activities\nAim at reduction of Concurrent Audit and Internal Audit observations\nManaging Customer escalations and provide resolutions to all the complaints\nEnsuring achievement of Championship of Operations and Customer Services\nOrganizing comprehensive induction training and handholding till new Joiners settle down\nEnsure achievement of Cross Sell targets of the Loan Center\nResponsible for office Administration & Lobby Management of Loan Center\nMonitor Vendor Relationship\nEnsure that the Loan Centers complies with all the regulatory as well as bank policies\nQualifications: Optimal qualification for success on the job is: Post-graduation / Graduation from a recognized institute\nRole Proficiencies: For successful execution of the job, the candidate should possess the following: Knowledge of banking products and services\nKnowledge of regulatory guidelines and norms\nGood communication (both verbal and written) skill in both English and the local language\nAbility to manage complex client situations\nAbility to manage risk and uncertainty for self and team within a dynamic priority-setting environment\nAbility to handle pressure and meet deadlines\nSkills: Refer to the Job Description\nSkills: Banking, Regulatory",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "size": 1000,
+    "founded": 1994,
+    "tagline": "Inspiring A Billion Indians To Progress",
+    "category": "Accounting, Finance & Banking"
+   },
+   "sources": [
+    "Instahyre"
+   ],
+   "loc_tag": "India",
+   "score": 50.6,
+   "reasons": [
+    "manager-level title"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "0d1fba4315a37842"
+  },
+  {
+   "source": "Naukri",
+   "title": "Senior Migration Operations Manager",
+   "company": "Aussie Dreams Migration",
+   "url": "https://www.naukri.com/job-listings-senior-migration-operations-manager-aussie-dreams-migration-mumbai-all-areas-5-to-10-years-181226019696",
+   "location": "Mumbai (All Areas)",
+   "remote": true,
+   "posted_at": "2026-12-18T08:39:16.637000+00:00",
+   "description": "Experience: 5-10 Yrs\nExperience: 5 - 10 Years\nSalary: (Negotiable based on experience)\n5-10 years experience in Australian and New Zealand migration operations with strong team leadership and migration case management skills\nOversee daily migration operations, manage case officers and administrative staff, ensure compliance and client satisfaction, and maintain quality standards\nSkills: Australian Immigration, Operations Management, Migration Case Management, New Zealand Immigration, Immigration Operations, Team Leadership, Client Relationship Management, Performance Management",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Legal"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 46.6,
+   "reasons": [
+    "manager-level title"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "a64a5b102c42c334"
+  }
+ ],
+ "backlog": [
+  {
+   "source": "Startup Gallery",
+   "title": "Country Manager, UK",
+   "company": "Tin Can",
+   "url": "https://jobs.ashbyhq.com/tin-can/86ff598a-486a-4314-b9d7-12459270dd85",
+   "location": "United Kingdom",
+   "remote": true,
+   "posted_at": "2026-12-18T00:00:00+00:00",
+   "description": "About Tin Can \n We\u2019re bringing the landline back. Not because we miss busy signals or getting kicked off the internet, but because we think kids deserve a little more connection and a little less screen time. Meet Tin Can: the new-school landline for friends. A screen-free, app-free (for kids, anyway), spam-free phone that gives kids the freedom to call their favorite people, build independence, and do a little more of what childhood is all about. No scrolling. No algorithms. No nonsense. Just good old-fashioned conversation, with a few new-school tricks.\n We\u2019re a team of big thinkers, makers, parents and former kids who believe technology can do a whole lot more good. We\u2019re here to make connection fun again. And yes, we have opinions about phone cords.\n The Role \n As Country Manager, UK, you\u2019ll build Tin Can\u2019s UK business: owning revenue and contribution margin, landing and growing retail and B2B partnerships, and building the community that makes families choose us. Parents across the UK are asking what to give their kids instead of a smartphone, and we want Tin Can to be the answer they hear from people they trust and the solution they find on the shelf where they already shop.\n You\u2019ll report to our International Expansion Lead and be our first team member in the UK, with room to build a team as the business grows. You\u2019ll run the local budget and the agencies and contractors behind it, while our global teams continue to own brand and paid marketing. You\u2019ll be based in the UK and work remotely, with a trip to Seattle, Washington every quarter and two weeks of onboarding with the Seattle team when you first start. Above all, you\u2019ll be the person in the room who knows and advocates for UK families.\n What You'll Do \n Own the UK P&L, including revenue and contribution margin targets and the local budget behind them; run the agencies, contractors and local growth experiments that budget funds, and report back on what\u2019s working\n Land and grow UK retail and B2B partnerships with our Head of B2B and Strategic Partnerships, from pipeline through deal, launch and sell-through\n Grow our community programs with support from our Head of Communities, partnering with schools, parent groups and local organizers to put Tin Can in front of families where they already gather\n Partner with our global brand, creative, growth and PR teams, who continue to own brand and paid marketing; bring the local insight that shapes how Tin Can\u2019s story lands in the UK and where we spend\n Partner with our global operations team and international fulfilment manager to make sure UK DTC and B2B fulfilment and operations keep pace with growth\n Be the local face of Tin Can and the tip of the spear on customer insights; talk to UK parents and kids constantly and turn what you hear into clear priorities for product, brand and growth teams\n What We're Looking For \n 8+ years in consumer products, including owning revenue and margin for a market, category or channel; you\u2019re comfortable building a budget and trading off growth against margin\n A track record of building retail relationships and B2B partnerships; you\u2019re a strong negotiator who has worked with retail buyers and taken a deal from first outreach to the shelf\n Hands-on demand generation experience; you\u2019ve run field, partnership or growth programs and can tell us what each one returned\n Deep curiosity about customers; you\u2019d rather talk to parents in a school car park than read a report about them\n A clear communicator who keeps a Seattle-based team close to what\u2019s happening in the UK, across time zones\n Scrappy and self-directed; you\u2019re energized by building from scratch with agencies and contractors around you\n Low-ego and collaborative vibes; you share credit and pitch in on problems that aren\u2019t yours\n Bonus: experience launching a consumer brand in the UK, or a connected hardware product anywhere\n Why Join Tin Can \n We\u2019re building tech that protects childhood: We\u2019re on a quest to give kids a more analog childhood \u2014 one with real conversations, real connection, and way less screen time. No doomscrolling, data mining, or dopamine traps \u2014 just a simpler, better way for kids to stay in touch. This is a rare opportunity to build something that truly matters.\n You\u2019ll build a country, not inherit one: You\u2019ll own the UK number and the budget behind it, and decide where Tin Can shows up: on shelves, at the school gate, and in the communities UK families already trust.\n Small, high-trust team: Every company says \u201cteam,\u201d but at Tin Can it means something different. We\u2019re a small, mission-driven group that genuinely has each other\u2019s backs \u2014 professionally and personally. You\u2019ll be joining a tight-knit crew where your ideas and instincts matter from day one.\n Room to explore, not just execute: You\u2019ll have the space to explore new ideas, challenge assumptions, and shape a UK business that reflects our values of trust, simplicity, and care.\n What to Expect From Us\n Interview Process:\n Initial screen with a recruiter\n Virtual interview with our International Expansion Lead\n Interview loop consisting of interviews with the folks you\u2019ll be working most closely with\nThe base salary for this role is \u00a385,000 - \u00a3110,000. Where you land in that range depends on your experience, your skills, and how well your background fits what the role needs.\n Tin Can is an Equal Opportunity Employer. We\u2019re building a diverse, inclusive team and welcome candidates of all backgrounds. This role will be remote with occasional travel.",
+   "salary": "\u00a385K - \u00a3110K",
+   "apply_url": "https://jobs.ashbyhq.com/tin-can/86ff598a-486a-4314-b9d7-12459270dd85/application",
+   "company_meta": {
+    "funding": "$12M",
+    "industry": "Consumer",
+    "founded": "2024",
+    "website": "https://tincan.kids/",
+    "tagline": "The landline, reinvented for friends.",
+    "gallery_url": "https://startups.gallery/companies/tin-can",
+    "department": "Expansion",
+    "employment_type": "FullTime",
+    "workplace": "Remote",
+    "ats": "ashby"
+   },
+   "sources": [
+    "Startup Gallery"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 44.4,
+   "reasons": [
+    "pay \u00a385K - \u00a3110K",
+    "abroad, visa unknown",
+    "abroad (United Kingdom), JD silent on visa"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "f9c8af2d5a777d03"
+  },
+  {
+   "source": "Naukri",
+   "title": "CSC Chat Operations Manager",
+   "company": "U.S. Bancorp India",
+   "url": "https://www.naukri.com/job-listings-csc-chat-operations-manager-u-s-bancorp-india-private-limited-chennai-8-to-13-years-171226932554",
+   "location": "Chennai",
+   "remote": false,
+   "posted_at": "2026-12-17T12:12:53.108000+00:00",
+   "description": "Experience: 8-13 Yrs\nAt U.S. Bancorp India, we're on a journey to do our best. We believe it takes all of us to bring our shared ambition to life, and each person is unique in their potential. A career with U.S. Bancorp India gives you a wide, ever-growing range of opportunities to discover what makes you thrive at every stage of your career. Try new things, learn new skills and discover what you excel at-all from Day One.\n Job Description \n Lead supervisors who manage the day-to-day Chat operation. Own customer experience, service levels, operational controls, leader development, and execution of staffing and training plans.\n Basic Qualifications :\n Bachelor's degree, or equivalent work experience\n Typically eight or ten years of relevant experience \n Preferred Skills/Experience :\n Experience leading leaders; coaching and accountability; operational judgment; interpreting metrics; managing competing priorities; concise written communication; customer experience and process discipline\n Strong Background of Financial services or banking services\n Consistently coach and manage to expectations; the operation meets customer, quality, control and efficiency goals while scaling safely\n Responsibilities: \n Experience in reviewing SLA, KPI, handle time, speed of answer, quality, accuracy and customer outcomes; set priorities and close gaps.\n Coach and develop Service Managers: calibrations, accountability, feedback, action plans and follow-up.\n Customer experience and process improvement: identify friction, prevent repeat contacts, improve accuracy and efficiency.\n Staffing, readiness and change management: coverage, onboarding, training, schedule risks and launch readiness.\n Partner coordination and written communication: updates, issue resolution, action tracking and cross-functional alignment.\n Experience in Accurate servicing; measurable performance; strong team and supervisor management,customer-centered decisions\n Work Type: WFO\n Location: Chennai\n If there's anything we can do to accommodate a disability during any portion of the application or hiring process, please refer to our disability accommodations for applicants -https://careers.usbank.com/global/en/disability-accommodations-for-applicants.\n Posting may be closed earlier due to high volume of applicants. \n This is an U.S. Bancorp India posting. U.S. Bancorp India is a part of the U.S. Bank family.\nBachelor's degree with 8-10 years in financial services leadership, expertise in coaching leaders and operational metrics\nLead chat operation supervisors, manage SLAs and KPIs, coach service managers, drive customer experience and process improvements, oversee staffing and change management\nSkills: banking, change management, customer experience, financial services, onboarding, operations, operations manager, process improvement, sla",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Financial Services",
+    "rating": "5.0",
+    "reviews": "2"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 41.8,
+   "reasons": [
+    "manager-level title"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "e5e3e2fd1961ce71"
+  },
+  {
+   "source": "Startup Gallery",
+   "title": "Director of Operations",
+   "company": "American Terrawatt",
+   "url": "https://jobs.ashbyhq.com/American%20Terawatt/f5391a05-6ea0-40a9-b529-d33402d086ae",
+   "location": "San Francisco or NYC",
+   "remote": null,
+   "posted_at": "2026-12-18T00:00:00+00:00",
+   "description": "About American Terawatt \n American Terawatt is building a new industrial electric grid for the United States. \n We design and deploy advanced power transmission systems serving large industrial loads, gigawatts at a time. Our systems deliver power to everything from frontier AI datacenters to advanced automated factories, refineries, mines, and more.\n The backbone of American Terawatt\u2019s network is HVDC transmission, anchored by our unique terminal design. American Terawatt\u2019s terminals are standardized, modular, and natively integrate energy storage. Each one is designed to expand to operate as a full node on our future HVDC transmission network.\n We are early-stage and venture-backed, with a small, experienced team (~20 people today) and active projects across the US. Our investors include Altimeter, Founders Fund, Bessemer Venture Partners, Zero Infinity Partners, and other leading firms.\n About the role \n We are hiring our founding Operations Director to build and lead the operational infrastructure that enables American Terawatt to scale effectively. You will work directly with the founders and other leaders. This is a wide-ranging role combining strategic ownership of business operations, organizational effectiveness and the systems that support our growth. Today, the role has two core functions:\n First, you will own our internal operating systems and tools: Design how teams collaborate, make decisions, manage priorities, and measure progress. You will establish the operating frameworks, processes, and technology that enable the organization to execute efficiently and stay aligned as we scale. This will include our OKRs/KPIs, gDrive organization, software stack (CRM, PMS), and team event / offsite planning.\n Second, you will lead key corporate functions, including IT, managing our Executive Assistants, real estate, select vendor relationships, and certain other administrative functions.\n This person may, in the future, also be responsible for People and TalentOps.\n This is a builder's role for a high-agency operator who wants to design and shape how American Terawatt operates, making the entire organization more effective as we grow.\n What you will own \n Company operation system \n Develop and manage the operating rhythm, including all-hands, the leadership calendar, and board meeting logistics\n Design and build our approach to knowledge management, ensuring teams have access to the right information at the right time, with clear systems for organizing and preserving company knowledge.\n Decision-making and workstream tracking processes \u2013 organize how we evaluate trade-offs, make decisions, and assign ownership (eg, DACI)\n Manage commercial aspects of real estate needs (offices and R&D space), including insurance, site selection, contract negotiation, key services, design and furnishing.\n Build and maintain tracking systems and dashboards that track and hold us accountable to KPIs and OKRs\n Lead cross-functional initiatives that improve how the company operates, solves problems, and executes on strategic priorities.\n Planning and running team offsites (with EABPs)\n Manage executive assistants and office managers\n Technology, systems, and operational infrastructure \n Own tooling strategy and vendor relationships: what we buy, build, replace, or retire, and the evaluation behind each choice. Negotiate enterprise agreements that save the Company money and provide flexibility.\n Drive the adoption of AI and automation to improve productivity, streamline workflows, and enable the company to scale efficiently.\n Lead certain enterprise software selection, design and implementation processes. Support other teams as needed with specialist tools (PMS, ERP, etc)\n Set data hygiene standards and integrations, so information flows without repeated manual entry\n Own IP knowledge management and ensure processes and procedures protect our IP (with Legal and Engineering)\n Business continuity (with Legal, Engineering)\n Partner with Engineering on SOC 2 and related compliance initiatives\n Finance collaboration \n Partner with FinOps on vendor onboarding and the budget process.\n Collaborate with Finance stakeholders on ERP implementation\n Support FinOps and the executive team on board and investor materials: help assemble metrics, headcount, and the org charts\n What success looks like \n You will help shape the exact roadmap, but we expect success in this role to include the following early milestones:\n In your first month \n Assess existing operating processes, internal systems, tools, and corporate functions to identify gaps and immediate priorities.\n Develop a roadmap for building AmWatt's internal operating infrastructure, including decision-making processes, company goals, and workstream tracking.\n Take ownership of key corporate operations, including IT, executive support, office operations, and vendor relationships.\n By month six \n Clear processes are in place for making decisions, tracking company priorities, and keeping teams aligned and accountable.\n Teams have easy access to the information, tools, and systems they need to work effectively, with less friction and better coordination across functions.\n Day-to-day operations run smoothly, with reliable internal support, effective vendor management, and smarter workflows that make good use of AI and automation.\n What we are looking for \n A scrappy startup operator, chief of staff, or business-operations leader who has owned a broad set of functions\n A ruthless prioritizer\n A builder, with a track record of standing up CRMs, trackers, and processes that teams will actually use\n Comfort building functions from scratch; effective AI poweruser\n The judgment to select and manage external marketing partners (PR, brand, design, events), and to know when to bring the function in-house\n A natural connector across engineering, business development, finance, candidates, and partners\n Comfort with light legal and finance support and contract management\n Extremely high agency: resourceful, calm when priorities shift, and biased to action\n Compensation & Benefits \n Compensation: Competitive salary and equity package based on experience.\n Healthcare: 100% employer-paid medical, dental, and vision coverage for employees, plus 75% coverage for spouses and dependents via SequoiaPEO. Current carrier options are Anthem and Kaiser. \n Wellness: Up to $300/month for gym and wellness expenses, with the option of a Bay Club membership for SF-based employees.\n Meals: Lunch provided daily when working from an office.\n Time Off: Unlimited PTO with manager approval, plus company-wide office closures during the week of July 4th and over the year-end holidays (typically 2 days before Christmas through January 1, inclusive)\n Parental Leave: 12 weeks of paid parental leave following the birth or adoption of a child, with the flexibility to take leave in up to three separate periods within 52 weeks of the birth or adoption. The second and third periods are to be coordinated with your manager.\n Office & Commuter Benefits: Conveniently located offices on San Francisco's Embarcadero and near Madison Square Park in NYC, both easily accessible by public transit, with pre-tax commuter benefits.\n Retirement: Employee-funded 401(k) plan.",
+   "salary": "",
+   "apply_url": "https://jobs.ashbyhq.com/American%20Terawatt/f5391a05-6ea0-40a9-b529-d33402d086ae/application",
+   "company_meta": {
+    "department": "Business Operations",
+    "employment_type": "FullTime",
+    "ats": "ashby"
+   },
+   "sources": [
+    "Startup Gallery"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 37.8,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (San Francisco or NYC), JD silent on visa"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "dfda09f8392b553a"
+  },
+  {
+   "source": "Startup Gallery",
+   "title": "International Fulfillment and Operations Manager",
+   "company": "Tin Can",
+   "url": "https://jobs.ashbyhq.com/tin-can/46f2d6de-5645-4055-826a-26f28d57425f",
+   "location": "Seattle",
+   "remote": false,
+   "posted_at": "2026-12-18T00:00:00+00:00",
+   "description": "About Tin Can \n We\u2019re bringing the landline back. Not because we miss busy signals or getting kicked off the internet, but because we think kids deserve a little more connection and a little less screen time. Meet Tin Can: the new-school landline for friends. A screen-free, app-free (for kids, anyway), spam-free phone that gives kids the freedom to call their favorite people, build independence, and do a little more of what childhood is all about. No scrolling. No algorithms. No nonsense. Just good old-fashioned conversation, with a few new-school tricks.\n We\u2019re a team of big thinkers, makers, parents and former kids who believe technology can do a whole lot more good. We\u2019re here to make connection fun again. And yes, we have opinions about phone cords.\n The Role \n When a family in Toronto, Manchester, Melbourne or Auckland orders a Tin Can, getting their order to their doorstep is the first promise we keep. It should arrive fast, complete and when we said it would \u2014 whether it\u2019s for a birthday, the first week of school, or the holidays. As International Fulfillment and Operations Manager, you\u2019ll own everything that gets it there across Canada, the UK, Australia and New Zealand: our 3PL partners, the SLAs we hold them to, and the systems that tell us how we\u2019re doing.\n You\u2019ll report to our Head of Operations and work closely with our International Expansion Lead, with our Country Managers, who own growth in each market, and with our supply and CX teams. You\u2019ll be based in our Seattle office Monday through Thursday (with flexibility for international time zones), and take a trip to our international markets up to once a quarter if and when being there in person matters. Above all, you\u2019ll be the person who knows, for every country, what\u2019s shipping, what\u2019s stuck and why.\n What You'll Do \n Own international fulfillment end-to-end. Set our fulfillment goals and make sure we hit them, so that every customer gets their Tin Can smoothly and when we said they would.\n Manage our 3PLs across Canada, the UK, Australia and New Zealand day to day and through quarterly business reviews \u2014 multiple facilities, SLAs and rate negotiation \u2014 partnering with our US fulfillment team where Canada shares our North American network\n Run international fulfillment in Shopify \u2014 order routing, holds, regional SKUs, and reconciling each 3PL\u2019s inventory counts against Shopify\n Build the dashboards and automations that show each market\u2019s health at a glance and flag problems before families notice\n Use Claude to automate reporting, reconciliation and partner follow-ups, so the team\u2019s time goes to judgment rather than copy-paste\n Optimize fulfillment cost, ship times, accuracy, chargebacks, inventory health and duties; set unit economics targets for cost per order, hit them without trading away quality, and flag risks early\n Partner with our supply team on forecasting, inbound shipments and receiving, so every market has stock before demand peaks\n Partner with our CX team so families always know what to expect \u2014 clear delivery dates, proactive updates when something slips, and fast fixes when an order goes wrong\n Work with Country Managers to turn launches, retail deals and promotions into fulfilment plans, and get our 3PLs ready for international retail as it comes \u2014 retailer setup and compliance with EDI, routing guides, ASNs, labelling and delivery SLAs\n Travel internationally up to 10% of the time. You'll visit 3PL facilities, sit in on QBRs in person and support launches in each market\n Work some hours outside Seattle's business day as needed, so the UK, Australia, and New Zealand get problems solved in their own working hours\n What We're Looking For \n 8+ years in fulfillment or operations for physical consumer products, including running 3PLs in more than one country\n Experience owning 3PL relationships, including multiple facilities, SLAs and rate negotiation, and owning cost per order; you know what good looks like\n Deep Shopify fluency; you\u2019re comfortable with order routing, fulfillment locations, inventory and the apps that connect them\n You build your own dashboards and automations; spreadsheets, SQL or no-code tools are how you see the business, not a request you send to someone else\n Fluency using AI as a multiplier, Claude included, across analysis, reconciliation and automation; this is how we work, not a nice-to-have\n A clear communicator who keeps partners, Country Managers and a Seattle team aligned across time zones\n Customer-minded, hands-on and scrappy; you\u2019ll chase a stuck order yourself, then fix the process so it doesn\u2019t happen again\n Low-ego and collaborative vibes; you share credit and pitch in on problems that aren\u2019t yours\n Bonus: retail B2B fulfillment experience (EDI, ASNs, routing guides), cross-border shipping and customs, or standing up fulfillment in a new country\n Why Join Tin Can \n We\u2019re building tech that protects childhood: We\u2019re on a quest to give kids a more analog childhood \u2014 one with real conversations, real connection, and way less screen time. No doomscrolling, data mining, or dopamine traps \u2014 just a simpler, better way for kids to stay in touch. This is a rare opportunity to build something that truly matters.\n You\u2019ll make four countries feel like one promise: Every order in Canada, the UK, Australia and New Zealand runs through the systems you build, and how fast and how efficiently families get their Tin Can is yours to set.\n Small, high-trust team: Every company says \u201cteam,\u201d but at Tin Can it means something different. We\u2019re a small, mission-driven group that genuinely has each other\u2019s backs \u2014 professionally and personally. You\u2019ll be joining a tight-knit crew where your ideas and instincts matter from day one.\n Room to explore, not just execute: You\u2019ll have the space to explore new ideas, challenge assumptions, and build systems that reflect our values of trust, simplicity, and care.\n What to Expect From Us\n Interview Process:\n Initial screen with a recruiter\n Virtual interview with our Head of Operations\n On-site interview loop consisting of three to four 1:1 interviews with the folks you\u2019ll be working most closely with, including a face-to-face with the hiring manager\nThe base salary for this role is $140,000 - $175,000. Where you land in that range depends on your experience, your skills, and how well your background fits what the role needs.\n Tin Can is an Equal Opportunity Employer. We\u2019re building a diverse, inclusive team and welcome candidates of all backgrounds. We work together in our Seattle office Monday through Thursday, with Fridays remote.",
+   "salary": "$140K - $175K",
+   "apply_url": "https://jobs.ashbyhq.com/tin-can/46f2d6de-5645-4055-826a-26f28d57425f/application",
+   "company_meta": {
+    "funding": "$12M",
+    "industry": "Consumer",
+    "founded": "2024",
+    "website": "https://tincan.kids/",
+    "tagline": "The landline, reinvented for friends.",
+    "gallery_url": "https://startups.gallery/companies/tin-can",
+    "department": "Operations",
+    "employment_type": "FullTime",
+    "workplace": "OnSite",
+    "ats": "ashby"
+   },
+   "sources": [
+    "Startup Gallery"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 30.7,
+   "reasons": [
+    "manager-level title",
+    "pay $140K - $175K",
+    "abroad, visa unknown",
+    "abroad (Seattle), JD silent on visa"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "d0149f4708c5199f"
+  },
+  {
+   "source": "Startup Gallery",
+   "title": "(Sr.) Strategy & Operations Manager, Payments",
+   "company": "Tabs",
+   "url": "https://jobs.ashbyhq.com/Tabs/210c6d6d-0b75-4c4e-a470-6edd7bd86728",
+   "location": "New York City, NY",
+   "remote": false,
+   "posted_at": "2026-12-18T00:00:00+00:00",
+   "description": "Tabs is the AI Operating System for Revenue, built for modern finance and accounting teams. It combines deep revenue and accounting expertise with the agents and applications needed to run revenue work end to end. Tabs understands customer and contract context, applies accounting logic, and executes critical workflows with built in controls, auditability, and human oversight. With Tabs, finance teams can move from manually managing revenue workflows to directing outcomes while the system executes the work.\n About the role \n Tabs is hiring our first Strategy & Operations leader for payments, to run the operating core of our payments business. You will own the plans, processes and weekly operating rhythm behind every product that moves money through Tabs, starting with Tabs Pay. You'll take each initiative from first analysis through to results.\n You'll work directly with leaders across Product, Engineering, Sales, Marketing, Post-Sales, Finance, Legal and Payment Operations, and support the Payments executive committee. You'll report to our VP of Strategic Initiatives. This is a high-impact, high-visibility role with the opportunity to grow as the business scales.\n What you'll do \n Run the operating rhythm for our Tabs Pay product: Lead the cross-functional operating group across Product, Engineering, Sales, Marketing, Post-Sales, Finance, and Payment Operations. Define and track the metrics we run the business on, from merchant go-live time to payment volume and retention.\n Be the operating partner to the Payments executive committee: Shape the priorities and issues that need leadership attention and drive execution with the cross-functional operating group.\n Own the merchant lifecycle. Design and improve how merchants move from signed deal to go-live and expansion, including migrations from other payment processors, escalation paths, merchant churn and off-boarding, and more.\n Own our customer commitments. Track our customer commitments (e.g. product features, risk considerations, legal terms) and own the plan to deliver across Product, Post-Sales, and Operations.\n Incubate our Risk function from scratch: Partner with Finance, Payment Ops, and our processing partner Adyen to stand up the early stages of our Risk function, covering underwriting, monitoring, disputes and losses.\n Build the feedback loop between the payments business and Product. Synthesize merchant feedback, deal blockers, and operational pain points into actionable Product feedback with a clear tie to business impact.\n Who you are \n Hands-on operator: You've shipped real products/projects in an organization. You do your best work in fast-moving, ambiguous environments, and you\u2019re an agent for change.\n First-principles problem solver. You break messy problems down, design the leanest process that fixes them, and drive the change to get it adopted. You\u2019d rather ship something simple and iterate than wait for a perfect process.\n Cross-functional leader: You get Sales, Product, Engineering and Finance moving in the same direction without direct authority. Leaders across the company trust you to drive decisions to closure.\n Analytical and data-driven: You form a point of view from the numbers and are comfortable pulling and interpreting data to tell a story.\n Clear communicator. You write and speak with structure and clarity. You can turn a complex problem into a decision-ready recommendation.\n This role likely isn\u2019t a fit if you prefer a narrow scope or a roadmap that\u2019s already defined.\n Experience \n 5\u20137 years in strategy and operations, program management, product operations, or business operations at a high-growth technology company. \n A track record of leading cross-functional initiatives from initial problem through implementation.\n Experience in payments, fintech, or banking is a strong plus.\n Familiarity with B2B finance workflows (billing, accounts receivable, collections or cash application) is a plus.\n Perks and Benefits (Full-time Employees) \n Competitive compensation and equity\n Unlimited PTO\n Up to 100% employer covered monthly healthcare premium (medical, dental, vision)\n Lunch provided via Sharebite, plus dinner for any later in office days.\n Parental leave up to 12 weeks\n Tax free commuter and parking benefits\n Voluntary insurances (Life, Hospital, Critical Illness, Accident)\n Employee Assistance Program (Rightway)\n Free One Medical Membership\n 401k\n Tabs is an equal opportunity employer. We welcome teammates of all identities and do not discriminate on the basis of race, ethnicity, religion, gender identity, sexual orientation, age, disability, veteran status, or any other protected characteristic. We\u2019re committed to creating an environment where everyone can grow, contribute, and feel comfortable being themselves.",
+   "salary": "$150K - $195K",
+   "apply_url": "https://jobs.ashbyhq.com/Tabs/210c6d6d-0b75-4c4e-a470-6edd7bd86728/application",
+   "company_meta": {
+    "funding": "$55M",
+    "industry": "Fintech",
+    "founded": "2024",
+    "website": "https://tabs.inc/",
+    "tagline": "Revenue automation for modern B2B.",
+    "gallery_url": "https://startups.gallery/companies/tabs",
+    "department": "Operations",
+    "employment_type": "FullTime",
+    "workplace": "OnSite",
+    "ats": "ashby"
+   },
+   "sources": [
+    "Startup Gallery"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 30.7,
+   "reasons": [
+    "manager-level title",
+    "pay $150K - $195K",
+    "abroad, visa unknown",
+    "abroad (New York City, NY), JD silent on visa"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "c329e51ff2e2bf8d"
+  },
+  {
+   "source": "Startup Gallery",
+   "title": "Delivery Operations Manager",
+   "company": "Atoms",
+   "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8993988002",
+   "location": "San Francisco, CA",
+   "remote": null,
+   "posted_at": "2026-12-18T00:00:00+00:00",
+   "description": "Who we are\u00a0 \n At Picnic, we\u2019re reinventing the way employees experience lunch at work. By partnering with top local restaurants and batching hundreds of orders, we make it easy for companies to offer high-quality, individually packed meals, without fees or tips. Our mission is to create a seamless, affordable, and joyful lunch experience that benefits both employees and employers.\n What you\u2019ll do \n Build, manage and continuously improve the process related to our order fulfillment service with an eye on efficiency and efficacy\n Hire and continually develop a happy, high-performing team of hourly staff that run the facilities and execute on the order fulfillment process\n Maintain and manage adherence to SOP documentation on how to operate the facilities (cleanliness, customer service, etc.)\n Manage the P&L for each facility, setting up processes to ensure strong financial discipline, audit and improvement on cost line items\n Support the success of customers including facilitating efficient onboarding, addressing onsite support issues, developing relationships with 3PLs and working with sales to backfill vacant kitchens quickly\n Communicate with stakeholders to shape product roadmaps, resolve escalated issues from internal teams and escalate customer concerns ensuring a strong customer feedback loop\n What we\u2019re looking for \n Strategic Problem Solver: able to identify the root cause of a problem, prioritize how urgent / important it is, structure the key elements and exercise sound judgment in solving it. Not scared by numbers (but doesn\u2019t have to be a data scientist)\n Process Builder / Manager: able to build scalable, highly efficient solutions to complex problems, competent at managing and improving processes on an ongoing basis and using data to monitor and improve performance\n Real-time Operations Manager: able to scalably keep a finger on the pulse at all times and when fires happen, able to be highly responsive, decisive and exercise a strong bias to action to quickly, tactfully resolve issues\n People Manager: employee-obsessed, understands what it takes to build, support and lead a large, minimum-wage workforce and develop them into a highly motivated, happy and high-performing team\n Why join us\u00a0 \n Drive real impact: Be part of building the operational engine behind a fast-growing startup that\u2019s redefining how work gets done.\n Own your city: Take full ownership of your city\u2019s performance and see the direct results of your ideas and execution every single day.\n Work with purpose: Join a mission-driven team focused on making the workplace experience better for thousands of people.\n Grow with us : At Picnic, there\u2019s room to grow\u2014personally and professionally\u2014as we scale and take on new challenges together.\n What else you need to know\u00a0 \n This role is based in our San Francisco office location. As a company driven by innovation and continuous change, close collaboration is essential. We\u2019re constantly reimagining our industry, creating new products, and refining our processes, and we do our best work together. That\u2019s why all of our office-based teams work onsite, five days a week.\u00a0\n Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records. \n The base salary range for this role is $93,000 - $109,000 per year. \n Actual compensation will be determined on an individual basis and may vary depending on experience, skills, and qualifications.\n Base salary is just one part of your total rewards package. You may also be eligible for equity awards and an annual performance-based bonus.\n Benefits Summary (USA Full-Time Exempt Employees): \n Medical, dental, and vision insurance (multiple plans, incl. HSA options).\n Company-paid life and disability insurance (short- and long-term).\n Voluntary insurance: accident, critical illness, hospital indemnity.\n Optional supplemental life insurance for self, spouse, and children.\n Pet insurance discount.\n 401(k).\n Health Savings Account (HSA)\n Flexible Spending Accounts (Healthcare, Dependent Care, Commuter)\n Fertility treatment coverage, including IVF (up to $20,000 lifetime maximum).\n Time Off policies:\n Discretionary vacation days\n 8 paid holidays per year\n Paid sick time\n Paid Bereavement leave\n Paid Parental Leave\n Benefits are subject to change at the company's discretion.\nAtoms accepts applications on an ongoing basis.\n Ready to join us as we serve those who serve others?\u00a0 \n #LI-Onsite",
+   "salary": "",
+   "apply_url": "https://job-boards.greenhouse.io/cssmerge/jobs/8993988002",
+   "company_meta": {
+    "funding": "$1.7B",
+    "industry": "Robotics",
+    "founded": "2025",
+    "website": "https://atoms.co/",
+    "tagline": "Physical automation to move the world.",
+    "gallery_url": "https://startups.gallery/companies/atoms",
+    "department": "Kitchens-US/CAN-Delivery Hubs",
+    "ats": "greenhouse"
+   },
+   "sources": [
+    "Startup Gallery"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 24.2,
+   "reasons": [
+    "manager-level title",
+    "abroad, visa unknown",
+    "abroad (San Francisco, CA), JD silent on visa"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "b919fbf17c5e75c2"
+  }
+ ],
+ "rejects": {
+  "wrong_role": [
+   "Hospital Business Head - Kolhapur @ Health Secure Hospital Care & Solution Private Limited",
+   "Hospital Business Head - Solapur @ Health Secure Hospital Care & Solution Private Limited",
+   "WE ARE Hiring | Account Manager/Delivery Manager/Business HEAD - US IT @ Amiga Informatics",
+   "National Business Development Head - Private Market @ Prognosys Medical Systems",
+   "Business Development Manager @ Ingram Micro",
+   "Business Development Manager @ Ingram Micro",
+   "Business Development Manager-Lupin Manufacturing Solutions @ Lupin",
+   "New Business Development Manager (Corporate sales) - Hyderabad @ Delhivery",
+   "Head Sales and Marketing Billet Business @ CMR Green Technologies",
+   "Business Development Manager @ Globynx Vertex",
+   "Business Development Manager iGaming @ Shara Wood Industries",
+   "Business Development Manager @ OYO",
+   "Business Development Manager (FOFO) @ Nilkamal",
+   "Master Business Development Manager @ Axis Max Life Insurance",
+   "Business Development Manager | AWS Sales | Kochi @ Ingram Micro",
+   "Business Development Manager | Public Sector | AWS @ Ingram Micro",
+   "Business Development Manager @ Ingram Micro",
+   "Business Development Manager @ Ingram Micro",
+   "Business Development Manager @ Subway India",
+   "Sr Manager - Tech Consulting - National - CNS - TC - SERVICE NOW @ EY",
+   "Asset Performance Mgmt Specialist @ Accenture",
+   "Sr Manager-Service Management (Customer Engagement Mgr)_3419 @ ALLIANZ SERVICES PRIVATE LIMITED",
+   "Senior Manager, Accounting Services @ Conduent",
+   "Area Head Quality South @ CMR Green Technologies",
+   "ABM Specialist Client Delivery @ Datamatics Business Solutions",
+   "Workforce Services Associate Manager @ Accenture",
+   "HR Service Delivery Associate Manager @ Accenture",
+   "HR Service Delivery Associate Manager @ Accenture",
+   "Workforce Services Associate Manager @ Accenture",
+   "Manager Technical Consulting (Salesforce Financial Services) @ Salesforce",
+   "Sales Prog & Incentive Mgmt Specialist @ Accenture",
+   "Senior Manager - Content and Creative @ Tata Motors Global Services Limited",
+   "Sr Manager, Data & AI Technical Product Owner @ Pfizer",
+   "Sr Manager - Tech Consulting - FS - CNS - TC @ EY",
+   "Sr Manager - Tech Consulting - FS - CNS - TC @ EY",
+   "Sr Manager - Business Consulting PI - FS - CNS - BC @ EY",
+   "Manager Brand Shops @ Voltas",
+   "Pharmacovigilance Services Assoc Manager @ Accenture",
+   "I&P GN - I&E - Industrial- Manager - Process Excellence-PE @ Accenture",
+   "Sr Mgr Product Management @ TE Connectivity",
+   "Senior Manager Enterprise Onboarding & Account Management (Logistics) @ Delhivery",
+   "Sr. Category Buyer - Indirect Purchase(Packaging) @ Varroc",
+   "Product Manager @ Ingram Micro",
+   "Sr Manager, AI Solutions Engineer @ Pfizer",
+   "Product Manager @ Applied Materials",
+   "PRODUCT MANAGER @ Walmart",
+   "Sr Manager -Tech Ops Engineering @ AMERICAN EXPRESS",
+   "EY - GDS Consulting - AI and DATA - Pod Lead -Sr manager @ EY",
+   "Manager/Sr. Manager- Senior Databricks Data Engineer @ Genpact",
+   "Area Sales Manager ( General Therapy) @ CAREER POINT",
+   "Area Sales Manager ( General Therapy) @ CAREER POINT",
+   "Regional Sales Manager - General Trade @ Suzva Software Technologies",
+   "Regional Sales Manager - General Trade @ Suzva Software Technologies",
+   "Regional Sales Manager - General Trade @ Suzva Software Technologies",
+   "Regional Sales Manager - General Trade @ Techservices Partners",
+   "Regional Sales Manager - General Trade @ Techservices Partners",
+   "Assistant General Manager - Cybersecurity @ PVR INOX Ltd.",
+   "Assistant/Deputy General Manager - Plant Controller @ ZF",
+   "Sr. Sales Manager /Assistant General Manager @ Jai Beverages Pvt. Ltd.",
+   "General Manager-Business Development (Network Marketing/ MLM) @ IMC Limited",
+   "Assistant General Manager Finance @ Decorpot",
+   "Assistant General Manager @ Gaurs",
+   "Assistant General Manager (Logistics & Supply Chain) @ Cyber Managers Software Services",
+   "Assistant General Manager Finance @ Cloudfarms",
+   "Deputy General Manager Purchase @ Shri Balaji Presses",
+   "General Manager Finance-Pharma Co- Bangalore @ HRD House",
+   "General Manager Finance @ Stonesbridge Industries",
+   "General Manager Accounts And Finance @ Gajanand Foods",
+   "Assistant General Manager - Electrical Estimation @ VK Building Services",
+   "Assistant General Manager @ Haveon Deal Services",
+   "Walk-in || Deputy General Manager @ Silaris Informations",
+   "Restaurant General Manager- Restaurant and Brewpub @ Effingut Brewerkz",
+   "Delivery Operations Associate Manager @ Accenture",
+   "IT Operations Lead/Manager @ Wipro",
+   "Delivery Operations Associate Manager @ Accenture",
+   "Procure To Pay Operations Assoc Manager @ Accenture",
+   "Delivery Operations Associate Manager @ Accenture",
+   "Assistant Manager - Operations @ TP",
+   "Manager - Operations @ TP",
+   "Manager Operations @ TP",
+   "Manager- Data Ops @ Innovaccer",
+   "Delivery Operations Associate Manager @ Accenture",
+   "Operations Manager - Network & Service Delivery @ Sharktel Infocom",
+   "ASSISTANT MANAGER - 6HI MILL - OPERATIONS @ JSW Steel",
+   "Manager, Salesforce & Order-to-Cash (OTC) Support Operations @ S&P Global Market Intelligence",
+   "Regional Business Manager-MSME LAP-Delhi RO @ Ujjivan Small Finance Bank",
+   "Manager - MSEM Operations @ Ujjivan Small Finance Bank",
+   "Hiring For Branch Operation Manager @ Axis Bank, Udupi Location @ Axis Bank",
+   "Business Development Manager @ Talent Corner Hr Services",
+   "Business Analyst - Manager @ Smartagro Farm Solutions",
+   "Blending & Maturation Head - Myanmar @ Tulip Consulting Services",
+   "Head PreClinical- Animal Pharmacology & Toxicology @ Venus Remedies (VRL)",
+   "HEAD Marketing, Media & Creative Strategy  Real Estate @ Estatement Realty",
+   "Principal @ Saroj Ganesh Podar Trust",
+   "Microsoft Dynamics 365 F&O \u2013 SCM Manager @ Crowe",
+   "Microsoft Dynamics 365 F&O \u2013 Finance and Costing Manager @ Crowe",
+   "Microsoft Dynamics 365 F&O \u2013 SCM Manager @ Crowe",
+   "Training Manager (L&D) - Large Scale Multi Specialty Hospital @ Sir Hn Reliance Foundation Hospital",
+   "Business Analytics Manager lending domain @ Intelli Search Services",
+   "HR Business Partner, Scicore @ Scicore Nutra",
+   "Head Client Relations @ Dimexon Integrated Business Services",
+   "Admissions Director For the pathway degree Programs @ Indo-euro Synchronization",
+   "Team Lead - Internal Audit @ MSN Group",
+   "Manager - Product Marketing @ Mahaphant India Pvt. Ltd. (Shera)",
+   "Sales Manager @ Ranjna  Thakur",
+   "Finance Transformation Target Operating Model -Manager @ PwC Acceleration Center India",
+   "Blackline Implementation -Senior Associate @ PwC Acceleration Center India",
+   "Marketing Head @ BK Alpines",
+   "Global Sourcing Manager @ Scimplify",
+   "Wanted Liasioning Manager For Leading Textile Industry @ Pallava Textiles",
+   "National Sales Manager - Insurance @ Kavach Insurance Broking",
+   "Brand Manager-Luxury Brand-Surat-24LPA @ Rishi Jobs",
+   "HR Manager @ John Erectors",
+   "Land Acquisition  & Legal - Kadapa @ Dalmia Cement",
+   "Finance Transformation Target Operating Model -Manager @ PwC Acceleration Center India",
+   "Director - Sales @ Foodlink Services",
+   "Manager - Talent Acquisition  | Shalina Laboratories Pvt Ltd @ Shalina Healthcare",
+   "Lead Regulatory Affairs (Biologics) @ MSN Group",
+   "Data Scientist @ Kanary Staffing",
+   "Walk-in || Data Scientist @ Kanary Staffing",
+   "PMO IN CEO Office WITH AN BPO Andheri East @ Ace Corporate Services",
+   "Operations Head MEP and Fitout @ Mindtech Solutions",
+   "Hiring: Operations Head - West (Vehicle Refurbishment & Repair) @ Alpine Executive Search Mumbai",
+   "Sales & Operations Head @ Pegasus International",
+   "Head Central Operations-Pharmacy @ Ford Hospital and Research Centre (FHRC)",
+   "Export Operation Lead @ THERMAX",
+   "Manager- Operations @ 91 Springboard Business Hub",
+   "Head International @ DHI Medical Group",
+   "Head Skill Academy :: India Sweet house @ Naukri E-hire",
+   "Sr Manager, Customer Activation & Growth @ Payoneer",
+   "Business Analyst, Growth initiatives @ Apple",
+   "Revenue Growth Management- Manager/Senior Manager @ Tredence",
+   "Area Growth Manager, AGM, Growth Officer-GO-Field Sales-Beverages Sale @ Parle Agro",
+   "Senior Process Engineer (Liquid Food) @ Fortune Personnel Services",
+   "Tax Services Senior Manager-Partnership @ Crowe",
+   "Tax Services Manager \u2013 Partnerships @ Crowe",
+   "Senior Manager Marketing API Pharma @ Cadchem",
+   "Business Development Team Lead @ Profionedge Hrfin Services",
+   "Head - International Business ( Medical Tourism ) @ Anvka Healthcare",
+   "Branch Head (Sales-Gurugram) @ Velox Automation",
+   "Compliance Lead @ Profionedge Hrfin Services",
+   "Cluster Business Manager - Working Capital - Corporates @ V Konnect",
+   "Assistant Service Manager - Elevator @ Nibav Lifts",
+   "Urgent hiring For Manager/Sr. Manager-HSE For Faridabad/Gurugram @ Bptp",
+   "Real Estate Sales Executive @ Arjan Buildcon White Lily Residency",
+   "Business Development - Large Corporates - Kolkata @ Crisil",
+   "Business Development Manager (IT Sales-AMC/FMS) @ Accel It Services",
+   "Business Development Manager @ IPGST India Private Limited(IPGS)",
+   "Consumer Insights Manager (Bangalore) @ Bharadwaj Career Solutions",
+   "Business Development Manager /B2B Sales /Catering Sales -Mumbai @ SG Oasis",
+   "Inside Sales Business Development Manager @ Gandhi Automations",
+   "Business Development Manager \u2013 Process & Power @ Jobsplan",
+   "Business Development Manager - GIS @ Clifyx Technology",
+   "Business Development Manager @ Clifyx Technology",
+   "business development manager @ Clifyx Technology",
+   "Business Development Manager - SMB @ TP Link",
+   "Business Development Manager @ Rishabh Metals & Chemicals (RMCPL)",
+   "Assistant Business Development Manager @ Elecon Engineering",
+   "Business Development Manager @ Provision Consulting",
+   "Business Development Manager                                 (Bitumen) @ IMR Hr Services",
+   "Business Development Manager                 Dry Fruits @ IMR Hr Services",
+   "Associate Manager - Strategic Business Development @ Praxis Global Alliance",
+   "Business Development Manager @ Maadhu Creatives Production",
+   "Business Development Manager @ Indiassetz Infra Services",
+   "Group Business Development Manager @ Selective Global Search",
+   "Business Development Manager @ Blue Ocean Systems Infotech",
+   "Manager Property Acquisition (BD) - Popeyes - Coimbatore (ROTN) @ Jubilant FoodWorks",
+   "Business Development Manager @ Maison Valoir",
+   "Business Development Manager @ Selective Global Search",
+   "Sr Enterprise Sales Manager - AI, SaaS & Digital Transformation @ ADG Online Solutions",
+   "Application Lead @ Accenture",
+   "Ad-Hoc Skill L3 - AI Engineer @ CGI",
+   "Director, Engineering Services @ Jones Lang LaSalle Property Consultants (India) Pv       t. Ltd.",
+   "Senior Programme Manager, India Capital Projects @ Jones Lang LaSalle Property Consultants (India) Pv       t. Ltd.",
+   "Assistant Manager (Soft Services) @ Jones Lang LaSalle Property Consultants (India) Pv       t. Ltd.",
+   "Sr Analyst-GPP Business Analyst @ MUFG Bank",
+   "Module Lead - AVEVA PI @ Yash Technologies",
+   "Procurement Data Lead @ Elite Eikan Technologies LLC",
+   "SAP CI/FICA Consultant @ Infosys",
+   "Sr Analyst Innovation Forecast @ Elanco",
+   "Sr Manager, Data & AI Technical Product Owner @ Pfizer",
+   "Sr Manager, AI Solutions Engineer @ Pfizer",
+   "Pre-Sales Solution Architect @ Motivity Labs",
+   "Technical AI Controls and Governance Lead @ Symphoni Hr",
+   "Senior Expert GES DTS ServiceNow @ DSM Firmenich",
+   "Senior Engagement Manager @ Mongodb",
+   "Salesforce Marketing Cloud Architect @ Clifyx Technology",
+   "Forward Deployed Strategist @ Fractal Analytics",
+   "Forward Deployed Strategist @ Fractal Analytics",
+   "Research Associate \\- AI Adoption @ VE3",
+   "Sr Business Analyst - Customer Service @ Nestle",
+   "Value Engineer (Agentic Business Processes) @ Tracelink",
+   "Threat Modelling Engineer @ Atos",
+   "Sr. Solutions Consultant @ Simform Solutions",
+   "Business Development Manager @ Simform Solutions",
+   "RC-REGULATORY COMPLIANCE-CSV - LIMS Validation-Sr Professional @ EY",
+   "Manager - Tech Consulting - FS - CNS - TC @ EY",
+   "Manager - Tech Consulting - FS - CNS - TC @ EY",
+   "Director @ Omega Healthcare",
+   "Territory Manager - International Sales @ Shaadi.com"
+  ],
+  "comp_below_floor": [
+   "Cluster Business Head @ Opus Global Services [\u20b95-9.5 LPA]",
+   "Head  Contact Centre Operations & Business Development @ NA [\u20b99-18 LPA]",
+   "Business Head @ Keelambi Agritech [\u20b91.25-2 LPA]",
+   "Business Head (Residential sales) @ Purple Propvest [\u20b911-15 LPA]",
+   "Business Head (Fruits & Vegetables BUH- Leading Retail Major @ Kerala) @ Adonis Recruitment Consultants [\u20b912-18 LPA]",
+   "General Manager - Operations & Business Development @ Amazon EFS [\u20b910-20 LPA]",
+   "General Manager Sales @ J. S. Grover Autos [\u20b91-1.5 LPA]",
+   "Deputy General Manager @ Renvia Consultancy [\u20b911-18 LPA]",
+   "General Manager Sales @ Seating World [\u20b913-20 LPA]",
+   "General Manager- CRM @ SRSD INFRASTRUCTURE VENTURE LLP [\u20b916-18 LPA]",
+   "Business Operations Lead @ Manipal Hospitals [\u20b98-10 LPA]",
+   "Center Operations Manager @ Indira IVF [\u20b98-10 LPA]",
+   "Food Retail Operations Manager- kerala @ Reliance Retail [\u20b98-9 LPA]",
+   "Operations Manager @ Powerlook Apparels [\u20b95-9 LPA]",
+   "Head - Operations (Outbound) @ E Trav Tech [\u20b910-18 LPA]",
+   "Head Operations @ Classic Bitumen [\u20b98-12 LPA]",
+   "Operations Manager @ Foundever [\u20b99-20 LPA]",
+   "Operations Manager @ Wissenpro It Solutions [\u20b912-17 LPA]",
+   "Automobile Operations Manager @ Career Hunt Manpower Solution [\u20b95-8 LPA]"
+  ],
+  "too_junior": [
+   "Operations Manager @ U.S. Bancorp India (3+ yrs)",
+   "Operations Manager @ Sunil Dalal Security Agency (3+ yrs)",
+   "Founder's Office - CTO @ Innefu (3+ yrs)",
+   "Operations Manager @ DocuPro (2+ yrs)",
+   "Track Lead (Support & Operations) @ HCLTech (3+ yrs)",
+   "Senior Sales Strategy & Operations Manager @ Ethos Life (3+ yrs)",
+   "GTM Strategy and Operations Senior Manager @ Chainguard (3+ yrs)",
+   "Workplace Operations Manager @ Kaizen (4+ yrs)",
+   "Business Operations Manager @ Black Forest Labs (4+ yrs)",
+   "Growth Lead, Enterprise @ Cape (4+ yrs)",
+   "Workplace Operations Manager @ Kaizen (4+ yrs)",
+   "(Sr.) Strategy & Operations Manager, Corporate Strategy @ Tabs (4+ yrs)",
+   "Strategy & Operations Manager - Brokerage @ Savvy Wealth (3+ yrs)",
+   "Business Operations Manager @ Black Forest Labs (4+ yrs)"
+  ],
+  "location_blocked": [
+   "AI Transformation Lead, Marketing @ Stripe [Seattle, San Francisco, New York, Chicago, Atlanta, Remote in the US, Canada] -> remote fenced to a non-India region",
+   "Regional Vice President of Payer Growth @ Thyme Care [Remote / Remote, United States, United States] -> remote fenced to a non-India region",
+   "Sr. Lead, Marketing Strategy, Capital Formation @ Crux [Remote (US) / United States] -> remote fenced to a non-India region",
+   "Director of Recruiting Operations Consulting @ Ashby [Remote - US, Remote - Canada] -> remote fenced to a non-India region",
+   "Head of Brokerage Operations @ Savvy Wealth [NYC Office, Remote - US] -> remote fenced to a non-India region",
+   "Director, Strategic Growth @ Savvy Wealth [Remote - US] -> remote fenced to a non-India region"
+  ]
+ }
+}
