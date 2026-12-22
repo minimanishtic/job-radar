@@ -1,0 +1,1175 @@
+{
+ "runlog": {
+  "date": "2026-12-22",
+  "ran_at": "2026-12-22T06:54:17.307369+00:00",
+  "stats": {
+   "fetched": 716,
+   "wrong_role": 624,
+   "comp_below_floor": 18,
+   "too_junior": 12,
+   "cross_portal_dupes": 3,
+   "already_sent": 31,
+   "ai_reviewed": 0,
+   "today": 21,
+   "backlog": 7
+  },
+  "sources": [
+   {
+    "source": "hiring_cafe",
+    "fetched": 0,
+    "error": "ApifyError: memo23/apify-hiring-cafe-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor r",
+    "secs": 0
+   },
+   {
+    "source": "naukri",
+    "fetched": 250,
+    "error": "",
+    "secs": 195
+   },
+   {
+    "source": "iimjobs",
+    "fetched": 0,
+    "error": "ApifyError: data_daemon/iimjobs-jobs-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor r",
+    "secs": 0
+   },
+   {
+    "source": "instahyre",
+    "fetched": 283,
+    "error": "",
+    "secs": 656
+   },
+   {
+    "source": "wellfound",
+    "fetched": 0,
+    "error": "ApifyError: memo23/wellfound-jobs-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor runs",
+    "secs": 0
+   },
+   {
+    "source": "builtin",
+    "fetched": 0,
+    "error": "ApifyError: solidcode/builtin-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor runs. Pl",
+    "secs": 0
+   },
+   {
+    "source": "wttj",
+    "fetched": 18,
+    "error": "",
+    "secs": 125
+   },
+   {
+    "source": "yc",
+    "fetched": 4,
+    "error": "",
+    "secs": 23
+   },
+   {
+    "source": "a16z",
+    "fetched": 114,
+    "error": "",
+    "secs": 70
+   },
+   {
+    "source": "remotive",
+    "fetched": 0,
+    "error": "",
+    "secs": 0
+   },
+   {
+    "source": "startup_jobs",
+    "fetched": 0,
+    "error": "RuntimeError: startup_jobs: all actor runs failed: shahidirfan/Startup-Jobs-Scraper: run zEdParfTChxiUcOvi ended FAILED | shahidirfan/Startup-Jobs-Scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-ru",
+    "secs": 10
+   },
+   {
+    "source": "ventureloop",
+    "fetched": 0,
+    "error": "RuntimeError: ventureloop: every request failed",
+    "secs": 16
+   },
+   {
+    "source": "startups_gallery",
+    "fetched": 42,
+    "error": "",
+    "secs": 20
+   },
+   {
+    "source": "thehub",
+    "fetched": 5,
+    "error": "",
+    "secs": 39
+   }
+  ],
+  "apify_usd": 0.96,
+  "apify_by_actor": {
+   "shahidirfan/Startup-Jobs-Scraper": 0.0001,
+   "clearpath/welcome-to-the-jungle-jobs-api": 0.0006,
+   "valig/naukri-jobs-scraper": 0.0256,
+   "getascraper/instahyre-jobs-scraper": 0.9333
+  },
+  "ai_tokens": {
+   "in": 0,
+   "out": 0,
+   "calls": 0
+  }
+ },
+ "today": [
+  {
+   "source": "Instahyre",
+   "title": "GM - Transport Operations",
+   "company": "Vodafone Idea",
+   "url": "https://www.instahyre.com/job-644446-gm-transport-operations-at-vodafone-idea-delhi/",
+   "location": "Delhi",
+   "remote": false,
+   "posted_at": "2026-12-22T06:54:20.878000+00:00",
+   "description": "Experience: 15-19 Yrs\nThe Circle Transport Head is a critical circle leadership role owning end-to-end Transport Network Operations - spanning IP/MPLS, DWDM, Optical Transmission and Enterprise services such as feasibility, delivery and assurance - across Vodafone Idea's Mobility, Enterprise and Digital businesses. Leading 15+ professionals across multiple circles, the role drives network availability, service assurance, transformation, customer experience and cost optimization, while readying the network for 5G, AI-driven operations and digital field transformation - directly shaping network reliability, enterprise SLAs, revenue protection and technology modernization of the circle.\nThe role is responsible for Creating future Ready Scalable & Robust NW, Ensuring High Network availability, Operational excellence, Customer satisfaction, SLA adherence, Technology modernization, and efficient resource utilization & High Quality of Service across Transport Network.\nBusiness Impact:\nThe role carries accountability for: Circle & National transport network availability, service continuity and enterprise SLA delivery for Mobility and Enterprise customers.\nSupporting Circle Rollout & Delivery readiness for 4G, 5G, Core Mobility & Enterprise Network, Data Centre and Digital transformation programs.\nMulti-vendor OEM ecosystem management, OPEX optimization, automation and asset utilization.\nStrategic execution of transport modernization and network transformation initiatives.\nScale & Complexity: Circle operational accountability across zones, leading 15+ resources with direct leadership of 7 emerging managers and specialists.\nMulti-vendor ecosystem comprising Cisco, Nokia, Huawei, ZTE, Ciena, Tejas, Ribbon, HFCL and infrastructure partners.\nManagement of mission-critical infrastructure supporting Mobility, Enterprise and Digital businesses.\nOwnership of strategic transformation, modernization and cost-efficiency programs with significant business impact.\nKey Responsibilities:\nNetwork Operations & Service Excellence: Ensure 24x7 availability & operational health of Access NW, DWDM & IP/MPLS, L2 & L3 Enterprise Service, PRI & SIP, SDWAN & Cloud NW infra, Fiber & Microwave with UBR for Transport infrastructure.\nLead Major Change & Incident management and ensure timely execution & restoration of critical network executions & outages within time SW upgrades & NW optimization.\nMonitor network performance with agreed SLAs, KPIs, QoS, Latency, Utilization and conduct proactive capacity management and preventive maintenance activities.\nDrive Root Cause Analysis (RCA) and implementation of corrective and preventive actions.\nEnsure safety & technical compliance with operational, security, and regulatory requirements.\nManage disaster recovery preparedness and business continuity plans.\nEnterprise & Customer Assurance: Evaluate E2E technical feasibility of enterprise customer requirements.\nCoordinate with external customers & internal customers such as Sales, Enterprise Business, SCM for network architecture, planning and deployment of enterprise solutions.\nSupport network architecture, design & solution readiness assessments for new customer onboarding.\nDrive customer onboarding, service delivery, acceptance testing and customer handover processes till revenue realization.\nEnsure enterprise service & SLA commitments are delivered within agreed timelines.\nAddress customer escalations related to transmission and IP service performance.\nParticipate in customer governance reviews & service assurance meetings with key deliverables.\nTechnology Transformation: Lead transport readiness programs supporting 5G, network modernization, cloud transformation and future digital services.\nDrive implementation of DWDM expansion, IP/MPLS modernization, EoL/EoS replacement programs and network consolidation initiatives.\nChampion adoption of AI/ML-driven network operations and predictive maintenance capabilities.\nCollaborate with Planning and Engineering teams for integration of new infrastructure and services.\nManage technology acceptance, knowledge transfer, and operational handover activities.\nLead transformation initiatives focused on improving network efficiency and resiliency.\nFinancial & Resource Management: Manage Opex budgets related to Transmission and Enterprise NW.\nOptimize resource allocation, manpower utilization, and support costs.\nOversee inventory, spares availability & asset lifecycle management.\nEnsure efficient utilization of NW resources and infra investments.\nSupport annual budgeting, forecasting, and cost optimization initiatives.\nTechnical/Functional Competencies: Large-scale Telecom Transport Network Operations\nIP/MPLS Core & Edge Networks\nOptical Transport & DWDM Technologies\nEnterprise Service Assurance\nNetwork Transformation & Technology Modernization\nAI/ML-Based Network Analytics & Automation\nDigital Field Operations Management\nVendor & Partner Ecosystem Leadership\nBehavioural & Leadership Competencies:\nTeam Leadership: Lead cross-functional operational teams in high-pressure environments.\nBuild accountability and ownership within teams.\nEnsure effective shift operations and workforce planning.\nFoster collaboration across network, enterprise, and support functions.\nStrategic Leadership: Align operational goals with organizational business objectives.\nLead modernization and transformation initiatives.\nDrive continuous improvement and operational excellence.\nMake informed decisions during critical network events.\nPeople & Capability Development: Mentor and develop technical talent.\nDrive capability building in next-generation technologies.\nEnable and develop future leaders and drive inclusivity.\nPromote continuous learning, certifications, and knowledge-sharing culture.\nQualifications & Experience:\nMinimum Education Qualification: B.E./B.Tech - Electronics / Telecommunications / Electrical\nYears of working experience: Minimum 15+ years of Transport & Enterprise NW operations with 5+ years in people manager role\nWorking Relationship:\nInternal Stakeholders: Transport Head (M5) - strategic alignment\nCODE (Planning) - network design and changes\nCircle CTO, Hub CTO, Circle Business Head & OD\nSNOC / NOC - FCAPS lifecycle\nEnterprise / Account teams - SLA and CRFS alignment\nFinance & SCM - OPEX and inventory cost tracking\nHR - Resource Management\nExternal Stakeholders: OEM Vendors - Nokia, Huawei, ZTE, Cisco, Juniper, Tejas, Ciena, HFCL, Ribbon\nTower companies - passive infrastructure coordination\nSkills: Transport",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "size": 1000,
+    "founded": 2018,
+    "tagline": "India's leading telecom service provider",
+    "category": "Software Engineering"
+   },
+   "sources": [
+    "Instahyre"
+   ],
+   "loc_tag": "India",
+   "score": 70.4,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {
+    "Instahyre": "https://www.instahyre.com/job-644446-gm-transport-operations-at-vodafone-idea-delhi/"
+   },
+   "key": "f1a7c6b0d7d6452c"
+  },
+  {
+   "source": "Instahyre",
+   "title": "Business Head",
+   "company": "Ctruh",
+   "url": "https://www.instahyre.com/job-644395-business-head-at-ctruh-bangalore/",
+   "location": "Bangalore",
+   "remote": false,
+   "posted_at": "2026-12-22T06:54:20.878000+00:00",
+   "description": "Experience: 10-14 Yrs\nRole Overview:\nCtruh is seeking a Business Head to lead end-to-end P&L ownership and drive the commercial growth of the company. Working directly with the founder, you will build and scale our revenue engine, establish operational excellence, and shape the long-term business strategy. This role demands a builder mindset, someone ready to create systems from scratch and steer Ctruh's growth trajectory.\nKey Responsibilities:\n1. Full P&L Ownership: Own revenue, margins, and overall profitability of the business unit.\nBuild and manage budgets, forecasts, and periodic business reviews.\nImprove unit economics and establish a roadmap for sustainable profitability.\nMake decisions on resource allocation, hiring, and market expansion.\nReport directly to the founder on performance, risks, and strategic initiatives.\n2. Sales Leadership & Revenue Growth: Build the sales team from the ground up: hiring, training, compensation, and performance management.\nDevelop and execute GTM strategies for core verticals: Retail, Automotive, D2C, Real Estate.\nOwn the full sales funnel - lead generation to closing strategic enterprise accounts.\nCreate sales playbooks, forecasting systems, processes, and CRM workflows.\nEstablish channel partnerships to expand reach and accelerate growth.\n3. Operations & Execution: Build customer success and account management functions for retention and expansion.\nDefine pricing models, packaging strategies, and commercial structures.\nImplement systems for sales operations, order management, and revenue recognition.\nEnsure strong alignment across sales, product, delivery, and CS teams.\nDevelop scalable onboarding and implementation processes.\nBuild dashboards and reporting mechanisms for business health tracking.\n4. Strategic Business Development: Identify and analyze new market opportunities and expansion avenues.\nLead partnerships with technology vendors, agencies, and integration partners.\nInfluence product roadmap using customer insights and market signals.\nDevelop business cases for new initiatives, offerings, or geographies.\nRepresent Ctruh at industry events, conferences, and client engagements.\nWhat We're Looking For:\n1. Must-Have Qualifications: 10+ years of experience with minimum 5 years owning P&L responsibility.\nProven ability to build revenue organizations from 0-1 or early-stage (under $5M ARR).\nStrong B2B SaaS or enterprise software sales experience with complex deal cycles.\nSuccessful track record selling to enterprise clients in retail, e-commerce, automotive, or consumer brands.\nStrong financial acumen and experience building financial models.\nExperience hiring and leading high-performing sales and operations teams.\nStartup DNA - high ownership, comfort with ambiguity, and bias for action.\n2. Highly Desirable: Experience with AI/ML, 3D/AR/VR/XR, martech, or immersive tech.\nBackground selling to digital transformation, retail ops, or marketing leaders.\nExperience in strategy consulting, growth-stage startups, or product-led companies.\nTechnical fluency to collaborate with product and engineering teams.\nExperience working directly with founders in seed/Series A environments.\nProven track record of scaling sales orgs 3-5x year-over-year.\nWhat Success Looks Like in Year 1: Achieving 3-5x revenue growth with predictable pipeline progression.\nFully hired and ramped sales team consistently meeting quotas.\nScalable and repeatable sales processes across verticals.\nReduced customer acquisition cost by 30%+.\nNet revenue retention above 100% with strong expansion motion.\nStrategic partnerships delivering qualified pipelines.\nOperational foundation established to support 10x growth.\nFounder freed to focus on product, fundraising, and long-term vision.\nLocation & Work Culture: Location: HSR Layout, Bengaluru\nSchedule: 6 days a week, (5 days-in-office, Saturdays WFH)\nCulture: High-intensity, high-ownership, builder-first\nTeam: Young, ambitious, and execution-driven\nIdeal Candidate:\nYou've built and scaled revenue teams before. You thrive on a blank canvas, define the playbook, and execute with precision. You can close a INR 50L enterprise deal in the morning and design a compensation structure the same afternoon. You operate with urgency, think strategically, and know what it takes to scale - and you're ready to do it again at Ctruh.\nSkills: Enterprise Software, Financial Modeling, SaaS",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "size": 10,
+    "founded": 2023,
+    "tagline": "Building immersive XR, AI, and 3D solutions",
+    "category": "General Management"
+   },
+   "sources": [
+    "Instahyre"
+   ],
+   "loc_tag": "India",
+   "score": 70.4,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "681701bd7902bfa4"
+  },
+  {
+   "source": "Naukri",
+   "title": "General Manager",
+   "company": "Ramee Group of Hotels",
+   "url": "https://www.naukri.com/job-listings-general-manager-ramee-group-of-hotels-solapur-8-to-10-years-211226008440",
+   "location": "Solapur",
+   "remote": false,
+   "posted_at": "2026-12-21T07:23:25.358000+00:00",
+   "description": "Experience: 8-10 Yrs\nHiring 4-star hospitality pros for Hotel Tripursundari, Solapur (700 rooms, 2 restaurants, 1000-pax banquets). Seeking experienced staff for Front Office, F&B, Kitchen & Housekeeping.Hotel Mgmt degree/diploma with 7-8+ yrs exp in 3/4-star hotels or banquets. Skilled in 4-star SOPs, guest relations & PMS/POS. Fluent in English, Hindi & Marathi. Well-groomed & open to shifts.\nHotel Management degree/diploma with 7-8+ years in 3/4-star hotels or banquets, skilled in 4-star SOPs, guest relations, PMS/POS\nManage Front Office, F&B, Kitchen & Housekeeping operations in a large hotel with restaurants and banquets\nSkills: Hotel Operations, Sales Operations, Service Excellence, Team Management, SOP, Banquet Operations, Food and Beverage, Customer Management, Staff Management",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Hotels & Restaurants"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 68.8,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "7521e2a5aa14fb91"
+  },
+  {
+   "source": "Instahyre",
+   "title": "Senior Manager/Deputy General Manager Operations",
+   "company": "Bosch India",
+   "url": "https://www.instahyre.com/job-643461-senior-managerdeputy-general-manager-operations-at-bosch-india-nasik/",
+   "location": "Nasik",
+   "remote": false,
+   "posted_at": "2026-12-22T06:54:20.878000+00:00",
+   "description": "Experience: 10-12 Yrs\nThe purpose of this position is to administer the Plant/RBU strategy, fulfill customer requirements by collaborating with internal and external stakeholders and promote continuous improvement of value stream performance to achieve operational excellence (KPI/KPR).\nLeadership & Strategy Management:\nDerive VS strategy from Plant/RBU/PSIN/IPN strategies to lead improvement in VS performance & stakeholder KPI/KPR. Contribute to developing future strategies with Plant Management, IPN & BU. Collaborate with cross-functional teams to build shared goals towards meeting targeted objectives. Customer demand fulfilment: Type wise delivery fulfilment; PPC as per BP\nOperations Management:\nUnderstands stakeholder needs & expectations from VS, track & review its fulfilment through SQCD targets. Assess VS operational performance trends, efficiency of resources & business process to enable a PDCA approach and collaboratively achieve defined standards & maturity level. Value stream KPIs: Safety incidents, CRI, iDC, Cost/Pc, OEE, VAO, Productivity, Inventory\nChange Initiatives & Continuous Improvement:\nDrive a systematic approach (SCIP) to review E2E value stream wrt customer, stakeholder & value stream insights to cross-functionally raise maturity & achieve operational excellence. Organise implementation & sustenance of change initiatives deployed e.g. Lakshya, VCS, Agile, i4.0 to continuously improve. S-CIP projects fulfilment, BPS Maturity improvement, RPP\nBusiness Process Management:\nEnsure workflows & communications (CI, AVR, ECR, Suggestions, escalations etc.) are processed promptly & comprehensively to efficiently run business processes. Manage & control all value stream related expenditures to adhere to Business plan. Adherence to compliance in Internal and External Audits\nContingency Planning & Compliance:\nForesee risks and impediments to operations continuity, takes decisions on resolution/escalation. Adhere to all norms, statutes & standards related to quality, safety & working standards within the department. No line stoppage and business impact to the customer\nEmployee & Industrial Relationship:\nDrive a process to regularly communicate as well as proactively engage with employees (BCA, M&SS, T&T) to enable a positive work environment. Manage employee grievance to safeguard interests of workers & management. Contribute insights on IR to Plant Management / HR for policies reviews. Employee Engagement Score\nNetworking & Collaboration:\nEnable regular communication across hierarchy and cross-functional teams to establish personal & professional network and build synergies. Collaboration index\nPeople Management:\nForesee the competency requirements based on current & future trends & develop accordingly for the team. Employee satisfaction index\nLead Plant (Plant Specific) & Ipn Functions:\nOrganise & Lead Work group meetings, Yokoten meetings among IPN plants as per BU strategy with focus on Operational excellence. Benchmarking, Lessons learnt\nManagement Communication:\nReview & communicate up to date data to management/IPN periodically as well as lead and represent Value stream development during line walks or visits to provide information for management to make vital business-related decisions in order to meet the high-level goals. Review and steering SQCD target\nEducation: Bachelors degree in engineering in Mechanical, Automotive, Electrical or Industrial engineering\nMasters in Engineering in relevant streams (desirable)\nExperience: 10-12 years of experience in manufacturing relevant fields\n6+ years in manufacturing domain\nKnowledge: Competent in Leadership, Business, People and Operations Management.\nAdvanced knowledge in Regulatory & Organizational Management systems & guidelines.\nAdvanced knowledge of related Product & application.\nAdvanced knowledge about Lean manufacturing tools, IT tools, Business & Manufacturing practices\nAdvanced knowledge on manufacturing cost structure (Finance) & Supply chain management\nFunctional Skills: Competent in effective communication across levels, Advanced skills in problem solving methods like 8D, Shainin, Fault tree analysis\nCompetent skill in using agile methods like Scrum, Continuous Improvement methodology etc.\nBasic to Advanced skill in SAP, digitization topics like Data analytics, i4.0 solutions, AI applications etc.\nCompetent in Employee relationship & Conflict management, Building Collaboration and motivation across stakeholders, balancing Union and management expectation.\nSkills: Agile, Lean, SAP, Scrum",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "size": 1000,
+    "founded": 1951,
+    "tagline": "Leading supplier of technology and services in the areas of mobility solutions",
+    "category": "Software Engineering"
+   },
+   "sources": [
+    "Instahyre"
+   ],
+   "loc_tag": "India",
+   "score": 68.8,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "99c491977e6211ae"
+  },
+  {
+   "source": "Naukri",
+   "title": "Country Manager",
+   "company": "Entirety Hr Solutions",
+   "url": "https://www.naukri.com/job-listings-country-manager-entirety-hr-solutions-ivory-coast-6-to-11-years-201226004167",
+   "location": "Ivory Coast",
+   "remote": false,
+   "posted_at": "2026-12-20T05:47:05.311000+00:00",
+   "description": "Experience: 6-11 Yrs\nDesired Qualification & Skills: . Graduate in Science/ Pharmacy,MBA (Marketing/ International Business Preferred)\n5+ years of min relevant experience required\nmust have exposure of Ivory Coast) \nShould be able to communicate in French Language\nGraduate in Science/Pharmacy with MBA (Marketing/International Business preferred), 5+ years relevant experience with Ivory Coast exposure, French language proficiency\nLead country sales, marketing, business development, operations; launch new products; develop and implement growth strategies; manage team; liaise with government; prepare budgets and reports\nSkills: Sales, Operations, Country manager, Marketing, New Product Launch, business stretegy, Market Development, Country Sales, Export Sales, B2C Sales",
+   "salary": "\u20b935-40 LPA",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Pharmaceutical & Life Sciences",
+    "posted_by": "consultant"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 67.2,
+   "reasons": [
+    "pay \u20b935-40 LPA"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "6a027125b8a0505c"
+  },
+  {
+   "source": "Instahyre",
+   "title": "Chief Operating Officer",
+   "company": "Sportz Village",
+   "url": "https://www.instahyre.com/job-644703-chief-operating-officer-at-sportz-village-bhubaneswar/",
+   "location": "Bhubaneswar",
+   "remote": false,
+   "posted_at": "2026-12-22T06:54:20.878000+00:00",
+   "description": "Experience: 10-14 Yrs\nResponsibilities: To oversee the management and HR of all staff, as well as the overall day to day operations of the Athletics Centres including but not limited to Office, Staff and Operations.\nTo manage the day-to-day operations relating to direct and indirect programs and Athlete-Coach requirements across the Centres.\nTo coordinate the development and implementation of systems and procedures to ensure the Centre exhibits the highest standards of operations and safety.\nTo oversee daily operations of the different business verticals and work of executives (Sporting, Finance, Marketing, Sales, IT, HR, etc.)\nTo liaison and coordinate with various stakeholders like coaches, Athletes, managers other staff for the smooth run of the Centres.\nTo understand the sports ecosystem, markets, meet potential partners and identify decision makers in the partner organizations.\nTo lead employees to maximize performance and evaluate by analyzing and interpreting data and metrics.\nAny other relevant tasks assigned by DSYS officials.\nEducational Qualifications: Bachelor's Degree in relevant subject with 10+ years' experience.\n5+ years' experience in senior management decision making roles with P&L responsibility, having led a Team in achieving corporate goals and growing the business; and\nPrior work experience in Sports would be an added advantage.\nDesired Qualifications: Minimum 3 years of experience in Sports Administration at decision making role.\nMaster's in Business Administration or related education qualification.\nSkills: Sports",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "size": 500,
+    "founded": 2003,
+    "tagline": "Born to play",
+    "category": "General Management"
+   },
+   "sources": [
+    "Instahyre"
+   ],
+   "loc_tag": "India",
+   "score": 67.2,
+   "reasons": [],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "f2a063220e9018fc"
+  },
+  {
+   "source": "Naukri",
+   "title": "Claims Management Lead - US Healthcare Payer Operations",
+   "company": "Infosys",
+   "url": "https://www.naukri.com/job-listings-claims-management-lead-us-healthcare-payer-operations-infosys-limited-bengaluru-9-to-11-years-211226917929",
+   "location": "Bengaluru",
+   "remote": false,
+   "posted_at": "2026-12-21T11:10:29.783000+00:00",
+   "description": "Experience: 9-11 Yrs\nJob Description \nWe are seeking an experienced Claims Management Lead with 10+ years of experience in US healthcare payer operations to manage Claims, Plan Design, and Enrollment activities within Infosys Helix Tenant Operations.\n The ideal candidate should possess strong hands-on expertise in claims processing, adjudication, pricing, benefit configuration, enrollment integration, SQL-based data analysis, and L1/L2 production support.\n The role involves independently troubleshooting complex production issues, performing root cause analysis, ensuring data accuracy, managing operational activities, and collaborating with cross-functional teams to maintain operational stability and drive continuous improvement.\n The position supports Commercial (Dental, Vision, Hearing) and Medicare Advantage healthcare programs.\n Roles & Responsibilities \n 1. Manage daily Claims, Plan Design, and Enrollment operations within Infosys Helix Tenant Operations.\n 2. Independently investigate, troubleshoot, and resolve L1/L2 production incidents and service requests within defined SLAs.\n 3. Analyze claims processing, adjudication, pricing, payment calculations, denials, adjustments, and benefit applications.\n 4. Troubleshoot plan configuration, benefit setup, eligibility, enrollment data, and downstream claims integration issues.\n 5. Perform claims, plan configuration, and enrollment-related data updates, corrections, adjustments, and bulk maintenance activities.\n 6. Execute complex SQL queries to investigate production issues, identify data discrepancies, and validate resolutions.\n 7. Conduct detailed root cause analysis (RCA) for recurring claims, pricing, enrollment, configuration, and integration issues.\n 8. Perform data validation, reconciliation, and quality checks to ensure accuracy, completeness, and consistency.\n 9. Monitor operational performance, recurring incidents, processing accuracy, KPIs, and SLA compliance.\n 10. Collaborate with Claims, Benefits, Provider, Configuration, Enrollment, Integration, and other technical teams.\n 11. Coordinate with client stakeholders to ensure timely issue resolution and operational stability.\n 12. Identify opportunities for process improvement through AI-enabled tools, automation, and operational optimization.\n Technical Requirement \n 1. Minimum 10+ years of experience in US healthcare payer operations.\n 2. Strong hands-on experience in Claims Management, Plan Design, Enrollment, and production support.\n 3. Experience supporting Commercial Dental, Vision, Hearing, and Medicare Advantage programs.\n Technical Expertise:\n1. Advanced SQL skills, including complex query writing, large dataset analysis, data validation, and troubleshooting.\n 2. Strong knowledge of claims adjudication, pricing methodologies, payment calculations, denials, and adjustments.\n 3. Understanding of claims data structures, claims lifecycle management, and provider contracts.\n 4. Experience with plan design, benefit configuration, eligibility processing, and enrollment integration.\n 5. Hands-on experience in L1/L2 production support, incident management, service requests, and SLA management.\n 6. Strong troubleshooting, root cause analysis, and problem-resolution capabilities.\n 7. Experience in claims, plan, and enrollment data maintenance, reconciliation, and quality management.\n 8. Familiarity with healthcare SaaS/BPaaS platforms.\n 9. Experience using ITSM tools such as ServiceNow or Jira.\n 10. Knowledge of AI-enabled tools and automation for anomaly detection, data analysis, and operational improvements.\n Domain Knowledge:\n1. US Healthcare Payer Operations\n2. Commercial Dental, Vision, and Hearing Insurance\n3. Medicare Advantage\n4. CMS Regulations\n5. HIPAA Compliance\n6. Claims Processing and Adjudication Rules\n7. Healthcare Payer Operational Processes\n Additional Responsibility \nRequired Experience: 5 - 15 Years\nIndustry: US Healthcare / Health Insurance / Payer Operations\nPlatform: Infosys Helix Tenant Operations\nFunctional Areas:\n1. Claims Management\n2. Plan Design\n3. Enrollment\n4. Production Support\n5. Healthcare Operations\nKey Competencies:\n1. Strong analytical and problem-solving abilities.\n 2. Excellent communication and stakeholder management skills.\n 3. Ability to independently handle complex production issues.\n 4. Strong operational management and decision-making capabilities.\n 5. Experience working with cross-functional teams and client stakeholders.\n 6. Ability to identify operational risks and implement preventive measures.\n 7. Focus on process automation, continuous improvement, and operational efficiency.\n Primary Requirement: Candidates must have strong hands-on experience in US Healthcare Claims Management, Advanced SQL, Claims Adjudication, Plan Design, Enrollment Integration, and L1/L2 Production Support.\n Educational Requirement \nMaster Of Engineering,Master Of Technology,Bachelor Of Comp. Applications,Bachelor Of Computer Science,Bachelor Of Science,Bachelor of Engineering,Bachelor Of Technology\n Preferred Skills \nDomain->Healthcare Payer->Healthcare Plan Management,Technology->Enterprise Application - CRM->Oracle Service Cloud->SLA Setup and Management,Technology->Content Services (CS)->Content Management Systems (CMS),Technology->Enterprise Application - CRM->Customer Relationship Management (CRM)->Service Now,Domain->Healthcare Regulations->Healthcare Compliance->HIPAA\n Service Line \nPlatforms & Services Unit\n10+ years in US healthcare payer operations with expertise in claims management, advanced SQL, claims adjudication, plan design, enrollment integration, and L1/L2 production support\nManage daily claims, plan design, and enrollment operations; troubleshoot and resolve production incidents; perform root cause analysis; ensure data accuracy; collaborate with cross-functional teams; drive process improvements\nSkills: adjudication, advanced sql, ai, anomaly detection, automation, claims processing, cloud, cms, compliance, content management, crm, customer relationship management, data analysis, data structures, data validation, dental, downstream, healthcare",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "IT Services & Consulting",
+    "rating": "3.5",
+    "reviews": "56744"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 65.6,
+   "reasons": [],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "50d7933281aba8cd"
+  },
+  {
+   "source": "Naukri",
+   "title": "Principal Lead-Infrastructure Operations",
+   "company": "Ameriprise Financial",
+   "url": "https://www.naukri.com/job-listings-principal-lead-infrastructure-operations-ameriprise-financial-noida-8-to-12-years-211226504588",
+   "location": "Noida",
+   "remote": false,
+   "posted_at": "2026-12-21T12:10:02+00:00",
+   "description": "Experience: 8-12 Yrs\nAbout Us \n At Ameriprise India, youll be part of a global team helping millions of people feel more confident about their financial future.\n For more than 20 years, Ameriprise India has been an integral part of our organization, bringing together talent across technology, operations, analytics, finance and corporate functions to help drive business outcomes and deliver exceptional experiences for clients, advisors and employees.\n As part of Ameriprise Financial, a leading diversified financial services firm, youll work alongside colleagues around the world to solve complex challenges, advance innovation and contribute to initiatives that make a meaningful impact across the enterprise.\n What sets us apart is our commitment to empowering people. We foster a collaborative, inclusive culture where diverse perspectives are valued, new ideas are encouraged and employees are supported in building rewarding careers while helping shape whats next for our clients, advisors and business.\n Join a team where global opportunity, professional growth and purposeful work come together.\n The Opportunity \n The position will lead the enterprise Application Configuration Management and Drift Governance program supporting regulatory and cyber risk remediation initiatives. This role will be responsible for governing application security baselines, configuration compliance, drift monitoring, enterprise-wide patch governance, exception management and executive reporting.\n The individual will work closely with Application CDOs, Information Security, Vulnerability Management, Engineering, Cloud, Infrastructure, ServiceNow, CMDB, and Technology Governance teams to drive configuration hardening, baseline compliance, continuous monitoring of application configuration controls, patch compliance oversight, audit evidence readiness, and scalable governance designs for future configuration management processes.\n Key Responsibilities \n Lead the Application Configuration Management and Drift Governance program across enterprise applications.\n Establish governance processes for configuration baseline creation, review, approval, and ongoing compliance monitoring.\n Own and manage the ongoing enterprise patch audit governance process on a day-to-day basis once the operating model transitions into BAU.\n Establish and run enterprise-wide patch governance routines, including audit scheduling, compliance tracking, escalation management, evidence collection, and reporting across technology teams.\n Partner with infrastructure, application, vulnerability management, and technology governance teams to ensure patch compliance gaps are reviewed, tracked, remediated, or risk accepted in line with enterprise policy and SLA expectations.\n Develop governance playbooks and repeatable control designs that can be extended from patch audit governance into future configuration management and configuration drift processes.\n Partner with Application CDOs and Information Security teams to identify applications eligible for configuration drift governance.\n Drive onboarding of applications into Configuration Drift Management phases including Baseline Documentation, Verification Capability, and Compliance Reporting.\n Govern application configuration compliance against approved baselines, enterprise security standards, vendor recommendations, and industry frameworks.\n Manage configuration exceptions, risk acceptance reviews, remediation tracking, and issue escalation.\n Monitor configuration drift trends and ensure timely remediation of identified gaps.\n Define and track KPIs, KRIs, compliance metrics, coverage metrics, and remediation SLAs.\n Define patch governance KPIs and KRIs covering audit completion, patch compliance, overdue remediation, exception ageing, SLA adherence, and control effectiveness.\n Prepare executive dashboards and governance reports for technology and cyber risk leadership.\n Coordinate regulatory, audit, and compliance evidence requests related to configuration governance.\n Collaborate with ServiceNow, CMDB, Vulnerability Management, and Technology Governance teams to improve governance maturity and reporting automation.\n Lead continuous improvement initiatives to strengthen enterprise configuration compliance and cyber resilience.\n Required Qualifications \n Bachelors degree or equivalent in Computer Science, Engineering or related field; or equivalent work experience.\n 8-12 years of relevant experience required.\n Ability to communicate and articulate technical information across various organizational levels.\n Strong thought leadership abilities and a highly innovative problem solver.\n High reasoning aptitude and ability to quickly understand a complex operating environment.\n Ability to coach and mentor experienced engineering staff.\n Strong understanding of Application Configuration and Patch Management, Configuration Compliance, and Drift Governance.\n Experience in Cybersecurity Governance, Risk Management, Vulnerability Management, or Technology Controls.\n Hands-on experience with ServiceNow, CMDB, Governance Reporting, and Workflow Management.\n Knowledge of SaaS, COTS, Custom Applications, Cloud Platforms, and Enterprise Technology Environments.\n Familiarity with CIS Benchmarks, NIST Framework, Secure Configuration Standards, and Compliance Monitoring.\n Experience supporting regulatory remediation, audit reviews, and risk governance programs.\n Strong stakeholder management and executive communication skills.\n Experience building dashboards, metrics, KPI/KRI reporting, and governance scorecards.\n Knowledge of automation tools, configuration validation, and drift detection concepts.\n Preferred Qualifications .\n CISSP, CISM, CRISC or equivalent security certifications.\n ServiceNow CSA/ITOM/CMDB certifications preferred.\n AWS Cloud Practitioner, AWS Solutions Architect Associate, Azure Fundamentals (AZ-900), or equivalent cloud certification.\n In-Office Collaboration \n We are a client-centric, relationship-based business. Working together, in-person, is foundational to how we achieve results. By fostering a culture of face-to-face collaboration, idea sharing, productivity and personal connection, we deliver for our stakeholders - clients, advisors, employees and shareholders. Our employees work in the office at least three (3) days per week, with flexibility to work from home two (2) days per week. Some roles may require additional in-office time or different in-office expectations, and specific requirements will be discussed during the hiring process. \n Full-Time/Part-Time \nFull time \n Timings \n(2:00p-10:30p) \n India Business Unit \nAWMPO AWMPS Presidents Office \n Job Family Group \nTechnology \n Our Commitment \n We believe a diverse range of experiences, perspectives and backgrounds strengthens our ability to serve clients and support one another. Thats why were committed to creating an inclusive workplace where everyone has the opportunity to contribute, grow and succeed.\n We are an equal opportunity employer. We consider all qualified applicants without regard to race, color, religion, sex, genetic information, age, sexual orientation, gender identity, disability, military status, veteran status, marital status, pregnancy, family status or any other basis prohibited by law.\n We are committed to fostering an inclusive and accessible recruitment process for individuals with disabilities. If you require a reasonable accommodation to participate in the application or interview process, speak to your recruiter to discuss how we can support you.\nDisclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.\nSkills: Information security, Configuration management, Enterprise applications, Analytics, Risk management, Auditing, Patch management, Application security, Computer science, Financial services",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Financial Services",
+    "rating": "3.7",
+    "reviews": "891"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 65.6,
+   "reasons": [],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "5425a09dbb04556e"
+  },
+  {
+   "source": "Naukri",
+   "title": "Sr. Manager/ Deputy General Manager - MV Sales",
+   "company": "Schneider Electric",
+   "url": "https://www.naukri.com/job-listings-sr-manager-deputy-general-manager-mv-sales-schneider-electric-vadodara-8-to-12-years-211226012807",
+   "location": "Vadodara",
+   "remote": false,
+   "posted_at": "2026-12-21T09:56:41.074000+00:00",
+   "description": "Experience: 8-12 Yrs\nJob Description \n Deputy General Manager MV Sales - Gujarat \n Company: Lauritz Knudsen Electrical & Automation\n (A unit of Schneider Electric India Pvt. Ltd.)\n Location: Vadodara, Gujarat\n Territory: Gujarat, Partial - Madhya Pradesh & Rajasthan\n Experience: 8\u201312 Years\n Qualification: B.E./B.Tech in Electrical Engineering / Electrical & Electronics Engineering (EEE)\n About Lauritz Knudsen \n Lauritz Knudsen Electrical & Automation is a pioneering electrical and automation brand with a legacy of over 70 years in India.\n We offer a comprehensive portfolio of low-voltage and medium-voltage switchgear, automation solutions, software, and services across diverse segments, including homes, agriculture, buildings, infrastructure, and industry.\n L&T Switchgear is now Lauritz Knudsen Electrical & Automation. \n Key Responsibilities \n 1. Business Development & Market Expansion \n Drive business growth for the Medium Voltage (MV) Switchgear portfolio across Gujarat, Madhya Pradesh, and Rajasthan.\n Identify new business opportunities through market mapping, customer engagement, and pipeline development.\n Generate RFQs from new customers, segments, and territories.\n Develop strategies to expand the Potential Available Market (PAM) by identifying market and product gaps.\n 2. Customer & Consultant Engagement \n Build and strengthen relationships with key customers, consultants, EPC contractors, and industry stakeholders.\n Drive product approvals and specifications with customers and consultants within defined timelines.\n Promote the technical and commercial advantages of the MV Switchgear portfolio through early-stage customer engagement.\n Strengthen competitive positioning during tendering and bidding.\n 3. Sales Strategy & Collaboration \n Develop and execute regional business development strategies to enhance market penetration.\n Collaborate with segment teams and regional sales teams to identify and prioritize business opportunities.\n Monitor competitor activities, market trends, and customer requirements to identify growth opportunities.\n Functional Competencies \n Strong technical knowledge of MV Switchgear, including: \n Air Insulated Switchgear (AIS)\n Gas Insulated Switchgear (GIS)\n Understanding of MV Switchgear applications, market dynamics, and customer buying behaviour.\n Knowledge of competitor products, technical differentiators, strengths, and weaknesses.\n Experience in customer engagement, consultant specifications, and tendering processes.\n Behavioural Competencies \n Strong business development and relationship-building capabilities.\n Excellent communication, presentation, and negotiation skills.\n Ability to collaborate effectively with cross-functional teams.\n Willingness to travel extensively across the assigned territory.\n Strategic thinking with a customer-focused approach.\n Critical Skills Required \n Strong knowledge of MV Switchgear products and markets .\n Experience in business development and opportunity pipeline creation.\n Understanding of AIS, GIS technologies.\n Established customer and consultant networking capabilities.\n Ability to identify market opportunities and drive product specifications.\n Ideal Candidate Profile \n An experienced MV Switchgear sales professional with 8\u201312 years of relevant experience , strong technical expertise, and proven exposure to business development, customer engagement, and market expansion.\n The candidate should be capable of independently driving business opportunities across Gujarat, Madhya Pradesh, and Rajasthan.\n8\u201312 years experience in MV Switchgear sales with expertise in AIS and GIS technologies\nDrive business growth and market expansion for MV Switchgear across Gujarat, Madhya Pradesh, and Rajasthan; engage customers and consultants; develop sales strategies\nSkills: Medium Voltage, Sales, Key Account Management",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Industrial Automation",
+    "rating": "4.1",
+    "reviews": "6374"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 61.6,
+   "reasons": [
+    "sales/BD-led role"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "5d324b66dfc7960e"
+  },
+  {
+   "source": "Naukri",
+   "title": "Business Head",
+   "company": "ABES Institute of Technology(ABESIT)",
+   "url": "https://www.naukri.com/job-listings-business-head-abes-institute-of-technology-abesit-delhi-ncr-7-to-12-years-221226011951",
+   "location": "Delhi / NCR",
+   "remote": false,
+   "posted_at": "2026-12-22T05:12:37.985000+00:00",
+   "description": "Experience: 7-12 Yrs\nPreferred candidate profile\n7-12 years in digital marketing with 3+ years in leadership; expertise in agency scaling, recruitment, CRM platforms like LeadSquared or Zoho\nManage digital marketing division, lead campaigns on Meta, Google, YouTube; build teams, develop strategies, oversee budgets, client relations, and vendor management\nSkills: Business Development, Digital Advertising, Digital Marketing, Team Management, Client Handling, Agency Management, Marketing Management",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Education / Training",
+    "rating": "4.0",
+    "reviews": "88"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 60.8,
+   "reasons": [
+    "junior band (3+ yrs)"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "474c25a457389d23"
+  },
+  {
+   "source": "Naukri",
+   "title": "AI Strategy Consulting led Presales",
+   "company": "CIEL HR",
+   "url": "https://www.naukri.com/job-listings-ai-strategy-consulting-led-presales-ciel-hr-bengaluru-8-to-10-years-041226032409",
+   "location": "Bengaluru",
+   "remote": false,
+   "posted_at": "2026-12-19T12:14:55.634000+00:00",
+   "description": "Experience: 8-10 Yrs\nRole:\u00a0AI Strategy Consulting led Presales \n Experience: 8-12 Years \n Domain: BFSI or Retail domain is a must \n Function: AI Consulting, Business Transformation & Presales \n Work Locations: Bangalore, Pune \n Education: MBA (mandatory) \n Note : Should be able to join by Jan end or Feb 1st week of 2027. \n Role Overview \n We are looking for an experienced business-oriented AI Strategy Consultant combining 8-12 years of experience in Business & Management consulting fundamentals, Banking or Retail domain expertise with AI-led business and digital transformation, and consulting-led presales. The individual will play a dual role, capable of independently driving both AI strategy consulting engagements and business growth through consulting-led presales opportunities.\n The candidate should have a strong understanding of enterprise business processes, hands-on experience with Generative AI and Agentic AI applications, and the ability to identify, shape, and articulate AI-led business transformation opportunities.\n The role requires working closely with the Clients business & technology stakeholders, CXOs offices and ACL Digitals Sales, Account Management, Solution Architects, and Technology Delivery teams to translate business challenges into AI-led solutions, process transformation roadmaps, and executable consulting engagements.\n Vertical experience is required in either Banking & Financial Services or Retail & CPG with an understanding of enterprise front-office and back-office business processes.\n Key Responsibilities: \n Consulting experience is a must like Identify, prioritize AI opportunities across enterprise front-office & back-office functions, focusing on business value, operational efficiency, CX, productivity improvements\u201d\n Business process current-state assessments, discovery, workflow optimization, future-state design. Identify AI-led Digital & Business transformation opportunities\n AI led Business Process & Workflow automation \u2013 business process current-state assessments, discovery, workflow optimization, future-state design. Identify AI-led Digital & Business transformation opportunities\n Mandatory Screening Requirements \n Consulting Pedigree (810 Years): Hands-on experience in management consulting, business process consulting, current-state assessments, and future-state workflow design.\n Domain Expertise (MUST have BFSI OR Retail & CPG): \n BFSI: Digital Banking, Retail/Corporate Banking, Loan & Credit Operations, Payments, Wealth Management, Insurance, or GRC.\n Retail & CPG: Digital Commerce, Merchandising, Pricing & Promotions, Demand Planning, Inventory Management, Sourcing & Procurement, Supply Chain, or Customer Service.\n Education: Full-time MBA / PGDM is mandatory (Engineering bachelor's is not mandatory).\nMBA with 8-12 years in AI strategy consulting and BFSI or Retail domain expertise\nDrive AI-led business transformation, conduct process assessments, and lead consulting-led presales engagements\nSkills: Ai Strategy, Management Consulting, Business Consulting, Business Process Transformation, AI-led Digital & Business transformation opportunities",
+   "salary": "\u20b935-40 LPA",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Medical Services / Hospital (Diagnostics)",
+    "posted_by": "consultant"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 59.2,
+   "reasons": [
+    "pay \u20b935-40 LPA"
+   ],
+   "family": "AI Ops",
+   "extra_links": {},
+   "key": "2e08b8df2ecb5acb"
+  },
+  {
+   "source": "Instahyre",
+   "title": "Deputy General Manager - Testing & Commissioning (MEP)",
+   "company": "Listenlights",
+   "url": "https://www.instahyre.com/job-644412-deputy-general-manager-testing-commissioning-mep-at-listenlights-mumbai/",
+   "location": "Mumbai",
+   "remote": false,
+   "posted_at": "2026-12-22T06:54:20.878000+00:00",
+   "description": "Experience: 4-8 Yrs\nThe Deputy General Manager - Testing & Commissioning (MEP) will be responsible for planning, coordinating, managing, and overseeing the testing and commissioning activities for mechanical, electrical, and plumbing (MEP) systems across assigned projects. The role ensures that all systems are installed, tested, integrated, commissioned, and handed over in accordance with approved designs, project specifications, applicable codes, safety requirements, and quality standards.\nThe position requires strong technical leadership, cross-functional coordination, and the ability to manage commissioning activities from pre-commissioning through final handover and closeout. The role will work closely with project management, design, construction, consultants, specialist contractors, vendors, and client representatives to ensure that MEP systems perform safely, efficiently, and as intended.\nKey Responsibilities:\nTesting and Commissioning Management: Develop and implement comprehensive testing and commissioning plans, procedures, schedules, and method statements for MEP systems.\nLead and supervise the testing and commissioning of mechanical, electrical, plumbing, fire protection, public health, HVAC, building management, and associated MEP systems.\nReview project requirements, approved drawings, specifications, equipment submittals, commissioning requirements, and applicable statutory standards.\nEnsure that commissioning activities are properly planned and aligned with construction progress, project milestones, and handover requirements.\nCoordinate pre-functional checks, inspection and testing activities, functional performance testing, integrated systems testing, reliability testing, and final acceptance testing.\nVerify that all systems are tested under appropriate operating conditions and that performance meets approved design criteria and contractual requirements.\nMonitor system integration and ensure effective interaction between MEP services, controls, life-safety systems, and building management systems.\nProject Coordination and Execution: Coordinate with construction, engineering, quality, safety, planning, procurement, and project controls teams to resolve commissioning-related issues.\nManage interfaces between MEP disciplines, civil and architectural works, specialist systems, utility providers, and external agencies.\nReview commissioning schedules and track progress against planned milestones, identifying delays and implementing recovery measures where required.\nParticipate in coordination meetings, progress reviews, technical workshops, design reviews, and client or consultant inspections.\nCoordinate with equipment manufacturers, vendors, specialist subcontractors, and testing agencies during testing and commissioning activities.\nEnsure that work fronts, access, temporary services, consumables, test instruments, manpower, and other resources are available when required.\nTechnical Review and Quality Assurance: Review method statements, inspection and test plans, checklists, testing forms, commissioning procedures, and technical submissions.\nEnsure that testing instruments and equipment are suitable, calibrated, and available with valid calibration certificates.\nVerify installation readiness before commencement of testing, including completion of inspections, pressure testing, flushing, cleaning, insulation, labeling, energization, and pre-commissioning checks.\nReview test results, identify deviations, and ensure that corrective actions are implemented and properly recorded.\nEnsure compliance with approved drawings, project specifications, manufacturer recommendations, applicable codes, standards, and authority requirements.\nSupport quality audits and ensure that commissioning documentation meets project quality management and handover standards.\nSafety and Compliance: Ensure that all testing and commissioning activities are conducted in accordance with approved risk assessments, permits, method statements, and safety procedures.\nCoordinate with the health, safety, and environment team to identify and control hazards associated with energization, pressure testing, confined spaces, rotating equipment, live systems, chemicals, and simultaneous operations.\nEnsure proper isolation, lockout/tagout, electrical safety, access control, and emergency preparedness during testing and commissioning.\nStop or escalate unsafe activities and ensure that corrective measures are completed before work resumes.\nMaintain compliance with applicable legal, regulatory, environmental, fire and life-safety, and client-specific requirements.\nDocumentation and Handover: Manage the preparation, review, and submission of commissioning records, inspection reports, test certificates, equipment schedules, system records, and performance reports.\nMaintain commissioning trackers, punch lists, defect logs, test status reports, and progress dashboards.\nEnsure that non-conformances, incomplete works, outstanding tests, and commissioning observations are monitored through closure.\nCoordinate the compilation of operation and maintenance manuals, as-built drawings, warranties, spare-parts lists, training records, and asset information.\nSupport client demonstrations, operator training, authority inspections, final acceptance, and project handover activities.\nPrepare regular reports for project leadership covering progress, risks, constraints, key achievements, and required actions.\nTeam Leadership: Lead, guide, and mentor commissioning engineers, supervisors, inspectors, technicians, and specialist subcontractor personnel.\nAllocate responsibilities and establish clear accountability for testing and commissioning deliverables.\nReview team performance and promote a culture of technical excellence, safety, quality, collaboration, and continuous improvement.\nProvide technical guidance for troubleshooting and support the resolution of complex MEP commissioning issues.\nKey Requirements:\nEducation and Professional Background: Bachelor's degree or diploma in Mechanical Engineering, Electrical Engineering, Building Services Engineering, or a related MEP discipline.\nRelevant professional certifications in testing and commissioning, project management, electrical safety, HVAC, fire and life safety, or building systems will be advantageous.\nSignificant experience in MEP construction, testing, commissioning, system integration, or project delivery, including experience in a supervisory or management capacity.\nExperience managing commissioning activities for large-scale commercial, residential, industrial, infrastructure, healthcare, hospitality, or mixed-use developments is preferred.\nTechnical Competencies: Strong knowledge of HVAC, chilled water, ventilation, electrical distribution, emergency power, lighting control, plumbing, drainage, water supply, fire protection, fire alarm, BMS, and other building services systems.\nKnowledge of testing and commissioning processes, including pre-commissioning, functional testing, integrated testing, performance verification, and final handover.\nAbility to interpret MEP drawings, schematics, single-line diagrams, control logic, equipment schedules, specifications, and commissioning documentation.\nFamiliarity with relevant international standards, local authority regulations, manufacturer requirements, and project-specific technical specifications.\nProficiency in preparing commissioning plans, procedures, checklists, schedules, reports, and technical correspondence.\nStrong troubleshooting, analytical, problem-solving, and decision-making skills.\nWorking knowledge of project management, planning, quality control, document control, and construction management processes.\nCompetence in Microsoft Office and commonly used project management, scheduling, document management, and engineering software.\nLeadership and Communication Skills: Demonstrated ability to manage multidisciplinary teams and coordinate multiple stakeholders in a fast-paced project environment.\nStrong communication, negotiation, coordination, and relationship-management skills.\nAbility to lead technical discussions and communicate complex issues clearly to management, consultants, clients, contractors, and site teams.\nStrong organizational skills with the ability to prioritize tasks, manage deadlines, and maintain accurate records.\nAbility to work independently while maintaining effective collaboration with project and corporate teams.\nHigh level of integrity, accountability, attention to detail, and commitment to safety and quality.\nPerformance Expectations: Completion of testing and commissioning activities in line with approved project schedules and handover milestones.\nSuccessful demonstration of MEP system functionality, performance, reliability, and integration.\nTimely closure of commissioning observations, punch-list items, defects, and non-conformances.\nComplete, accurate, and approved commissioning and handover documentation.\nCompliance with safety, quality, statutory, contractual, and client requirements.\nEffective coordination among project stakeholders and efficient resolution of technical and interface issues.\nRole Profile: Position: Assistant General Manager - Testing & Commissioning (MEP)\nFunction: MEP Testing, Commissioning, and Project Delivery\nEmployment Type: Full-time\nWork Environment: Project site, engineering office, plant rooms, technical areas, and client or consultant facilities\nReporting: Project or business-unit leadership\nSkills: BMS, Commissioning, HVAC, MEP, Plumbing, Ventilation",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "size": 200,
+    "founded": 1986,
+    "tagline": "Leading MEP service provider",
+    "category": "Software Engineering"
+   },
+   "sources": [
+    "Instahyre"
+   ],
+   "loc_tag": "India",
+   "score": 59.2,
+   "reasons": [
+    "junior band (4+ yrs)"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "47a3ac9a40da5b55"
+  },
+  {
+   "source": "Instahyre",
+   "title": "Vice President - Growth",
+   "company": "Serosoft",
+   "url": "https://www.instahyre.com/job-644771-vice-president-growth-at-serosoft-indore/",
+   "location": "Indore",
+   "remote": false,
+   "posted_at": "2026-12-22T06:54:20.878000+00:00",
+   "description": "Experience: 6-10 Yrs\nAcademia by Serosoft is a global Student Information System (SIS) and Higher Education ERP platform serving institutions across multiple countries and continents. As we enter our next phase of growth, we are looking for an entrepreneurial, commercially strong and execution-focused Vice President - Growth to help us significantly expand our global footprint. This is a strategic growth role spanning market expansion, strategic partnerships, ecosystem development and net-new business. The mandate is simple: deepen our presence in existing markets, systematically open new geographies, and build new channels that create sustainable and predictable revenue growth.\nKey Responsibilities: Develop and execute Academia's global market expansion strategy across priority international markets.\nIdentify and prioritize new countries and regions based on market potential, higher-education landscape, competitive intensity, regulatory environment and Academia's right to win.\nBuild market-entry plans covering positioning, partnerships, sales channels, anchor customers and go-to-market investments.\nAccelerate Academia's penetration across existing markets through strategic accounts, institutional relationships, partnerships and ecosystem development.\nBuild a global network of high-impact partnerships across technology, consulting, implementation, higher-education associations, government bodies, system integrators, advisory firms, channel partners and complementary EdTech platforms.\nIdentify and develop new growth engines, channels, propositions, alliances and market-entry models.\nBuild repeatable growth playbooks that can be deployed across multiple markets.\nPersonally engage in strategic and enterprise opportunities where executive involvement can materially improve the probability of winning.\nDevelop strong relationships with university leadership, education groups, government stakeholders and ecosystem influencers.\nLead and manage a high-performing team of 10-15 members, providing clear direction, coaching, ownership and performance accountability.\nWork closely with senior leadership and cross-functional teams across Sales, Marketing, Product and other functions to drive growth initiatives.\nOwn measurable outcomes across net-new bookings, qualified pipeline, new geography contribution, partner-sourced revenue, strategic accounts and market penetration.\nEducation & Experience: MBA from IIM Ahmedabad, IIM Bangalore or IIM Calcutta is preferred.\nMinimum 6+ years of post-MBA professional experience, comprising: Minimum 3 years of experience in management consulting, 3-5 years of strong execution-oriented experience in roles such as Chief of Staff, Business/Growth Manager, Business Strategy, Sales, Enterprise Sales or similar roles.\nProven ability to translate strategic thinking into clear plans, hands-on execution and measurable business outcomes.\nExperience working closely with senior leadership on business growth, market expansion, strategic initiatives and cross-functional execution.\nExperience in B2B SaaS, EdTech, Higher Education, ERP or technology businesses will be an advantage.\nExperience in market expansion, GTM strategy, partnerships, business development or revenue-growth initiatives will be preferred.\nExperience leading and managing teams of 10-15 members or similar-sized teams will be preferred.\nSkills & Competencies: Growth Strategy & Market Expansion - Ability to identify opportunities, build market-entry strategies and create scalable growth engines.\nBusiness & Commercial Acumen - Strong understanding of revenue, pipeline, enterprise sales and business performance.\nStrategic & Enterprise Sales - Ability to influence senior stakeholders, build strategic relationships and drive complex enterprise opportunities.\nExecution & Ownership - Strong ability to convert strategy into action, drive initiatives and deliver measurable outcomes.\nLeadership & Team Management - Ability to lead, motivate and develop a high-performing team of 10-15 members.\nStrategic Thinking & Problem Solving - Strong analytical ability, structured thinking and sound commercial judgment.\nPersonal Attributes: Entrepreneurial and ownership-driven\nHighly execution-oriented with a strong bias for action\nCommercially driven and results-focused\nStrong executive presence and communication\nCollaborative, proactive and adaptable\nPersistent, ambitious and comfortable operating in high-growth environments\nSkills: Business Development, Growth, Partnerships, Sales, Strategic, Strategy",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "size": 50,
+    "founded": 2008,
+    "tagline": "Intelligent Solutions for Education",
+    "category": "General Management"
+   },
+   "sources": [
+    "Instahyre"
+   ],
+   "loc_tag": "India",
+   "score": 56.0,
+   "reasons": [
+    "junior band (3+ yrs)"
+   ],
+   "family": "Growth",
+   "extra_links": {},
+   "key": "109221779e227fed"
+  },
+  {
+   "source": "Naukri",
+   "title": "Strategic Business Operations & Project Management",
+   "company": "Sportism",
+   "url": "https://www.naukri.com/job-listings-strategic-business-operations-project-management-sportism-chennai-8-to-13-years-221226909972",
+   "location": "Chennai",
+   "remote": false,
+   "posted_at": "2026-12-22T03:51:06.109000+00:00",
+   "description": "Experience: 8-13 Yrs\nQualifications & Experience . Bachelors degree in Business,Finance,Management,Technology or a related discipline is required\nDemonstrated experience in proactive problem-solving,decision-making and managing competing business priorities with minimal supervision. . Strong business acumen and the ability to work effectively across multiple functional areas.\nBachelor's degree with 8+ years in strategic operations or program management; expertise in MS Excel, PowerPoint, Microsoft Planner, SharePoint, Power BI; familiarity with SAP, Oracle, Workday preferred\nDrive execution of strategic initiatives, manage cross-functional projects end-to-end, develop action plans, resolve execution challenges, support leadership reporting, coordinate global teams, and lead process improvements\nSkills: project management, Strategic, Operations, Business, business operations, operations, finance, power bi, process improvement, sap, oracle, change management, automation, reporting tools, process automation, healthcare, clinical research, legal, research, digital transformation",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Clinical Research / Contract Research"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 54.4,
+   "reasons": [],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "e5e7a6b017b3cae3"
+  },
+  {
+   "source": "Instahyre",
+   "title": "Digital Business Operations & Performance",
+   "company": "Airbus",
+   "url": "https://www.instahyre.com/job-644246-digital-business-operations-performance-at-airbus-bangalore/",
+   "location": "Bangalore",
+   "remote": false,
+   "posted_at": "2026-12-22T06:54:20.878000+00:00",
+   "description": "Experience: 5-8 Yrs\nCustomer Services Digital Team at Airbus India (IISD) is engaged in development of the digital products for our customers & internal business stakeholders (S business lines) in close Collaboration with D teams. The department is organized into development groups, deployment & support teams & Innovation team. Innovation team of digital acts transversely across the department. With growing digital operations, it's essential to manage them in a good way. The position will report to the head of digital services (IISD) and work closely with all group managers of digital services (IISDx).\nShort Description of the job: To be responsible for managing the Operations of the Digital Services Team which includes Business data management, preparing & reporting of business data for decision making, management of supplier interactions, IT needs management, Change & transformation.\nMain Responsibilities: Collaborate with Stakeholders to ensure that business data of the Digital services is well captured, reported & is available for decision making. Analyze the data and propose improvements for the future.\nPrepare reports for Monthly Business Review\nInteract with the Group Managers (Digital Services & D teams), stakeholders in SD, Finance teams to ensure timely reporting & invoicing of the business efforts.\nSupport the Digital Services AOP preparation\nWork with Procurement, all managers & business leaders on the subjects of subcontracting strategy & Operations. Ensure Monitoring and Control of Supplier Performance in close collaboration with Procurement & business teams.\nAct as Digital Services focal point for all procurement needs\nWork with all managers & IT team to fulfill IT needs to the teams\nLead Change topics for the Digital Services\nParticipate in the Customer Services transformation topics and ensure its implementation at Digital Services (IISD)\nImprove the process flows for business data evolutions (including AI usage)\nQualifications: Bachelor's Degree in Aeronautics or any other branch of Engineering, Information Systems, Information Technology (IT) or computer science\nSkills & Competencies: Knowledge about digital solutions / services, business operations\nProject Management, experience of working on business management tools and reporting\nAbility to use AI tools like Google workspace & Gemini\nAbility to communicate effectively across organization\nCapable of creating a strong and trustful relationships with stakeholders\nGood team player, have the ability to collaborate in cross-functional teams and include remote teams to ensure consistent ways of working\nCurious and open-minded for change and continuous improvement\nEnglish Advanced level (written and spoken), an additional language would be an asset\nExperience of managing subcontractors will be a plus\nThis job requires an awareness of any potential compliance risks and a commitment to act with integrity, as the foundation for the Company's success, reputation and sustainable growth.\nSkills: Project Management",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "size": 1000,
+    "founded": 2014,
+    "tagline": "Make the world a more connected, safer and smarter place",
+    "category": "Operations"
+   },
+   "sources": [
+    "Instahyre"
+   ],
+   "loc_tag": "India",
+   "score": 54.4,
+   "reasons": [],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "e330f441c50f3af6"
+  },
+  {
+   "source": "Naukri",
+   "title": "Senior Product Operations Manager",
+   "company": "Wati",
+   "url": "https://www.naukri.com/job-listings-senior-product-operations-manager-wati-chennai-bengaluru-6-to-11-years-211226505842",
+   "location": "Chennai, Bengaluru",
+   "remote": false,
+   "posted_at": "2026-12-21T12:11:52+00:00",
+   "description": "Experience: 6-11 Yrs\nAbout Wati \n Started as a WhatsApp team inbox in 2020, Wati has evolved into an AI-powered customer engagement platform that goes beyond a single channel. Designed for businesses that sell, support, and grow through conversations, Wati observes customer intent in real time, decides the next best revenue action, and executes it across marketing, sales, and support - on WhatsApp, Instagram, Facebook, TikTok, SMS, and more.\n Trusted by over 16,000 customers across 190+ countries, Wati simplifies complex operations and business conversations with a unified inbox, no-code automation, and our intelligent AI layer, Astra.\n Proudly backed by Tiger Global, Sequoia Capital, DST Global, and Shopify, and recognised as a Premium Partner of Meta and Google.\n Wati, the AI-Powered Customer Engagement Platform for Revenue Grow.\n About the Role \n Were looking for a Senior Product Operations Manager to help shape how our product organization operates, makes decisions, and scales.\n Youll work closely with Product and Engineering leadership to connect product strategy with execution, establish effective operating rhythms, build trusted reporting systems, and drive cross-functional alignment.\n This is more than a coordination or process management role. Were looking for someone who can independently identify operational challenges, challenge existing ways of working, use data to inform decisions, and implement improvements that deliver measurable outcomes.\n Youll also champion AI-powered ways of working, identifying opportunities to automate repetitive tasks, streamline workflows, and improve how product teams access information and make decisions.\n Working across Product, Engineering, Design, Data, and Go-to-Market teams, youll play a key role in building a scalable and effective product operating model as Wati continues to grow.\n What You Will Do\n Product Operations Governance\n Own and continuously improve the product organizations operating rhythms, including quarterly and annual planning, roadmap reviews, OKR tracking, leadership reviews, and cross-functional forums.\n Establish clear accountability, decision-making processes, and follow-through mechanisms so teams can operate effectively without constant coordination or escalation.\n Identify operational bottlenecks, unclear ownership, and process inefficiencies, then implement scalable solutions that improve execution and accountability.\n Develop processes and governance frameworks that create consistency while allowing product teams to move quickly.\n Data, Insights Decision Support\n Build and maintain trusted reporting systems that provide leadership with visibility into product performance, roadmap progress, delivery effectiveness, and key product metrics.\n Partner with Product and Data teams to establish consistent metric definitions, improve data quality, and create reliable sources of truth.\n Translate product and operational data into actionable insights, highlighting risks, opportunities, dependencies, and areas requiring leadership decisions.\n Use data and evidence to challenge assumptions, support prioritisation discussions, and inform product investment and resource allocation decisions.\n Product Strategy Business Alignment\n Partner with Product leadership to translate business objectives into product priorities, measurable outcomes, and execution plans.\n Identify dependencies, competing priorities, and trade-offs across initiatives, helping leadership make informed decisions.\n Proactively surface opportunities to improve how product investments, team capacity, and resources are prioritised.\n Develop a strong understanding of Watis customers, product strategy, and business performance to ensure operational improvements support meaningful business outcomes.\n Systems, Tooling AI Enablement\n Own and optimise the product organizations core tool stack, including platforms such as Heap, Figma, Userpilot, Notion, and Productboard.\n Identify opportunities to simplify workflows, reduce manual work, and improve information accessibility through automation and AI.\n Evaluate, implement, and scale AI-powered workflows that improve research synthesis, feedback analysis, reporting, documentation, and product team productivity.\n Build reusable AI workflows, prompt templates, and playbooks, and drive adoption through training and enablement.\n Measure the impact of tooling and automation initiatives through adoption, time savings, efficiency improvements, and quality of outputs.\n Cross-functional Collaboration Influence\n Act as a key partner to Product, Engineering, Design, Data, and Go-to-Market teams, ensuring alignment on priorities, ownership, dependencies, and execution.\n Identify and resolve cross-functional process gaps, overlapping responsibilities, and operational challenges, escalating only where necessary.\n Facilitate discussions that help teams reach decisions, resolve trade-offs, and move initiatives forward.\n Strengthen the feedback loop between customers, GTM teams, and Product to ensure meaningful insights inform product planning.\n Coordinate product launch readiness and post-launch learning with Product Marketing and relevant stakeholders.\n Influence stakeholders and senior leaders through structured thinking, evidence, and clear communication, even without formal authority.\n Continuous Improvement Ownership\n Independently identify high-impact operational problems, define the desired outcome, and drive solutions from concept through implementation.\n Regularly assess the effectiveness of existing processes and recommend what should be simplified, automated, improved, or discontinued.\n Establish measurable success criteria for operational initiatives and track whether improvements deliver the intended outcomes.\n Help build an operating environment where product teams can spend less time on administrative work and more time delivering customer and business value.\n 6+ years of relevant experience in Product Operations, Product Management, Strategy Operations, Program Management, or a related role, ideally within a technology or SaaS environment.\n Strong understanding of the product development lifecycle, product planning, prioritisation, and modern product management practices.\n Demonstrated experience building, improving, and scaling operational processes across multiple teams.\n Strong analytical capabilities, including experience defining metrics, building reporting frameworks, interpreting data, and translating insights into business recommendations.\n Sound product and business judgement, with the ability to evaluate competing priorities, recognise trade-offs, and connect operational decisions to business outcomes.\n Proven ability to independently identify problems, structure solutions, and drive initiatives through to completion.\n Strong cross-functional stakeholder management skills, including the ability to challenge assumptions, resolve ambiguity, and influence senior stakeholders without direct authority.\n Hands-on experience using AI and automation tools to improve workflows, productivity, or decision-making.\n Familiarity with product and collaboration tools such as Jira, Notion, Confluence, Productboard, or similar platforms.\n Excellent written and verbal communication skills, with the ability to present complex information clearly and facilitate effective discussions.\n Comfort working in a fast-paced, high-growth environment where priorities evolve.\n Nice to Have \n Experience scaling Product Operations within a growing SaaS or technology organisation.\n Previous experience partnering directly with Heads of Product, Engineering leaders, or senior business stakeholders.\n Experience supporting product portfolio planning, resource allocation, or strategic prioritisation.\n Familiarity with SQL, product analytics platforms, or business intelligence tools.\n Experience implementing AI-assisted workflows using Claude, ChatGPT, Cursor, Glean, Notion AI, or similar tools.\n Experience with no-code or low-code automation tools such as Zapier, Make, or n8n.\n Experience designing reusable AI workflows, prompt libraries, or internal playbooks.\n Experience with OKR frameworks, product launch operations, or GTM coordination.\n What Success Looks Like \n Within your first 6 to 12 months, we would expect you to:\n Establish reliable planning, review, and execution cadences that operate with clear accountability and minimal manual follow-up.\n Improve the quality, consistency, and reliability of product performance reporting so leadership can make decisions with confidence.\n Identify and deliver meaningful improvements to product workflows through process redesign, automation, and AI adoption.\n Strengthen cross-functional collaboration by clarifying ownership, resolving operational friction, and improving decision-making.\n Demonstrate the ability to independently identify important problems, propose solutions, and influence improvements beyond your immediate responsibilities.\n The opportunity: This role offers scope to grow into a broader Staff-level Product Operations position through sustained impact on product decision-making, cross-functional influence, and the overall product operating model.\nDisclaimer: This job posting has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.\nSkills: Automation, Product management, Product marketing, Analytical, Business intelligence, Product launch, SMS, Analytics, Product engineering, Product planning",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "IT Services & Consulting",
+    "rating": "4.1",
+    "reviews": "6"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 52.2,
+   "reasons": [
+    "manager-level title"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "92ee719f6cd68a6d"
+  },
+  {
+   "source": "Naukri",
+   "title": "Operations Manager",
+   "company": "Matrimony com",
+   "url": "https://www.naukri.com/job-listings-operations-manager-matrimony-com-chennai-10-to-15-years-211226022002",
+   "location": "Chennai",
+   "remote": false,
+   "posted_at": "2026-12-21T12:35:13.121000+00:00",
+   "description": "Experience: 10-15 Yrs\nPlan and assign venue visit schedules with the right frequency to ensure maximum outreach and onboarding. . Venue Onboarding & App Adoption Design a structured venue visit plan to encourage venue partners to download and actively use the Mandap CRM / App\nEnforce a clear policy only venues actively using the Mandap CRM / App will be assigned leads going forward. . What Were Looking For\nExperience in vendor management and CRM onboarding\nLead inventory field team, onboard venues onto Mandap CRM, train venue teams, monitor app usage\nSkills: Sales Operations, Vendor Management, Business Operations, Vendor Coordination, Vendor Relationship Management",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Internet (E-Commerce)",
+    "rating": "3.6",
+    "reviews": "1837"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 52.2,
+   "reasons": [
+    "manager-level title"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "eac0332881cf1a61"
+  },
+  {
+   "source": "Naukri",
+   "title": "Strategy & Operations Professional",
+   "company": "Uxsquare",
+   "url": "https://www.naukri.com/job-listings-strategy-operations-professional-uxsquare-remote-8-to-13-years-211226502162",
+   "location": "Remote",
+   "remote": true,
+   "posted_at": "2026-12-21T11:51:09+00:00",
+   "description": "Experience: 8-13 Yrs\nMinimum of 8 years of experience in strategy,operations,or management consulting,with a track record of success in driving business transformation and growth. Strong leadership skills,with the ability to inspire and motivate teams to achieve ambitious goals. \nExperience managing teams of Program Managers,Product Managers,or Project Managers in a fast-paced,dynamic environment\nMinimum of 8 years of experience in strategy,operations,or management consulting,with a track record of success in driving business transformation and growth. Strong leadership skills,with the ability to inspire and motivate teams to achieve ambitious goals. \nExperience managing teams of Program Managers,Product Managers,or Project Managers in a fast-paced,dynamic environment\nSkills: business transformation, client satisfaction, communication and interpersonal skills, management consulting, operations, project delivery, resource management",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Architecture / Interior Design"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "Remote",
+   "score": 52.0,
+   "reasons": [
+    "India portal"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "aa103946965fa4c2"
+  },
+  {
+   "source": "Naukri",
+   "title": "Operations Manager",
+   "company": "F Gheewala Human Resource Consultants",
+   "url": "https://www.naukri.com/job-listings-operations-manager-f-gheewala-human-resource-consultants-mumbai-5-to-10-years-211226022644",
+   "location": "Mumbai",
+   "remote": false,
+   "posted_at": "2026-12-21T12:50:20.465000+00:00",
+   "description": "Experience: 5-10 Yrs\nExtensive experience managing recruitment operations and teams\nExperience in team leadership,performance monitoring and process improvement\nSenior professional with extensive experience in recruitment operations and team leadership\nManage recruitment operations, client relationships, business operations, and recruitment targets\nSkills: Operations Management, HR Ops",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Recruitment / Staffing",
+    "posted_by": "consultant",
+    "hiring_for": "F Gheewala Human Resource Consultants"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 50.6,
+   "reasons": [
+    "manager-level title"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "238ac14a81580d5f"
+  },
+  {
+   "source": "Naukri",
+   "title": "Operations Manager",
+   "company": "Workezy",
+   "url": "https://www.naukri.com/job-listings-operations-manager-workezy-private-limited-lucknow-7-to-12-years-211226507827",
+   "location": "Lucknow",
+   "remote": false,
+   "posted_at": "2026-12-21T13:30:41+00:00",
+   "description": "Experience: 7-12 Yrs\nManage and supervise the operational staff to ensure efficient workflow and productivity. \n Develop and implement process improvements to increase efficiency and reduce costs. \n Coordinate with various departments to ensure smooth operations and resolve issues. \n Analyze operational data to identify trends and areas for improvement. \n Implement and maintain quality control measures to ensure high standards. \n Ensure compliance with company policies and procedures. \nDisclaimer: This job posting and Location has been aggregated from external source. Role details, content, and availability are subject to change. Applicants are advised to confirm the latest information directly on the company website before applying.\nSkills: compliance, operations, operations management, operations manager, quality control",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Facility Management Services",
+    "rating": "1.0",
+    "reviews": "2"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 50.6,
+   "reasons": [
+    "manager-level title"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "a750e080753fa99a"
+  },
+  {
+   "source": "Startup Gallery",
+   "title": "Head of Deployment Strategy - New York",
+   "company": "Conveo",
+   "url": "https://jobs.ashbyhq.com/conveo/e43f7c87-4766-4562-bfcc-97dc5aad7473",
+   "location": "New York",
+   "remote": false,
+   "posted_at": "2026-12-21T00:00:00+00:00",
+   "description": "Start Conveo's forward-deployed team: build what enterprise clients need on top of the platform. \n What we are building at Conveo\n Conveo is the AI research platform enabling fast, affordable, and high-quality consumer / B2B research. Global brands like Unilever, Google, and Orange use our AI video interviewer to generate insights across marketing and product teams.\n #1 What problem are we solving, and why is this an important problem to solve\n The current/traditional research methods companies rely on are slow, expensive, and superficial. Running great research also requires expertise, which is a blocker to many companies. That directly affects how well companies understand their customers and how well they can serve them.\n #2 The team you will join\n You will join a talented, high-energy team. We go the extra mile while having the best time of our lives. Our team has the combination of decades of market research knowledge, strong engineering ability, and experience building companies.\n #3 How we operate\n We care about our clients and the problem we solve.\n We work hard, and we have fun.\n To keep our quality bar high, we work with the smallest possible team.\n The Role \n Conveo has no forward-deployed engineering (FDE) team yet, and you start it. FDE is a product strategy, not sales engineering, customer success or systems integration: what a pod builds goes into the Conveo product and should be reusable at the next client. Enterprise clients want the platform fitted to how their own teams run research: templates, integrations and workflows that the product does not ship as standard. A forward-deployed (FD) pod builds them on site in multi-week deployments inside a longer account relationship: one deployment strategist, the client's single point of contact and the pod's product manager, and 3 to 8 FD engineers, who build in the product. FDE is bundled into Tier 0 contracts, not invoiced separately. The deployment strategist stays on the same accounts for the long term; FD engineers rotate between clients more often.\n You manage the deployment strategists and the FD engineers directly. Both report to you. You work with the core engineering team, which you do not manage: the CTO keeps code review and the engineering bar. FD engineers and product engineers are hired on the same bar, and people move both ways. You sell into existing accounts with the account's owner in sales or client growth (our customer success team), who keeps the account; your deployment strategist owns the engagement. \n You own the line between field work and product and escalate to the CPO when it is contested. When the same need shows up at two or three clients, you write it up as a product requirements document (PRD) for the one ranked backlog that engineering builds from every month. You are on client sites most of the week while a deployment is running, and work from any Conveo office otherwise.\n In this role you will:\n Sell, staff and run the first pods yourself\n Hire the first two deployment strategists and coach them\n Turn needs seen at several clients into PRDs\n Run the monthly review with engineering\n Write the FDE playbook\n Your Mission \n 1. Stand up the first two pods\n Hire the first 2 deployment strategists and 4 FD engineers, and group them into pods\n Lead the first engagements on site\n Leave each client with something its teams still use after the pod has left\n 2. Turn client work into product\n Keep one log of what each pod builds and why the client needed it\n Supply the client evidence for the packaging decision: how many clients showed the need\n Stop pods from building the same thing twice, and own the line between field work and product, escalating to the CPO\n 3. Make each pod work with core engineering\n Hold one rule for every pod: your deployment strategist directs the work on site\n Run a monthly review with engineering, ahead of next month's staffing\n Draft the rules for working with engineering: how pods rotate between clients and how a bug that blocks a client is escalated\n List the platform work that would make the next pod faster, such as stable APIs and a template engine\n 4. Write the playbook\n Define how a pod is sold, scoped, staffed and measured\n Draft how a deployment is scoped inside a Tier 0 contract, and the utilization target\n Own the plan to grow beyond the first two pods\n Prepare the function to scale as it grows\n What we're looking for\n You have led a client-facing engineering, solutions or forward-deployed team, and you hired and coached its consultants yourself\n You have shipped a working build in weeks inside an enterprise client's security, data and IT constraints, and you were on site for it\n You have scoped a technical engagement with a client sponsor yourself\n You have managed engineers on client work, and delivered alongside an engineering team you did not manage\n You have turned a repeated client request into product, and you have refused a one-off build\n You can review what a pod builds: you have sent work back to an engineer\n You build with AI tools and agents yourself\n Nice to have\n You have worked in market research, consumer insights or data products\n You have built a forward-deployed or solutions team inside a product organization\n You have tracked how much custom work each deployment needed and cut it over time\n You have worked with enterprise clients in consumer goods, pharma, technology or financial services\n What success looks like\n After 6 to 12 months: \n Both deployment strategists were hired and the first engagement you sold had a pod on site within your first 90 days\n Each deployment reached the outcome agreed with the client, and each needed less custom work than the one before\n Your deployment strategists run engagements without you on site\n Every need seen at two or three clients is in the ranked backlog as a PRD, at least one has shipped in the product, and a later pod started from it\n No client-blocking bug sits without an owner\n The third pod started from the written playbook without you running it\n Why join us\n At Conveo, you'll join a team that enjoys working and spending time together. We build real relationships as well as great products.\n A high-impact role at a fast-growing, YC-backed AI company\n Direct access to founders and senior leadership. No one hides in a private office.\n Work with enterprise clients (Unilever, Google, Procter & Gamble, Orange, Coca-Cola and more)\n Competitive pay, including equity (stock options)\n Hybrid working model with offices in London, Antwerp, and New York. We like to stick to 3 days a week.\n Company socials (rooftop drinks, dinners, sports, run clubs)\n Summer and winter off-sites: Past locations have been Austria and Las Vegas, and we're headed to Portugal in June!\n Private health insurance\n Enhanced employer pension contribution\n Earn up to $5,000 for every successful candidate you refer\n A culture built on taste, speed, ownership, and ambition",
+   "salary": "$230K - $300K",
+   "apply_url": "https://jobs.ashbyhq.com/conveo/e43f7c87-4766-4562-bfcc-97dc5aad7473/application",
+   "company_meta": {
+    "funding": "$50M",
+    "industry": "Productivity",
+    "founded": "2024",
+    "website": "https://conveo.ai/",
+    "tagline": "AI-moderated research interviews.",
+    "gallery_url": "https://startups.gallery/companies/conveo",
+    "department": "Product",
+    "employment_type": "FullTime",
+    "workplace": "Hybrid",
+    "ats": "ashby"
+   },
+   "sources": [
+    "Startup Gallery"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 46.8,
+   "reasons": [
+    "pay $230K - $300K",
+    "abroad, visa unknown",
+    "abroad (New York), JD silent on visa"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "32e80ead7d13bb0f"
+  }
+ ],
+ "backlog": [
+  {
+   "source": "Welcome to the Jungle",
+   "title": "Head of Deployment Strategy",
+   "company": "Conveo AI",
+   "url": "https://www.welcometothejungle.com/en/companies/conveo-ai/jobs/head-of-deployment-strategy_new-york_37cjmegm",
+   "location": "New York, US",
+   "remote": true,
+   "posted_at": "2026-12-22T00:22:11+00:00",
+   "description": "Conveo is hiring a Head of Deployment Strategy to launch and lead its first forward-deployed teams, building reusable product capabilities for enterprise clients. You\u2019ll hire and coach deployment strategists and engineers, lead client engagements, turn recurring needs into product requirements, coordinate with core engineering, and create the team\u2019s operating playbook. Candidates should have led client-facing technical teams and shipped enterprise solutions on site. The role is hybrid, with offices in London, Antwerp, and New York, and typically three office days a week.\n\nStart Conveo's forward-deployed team: build what enterprise clients need on top of the platform. \n What we are building at Conveo\n Conveo is the AI research platform enabling fast, affordable, and high-quality consumer / B2B research. Global brands like Unilever, Google, and Orange use our AI video interviewer to generate insights across marketing and product teams.\n #1 What problem are we solving, and why is this an important problem to solve\n The current/traditional research methods companies rely on are slow, expensive, and superficial. Running great research also requires expertise, which is a blocker to many companies. That directly affects how well companies understand their customers and how well they can serve them.\n #2 The team you will join\n You will join a talented, high-energy team. We go the extra mile while having the best time of our lives. Our team has the combination of decades of market research knowledge, strong engineering ability, and experience building companies.\n #3 How we operate\n We care about our clients and the problem we solve. \n We work hard, and we have fun. \n To keep our quality bar high, we work with the smallest possible team. \n The Role \n Conveo has no forward-deployed engineering (FDE) team yet, and you start it. FDE is a product strategy, not sales engineering, customer success or systems integration: what a pod builds goes into the Conveo product and should be reusable at the next client. Enterprise clients want the platform fitted to how their own teams run research: templates, integrations and workflows that the product does not ship as standard. A forward-deployed (FD) pod builds them on site in multi-week deployments inside a longer account relationship: one deployment strategist, the client's single point of contact and the pod's product manager, and 3 to 8 FD engineers, who build in the product. FDE is bundled into Tier 0 contracts, not invoiced separately. The deployment strategist stays on the same accounts for the long term; FD engineers rotate between clients more often.\n You manage the deployment strategists and the FD engineers directly. Both report to you. You work with the core engineering team, which you do not manage: the CTO keeps code review and the engineering bar. FD engineers and product engineers are hired on the same bar, and people move both ways. You sell into existing accounts with the account's owner in sales or client growth (our customer success team), who keeps the account; your deployment strategist owns the engagement.\n You own the line between field work and product and escalate to the CPO when it is contested. When the same need shows up at two or three clients, you write it up as a product requirements document (PRD) for the one ranked backlog that engineering builds from every month. You are on client sites most of the week while a deployment is running, and work from any Conveo office otherwise.\n In this role you will:\n Sell, staff and run the first pods yourself \n Hire the first two deployment strategists and coach them \n Turn needs seen at several clients into PRDs \n Run the monthly review with engineering \n Write the FDE playbook \n Your Mission \n 1. Stand up the first two pods\n Hire the first 2 deployment strategists and 4 FD engineers, and group them into pods \n Lead the first engagements on site \n Leave each client with something its teams still use after the pod has left \n 2. Turn client work into product\n Keep one log of what each pod builds and why the client needed it \n Supply the client evidence for the packaging decision: how many clients showed the need \n Stop pods from building the same thing twice, and own the line between field work and product, escalating to the CPO \n 3. Make each pod work with core engineering\n Hold one rule for every pod: your deployment strategist directs the work on site \n Run a monthly review with engineering, ahead of next month's staffing \n Draft the rules for working with engineering: how pods rotate between clients and how a bug that blocks a client is escalated \n List the platform work that would make the next pod faster, such as stable APIs and a template engine \n 4. Write the playbook\n Define how a pod is sold, scoped, staffed and measured \n Draft how a deployment is scoped inside a Tier 0 contract, and the utilization target \n Own the plan to grow beyond the first two pods \n Prepare the function to scale as it grows \n What we're looking for\n You have led a client-facing engineering, solutions or forward-deployed team, and you hired and coached its consultants yourself \n You have shipped a working build in weeks inside an enterprise client's security, data and IT constraints, and you were on site for it \n You have scoped a technical engagement with a client sponsor yourself \n You have managed engineers on client work, and delivered alongside an engineering team you did not manage \n You have turned a repeated client request into product, and you have refused a one-off build \n You can review what a pod builds: you have sent work back to an engineer \n You build with AI tools and agents yourself \n Nice to have\n You have worked in market research, consumer insights or data products \n You have built a forward-deployed or solutions team inside a product organization \n You have tracked how much custom work each deployment needed and cut it over time \n You have worked with enterprise clients in consumer goods, pharma, technology or financial services \n What success looks like\n After 6 to 12 months: \n Both deployment strategists were hired and the first engagement you sold had a pod on site within your first 90 days \n Each deployment reached the outcome agreed with the client, and each needed less custom work than the one before \n Your deployment strategists run engagements without you on site \n Every need seen at two or three clients is in the ranked backlog as a PRD, at least one has shipped in the product, and a later pod started from it \n No client-blocking bug sits without an owner \n The third pod started from the written playbook without you running it \n Why join us\n At Conveo, you'll join a team that enjoys working and spending time together. We build real relationships as well as great products.\n A high-impact role at a fast-growing, YC-backed AI company \n Direct access to founders and senior leadership. No one hides in a private office. \n Work with enterprise clients (Unilever, Google, Procter & Gamble, Orange, Coca-Cola and more) \n Competitive pay, including equity (stock options) \n Hybrid working model with offices in London, Antwerp, and New York. We like to stick to 3 days a week. \n Company socials (rooftop drinks, dinners, sports, run clubs) \n Summer and winter off-sites: Past locations have been Austria and Las Vegas, and we're headed to Portugal in June! \n Private health insurance \n Enhanced employer pension contribution \n Earn up to $5,000 for every successful candidate you refer \n A culture built on taste, speed, ownership, and ambition",
+   "salary": "USD 230000-300000 yearly",
+   "apply_url": "https://jobs.ashbyhq.com/conveo/e43f7c87-4766-4562-bfcc-97dc5aad7473",
+   "company_meta": {
+    "industry": "Artificial Intelligence / Machine Learning, Big Data, Media",
+    "size": 70,
+    "contract_type": "full_time",
+    "language": "en",
+    "remote_policy": "fulltime",
+    "hq_country": "BE",
+    "company_website": "https://conveo.ai/"
+   },
+   "sources": [
+    "Welcome to the Jungle"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 44.4,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (New York, US), JD silent on visa"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "8a78ab7130dd8208"
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "title": "Founding Strategy & Operations Lead",
+   "company": "Tome",
+   "url": "https://www.welcometothejungle.com/en/companies/tome/jobs/founding-strategy-operations-lead_san-francisco_civfzbli",
+   "location": "San Francisco, US",
+   "remote": false,
+   "posted_at": "2026-12-22T00:16:01+00:00",
+   "description": "Lightfield is hiring a Founding Strategy & Operations Lead to identify and test new markets, build partnerships, run go-to-market experiments, and lead cross-functional operations as the company scales. The role works across sales, marketing, deployment, customer success, and product, with the opportunity to build a team over time. Candidates need 5+ years in relevant strategy, operations, or business roles, strong analytical and execution skills, and experience building from zero to one. Benefits include equity, health insurance, paid leave, and Wednesdays working from home.\n\nWe\u2019re hiring a founding Strategy & Operations Lead\n This role sits at the center of how Lightfield grows: finding and opening new markets, building the relationships that get us there, and running the operating work that keeps a fast-growing company on track as it moves upmarket\n You\u2019ll work across the whole company: sales, marketing, deployment, customer success, and product\n On the growth side, you\u2019ll do the research, get on the calls, show up at the events, and sit in the deals, then turn what you learn into a clear call on where we go next\n On the operations side, you\u2019ll own the processes and projects that don\u2019t belong to any one team, and make sure they hold up as we scale\n You\u2019re both a strategist and an operator: as comfortable building a market thesis from scratch as you are running the details that make it real\n Over time, this role grows into its own team covering business development, partnerships, and strategic operations\n Lead new market exploration: research where we should play, design the tests, read the results, and make the call on what to scale and what to stop\n Build the evidence from every source we have: CRM data, customer conversations, support tickets, closed-lost deals, and outside research\n Get into rooms we\u2019re not in yet: work your network, reach out cold, attend industry events, and bring back what buyers actually say\n Run go-to-market experiments with marketing, sales, and customer success, and turn what works into playbooks the rest of the team can run\n Build the partnerships and relationships that open doors in new markets, from ecosystem partners to investors and operators\n Run business operations as we scale upmarket: the processes, agreements, and reviews that larger customers and new markets require\n Lead cross-functional projects that don\u2019t fit neatly in one team: set up the process, run it, then hand it off or automate it\n Benefits\n Meaningful early equity\n Health insurance (medical, dental, vision)\n 3 weeks of PTO\n 11 paid company holidays + we enjoy a winter holiday break\n 3 months of paid family leave\n Wednesdays work from home\n Regular team dinners, events, offsites, and retreats\n 401k plan\n Other perks include: commuter and lunch stipend\n\n5+ years of experience in venture capital, strategy or operations at a high-growth startup, consulting, banking, or business development\n A hustler with a network. You know how to get into conversations you have no obvious right to be in, and you have relationships with founders, operators, and investors you can draw on\n A builder with high agency. You\u2019ve taken something from 0 to 1 (a new market, a partner program, a function). You don\u2019t wait to be handed a lane\n Curious and analytical. You want to understand how different industries buy, sell, and run. You can structure an ambiguous question, pull the data, and make a recommendation you\u2019d defend\n A strong operator. Detail-oriented. You keep many projects moving at once and make sure nothing falls through the cracks\n AI-native. You use AI tools every day, know where they help and where they don\u2019t, and have built an agent or workflow that other people actually use",
+   "salary": "USD 190000-210000 yearly",
+   "apply_url": "https://jobs.ashbyhq.com/Lightfield/6ea64c1c-ec91-48f0-a57c-5b2d51f17b80",
+   "company_meta": {
+    "industry": "Software, Artificial Intelligence / Machine Learning",
+    "size": 78,
+    "contract_type": "full_time",
+    "experience": 5,
+    "language": "en",
+    "remote_policy": "punctual",
+    "hq_country": "US",
+    "company_website": "https://beta.tome.app/"
+   },
+   "sources": [
+    "Welcome to the Jungle"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 43.2,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (San Francisco, US), JD silent on visa"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "62b9bdc0369bee81"
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "title": "Chief of Staff",
+   "company": "Walter Learning",
+   "url": "https://www.welcometothejungle.com/en/companies/walter-learning/jobs/chief-of-staff_paris",
+   "location": "Paris, FR",
+   "remote": false,
+   "posted_at": "2026-12-20T20:43:00+00:00",
+   "description": "Le groupe ELOCE recrute un Chief of Staff pour Edumiam, rattach\u00e9 directement \u00e0 la Directrice G\u00e9n\u00e9rale. Vous piloterez des projets structurants en performance financi\u00e8re et op\u00e9rationnelle, automatisation par l\u2019IA et d\u00e9veloppement, de l\u2019analyse \u00e0 la mise en \u0153uvre. Le profil recherch\u00e9 est ambitieux, analytique et entreprenant, avec une formation sup\u00e9rieure ou \u00e9quivalente et une forte app\u00e9tence pour l\u2019IA ; 2 \u00e0 4 ans d\u2019exp\u00e9rience dans un environnement exigeant sont un plus. Le poste est bas\u00e9 dans les bureaux parisiens du groupe.\n\nLe groupe ELOCE, qui r\u00e9unit Edumiam et Walter Learning, con\u00e7oit, produit et dispense des formations en ligne pour les professionnels et pour toutes celles et ceux qui construisent leur avenir professionnel.\n Nous cr\u00e9ons nos formations avec des experts reconnus et des professionnels de terrain, en alliant p\u00e9dagogie et savoir-faire technologique.\n Le groupe s'adresse \u00e0 quatre publics :\n les professionnels de la petite enfance, avec Edumiam ;\n les professionnels de sant\u00e9, avec Walter Sant\u00e9 ;\n les actifs qui veulent d\u00e9velopper des comp\u00e9tences transverses ou se former \u00e0 un m\u00e9tier porteur ;\n les \u00e9tudiants et les entreprises engag\u00e9s dans l'alternance.\n Edumiam accompagne depuis 2018 les professionnels qui prennent soin des enfants de 0 \u00e0 3 ans. Notre conviction : des professionnels bien form\u00e9s, c'est un meilleur d\u00e9part dans la vie pour chaque enfant.\n Notre ambition commune : proposer un nouveau mod\u00e8le de formation professionnelle, flexible, cr\u00e9atif et exigeant.\n Les missions propos\u00e9es \n Rattach\u00e9(e) directement \u00e0 la Directrice G\u00e9n\u00e9rale d'Edumiam, vous prenez en main les chantiers les plus structurants et vous les menez jusqu'au r\u00e9sultat.\n Vous n'avez pas de p\u00e9rim\u00e8tre fixe, et c'est tout l'int\u00e9r\u00eat du poste : vous alternez entre l'analyse et l'ex\u00e9cution, entre des sujets business et des sujets d'organisation, avec une feuille de route d\u00e9finie chaque semestre avec la Direction G\u00e9n\u00e9rale.\n Vos chantiers :\n Performance financi\u00e8re et op\u00e9rationnelle : vous reprenez le cycle BtoB, de la facturation au reporting en passant par les financements et le recouvrement. Vous le s\u00e9curisez, vous le rendez scalable et vous en faites un outil de pilotage pour la Direction ;\n IA et productivit\u00e9 : vous identifiez les processus \u00e0 automatiser, vous construisez les solutions avec les \u00e9quipes concern\u00e9es et vous mesurez le temps gagn\u00e9, sur la production de contenus, le support apprenants, l'administratif ou l'acquisition ;\n D\u00e9veloppement : vous travaillez sur l'ouverture de nouveaux canaux, de nouveaux segments et de nouveaux partenariats, du cadrage strat\u00e9gique \u00e0 la mise en march\u00e9 ;\n Priorit\u00e9s du moment : dans une structure en croissance, les sujets strat\u00e9giques arrivent vite. Vous en prenez certains en main, avec la Directrice G\u00e9n\u00e9rale.\n Le profil recherch\u00e9 \n Vous \u00eates ambitieux(se), curieux(se) et entreprenant(e), capable d'allier vision strat\u00e9gique et ex\u00e9cution. Vous avez :\n une formation en classe pr\u00e9paratoire, en grande \u00e9cole de commerce ou d'ing\u00e9nieur, ou \u00e9quivalente ;\n un esprit tr\u00e8s analytique et tr\u00e8s structur\u00e9 ;\n une r\u00e9elle app\u00e9tence pour l'IA, indispensable chez nous.\n Une exp\u00e9rience de 2 \u00e0 4 ans dans un environnement analytique exigeant est un plus : conseil en strat\u00e9gie, transaction services, fusions-acquisitions, private equity ou fonction transverse en scale-up.\n Pourquoi nous rejoindre ? \n Un projet qui a du sens : chaque formation Edumiam aide des professionnels de la petite enfance \u00e0 mieux accompagner les tout-petits au quotidien.\n La force d'un groupe : vous rejoignez une \u00e9quipe \u00e0 taille humaine, soutenue par le groupe ELOCE et ses expertises en p\u00e9dagogie, en production audiovisuelle, en tech et en marketing.\n Un cadre de travail agr\u00e9able : l'\u00e9quipe Edumiam partage les bureaux parisiens du groupe, avec les \u00e9quipes Walter Learning.\n Des perspectives d'\u00e9volution claires : nous rendons les parcours de carri\u00e8re lisibles. Les points de fixation et de suivi des objectifs sont l'occasion de parler concr\u00e8tement de votre \u00e9volution.\n Nos formations en acc\u00e8s libre : vous avez acc\u00e8s aux catalogues de formations du groupe.\n Des moments partag\u00e9s : cours de sport, soir\u00e9es et \u00e9v\u00e9nements rythment la vie des \u00e9quipes.\n Le d\u00e9roulement des entretiens \n Un entretien avec la Directrice G\u00e9n\u00e9rale.\n Un entretien avec la Directrice des Op\u00e9rations.\n Une \u00e9tude de cas.",
+   "salary": "",
+   "apply_url": "https://walterlearning.teamtailor.com/jobs/8915210-chief-of-staff/applications/new?promotion=2352046-welcome-to-the-jungle",
+   "company_meta": {
+    "industry": "Education, EdTech, Job Training",
+    "size": 88,
+    "revenue": "20M\u20ac",
+    "founded": 2019,
+    "contract_type": "full_time",
+    "language": "fr",
+    "remote_policy": "no",
+    "hq_country": "FR",
+    "company_website": "https://walter-learning.com/"
+   },
+   "sources": [
+    "Welcome to the Jungle"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 39.0,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (Paris, FR), JD silent on visa"
+   ],
+   "family": "Chief of Staff",
+   "extra_links": {},
+   "key": "380e658d88fd7105"
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "title": "Director of Strategy & Operations (Care Innovation)",
+   "company": "Aledade",
+   "url": "https://www.welcometothejungle.com/en/companies/aledade/jobs/director-of-strategy-operations-care-innovation_us_you2cofu",
+   "location": "US",
+   "remote": true,
+   "posted_at": "2026-12-22T00:21:43+00:00",
+   "description": "Aledade is hiring a Director of Strategy & Operations for its Care Innovation team, which tests AI-enabled primary care models. You\u2019ll assess opportunities, build business cases and budgets, and lead pilots with practices and partners from launch through scale, change, or stop decisions. Candidates need 10+ years in strategy, operations, or related fields, including 4+ in healthcare and 3+ working with clinicians. The role is remote-first, with regular in-person visits to partner practices.\n\nThe Director, Strategy & Operations helps decide which new ideas for that care model Aledade should pursue, then makes sure the most promising ones reach the practices and patients they were built for\n This role is part of Aledade\u2019s Care Innovation team, a lab inside the national organization that leads a rapid-cycle incubation platform for AI-enabled models of primary care\n We test new ways to improve care, increase quality, and make care more affordable with PCPs across the country and the millions of patients who trust them\n Your responsibilities will include finding and sizing the next big opportunities for the care model, building the business cases and budgets with Finance, and running a set of pilots from first idea through launch with practices\n You will manage the vendors and partners behind those pilots, hand what works to the teams that scale it, and make recommendations to executive leadership on where Aledade should invest next\n You will report to the VP, Care Innovation and work hand-in-hand with Aledade\u2019s clinical, product, engineering, finance and Field teams, alongside a small team of peers who each own part of the pilot portfolio\n You will help shape where Aledade invests in new models of primary care, and see the work you shape move from first pilot to everyday care across more than 3,000 primary care partners and more than 3 million patients\n You will spend regular time in partner practices, in person, so that each business case rests on how care is actually delivered\n You might be right for this position if you are highly collaborative, have owned a program or business end to end, are as comfortable sizing a market as sitting with a practice manager, and care deeply about improving public health\n Ideally, you have taken a promising pilot or partnership into everyday use and know how to fit it to the way practices and partners actually work\n The Director, Strategy & Operations leads opportunity sizing, business cases and a portfolio of Care Innovation pilots, from first idea to the decision to scale, change or stop\n The Director owns business cases and budgets, vendor and partner strategy, and the decision materials senior leadership uses to invest, and advises the VP on the team\u2019s priorities\n Own a set of pilots that test new ways to improve care, quality and affordability, including AI-enabled services, from first idea through the decision to scale, change or stop\n Give each pilot a clear logic model, learning questions, measures and a go or stop gate before launch, so that its results lead to a decision\n Plan each launch with clinical leads, Field teams and practices, spend time on site as each pilot starts, and hand proven work to the teams that scale it across the network\n Manage the vendors and partners behind each pilot, from selection and contracting through performance targets and renewals\n Build an AI-enabled way of working for the team, automating reporting, analysis and routine workflows so more of the team\u2019s time goes to the work itself\n Size new opportunities for the care model from the top down: how large the prize is, what would have to be true, and what it would take to capture it\n Run the portfolio\u2019s operating rhythm with the clinical, product and finance teams: priorities, investment decisions, quarterly reviews and OKRs\n Build multi-year business cases and portfolio budgets with Finance, and write the short decision memos senior leadership uses to decide what to start, fund, keep or stop\n Serve as a strategic advisor to the VP: carry priority initiatives across Aledade, prepare decisions for senior leadership and represent Care Innovation in executive forums\n Other Duties as Assigned\n Benefits\n Remote-first working environment and flexible work schedules\n Three office locations you can visit/work from as desired: Bethesda, MD (headquarters), Novi, MI, Durham, NC and Austin, TX\n 168 PTO hours (21 days!) in your first year\n 12 weeks paid parental leave for all new parents\n Fully paid six-week sabbatical following each six-year period of continuous employment\n Generous nationwide PPO medical, dental and vision plans\n 401(k) with up to 4% match\n Company stock options\n\nBachelor\u2019s degree\n 10+ years of progressive experience in strategy, operations, consulting, product, corporate development or program leadership, including 4+ years in health care\n 3+ years working directly with physicians or clinical leaders, with a working understanding of clinical workflow and quality improvement\n Has owned a program, product or business line end to end, including budget, vendors and results\n Has built financial models, market sizing and business cases that senior leaders used to decide what to fund, keep or stop\n Has led cross-functional work through influence, without formal authority\n Moves easily between setting strategy and doing the hands-on work\n Writes short, clear decision memos and executive materials, and speaks clearly to clinicians, operators and executives\n Uses AI tools daily for analysis, writing and automation, and has helped a team adopt them\n MBA, MPH or equivalent master\u2019s degree\n Knowledge of value-based care models (i.e. MSSP, MA Stars, or CMS innovation models)\n Has served as a strategic advisor or chief of staff to a senior executive\n Both management consulting and direct operating experience\n Experience in venture capital, corporate development or strategic partnerships, including judging which companies to partner with or invest in\n Has launched a new service or product from scratch, in a startup or a new venture inside a larger company\n Prolonged periods of sitting at a desk and working on a computer",
+   "salary": "USD 162000-218000 yearly",
+   "apply_url": "https://jobs.lever.co/aledade/72762ffb-01ca-4476-bdfe-730430dee58b",
+   "company_meta": {
+    "size": 1720,
+    "contract_type": "full_time",
+    "experience": 7,
+    "language": "en",
+    "remote_policy": "fulltime",
+    "hq_country": "US",
+    "company_website": "https://www.aledade.com/"
+   },
+   "sources": [
+    "Welcome to the Jungle"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 37.7,
+   "reasons": [
+    "junior band (4+ yrs)",
+    "abroad, visa unknown",
+    "abroad (US), JD silent on visa"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "d2ddab84f8eedef5"
+  },
+  {
+   "source": "a16z Jobs",
+   "title": "Sales Strategy & Operations - Korea",
+   "company": "OpenAI",
+   "url": "https://jobs.a16z.com/jobs/openai/ed5d4832-dced-4293-b9aa-1c2e0a543728--sales-strategy-operations-korea",
+   "location": "Seoul, South Korea / Seoul, Seoul, South Korea",
+   "remote": null,
+   "posted_at": "2026-12-22T02:23:47.970000+00:00",
+   "description": "About the team \n OpenAI\u2019s mission is to build safe artificial general intelligence (AGI) which benefits all of humanity. This long-term undertaking brings the world\u2019s best scientists, engineers, and business professionals into one lab together to accomplish this.\n In pursuit of this mission, our Go To Market (GTM) team is responsible for helping customers learn how to leverage and deploy our highly capable AI products across their business. The team is made of Sales, Solutions, Support, Marketing, and Partnership professionals that work together to create valuable solutions that will help bring AI to as many users as possible.\n About the role \nAs OpenAI continues to build and scale its business in Korea, we are looking for an experienced Sales Strategy & Operations professional to be part of the APJ Field Operations team, to help shape our local GTM strategy and build the operational foundations for sustainable growth.\n You will serve as a trusted strategic advisor and hands-on business partner to the General Manager of the Korea business and to the Korea GTM leadership team, translating market opportunities, customer insights, and commercial priorities into actionable plans. You will bring structure and rigor to how we plan, execute, measure, and scale our business, while partnering closely with regional and global teams to ensure Korea's strategy reflects the unique dynamics of the local market.\n This is a senior, individual contributor role in a fast-moving, entrepreneurial environment. We are looking for someone who is equally comfortable shaping strategy with senior leaders and rolling up their sleeves to solve operational challenges, build processes from the ground up, and turn ideas into tangible business outcomes.\n In this role, you'll: \n Partner closely with Korea GTM leadership to define and execute the local GTM strategy, including market segmentation, account prioritization, territory design, and resource planning.\n Own and continuously refine core operating cadences, including forecasting, pipeline reviews, account reviews, and monthly and quarterly business reviews, bringing greater visibility, discipline, and accountability to the business.\n Translate complex commercial and operational data into actionable insights, identifying growth opportunities, performance gaps, and potential risks, and recommending clear courses of action.\n Partner with Sales leadership and Finance on territory allocation, capacity planning, quota setting, and sales incentive planning to support sustainable revenue growth.\n Develop frameworks and metrics to understand performance across the customer lifecycle, from pipeline creation and contract closure to adoption, usage growth, and expansion.\n Lead high-impact, cross-functional initiatives that improve the effectiveness and scalability of our revenue organization, taking ownership from problem definition through execution.\n Build and refine scalable processes, reporting, dashboards, and tools in partnership with Data, Systems, Finance, Enablement, and other GTM teams.\n Represent Korea's business needs and market dynamics in regional and global planning discussions, helping translate global strategies into locally relevant execution.\n You might thrive in this role if you have: \n Minimum 15 years of experience in Sales Strategy & Operations, Revenue Operations, GTM Strategy, Business Operations, or related GTM functions, ideally within high-growth technology companies.\n Strong understanding of how technology businesses drive revenue, including subscription- and consumption-based business models, and genuine curiosity about AI and its applications.\n Fluency in both Korean and English , with the ability to communicate effectively with local stakeholders and regional and global leadership.\n Deep understanding of the Korean technology and B2B market, with experience supporting complex enterprise or digital-native sales motions.\n A proven track record of partnering with senior GTM leaders , influencing strategic decisions, and translating business priorities into measurable results.\n Strong commercial acumen and logical reasoning skills , including experience with sales forecasting, pipeline management, territory design, capacity planning, quota setting, and sales compensation frameworks.\n Proficiency in Salesforce and analytical tools such as Excel or Google Sheets, with the ability to work independently with complex datasets.\n Exceptional cross-functional leadership and project management skill s, with the ability to influence without formal authority and drive initiatives from strategy through execution.\n A builder mindset: you are resourceful, hands-on, and comfortable operating with ambiguity, imperfect information, and evolving priorities. You move quickly, take ownership, and find practical ways to build what does not yet exist without compromising the quality of the work.\n A collaborative, low-ego approach, with intellectual curiosity, sound judgment, and the ability to balance immediate business needs with building for the long term. \n About OpenAI \n OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity. We push the boundaries of the capabilities of AI systems and seek to safely deploy them to the world through our products. AI is an extremely powerful tool that must be created with safety and human needs at its core, and to achieve our mission, we must encompass and value the many different perspectives, voices, and experiences that form the full spectrum of humanity.\u00a0\n We are an equal opportunity employer, and we do not discriminate on the basis of race, religion, color, national origin, sex, sexual orientation, age, veteran status, disability, genetic information, or other applicable legally protected characteristic. \n For additional information, please see OpenAI\u2019s Affirmative Action and Equal Employment Opportunity Policy Statement .\n Background checks for applicants will be administered in accordance with applicable law, and qualified applicants with arrest or conviction records will be considered for employment consistent with those laws, including the San Francisco Fair Chance Ordinance, the Los Angeles County Fair Chance Ordinance for Employers, and the California Fair Chance Act, for US-based candidates. For unincorporated Los Angeles County workers: we reasonably believe that criminal history may have a direct, adverse and negative relationship with the following job duties, potentially resulting in the withdrawal of a conditional offer of employment: protect computer hardware entrusted to you from theft, loss or damage; return all computer hardware in your possession (including the data contained therein) upon termination of employment or end of assignment; and maintain the confidentiality of proprietary, confidential, and non-public information. In addition, job duties require access to secure and protected information technology systems and related data security obligations.\n To notify OpenAI that you believe this job posting is non-compliant, please submit a report through this form . No response will be provided to inquiries unrelated to job posting compliance.\n We are committed to providing reasonable accommodations to applicants with disabilities, and requests can be made via this link .\n OpenAI Global Applicant Privacy Policy \n At OpenAI, we believe artificial intelligence has the potential to help people solve immense global challenges, and we want the upside of AI to be widely shared. Join us in shaping the future of technology.\n Explore what\u2019s next at OpenAI .\n Apply for this role",
+   "salary": "",
+   "apply_url": "https://jobs.ashbyhq.com/openai/ed5d4832-dced-4293-b9aa-1c2e0a543728/application",
+   "company_meta": {
+    "investors": "Andreessen Horowitz (a16z)",
+    "stage": "Growth",
+    "funding_stage": "Growth",
+    "size": "1K-5K",
+    "industry": "Enterprise, Infra",
+    "department": "Go To Market",
+    "workplace": "Hybrid",
+    "employment_type": "FullTime"
+   },
+   "sources": [
+    "a16z Jobs"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 34.4,
+   "reasons": [
+    "sales/BD-led role",
+    "abroad, visa unknown",
+    "abroad (Seoul, South Korea / Seoul, Seoul, South), JD silent on visa"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "90920242d96cdf1a"
+  },
+  {
+   "source": "a16z Jobs",
+   "title": "Senior Manager, Business Operations",
+   "company": "Lyft",
+   "url": "https://jobs.a16z.com/jobs/lyft/8993190002--senior-manager-business-operations",
+   "location": "San Francisco, CA",
+   "remote": false,
+   "posted_at": "2026-12-21T20:07:25+00:00",
+   "description": "As the critical connector between Lyft's company strategy and the work of every Lyft team, the Senior Manager, Business Operations is central to how Lyft executes on its most important goals. Reporting to the Chief of Staff to the CEO, the Business Operations Lead will own Lyft's company-wide operating rhythm: centralizing operations around Lyft\u2019s business objectives while driving goal setting, reporting, and annual planning.\u00a0 This role\u2019s mandate is to ensure the company's operating system functions effectively and that decisions are made with intentionality, data, clarity and speed. This role will also serve as a strong partner to the executive leadership team, as well as FP&A, People, Technical Program Management, the Chief of Staff community and leaders across, Product, Design and Technology.\u00a0\n We are seeking an analytically rigorous operator with a demonstrated track record of bridging company strategy and day-to-day execution. The successful candidate will demonstrate the sound judgment and strategic vision to turn performance data into clear recommendations on prioritization and resourcing. As Lyft continues to expand internationally and scale in 2027, this leader will be essential to keeping a growing, increasingly global organization aligned on the priorities that matter most.\n Responsibilities: \n Platform & Tooling: Drive the implementation of a purpose-built OKR platform and tracking tool to promote automation of the company\u2019s operating and reporting rhythms. Leverage AI tooling to automate status tracking, surface patterns and reduce manual reporting work to ensure that cross-functional teams that can be mobilized against the company's highest priorities.\n Goal system and performance management: Build and own Lyft's company-wide goal system, ensuring every company priority and organizational OKR has clear ownership, measurable targets and current status.\n Operating rhythm: Lead the company's operating cadence, including monthly business reviews, key initiative reviews and quarterly business reviews, giving leadership a continuous view of progress and leading indicators.\n Annual planning: Lead the annual planning process in partnership with FP&A, translating company strategy into organizational commitments, objectives and resource plans.\n Performance insight and escalation: Identify initiatives that are at risk, unowned or under-resourced, and bring well-supported recommendations to the executive team, including when to reprioritize, descope or reallocate resources.\n Resource allocation: Partner with FP&A to establish a disciplined approach to reallocating budget and headcount during the year based on performance and evolving priorities.\n Measurement: Partner with organizational leaders to define the operational metrics that most reliably indicate whether their work is on track.\n Cross-functional project management: Leverage cross functional teams of Chief of Staff, Technical Program Management and specialist expertise to accelerate critical initiatives.\n Product, Design and Technology partnership: Align the company\u2019s operating rhythm with technical planning and delivery standards.\n AI and automation: Leverage AI and automation to deliver timely, reliable performance reporting and reduce manual effort across the organization.\n Experience: \n 8+ years of experience in business operations, strategy and operations, management consulting, program management or Chief of Staff roles.\n Demonstrated success designing and leading an operating rhythm, including OKRs, business reviews and planning cycles, across a company or large organization.\n Strong analytical judgment, with the ability to identify the metrics that matter and assess performance objectively.\n Executive presence and the confidence to offer a clear, well-reasoned point of view in senior leadership forums.\n Proven ability to influence without authority at all levels of the organization.\n Strong financial acumen and experience framing resourcing trade-offs in partnership with FP&A.\n Hands-on experience applying AI tools and automation to business processes.\n Ability to build new systems and processes in environments with limited structure.\n Exceptional judgment and discretion with highly confidential information.\n Benefits: \n Great medical, dental, and vision insurance options with additional programs available when enrolled\n Mental health benefits\n Family building benefits\n Child care and pet benefits\n 401(k) plan to help save for your future\n In addition to 12 observed holidays, salaried team members have discretionary paid time off, hourly team members have 15 days paid time off\n 18 weeks of paid parental leave. Biological, adoptive, and foster parents are all eligible\n Subsidized commuter benefits\n Lyft Pink - Lyft team members get an exclusive opportunity to test new benefits of our Ridership Program\n Lyft is an equal opportunity employer committed to an inclusive workplace that fosters belonging. All qualified applicants will receive consideration for employment without regards to race, color, religion, sex, sexual orientation, gender identity, national origin, disability status, protected veteran status, age, genetic information, or any other basis prohibited by law. We also consider qualified applicants with criminal histories consistent with applicable federal, state and local law.Lyft highly values having employees working in-office to foster a collaborative work environment and company culture. This role will be in-office on a hybrid schedule \u2014 Team Members will be expected to work in the San Francisco office 3 days per week on Mondays, Wednesdays, and Thursdays. Lyft considers working in the office at least 3 days per week to be an essential function of this hybrid role. Your recruiter can share more information about the various in-office perks Lyft offers. Additionally, hybrid roles have the flexibility to work from anywhere for up to 4 weeks per year. #Hybrid\n The expected base pay range for this position in the San Francisco Bay area is $156,000 - $195,000. Salary ranges are dependent on a variety of factors, including qualifications, experience and geographic location. Range is not inclusive of potential equity offering, bonus or benefits. Your recruiter can share more information about the salary range specific to your working location and other factors during the hiring process.\n Total compensation is dependent on a variety of factors, including qualifications, experience, and geographic location. Your recruiter can share more information about the salary range specific to your working location and other factors during the hiring process.\u00a0\n Explore what\u2019s next at Lyft .\n Apply for this role",
+   "salary": "",
+   "apply_url": "https://app.careerpuck.com/job-board/lyft/job/8993190002?gh_jid=8993190002",
+   "company_meta": {
+    "investors": "Andreessen Horowitz (a16z)",
+    "stage": "IPO",
+    "funding_stage": "Growth",
+    "size": "5K-10K",
+    "industry": "Consumer"
+   },
+   "sources": [
+    "a16z Jobs"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 33.8,
+   "reasons": [
+    "manager-level title",
+    "abroad, visa unknown",
+    "abroad (San Francisco, CA), JD silent on visa"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "6d810d6cfc99d8d5"
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "title": "Senior Strategy & Operations Manager (Revenue Optimization)",
+   "company": "Adyen",
+   "url": "https://www.welcometothejungle.com/en/companies/adyen-1/jobs/senior-manager-of-strategy-business-ops_amsterdam_qyevezos",
+   "location": "Amsterdam, NL; Chicago, US; New York, US",
+   "remote": null,
+   "posted_at": "2026-12-22T00:02:36+00:00",
+   "description": "Adyen is hiring a Senior Strategy & Operations Manager \u2013 Revenue Optimization to turn company strategy into coordinated execution. You\u2019ll lead strategic projects, align teams across the business, shape planning and goal-setting processes, run business reviews, and prepare decision materials for senior leaders. The role calls for 8+ years of relevant experience, strong analytical, project management and communication skills, and the ability to build trusted cross-functional relationships. Benefits include paid holidays and work-from-home opportunities.\n\nThe Senior Strategy & Operations Manager - Revenue Optimization, will play a critical role in shaping and driving strategic initiatives that contribute to the long term direction\n This role sits at the intersection of strategy, planning and business operations and partners closely with the different teams such as Commercial Strategy, Operations, Finance and Regulatory & Compliance teams\n This role, which is part of the Global Strategy & Execution team, will translate our strategy into execution by driving company wide alignment, informed decision making, defining our operating and planning rhythms and eventually ensuring we deliver our priorities\n Lead and deliver end-to-end strategy projects that inform decision making through deep dives and/or intelligence on trends and opportunities\n Cross functional alignment and connect strategy (e.g. Commercial, Operations etc) across Adyen\n Design, improve and implement Adyen wide Strategic Planning, Priorities and Goal setting in close collaboration with the business and Strategic Finance\n Drive business operations rhythm through business reviews at varying levels\n Cut through ambiguity and noise, framing problems clearly and driving towards structured, pragmatic solutions that balance speed and rigour\n Develop Leadership deliverables (narratives, decision documents, board materials) that simplify complexity and enable senior leaders to make decisions quickly\n Benefits\n Global exchange program\n Weekly happy hour\n Delicious healthy lunches\n Phantom share package\n Yearly trip to Amsterdam\n Paid holidays\n Work from home opportunities\n\n8+ years of experience across Strategy, Business operations, Corporate Development, Productor related roles within leading brands, retailers or tech companies\n Strategic operator, equally comfortable zooming out to connect the dots as well as diving in the detail when necessary\n Know how to tackle deliverables and establish processes while keeping speed\n Excellent project management and organizational skills to effectively handle multiple projects and prioritise accordingly\n Motivated by impact: you ensure nothing falls through the cracks, while also raising the level of thinking and execution across the team\n A trusted partner across the company, capable of building strong relationships and credibility across functions and all levels of the organization\n Strong analytical and problem-solving skills with the ability to analyze complex data/situations and draw actionable insights and recommendations\n Strong communication and presentation skills to effectively communicate ideas and recommendations to stakeholders at all levels\n Studies show that women and members of underrepresented communities apply for jobs only if they meet 100% of the qualifications. Does this sound like you? If so, Adyen encourages you to reconsider and apply. We look forward to your application!",
+   "salary": "USD 160000-260000 yearly",
+   "apply_url": "https://job-boards.greenhouse.io/adyen/jobs/8113927",
+   "company_meta": {
+    "industry": "Software, Finance",
+    "size": 4345,
+    "contract_type": "full_time",
+    "experience": 5,
+    "language": "en",
+    "remote_policy": "unknown",
+    "hq_country": "NL",
+    "company_website": "https://www.adyen.com/"
+   },
+   "sources": [
+    "Welcome to the Jungle"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 30.7,
+   "reasons": [
+    "manager-level title",
+    "abroad, visa unknown",
+    "abroad (Amsterdam, NL; Chicago, US; New York, US), JD silent on visa"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "073d10cf23126678"
+  }
+ ],
+ "rejects": {
+  "wrong_role": [
+   "BD Head || Pharma Machinery Division/Packaging Machinery || Vasai @ Firstmeridian Global Services",
+   "National Business Development Head - Private Market @ Prognosys Medical Systems",
+   "Business Development Manager @ Quest Global",
+   "Business Development Manager @ OYU Infotech",
+   "Business Development Manager (Architects Working) @ Havells",
+   "Business Development Manager-Lupin Manufacturing Solutions @ Lupin",
+   "Business Development Manager @ Kotak Life Insurance",
+   "Business Development Manager @ Shree Giriraj Lifecare",
+   "Easybuy-Business Development-Corporate Office -Manager @ Home Centre",
+   "Business Development Manager - IT Infrastructure & Hardware @ Uni Build",
+   "Business Development Manager-Safety & Security (ELV) @ Covansis It Services",
+   "Business Development Manager @ V Group Inc",
+   "Business Development Manager @ Talent Corner Hr Services",
+   "Business Development Manager @ Loyal String International",
+   "Business Development Manager @ Selective Global Search",
+   "Head - International Business ( Medical Tourism ) @ Anvka Healthcare",
+   "Business Development Manager (IT staffing) @ Peoplelogic Business Solutions",
+   "Project Sales and Business Development Manager @ Star Plastics",
+   "Business Development Manager (ERP Sales & Pre-Sales) @ Nway Technologies",
+   "Business Development Manager - Hotelware- HoReCa Sales - Hyderabad @ Talent Corner Hr Services",
+   "Business Development Manager- Institutional Sales - East @ Nobel Hygiene",
+   "Business Development Manager Semiconductor - Memory (Delhi NCR) @ Coasia Electronics Corp",
+   "Business Development Manager ERP (US) @ Mckinsol Consulting",
+   "Technical Business Development Manager @ Sharp Point Hr Consulting",
+   "I&P GN - SC&E- Senior Manager - Process Excellence-PE @ Accenture",
+   "Head of AP & AR Mumbai @ Grant Thornton Bharat Llp",
+   "I&P GN - SC&E- Senior Manager - Process Excellence-PE @ Accenture",
+   "I&P GN - SC&E- Senior Manager - Process Excellence-PE @ Accenture",
+   "Manager / Senior Manager - Purchase @ Zetwerk",
+   "Senior Manager @ EY",
+   "Sourcing Professional Services @ Chain Iq Asia Pacific",
+   "S&C GN - TS&T - Manager - Enterprise Advisory - EA @ Accenture",
+   "Delivery Operations Associate Manager @ Accenture",
+   "Delivery Operations Associate Manager @ Accenture",
+   "Delivery Operations Associate Manager @ Accenture",
+   "Manager/ Senior Manager - Service Operation Excellence - APM @ Kone",
+   "Manager/Senior manager - Travel Management @ Glenmark Pharmaceuticals",
+   "Global Category Manager - Procurement @ Ecolab Global Services",
+   "Customer Service Associate Manager @ Accenture",
+   "E Commerce Manager @ Talent Corner Hr Services",
+   "Senior Manager - Insurance Advisor @ ICICI Lombard",
+   "Senior Accounts And Finance Manager @ Shree Shubham Logistics",
+   "I&P GN - SC&E - Senior Manager - Enterprise Advisory -EA @ Accenture",
+   "Talent Acquisition Leader - Professional Services Firm @ Professional Services Firm",
+   "Digital Content Management Assoc Manager @ Accenture",
+   "Product Marketing Manager @ Kotak Mahindra Bank",
+   "E Commerce Manager @ Loyka",
+   "Brand Manager @ Tyro Ventures",
+   "Threat Hunter / Cyber Threat Intelligence- Manager  / Senior  manager @ KPMG Assurance and Consulting Services LLP",
+   "I&P GN - SC&E- Senior Manager - Process Excellence-PE @ Accenture",
+   "I&P GN - SC&E- Senior Manager - Process Excellence-PE @ Accenture",
+   "I&P GN - SC&E- Senior Manager - Process Excellence-PE @ Accenture",
+   "RIS Solution Architect Ascendient Sr Manager @ Accenture",
+   "I&P GN - SC&E- Senior Manager - Process Excellence-PE @ Accenture",
+   "Senior Manager @ Quest Global",
+   "Senior Manager - M&A - Post-acquisition @ Quest Global",
+   "Senior Manager - Finance Controllership @ Flipkart",
+   "Regional Sales Manager - General Trade @ Suzva Software Technologies",
+   "Regional Sales Manager - General Trade @ Suzva Software Technologies",
+   "Regional Sales Manager - General Trade @ Techservices Partners",
+   "Tata Croma Assistant General Manager Internal Audit Mumbai @ Croma",
+   "Assistant General Manager Construction @ ORA Group",
+   "Restaurant General Manager- Restaurant and Brewpub @ Effingut Brewerkz",
+   "Assistant General Manager Finance @ Decorpot",
+   "General Manager Finance | CA/ CA Inter @ Corenza",
+   "Assistant General Manager @ Gaurs",
+   "General Manager Accounts And Finance @ Gajanand Foods",
+   "Assistant General Manager @ Haveon Deal Services",
+   "Walk-in || Deputy General Manager @ Silaris Informations",
+   "Walk-in || General Manager Production @ Shanker Metal Works",
+   "Accounts Manager -General Accounting @ People Alliance Workforce",
+   "Financial Plan & Analysis Assoc Manager @ Accenture",
+   "Hospitality Manager @ Sodexo",
+   "Production Manager, Steel Fabrication @ Max Steel Ltd",
+   "International Sales Manager @ Xcellance Medical Technologies Pvt Ltd",
+   "Deputy Accounts Manager- Construction @ Barbrik Project",
+   "Sr Sales Manager @ Ontime Global",
+   "Real Estate Sales Manager @ Somani Realtor",
+   "Manager - Legal & Compliances @ Tejraj Promoters & Builders",
+   "Manager - Production @ Bondada Engineering",
+   "Resort Manager @ Elera",
+   "Business Support Operations Executive @ DLL Global Business Services",
+   "Finance Operations Manager @ PwC Acceleration Center India",
+   "Delivery Operations Associate Manager @ Accenture",
+   "Procure To Pay Operations Assoc Manager @ Accenture",
+   "Delivery Operations Associate Manager @ Accenture",
+   "Delivery Operations Associate Manager @ Accenture",
+   "Delivery Operations Associate Manager @ Accenture",
+   "Delivery Operations Associate Manager @ Accenture",
+   "Manager - Banking Operations @ Zetwerk",
+   "Manager - Operations (Insurance Sales process) @ Hexaware Technologies",
+   "Business Analyst and Project Management-Manager @ EY",
+   "Delivery Operations Associate Manager @ Accenture",
+   "Delivery Operations Associate Manager @ Accenture",
+   "Operation Manager (Physical Security) @ G4S",
+   "Treasury Operations Manager @ Hector And Streak Consulting",
+   "Assistant Operations Manager @ Delhi Duty Free Services (DDFS)",
+   "Delivery Operations Specialist @ Accenture",
+   "Delivery Operations Specialist @ Accenture",
+   "Regional Business Manager - Commercial Finance @ Fyerx",
+   "Hiring For Branch Operation Manager @ Axis Bank, Udupi Location @ Axis Bank",
+   "Business Analyst (Banking/Private Banking/Wealth Management/CIB) @ Capgemini",
+   "Head Customer Insights @ Forward",
+   "Head @ Talent Corner Hr Services",
+   "School Operations Lead at Vibgyor -Haralur @ VIBGYOR Group of Schools",
+   "S2P @ PERSOL",
+   "Human Resource Business Partner @ Hector And Streak Consulting",
+   "Director- International Logistics Operations @ Delhivery",
+   "Bus & Technology Delivery Specialist @ Accenture",
+   "Measurement and Report Specialist @ Accenture",
+   "Procure To Pay Operations Specialist @ Accenture",
+   "Delivery Operations Specialist @ Accenture",
+   "Delivery Operations Team Lead @ Accenture",
+   "Business Advisory Specialist @ Accenture",
+   "Drug Safety Physician @ Propharma Group India",
+   "Order To Cash Operations Specialist @ Accenture",
+   "Delivery Operations Team Lead @ Accenture",
+   "Delivery Operations Specialist @ Accenture",
+   "Sales Prog & Incentive Mgmt Specialist @ Accenture",
+   "Financial Plan & Analysis Specialist @ Accenture",
+   "I&P GN - I&E -Industrial- Consultant - Process Excellence-PE @ Accenture",
+   "Web Developer Specialist @ Accenture",
+   "Delivery Operations Team Lead @ Accenture",
+   "Delivery Operations Team Lead @ Accenture",
+   "Financial Plan & Analysis Assoc Manager @ Accenture",
+   "Delivery Operations Team Lead @ Accenture",
+   "Financial Plan & Analysis Specialist @ Accenture",
+   "Record To Report Ops Specialist @ Accenture",
+   "Record To Report Ops Assoc Manager @ Accenture",
+   "Sales Prog & Incentive Mgmt Assoc Mgr @ Accenture",
+   "Financial Plan & Analysis Assoc Manager @ Accenture",
+   "Sr. Product Strategy & Growth Manager (Strategic Initiatives) @ Highlevel Llc",
+   "Operations Head MEP and Fitout @ Mindtech Solutions",
+   "Hiring: Operations Head - West (Vehicle Refurbishment & Repair) @ Alpine Executive Search Mumbai",
+   "Senior Manager - Fulfillment Operations - Mumbai @ Delhivery",
+   "Operational Head @ LCC Interiors",
+   "Central Operations Planner - Lead - Mobility Meetings and Events @ Accenture",
+   "Manager - RA Unsecured Operations| Chennai @ CSB Bank",
+   "Manager ? Operations @ Mahindra Logistics",
+   "Growth Marketing Head @ Arviend Sud @ Destiny Science",
+   "Lead - Growth & Marketing @ Rishihood University",
+   "Partnerships and Growth Manager @ Super Scholar",
+   "Enterprise & SMB Business Growth @ Novotree Minds Consulting",
+   "Senior Growth Marketing Manager in Ads, SEO and Content @ Vrasio Inc.",
+   "Area Manager - Franchise Acquisition:Mount Lietra Zee School, Growth @ Zee Learn",
+   "Project Control Specialist @ Worley",
+   "Principal Engineer HPC/Nvidia/BCM @ Dell Technologies",
+   "Seo Manager @ Matrimony com",
+   "Service Delivery Manager | Siemens | Gurugram @ Siemens",
+   "Marketing Manager @ ALLEN Career Institute",
+   "Zonal Sales Manager @ IndiaMART",
+   "Demand Planning @ Capgemini",
+   "Operations And Retail Manager @ Rushme",
+   "Investment Counselor @ Systematix Private Wealth",
+   "Product Owner @ Accenture",
+   "Custom Software Engineer @ Accenture",
+   "Technology Support Engineer @ Accenture",
+   "Custom Software Engineer @ Accenture",
+   "Custom Software Engineer @ Accenture",
+   "Custom Software Engineer @ Accenture",
+   "Custom Software Engineer @ Accenture",
+   "Cloud Platform Architect @ Accenture",
+   "Data Engineer @ Accenture",
+   "Enterprise Platform Advisor @ Accenture",
+   "Custom Software Engineer @ Accenture",
+   "Group Business Development and  Specification Manager @ Eros Elevators",
+   "Specification Business Development Manager @ Lehry Instrumentation Valves",
+   "Business Development Manager - Work From Home @ IPI Technolab",
+   "Business Development Manager /B2B Sales /Catering Sales -Mumbai @ SG Oasis",
+   "Business Development Manager @ Maison Valoir",
+   "International Business Development Manager @ Iquest Management Consultants",
+   "Business Development Manager @ Spectra Luminaires",
+   "Manager Key Accounts & Business Development @ Senwell Exports",
+   "Business Development Manager(Aluminium Extrusions & Engineered Compon) @ ANB metal cast Pvt ltd",
+   "Corporate Sales & Business Development Manager @ Surana Equity",
+   "Business Development Manager @ Aparna Enterprises (AEL)",
+   "Project Manager and Business Development Manager @ Senvision Technology",
+   "Business Development Manager - Resin @ Uni Build",
+   "AI-enabled Controls Transformation @ Symphoni Hr",
+   "I&P GN - SC&E - Connected Twins - Manager- Process Excellence-PE @ Accenture",
+   "I&P GN - SC&E - Connected Twins - Manager- Process Excellence-PE @ Accenture",
+   "Lead - DRM Automation @ Forward",
+   "Business Transformation Consultant-Change Management @ IBM",
+   "AI Native Software Engineer @ Accenture",
+   "Application Support Engineer @ Accenture",
+   "I&P GN - SC&E - Manager - Process Excellence-PE @ Accenture",
+   "Packaged/SaaS Application Engineer @ Accenture",
+   "Packaged/SaaS Application Engineer @ Accenture",
+   "PPSM Associate Manager @ Accenture",
+   "I&P GN - SC&E - Consultant - Process Excellence-PE @ Accenture",
+   "I&P GN - SC&E - Consultant - Process Excellence-PE @ Accenture",
+   "Delivery Operations Team Lead @ Accenture",
+   "Business Transformation Assoc Manager @ Accenture",
+   "Delivery Operations Team Lead @ Accenture",
+   "I&P GN - SC&E - Consultant - Process Excellence-PE @ Accenture",
+   "Senior Manager - Life Science - Solution Design @ Golden Opportunities",
+   "Principal AI & DevOps Engineer @ Revvity",
+   "AI Program Manager @ THERMAX",
+   "Technical AI Controls and Governance Lead @ Symphoni Hr",
+   "AI-enabled Controls Transformation @ Symphoni Hr"
+  ],
+  "comp_below_floor": [
+   "Business Head @ Keelambi Agritech [\u20b91.25-2 LPA]",
+   "Business Head (Fruits & Vegetables BUH- Leading Retail Major @ Kerala) @ Adonis Recruitment Consultants [\u20b912-18 LPA]",
+   "State Head B2C  Franchise Business @ Estalvis Advisors [\u20b912-15 LPA]",
+   "General Manager Sales and Marketing @ Gupta Oxygen Pvt Ltd / DewGas Refrigerants [\u20b912-22 LPA]",
+   "General Manager Business & Operations @ DMS Nidhi Chits [\u20b91.8-5.4 LPA]",
+   "General Manager Sales @ Premsons Motor Udyog [\u20b98-12 LPA]",
+   "General Manager Sales @ J. S. Grover Autos [\u20b91-1.5 LPA]",
+   "Deputy General Manager @ Renvia Consultancy [\u20b911-18 LPA]",
+   "General Manager- CRM @ SRSD INFRASTRUCTURE VENTURE LLP [\u20b916-18 LPA]",
+   "Business Development And Operations Manager @ Stemz Global Dmcc [\u20b97.5-12 LPA]",
+   "Operations Manager @ CISS [\u20b96-10 LPA]",
+   "Operations Manager @ Powerlook Apparels [\u20b95-9 LPA]",
+   "Head Operations @ Nexhire Health [\u20b97-9 LPA]",
+   "Head - Operations (Outbound) @ E Trav Tech [\u20b910-18 LPA]",
+   "Head Demat Operations @ RK Hr Management [\u20b92.5-7.5 LPA]",
+   "Head Sales Operations @ Buniyad Real Estate Services [\u20b96-15 LPA]",
+   "Operations Manager Salon @ O2 Spa [\u20b912-16 LPA]",
+   "Operations Manager @ Wissenpro It Solutions [\u20b912-17 LPA]"
+  ],
+  "too_junior": [
+   "Urgent Hiring For Operations Manager (Trust & Safety) at Hyderabad @ Tech Mahindra (3+ yrs)",
+   "Operations Manager @ Cavalry Info (3+ yrs)",
+   "Country Manager- Philippines @ Akums Drugs & Pharmaceuticals Limited (4+ yrs)",
+   "Founder's Office - CTO @ Innefu (3+ yrs)",
+   "Operations Manager @ DocuPro (2+ yrs)",
+   "Manager, AI Transformation & Governance @ ASSA ABLOY Group (4+ yrs)",
+   "Manager of Strategy & Operations (Cardiology) @ Iterative Health (4+ yrs)",
+   "AI Transformation Manager (Forward Deployed) @ Vynteligence (4+ yrs)",
+   "Country Lead @ Atoms (3+ yrs)",
+   "Business Operations @ Treeline (1+ yrs)",
+   "Operations Manager @ Lime (1+ yrs)",
+   "Growth Operations Manager @ Vibe (4+ yrs)"
+  ]
+ }
+}
