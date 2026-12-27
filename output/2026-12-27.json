@@ -1,0 +1,944 @@
+{
+ "runlog": {
+  "date": "2026-12-27",
+  "ran_at": "2026-12-27T06:14:36.244971+00:00",
+  "stats": {
+   "fetched": 469,
+   "wrong_role": 343,
+   "location_blocked": 39,
+   "comp_below_floor": 13,
+   "too_junior": 9,
+   "cross_portal_dupes": 5,
+   "already_sent": 43,
+   "ai_reviewed": 0,
+   "today": 13,
+   "backlog": 4
+  },
+  "sources": [
+   {
+    "source": "hiring_cafe",
+    "fetched": 127,
+    "error": "",
+    "secs": 410
+   },
+   {
+    "source": "naukri",
+    "fetched": 238,
+    "error": "",
+    "secs": 141
+   },
+   {
+    "source": "iimjobs",
+    "fetched": 0,
+    "error": "ApifyError: data_daemon/iimjobs-jobs-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor r",
+    "secs": 0
+   },
+   {
+    "source": "instahyre",
+    "fetched": 0,
+    "error": "ApifyError: getascraper/instahyre-jobs-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor",
+    "secs": 0
+   },
+   {
+    "source": "wellfound",
+    "fetched": 0,
+    "error": "ApifyError: memo23/wellfound-jobs-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor runs",
+    "secs": 0
+   },
+   {
+    "source": "builtin",
+    "fetched": 54,
+    "error": "",
+    "secs": 144
+   },
+   {
+    "source": "wttj",
+    "fetched": 7,
+    "error": "",
+    "secs": 46
+   },
+   {
+    "source": "yc",
+    "fetched": 1,
+    "error": "",
+    "secs": 16
+   },
+   {
+    "source": "a16z",
+    "fetched": 23,
+    "error": "",
+    "secs": 19
+   },
+   {
+    "source": "remotive",
+    "fetched": 0,
+    "error": "",
+    "secs": 0
+   },
+   {
+    "source": "startup_jobs",
+    "fetched": 0,
+    "error": "RuntimeError: startup_jobs: all actor runs failed: shahidirfan/Startup-Jobs-Scraper: run bjUVEWadUcZVd1050 ended FAILED | shahidirfan/Startup-Jobs-Scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-ru",
+    "secs": 11
+   },
+   {
+    "source": "ventureloop",
+    "fetched": 0,
+    "error": "RuntimeError: ventureloop: every request failed",
+    "secs": 16
+   },
+   {
+    "source": "startups_gallery",
+    "fetched": 19,
+    "error": "",
+    "secs": 11
+   },
+   {
+    "source": "thehub",
+    "fetched": 0,
+    "error": "",
+    "secs": 45
+   }
+  ],
+  "apify_usd": 0.21,
+  "apify_by_actor": {
+   "valig/naukri-jobs-scraper": 0.0252,
+   "shahidirfan/Startup-Jobs-Scraper": 0.0001,
+   "clearpath/welcome-to-the-jungle-jobs-api": 0.0152,
+   "solidcode/builtin-scraper": 0.052,
+   "blackfalcondata/hiringcafe-scraper": 0.1175
+  },
+  "ai_tokens": {
+   "in": 0,
+   "out": 0,
+   "calls": 0
+  }
+ },
+ "today": [
+  {
+   "source": "Hiring Cafe",
+   "title": "General Manager- Commercial",
+   "company": "Varun Beverages Limited (VBL)",
+   "url": "https://hiring.cafe/job/6mgk5op6yo0gntp3",
+   "location": "Dharwad, Karnataka, India",
+   "remote": false,
+   "posted_at": "2026-12-26T09:02:47+00:00",
+   "description": "Key Deliverables for Plant Commercial Head\u2022 1. Business Planning, Analysis & Decision Supporto To lead the Annual Operating Plan (AOP) exercise and develop the AOP construct with management and functional heads.o To anchor the monthly Operations Review meeting for review of unit performance across plant, sales, and logistics.o To drive the Productivity Improvement Agenda in the unit and monitor tracking of initiatives.o To analyse revenue/cost lines and working capital to support management decisions on pricing, trade and distributor margins and ROI, cost management, GTM (Go-to-Market), and logistics.\u2022 2. Financial Accounting & Reporting / Fund Managemento To ensure adherence to respective country statutory accounting policies.o To ensure completion of statutory and internal audits as per timeline and compliance with audit recommendations.o To report Unit financial results to management monthly with detailed cause-of-change analysis versus plan.o To prepare financial reports and analysis for the Unit Operations Review.o To ensure adherence to the Authority Matrix for all S&D (Sales & Distribution) spends.o To ensure proper systems are in place for accounting and reconciliation with business partners, including distributor accounting, claims management, and reconciliations with CFA (Carrying & Forwarding Agent), transporters, and A&M (Advertising & Marketing) vendors.o To liaise with government agencies and departments of the respective country.\u2022 3. Financial Controls & Asset Stewardshipo To safeguard company assets by maintaining a high level of financial control throughout the unit.o To lead efficient management of working capital and cash flow.o To implement company risk management initiatives and best practices for all aspects of business spends and purchases across manufacturing and sales operations.o To ensure adherence to the Authority Matrix and exercise appropriate signatory authority as per company financial policies.o To ensure proper systems are in place for verifying the accuracy of marketplace spending.\u2022 4. Store Operations & Inventory Managemento Manage RM, PM and FG inventory controls.o Ensure inventory accuracy through periodic stock verification.o Monitor inventory ageing, slow-moving stock, and write-offso Ensure adherence to storage standards, FIFO practices, and inventory governance.o Drive inventory optimization and working capital efficiency.\u2022 5. IT & Financial Transaction Processingo To implement best-practice tools that improve the accuracy, timeliness, and cost-effectiveness of financial transaction processing and reporting.o To ensure adherence to IT policies, including IT security and the Authority Matrix as per the system.\u2022 6. Legal & Complianceo To take responsibility for overall compliance and management of all commercial and indirect tax matters for the respective country.o To create awareness among unit members and senior management about relevant changes in local enactments and ensure optimal tax structuring for unit operations.\u2022 7. People Managemento To ensure the growth and development of direct reports through learning activities and training.o To ensure the performance management process is carried out for the team.o To provide a healthy environment that encourages empowerment and diversity.o To carry out people-related activities such as resource planning.Role RequirementsQualification:\u2022 CA (max 3 attempts).Experience:\u2022 15-20 years of overall experience in the finance function, preferably in an FMCG set-up.\u2022 At least 10 years with a manufacturing unit (post CA).\u2022 Experience on SAP is a must.\u2022 Knowledge of various direct & indirect taxes.Preferred Attributes:\u2022 Strong analytical and problem-solving skills.\u2022 Attention to detail and accuracy.\u2022 Effective communication and interpersonal skills.\u2022 Should be open to relocate.",
+   "salary": "",
+   "apply_url": "https://hiringcafe.com/applyclick/0/6mgk5op6yo0gntp3",
+   "company_meta": {
+    "visa_sponsorship": false,
+    "relocation": false,
+    "worldwide_ok": false,
+    "workplace_countries": [
+     "IN"
+    ],
+    "workplace_type": "Onsite",
+    "seniority": "Senior Level",
+    "min_yoe": 15,
+    "role_type": "People Manager",
+    "job_category": "Finance and Accounting",
+    "stage": "Debt Financing",
+    "size": 19393,
+    "industry": "Food & Beverage Manufacturing, Restaurants, Beverages & Alcohol, Hospitals & Health Systems, Retail",
+    "funding": {
+     "type": "Debt Financing",
+     "amount": 114000000,
+     "year": 2025
+    },
+    "hq_country": "IN",
+    "founded": 1980,
+    "tagline": "A beverage manufacturing company managing plant commercial operations.",
+    "website": "rjcorp.in",
+    "requirements_summary": "CA qualification (max 3 attempts), 15-20 years finance experience, 10+ years in manufacturing, SAP experience, knowledge of direct and indirect taxes, willingness to relocate."
+   },
+   "sources": [
+    "Hiring Cafe"
+   ],
+   "loc_tag": "India",
+   "score": 70.4,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "454df2c89bf3a36b"
+  },
+  {
+   "source": "Naukri",
+   "title": "Business Head",
+   "company": "One75mb Hrm",
+   "url": "https://www.naukri.com/job-listings-business-head-one75mb-hrm-bengaluru-10-to-18-years-261226007323",
+   "location": "Bengaluru",
+   "remote": false,
+   "posted_at": "2026-12-26T13:00:02.636000+00:00",
+   "description": "Experience: 10-18 Yrs\nLead real estate business operations & strategy\nDrive sales, revenue and profitability\nDevelop business and sales strategies\nManage sales operations & business development\nIdentify expansion opportunities\nOversee P&L and build strategic partnerships10\u201315+ years in real estate sales & business leadership.\nExpertise in sales strategy, business development & revenue growth.\nProven team leadership, target achievement, P&L management & expansion.\n10\u201315+ years in real estate sales and business leadership with expertise in sales strategy and P&L management\nLead real estate operations, drive sales and revenue, develop strategies, manage sales and business development, identify expansion opportunities, oversee P&L and build partnerships\nSkills: Business Planning, Growth Strategy, Business Expansion, Real Estate, PNL Management, Sales, Strategic Planning, Revenue Planning, Real Estate Management, Real Estate Sales, Sales Leadership, Sales head, Business Growth, Leadership Management, Strategic Business Planning",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Real Estate",
+    "posted_by": "consultant",
+    "hiring_for": "One75mbhrm"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 68.8,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "2b21788ebe246880"
+  },
+  {
+   "source": "Naukri",
+   "title": "General Manager - Business Development & Projects",
+   "company": "Kyrenza Energy Solutions",
+   "url": "https://www.naukri.com/job-listings-general-manager-business-development-projects-kyrenza-energy-solutions-patna-10-to-20-years-271226001932",
+   "location": "Patna",
+   "remote": false,
+   "posted_at": "2026-12-27T03:54:09.057000+00:00",
+   "description": "Experience: 10-20 Yrs\nLead solar business development and projects across Bihar. Assess tenders, manage land, approvals, EPC vendors and lender work through commissioning. On-site in Patna, regular travel. 10+ yrs in power/infra. Hindi and English essential.\n10+ years in power/infra with expertise in solar project management and business development, fluent in Hindi and English\nLead solar business development, manage tenders, land, approvals, EPC vendors, lenders through commissioning with regular travel\nSkills: Solar Project, Business Development, Project Management, Renewable Energy, Contract Negotiations",
+   "salary": "\u20b920-35 LPA",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Power"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 68.8,
+   "reasons": [
+    "sales/BD-led role",
+    "pay \u20b920-35 LPA"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "bfda5f000567cc58"
+  },
+  {
+   "source": "Built In",
+   "title": "Business Head",
+   "company": "Weekday, Inc.",
+   "url": "https://builtin.com/job/business-head/13971492",
+   "location": "Gurugram, Haryana, IND",
+   "remote": false,
+   "posted_at": "2026-12-26T00:00:00+00:00",
+   "description": "\ud835\udde7\ud835\uddf5\ud835\uddf6\ud835\ude00 \ud835\uddff\ud835\uddfc\ud835\uddf9\ud835\uddf2 \ud835\uddf6\ud835\ude00 \ud835\uddf3\ud835\uddfc\ud835\uddff \ud835\uddfc\ud835\uddfb\ud835\uddf2 \ud835\uddfc\ud835\uddf3 \ud835\ude01\ud835\uddf5\ud835\uddf2 \ud835\uddea\ud835\uddf2\ud835\uddf2\ud835\uddf8\ud835\uddf1\ud835\uddee\ud835\ude06'\ud835\ude00 \ud835\uddf0\ud835\uddf9\ud835\uddf6\ud835\uddf2\ud835\uddfb\ud835\ude01\ud835\ude00 \ud835\udde6\ud835\uddee\ud835\uddf9\ud835\uddee\ud835\uddff\ud835\ude06 \ud835\uddff\ud835\uddee\ud835\uddfb\ud835\uddf4\ud835\uddf2: \ud835\udde5\ud835\ude00 \ud835\udfef\ud835\udfec\ud835\udfec\ud835\udfec\ud835\udfec\ud835\udfec\ud835\udfec - \ud835\udde5\ud835\ude00 \ud835\udff3\ud835\udfec\ud835\udfec\ud835\udfec\ud835\udfec\ud835\udfec\ud835\udfec (\ud835\uddf6\ud835\uddf2 \ud835\udddc\ud835\udde1\ud835\udde5 \ud835\udfef\ud835\udfec-\ud835\udff3\ud835\udfec \ud835\udddf\ud835\udde3\ud835\uddd4) Experience: 10+ yrs Location: Delhi NCR As a Business Head, you will drive the overall growth and profitability of the organization, serving as the primary strategic leader responsible for balancing financial performance with operational excellence. You will be expected to translate complex market insights into actionable business plans, ensuring the company not only meets but exceeds its revenue and margin targets while fostering a culture of high performance and innovation. This role sits at the intersection of finance, sales, and delivery, requiring you to champion the commercial Interior, Design & Build vertical with a keen eye for cost optimization and value creation. You will report directly to the executive leadership team, acting as the key decision-maker for resource allocation, risk management, and long-term sustainability of the business. Requirements \ud835\uddde\ud835\uddf2\ud835\ude06 \ud835\udde5\ud835\uddf2\ud835\ude00\ud835\uddfd\ud835\uddfc\ud835\uddfb\ud835\ude00\ud835\uddf6\ud835\uddef\ud835\uddf6\ud835\uddf9\ud835\uddf6\ud835\ude01\ud835\uddf6\ud835\uddf2\ud835\ude00 \u2022 Lead the development and execution of the annual business strategy, ensuring alignment with the company\u2019s long-term vision and market positioning in the commercial Interior, Design & Build sector. \u2022 Own and optimize the P&L responsibility, including budgeting, forecasting, and rigorous cost-control measures to drive sustainable profitability and shareholder value. \u2022 spearhead enterprise sales initiatives, leveraging advanced negotiation skills to secure high-value contracts and expand the company\u2019s footprint with key corporate and institutional clients. \u2022 Cultivate and manage critical stakeholder relationships across C-suite executives, government bodies, and industry partners to facilitate smooth project approvals and execution. \u2022 Build and lead a high-performing team, providing hands-on people leadership, performance coaching, and talent development to ensure succession planning and operational readiness. \u2022 Drive financial acumen across the organization by implementing robust reporting mechanisms, KPIs, and dashboards that provide real-time visibility into business health. \u2022 Ensure the successful delivery of Design & Build projects by overseeing cross-functional coordination between design teams, construction units, and clients to maintain quality and timelines. \u2022 Identify and mitigate commercial risks through thorough due diligence, contract review, and proactive problem-solving strategies. \u2022 Foster a culture of clear communication and transparency, ensuring all team members understand the company\u2019s goals, challenges, and their individual contribution to success. \u2022 Champion innovation and digital transformation within the commercial Interior vertical, integrating new methodologies and technologies to enhance service delivery and client experience. \ud835\uddea\ud835\uddf5\ud835\uddee\ud835\ude01 \ud835\udde0\ud835\uddee\ud835\uddf8\ud835\uddf2\ud835\ude00 \ud835\uddec\ud835\uddfc\ud835\ude02 \ud835\uddee \ud835\uddda\ud835\uddff\ud835\uddf2\ud835\uddee\ud835\ude01 \ud835\uddd9\ud835\uddf6\ud835\ude01 \u2022 Possess over 10 years of progressive leadership experience within the commercial Interior, Design & Build or related construction and real estate sectors. \u2022 Demonstrate proven financial acumen with hands-on experience in P&L management, budgetary control, and driving margin improvement in a complex business environment. \u2022 Exhibit strong strategic thinking capabilities, able to translate market trends and data into robust business strategies that deliver measurable growth. \u2022 Have a track record of successfully leading enterprise sales cycles and negotiating complex, high-value contracts with key stakeholders. \u2022 Possess excellent stakeholder management skills, with the ability to influence and negotiate at C-suite and institutional levels effectively. \u2022 Bring substantial people leadership experience, having built and scaled teams that deliver exceptional results while maintaining high engagement and retention. \u2022 Showcase clear and persuasive communication skills, capable of articulating complex technical and financial concepts to diverse audiences. \u2022 Have deep domain knowledge of commercial Interior, Design & Build processes, including project lifecycle management and regulatory compliance. \u2022 Display a results-oriented mindset with a history of exceeding revenue targets and operational KPIs in previous roles. \u2022 Align with the company\u2019s vision of combining financial rigor with design excellence to deliver superior value to clients.",
+   "salary": "3M-7M Annually",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Artificial Intelligence \u2022 HR Tech \u2022 Professional Services \u2022 Software",
+    "seniority": "Expert/Leader",
+    "workplace": "On-site",
+    "company_url": "https://builtin.com/company/weekday-inc"
+   },
+   "sources": [
+    "Built In"
+   ],
+   "loc_tag": "India",
+   "score": 64.8,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "086acbc5afb6608a"
+  },
+  {
+   "source": "Naukri",
+   "title": "Business Development Head | Oncology Business Vertical",
+   "company": "Talent Corner Hr Services",
+   "url": "https://www.naukri.com/job-listings-business-development-head-oncology-business-vertical-talent-corner-hr-services-navi-mumbai-5-to-10-years-261226007690",
+   "location": "Navi Mumbai",
+   "remote": false,
+   "posted_at": "2026-12-26T14:20:14.442000+00:00",
+   "description": "Experience: 5-10 Yrs\nMBA from a Tier 1 college\n 45 years of experience in Sales / Business Development\nExperience in P&L management and revenue ownership\nExperience in FMCG sales\nExperience managing a team of 56 members. Good to Have \nExperience in healthcare or hospital business development\nExperience in launching or scaling new business verticals\nMBA from Tier 1 college with 4-5 years in Sales/Business Development, P&L management, FMCG sales, and team leadership\nLead oncology treatment vertical growth, drive revenue and business development, manage P&L and a 56-member team, expand market presence, develop acquisition strategies\nSkills: Business Development Management, P&L Management & Revenue Ownership, New Business Vertical Launch & Growth, Business Acquisition & Strategic Partnerships, Surgical Oncology, FMCG/Hospital Sales & Market Expansion, Project Sales, Sales Team Leadership & Management",
+   "salary": "\u20b930-40 LPA",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Recruitment / Staffing",
+    "posted_by": "consultant",
+    "hiring_for": "Futurejobs AI"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 63.7,
+   "reasons": [
+    "sales/BD-led role",
+    "junior band (4+ yrs)",
+    "pay \u20b930-40 LPA"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "8db8fd196158abad"
+  },
+  {
+   "source": "Built In",
+   "title": "Head Of Operations",
+   "company": "Weekday, Inc.",
+   "url": "https://builtin.com/job/head-operations/13971491",
+   "location": "Bengaluru, Bengaluru Urban, Karnataka, IND",
+   "remote": false,
+   "posted_at": "2026-12-26T00:00:00+00:00",
+   "description": "\ud835\udde7\ud835\uddf5\ud835\uddf6\ud835\ude00 \ud835\uddff\ud835\uddfc\ud835\uddf9\ud835\uddf2 \ud835\uddf6\ud835\ude00 \ud835\uddf3\ud835\uddfc\ud835\uddff \ud835\uddfc\ud835\uddfb\ud835\uddf2 \ud835\uddfc\ud835\uddf3 \ud835\ude01\ud835\uddf5\ud835\uddf2 \ud835\uddea\ud835\uddf2\ud835\uddf2\ud835\uddf8\ud835\uddf1\ud835\uddee\ud835\ude06'\ud835\ude00 \ud835\uddf0\ud835\uddf9\ud835\uddf6\ud835\uddf2\ud835\uddfb\ud835\ude01\ud835\ude00 \ud835\udde6\ud835\uddee\ud835\uddf9\ud835\uddee\ud835\uddff\ud835\ude06 \ud835\uddff\ud835\uddee\ud835\uddfb\ud835\uddf4\ud835\uddf2: \ud835\udde5\ud835\ude00 \ud835\udfef\ud835\udfec\ud835\udfec\ud835\udfec\ud835\udfec\ud835\udfec\ud835\udfec - \ud835\udde5\ud835\ude00 \ud835\udff2\ud835\udfec\ud835\udfec\ud835\udfec\ud835\udfec\ud835\udfec\ud835\udfec (\ud835\uddf6\ud835\uddf2 \ud835\udddc\ud835\udde1\ud835\udde5 \ud835\udfef\ud835\udfec-\ud835\udff2\ud835\udfec \ud835\udddf\ud835\udde3\ud835\uddd4) Experience: 10+ yrs Location: Bengaluru As a Head Of Operations, you will spearhead the strategic execution of urban development initiatives, blending modern infrastructure growth with the preservation of Bangalore's unique cultural and architectural heritage. You will lead cross-functional teams to optimise operational efficiency, drive sustainability metrics, and foster community engagement across diverse urban landscapes. Your role will bridge the gap between visionary development plans and on-ground implementation, ensuring that every project enhances the livability and historical character of the city while meeting ambitious business targets. You will report directly to executive leadership and serve as the operational backbone for large-scale, transformative projects that shape Bangalore's future. Requirements \ud835\uddde\ud835\uddf2\ud835\ude06 \ud835\udde5\ud835\uddf2\ud835\ude00\ud835\uddfd\ud835\uddfc\ud835\uddfb\ud835\ude00\ud835\uddf6\ud835\uddef\ud835\uddf6\ud835\uddf9\ud835\uddf6\ud835\ude01\ud835\uddf6\ud835\uddf2\ud835\ude00 \u2022 Oversee the full lifecycle of urban development projects, ensuring alignment with Bangalore's heritage conservation goals and modern infrastructure needs. \u2022 Develop and implement operational strategies that integrate cultural preservation metrics into large-scale real estate and civic initiatives. \u2022 Lead stakeholder management for government bodies, heritage trusts, local communities, and internal executive teams to facilitate project approvals and execution. \u2022 Drive process optimisation and digital transformation across operations, introducing data-driven decision-making to improve project delivery timelines. \u2022 Manage budgetary controls and financial forecasting for operationally intensive projects, ensuring ROI while respecting heritage preservation constraints. \u2022 Champion sustainability initiatives, embedding green building practices and climate-responsive design within operational frameworks. \u2022 Build and mentor high-performing operations teams, fostering a culture of innovation, accountability, and continuous improvement. \u2022 Ensure regulatory compliance with municipal laws, heritage site protections, and environmental regulations specific to Bangalore\u2019s urban fabric. \u2022 Facilitate cross-departmental collaboration between planning, design, construction, and finance to seamless project handovers. \u2022 Represent the organisation at urban development forums, policy discussions, and cultural heritage committees to advocate for strategic operational excellence. \ud835\uddea\ud835\uddf5\ud835\uddee\ud835\ude01 \ud835\udde0\ud835\uddee\ud835\uddf8\ud835\uddf2\ud835\ude00 \ud835\uddec\ud835\uddfc\ud835\ude02 \ud835\uddee \ud835\uddda\ud835\uddff\ud835\uddf2\ud835\uddee\ud835\ude01 \ud835\uddd9\ud835\uddf6\ud835\ude01 \u2022 Possess 10+ years of progressive experience in operations leadership within urban development, smart city, or heritage conservation sectors. \u2022 Demonstrate deep, working knowledge of Bangalore\u2019s urban landscape, cultural ecosystems, and heritage regulations. \u2022 Hold a proven track record of successfully managing complex, multi-stakeholder projects from conception to operational handover. \u2022 Exhibit expertise in blending modern operational efficiency with the preservation of historical assets and cultural identity. \u2022 Strong analytical skills with the ability to interpret urban data, spatial planning metrics, and financial performance indicators. \u2022 Exceptional stakeholder management abilities, with experience navigating government partnerships, community groups, and corporate entities. \u2022 Strategic mindset capable of translating long-term vision into actionable operational roadmaps and KPIs. \u2022 Proficient in project management methodologies (Agile/Waterfall) and tools relevant to large-scale development programmes. \u2022 Natural leader who inspires teams to deliver results while maintaining the delicate balance between progress and preservation. \u2022 Advanced degree or professional certification in Urban Planning, Operations Management, Engineering, or a related field is highly preferred.",
+   "salary": "3M-6M Annually",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Artificial Intelligence \u2022 HR Tech \u2022 Professional Services \u2022 Software",
+    "seniority": "Expert/Leader",
+    "workplace": "On-site",
+    "company_url": "https://builtin.com/company/weekday-inc"
+   },
+   "sources": [
+    "Built In"
+   ],
+   "loc_tag": "India",
+   "score": 63.2,
+   "reasons": [],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "5a733b8a4af9a602"
+  },
+  {
+   "source": "Hiring Cafe",
+   "title": "Chief Of Staff",
+   "company": "Origin",
+   "url": "https://hiring.cafe/job/ogop88fkq4w10lgg",
+   "location": "Bengaluru, Karnataka, India",
+   "remote": false,
+   "posted_at": "2026-12-25T14:28:41.366000+00:00",
+   "description": "Origin | Office of the CEOOrigin builds autonomous robots for construction. As Chief of Staff, you\u2019ll work directly with the CEO to solve problems that cut across engineering, manufacturing, deployments and commercial teams. You\u2019ll own a small number of company priorities from the first decision through delivery.What you\u2019ll own\u2022 Run the weekly leadership review. Surface missed commitments, identify the decision each team needs and follow up with the person responsible.\u2022 Lead projects that span teams. If a customer pilot is at risk, work with the site lead, engineering and supply chain to find the constraint, agree on a recovery plan and verify the result.\u2022 Turn field observations, customer feedback and operating data into short decision memos. Lay out the trade-offs, recommend a course of action and explain what would change your view.\u2022 Work with the founders and finance team on quarterly priorities, resource allocation and board updates. Check the underlying numbers and flag risks early.Your first 90 daysLearn how a robot moves from the workshop to a customer site. Establish a weekly review that helps teams make decisions faster, then take one recurring obstacle through to a measurable improvement in delivery time, cost or reliability.\nRequirementsWhat you\u2019ll bring\u2022 You\u2019ve led a complex project across multiple teams, persuaded people outside your reporting line and can explain what improved because of your work.\u2022 You\u2019re comfortable building a financial model, checking assumptions with the people doing the work and writing a clear recommendation for a senior audience.\u2022 You handle sensitive information with discretion and challenge assumptions directly. Experience in robotics, construction, manufacturing or field operations is useful.When you apply, share one example of a difficult decision you helped a team make. Tell us what you owned, what you chose and how you measured the outcome.",
+   "salary": "",
+   "apply_url": "https://jobs.workable.com/view/5426a6ed-9d60-429c-9cd2-ca86e883a62e",
+   "company_meta": {
+    "visa_sponsorship": false,
+    "relocation": false,
+    "worldwide_ok": false,
+    "workplace_countries": [
+     "IN"
+    ],
+    "workplace_type": "Onsite",
+    "seniority": "Mid Level",
+    "role_type": "Individual Contributor",
+    "job_category": "Business Operations",
+    "stage": "Seed",
+    "size": 130,
+    "industry": "Construction, Machinery Manufacturing, Electronics Manufacturing",
+    "funding": {
+     "type": "Seed",
+     "amount": 222000,
+     "year": 2025,
+     "investors": [
+      "We Founder Circle"
+     ]
+    },
+    "hq_country": "US",
+    "founded": 2024,
+    "tagline": "A company that builds autonomous robots for construction.",
+    "website": "origin.tech",
+    "requirements_summary": "Led complex cross-team projects, built financial models, handled sensitive information, and written clear recommendations for senior audiences."
+   },
+   "sources": [
+    "Hiring Cafe"
+   ],
+   "loc_tag": "India",
+   "score": 62.4,
+   "reasons": [],
+   "family": "Chief of Staff",
+   "extra_links": {},
+   "key": "57c8b30ea5dc442d"
+  },
+  {
+   "source": "Hiring Cafe",
+   "title": "Mobility Co-Founder / Head of Growth (100 % remote) (m/f/d)",
+   "company": "EWOR GmbH",
+   "url": "https://hiring.cafe/job/smm1hb78wpo9r86k",
+   "location": "India (Remote)",
+   "remote": true,
+   "posted_at": "2026-12-25T18:15:42+00:00",
+   "description": "We are looking to hire ambitious entrepreneurs to start and scale their own startups. We are serial entrepreneurs, for example Paul M\u00fcller (founder Adjust, \u20ac1.2B exit) and Petter Made (founder SumUp, \u20ac8B) who are eager to support outlier personalities and serial entrepreneurs to build \u20ac1B+ companies. Our offer: A salary while you build your startup as you will directly be employed by us. Alternatively, you can opt for up to \u20ac500k in funding. 1:1 sparring with unicorn founders on a weekly basis Community: Access to the top 0.1% of founders, peers and investors Team building: Hiring top notch talent supported through our network (over 50,000 professionals) Distribution: Support in reaching product-market-fit and building up a sales force / marketing machine Funding support for securing a multi-million euro funding round within 12 months (on average, EWOR Fellows raise > \u20ac2M after our Grand Pitch) One of our fellows set a record for Europe\u2019s largest pre-seed round by a first-time founder, securing a \u20ac12M pre-seed investment. Tasks You will own, build, and run your startup in fields such as Mobility You will embark on an extensive personal development journey crafted by unicorn founders and follow a fully customised programme enhancing your goal, time, and energy management You will receive support in hiring through our network to over 50,000 professionals and advice as well as best practices from serial entrepreneurs You will receive intensive coaching to make your startup ready to raise millions in funding You will iterate your product with us until having reached product-market-fit and receive support in building up a sales force or creating a marketing engine respectively Requirements You are based in Europe or the Americas or open to relocate You are willing to take full responsibility for your own startup and scale it to \u20ac100M+ in revenues You have excellent communication skills in the English language Join us and build a \u20ac1B+ company with us!",
+   "salary": "",
+   "apply_url": "https://job-boards.greenhouse.io/ewor/jobs/5089161101",
+   "company_meta": {
+    "visa_sponsorship": false,
+    "relocation": false,
+    "worldwide_ok": false,
+    "workplace_countries": [
+     "IN"
+    ],
+    "workplace_type": "Remote",
+    "seniority": "No Prior Experience Required",
+    "role_type": "Individual Contributor",
+    "job_category": "Business Operations",
+    "stage": "Seed",
+    "size": 50,
+    "industry": "Management Consulting, Education Services & Tutoring, Private Equity & Venture Capital",
+    "funding": {
+     "type": "Seed",
+     "amount": 3000000,
+     "year": 2023
+    },
+    "hq_country": "DE",
+    "founded": 2020,
+    "tagline": "A startup incubator supporting entrepreneurs to build and scale their own companies.",
+    "website": "ewor.com",
+    "requirements_summary": "Based in Europe or the Americas or open to relocate; willing to take full responsibility for a startup and scale it to \u20ac100M+ in revenues; excellent English communication skills."
+   },
+   "sources": [
+    "Hiring Cafe"
+   ],
+   "loc_tag": "India",
+   "score": 60.8,
+   "reasons": [],
+   "family": "Growth",
+   "extra_links": {},
+   "key": "052b23450ef883f8"
+  },
+  {
+   "source": "Hiring Cafe",
+   "title": "Industrial Tech Co-Founder / Head of Growth (100 % remote) (m/f/d)",
+   "company": "Ewor",
+   "url": "https://hiring.cafe/job/342f2f079c5ourtd",
+   "location": "Dhanbad, Jharkhand, India (Remote)",
+   "remote": true,
+   "posted_at": "2026-12-25T09:32:39.782000+00:00",
+   "description": "We are looking to hire ambitious entrepreneurs to start and scale their own startups.We are serial entrepreneurs, for example Paul M\u00fcller (founder Adjust, \u20ac1.2B exit) and Petter Made (founder SumUp, \u20ac8B) who are eager to support outlier personalities and serial entrepreneurs to build \u20ac1B+ companies.Our offer:A salary while you build your startup as you will directly be employed by us. Alternatively, you can opt for up to \u20ac500k in funding.1:1 sparring with unicorn founders on a weekly basisCommunity: Access to the top 0.1% of founders, peers and investorsTeam building: Hiring top notch talent supported through our network (over 50,000 professionals)Distribution: Support in reaching product-market-fit and building up a sales force / marketing machineFunding support for securing a multi-million euro funding round within 12 months (on average, EWOR Fellows raise > \u20ac2M after our Grand Pitch)One of our fellows set a record for Europe\u2019s largest pre-seed round by a first-time founder, securing a \u20ac12M pre-seed investment.We are looking to hire ambitious entrepreneurs to start and scale their own startups.We are serial entrepreneurs, for example Paul M\u00fcller (founder Adjust, \u20ac1.2B exit) and Petter Made (founder SumUp, \u20ac8B) who are eager to support outlier personalities and serial entrepreneurs to build \u20ac1B+ companies.Our offer:A salary while you build your startup as you will directly be employed by us. Alternatively, you can opt for up to \u20ac500k in funding.1:1 sparring with unicorn founders on a weekly basisCommunity: Access to the top 0.1% of founders, peers and investorsTeam building: Hiring top notch talent supported through our network (over 50,000 professionals)Distribution: Support in reaching product-market-fit and building up a sales force / marketing machineFunding support for securing a multi-million euro funding round within 12 months (on average, EWOR Fellows raise > \u20ac2M after our Grand Pitch)One of our fellows set a record for Europe\u2019s largest pre-seed round by a first-time founder, securing a \u20ac12M pre-seed investment.We are looking to hire ambitious entrepreneurs to start and scale their own startups.\nWe are serial entrepreneurs, for example Paul M\u00fcller (founder Adjust, \u20ac1.2B exit) and Petter Made (founder SumUp, \u20ac8B) who are eager to support outlier personalities and serial entrepreneurs to build \u20ac1B+ companies.\nOur offer:\nA salary while you build your startup as you will directly be employed by us. Alternatively, you can opt for up to \u20ac500k in funding.\n1:1 sparring with unicorn founders on a weekly basis\nCommunity: Access to the top 0.1% of founders, peers and investors\nTeam building: Hiring top notch talent supported through our network (over 50,000 professionals)\nDistribution: Support in reaching product-market-fit and building up a sales force / marketing machine\nFunding support for securing a multi-million euro funding round within 12 months (on average, EWOR Fellows raise > \u20ac2M after our Grand Pitch)\nOne of our fellows set a record for Europe\u2019s largest pre-seed round by a first-time founder, securing a \u20ac12M pre-seed investment.\nTasksYou will own, build, and run your startup in fields such as Industrial TechYou will embark on an extensive personal development journey crafted by unicorn founders and follow a fully customised programme enhancing your goal, time, and energy managementYou will receive support in hiring through our network to over 50,000 professionals and advice as well as best practices from serial entrepreneursYou will receive intensive coaching to make your startup ready to raise millions in fundingYou will iterate your product with us until having reached product-market-fit and receive support in building up a sales force or creating a marketing engine respectivelyRequirementsYou are based in Europe or the Americas or open to relocateYou are willing to take full responsibility for your own startup and scale it to \u20ac100M+ in revenuesYou have excellent communication skills in the English languageJoin us and build a \u20ac1B+ company with us!",
+   "salary": "",
+   "apply_url": "https://jobs.lever.co/ewor/0386fdfb-d4c5-4aef-bb26-82766c098692",
+   "company_meta": {
+    "visa_sponsorship": false,
+    "relocation": false,
+    "worldwide_ok": false,
+    "workplace_countries": [
+     "IN"
+    ],
+    "workplace_type": "Remote",
+    "seniority": "No Prior Experience Required",
+    "role_type": "Individual Contributor",
+    "job_category": "Business Operations",
+    "stage": "Seed",
+    "size": 50,
+    "industry": "Management Consulting, Education Services & Tutoring, Private Equity & Venture Capital",
+    "funding": {
+     "type": "Seed",
+     "amount": 3000000,
+     "year": 2023
+    },
+    "hq_country": "DE",
+    "founded": 2020,
+    "tagline": "A fellowship program supporting entrepreneurs to build and scale their own startups.",
+    "website": "ewor.com",
+    "requirements_summary": "Based in Europe or the Americas or open to relocate; willing to take full responsibility for a startup and scale it to \u20ac100M+ in revenues; excellent English communication skills."
+   },
+   "sources": [
+    "Hiring Cafe"
+   ],
+   "loc_tag": "India",
+   "score": 60.8,
+   "reasons": [],
+   "family": "Growth",
+   "extra_links": {},
+   "key": "af54d61351e113ac"
+  },
+  {
+   "source": "Naukri",
+   "title": "Head Growth (War room)",
+   "company": "Rajasthan Patrika Private Limited",
+   "url": "https://www.naukri.com/job-listings-head-growth-war-room-rajasthan-patrika-private-limited-jaipur-10-to-15-years-261226006588",
+   "location": "Jaipur",
+   "remote": false,
+   "posted_at": "2026-12-26T11:33:52.515000+00:00",
+   "description": "Experience: 10-15 Yrs\nExposure to media,advertising or service-oriented businesses will be preferred\n Age Preference \nExperience \n15+ years of relevant professional experience in Finance,Commercial Operations,Business Performance Management or Strategic Operations\nExperience in handling business processes,financial monitoring and commercial operations\nCA or MBA Finance with 15+ years in Finance, Commercial Operations, and Business Performance; expertise in CRM and BI systems\nLead War Room operations to monitor business gaps, drive revenue recovery, manage collections, and coordinate cross-functional execution\nSkills: Sales and Marketing, Sales, Business Development",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Printing & Publishing",
+    "rating": "3.1",
+    "reviews": "269"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 60.8,
+   "reasons": [],
+   "family": "Growth",
+   "extra_links": {},
+   "key": "ed23fdd563b767a6"
+  },
+  {
+   "source": "Naukri",
+   "title": "Delivery and Operations Manager - B2B",
+   "company": "Talent Advisors",
+   "url": "https://www.naukri.com/job-listings-delivery-and-operations-manager-b2b-talent-advisors-bengaluru-10-to-15-years-261226005505",
+   "location": "Bengaluru",
+   "remote": false,
+   "posted_at": "2026-12-26T09:47:28.921000+00:00",
+   "description": "Experience: 10-15 Yrs\nJob Title: Delivery Operations Manager Customer Success\n Experience: 10+ Years\n Industry: Customer Success / SaaS / B2B Operations / Service Delivery\n Location: Bangalore\n To apply, Call/WhatsApp HR Deepanshu 9289040051 \n Job Summary\n We are looking for an experienced Delivery Operations Manager to lead end-to-end operational delivery for a multi-product B2B Customer Success program catering to SMB and Mid-Market customers.\n The role requires strong expertise in Customer Success Operations, Service Delivery Management, Team Leadership, Workforce Planning, Client Relationship Management and Business Performance Management.\n The selected candidate will be responsible for driving customer onboarding, product adoption, customer satisfaction, retention and renewal readiness while ensuring operational efficiency, productivity and profitability.\n Key Responsibilities\n 1. Operations & Service Delivery Management \n Manage end-to-end service delivery and operational performance.\n Drive KPIs related to customer onboarding, product adoption, customer health, retention and renewal readiness.\n Develop operational plans, performance targets and governance frameworks.\n Identify performance gaps and implement corrective action plans.\n 2. Customer Success & Account Management \n Develop customer lifecycle management and engagement strategies.\n Manage SMB and Mid-Market customer segments.\n Monitor customer satisfaction, product adoption and account health.\n Collaborate with Account Executives and Customer Success teams to improve customer retention and renewal opportunities.\n 3. Team Management & Leadership \n Lead Team Leaders and manage cross-functional teams, including Quality, Training and Support.\n Drive team performance through coaching, mentoring and performance management.\n Develop talent, improve employee productivity and build leadership capabilities.\n Ensure teams are trained and proficient across multiple products and customer segments.\n 4. Workforce Management & Productivity \n Manage workforce planning, capacity forecasting and resource allocation.\n Monitor staffing requirements, hiring pipeline, attrition and shrinkage.\n Optimize team productivity and operational efficiency.\n Ensure effective utilization of resources while maintaining service delivery standards.\n 5. Client & Stakeholder Management \n Manage client relationships and operational governance.\n Lead Weekly Business Reviews (WBR), Monthly Business Reviews (MBR) and Quarterly Business Reviews (QBR).\n Present performance reports, operational insights, business risks and improvement plans.\n Coordinate with client stakeholders across Sales, Customer Success and Product functions.\n 6. Quality & Process Improvement \n Establish quality standards and customer experience benchmarks.\n Monitor quality performance, escalations and training effectiveness.\n Drive process improvements, automation and workflow optimization.\n Ensure CRM data accuracy, reporting compliance and operational audit readiness.\n 7. Commercial & Financial Management \n Manage operational budgets, program commercials and staffing commitments.\n Monitor profitability, margins, utilization and cost-to-serve.\n Evaluate the financial impact of business growth, staffing and new product launches.\n Ensure financial discipline and contractual compliance.\n Mandatory Requirements\n 10+ years of experience in Customer Success Operations, Account Management Operations, B2B Sales Delivery or SaaS Operations.\n Minimum 3 years of experience in an operational leadership/management role.\n Experience managing a span of 5075.\n Strong exposure to B2B customer-facing operations, service delivery or customer success functions.\n Experience managing multiple products, solutions or customer segments.\n Strong experience in team leadership, client management, workforce planning and operational performance management.\n Excellent communication, stakeholder management and analytical skills.\n Working knowledge of CRM, reporting, quality management and workforce management tools.\n Preferred Qualifications\n Experience in SaaS, B2B Technology, Digital Platforms or Subscription-Based Business Models.\n Experience managing SMB and Mid-Market customer segments.\n Exposure to outsourced managed services or client-vendor delivery environments.\n Understanding of customer health metrics, product adoption, customer retention and renewal management.\n Experience working with APAC customers and international stakeholders.\n Key Skills\n Delivery Operations Management, Customer Success Operations, SaaS Operations, B2B Operations, Service Delivery Management, Account Management, Client Relationship Management, Customer Retention, Customer Experience Management, Workforce Management, Capacity Planning, Team Management, P&L Management, Budget Management, KPI Management, Stakeholder Management, Process Improvement, Business Operations, WBR, MBR, QBR, CRM.\n Who Should Apply?\n Professionals currently working in Customer Success Operations, SaaS Operations, B2B Service Delivery, Account Management Operations or similar operational leadership roles, with experience managing large teams, client relationships and business performance.\n Candidates with strong B2B customer success and multi-product operations experience will be preferred.\n10+ years in Customer Success Operations or SaaS with operational leadership experience managing large teams and multi-product B2B customer segments\nLead end-to-end service delivery, drive customer onboarding, retention, and renewal readiness, manage workforce planning and client relationships, and implement process improvements\nSkills: Lead Operations, SLA Management, SaaS, BPO Operations, Call Center Operations, Customer Success, Subscription Sales, SMB, B2B Tehnology, Onboarding, SaaS Sales, KPI, Team Handling, Team Management, B2B, People Management Skills, Software Sales, Software Services, IT Sales, US Market",
+   "salary": "\u20b915-25 LPA",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "IT Services & Consulting",
+    "posted_by": "consultant",
+    "hiring_for": "Global Professional Networking & Digital Tech Platform"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 52.2,
+   "reasons": [
+    "manager-level title"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "c19ef40bb09aa5e2"
+  },
+  {
+   "source": "Naukri",
+   "title": "Corporate Strategy Manager",
+   "company": "Capri Global Capital (CGCL)",
+   "url": "https://www.naukri.com/job-listings-corporate-strategy-manager-capri-global-capital-cgcl-mumbai-all-areas-5-to-10-years-261226006183",
+   "location": "Mumbai (All Areas)",
+   "remote": false,
+   "posted_at": "2026-12-26T10:52:35.009000+00:00",
+   "description": "Experience: 5-10 Yrs\n. MBA / CA / Postgraduate in discipline\nPreferred candidate profile \n510 years of relevant experience in Corporate Strategy,Credit Risk,Underwriting,or Business Strategy\nExperience handling or managing Southern India markets\nMBA/CA/Postgraduate with 5-10 years in Corporate Strategy, Credit Risk, or Underwriting focused on Southern India markets\nDevelop and execute business and underwriting strategies, conduct market research, manage credit risk frameworks, and collaborate with cross-functional teams\nSkills: Corporate Strategy, Credit Risk, Business Strategy, Underwriting",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "NBFC",
+    "rating": "3.7",
+    "reviews": "2375"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 50.6,
+   "reasons": [
+    "manager-level title"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {
+    "Naukri": "https://www.naukri.com/job-listings-corporate-strategy-manager-capri-global-capital-cgcl-bengaluru-5-to-10-years-261226006150"
+   },
+   "key": "023dc17c2e4f6454"
+  },
+  {
+   "source": "Naukri",
+   "title": "Operations Manager (MOD)",
+   "company": "Limhomedin Healthcare",
+   "url": "https://www.naukri.com/job-listings-operations-manager-mod-limhomedin-healthcare-asansol-8-to-12-years-021226016518",
+   "location": "Asansol",
+   "remote": false,
+   "posted_at": "2026-12-26T05:23:20.690000+00:00",
+   "description": "Experience: 8-12 Yrs\nPosition: Operations Manager(MOD)\nQualification: BHM, MHA\nExperience: 8-12 years od experience as Operations Manager in Hospitals. Having managing experience of all operations departments. Experience as MOD is highly preferrable.\nBHM or MHA with 8-12 years hospital operations management experience, MOD experience preferred\nManage all hospital operations departments as Manager on Duty\nSkills: Operations Management, Hospital Operations, Hospital Management, Operations, Operations Manager, Manager on duty, Mod, Healthcare Operations, Patient Care, IPD, Healthcare Management, OPD",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Medical Services / Hospital"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 46.6,
+   "reasons": [
+    "manager-level title"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "bb8cdc819e641d6d"
+  }
+ ],
+ "backlog": [
+  {
+   "source": "Naukri",
+   "title": "Operations Manager - Roastery and Vending Service",
+   "company": "The Evolve Back Kamalapura Palace",
+   "url": "https://www.naukri.com/job-listings-operations-manager-roastery-and-vending-service-evolve-back-resorts-bengaluru-8-to-12-years-241226503323",
+   "location": "Bengaluru",
+   "remote": false,
+   "posted_at": "2026-12-24T12:22:35+00:00",
+   "description": "Experience: 8-12 Yrs\nFactory Administration: Run day-to-day roastery administration - staff attendance and coordination,vendor and visitor management,licence and statutory records,and housekeeping. - Quality Tracking: Track product quality against Sidapur s existing standards - incoming material checks,batch records,consistency and customer complaint follow-up\nequipment (vending preferred)\nFactory Administration: Run day-to-day roastery administration - staff attendance and coordination,vendor and visitor management,licence and statutory records,and housekeeping. - Quality Tracking: Track product quality against Sidapur s existing standards - incoming material checks,batch records,consistency and customer complaint follow-up\nequipment (vending preferred)\nSkills: FMCG, Packaging, ERP, Scheduling, Product quality, Housekeeping, Food safety, Technical Staff, Inventory, Training",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Hotels & Restaurants",
+    "rating": "4.4",
+    "reviews": "121"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 41.8,
+   "reasons": [
+    "manager-level title"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "d76d9960a8cc6799"
+  },
+  {
+   "source": "Built In",
+   "title": "Senior Director, Marketing Strategy and Operations, LillyDirect",
+   "company": "Eli Lilly and Company",
+   "url": "https://builtin.com/job/senior-director-marketing-strategy-and-operations-lillydirect/13971219",
+   "location": "Indianapolis, IN, USA; San Francisco, CA, USA",
+   "remote": false,
+   "posted_at": "2026-12-26T00:00:00+00:00",
+   "description": "At Lilly, the work is demanding because patients are waiting. We unite caring with discovery to help make life better for people around the world, knowing that every decision, every detail, and every day matters. Headquartered in Indianapolis, Indiana, our over 50,000 employees around the globe take on complex challenges to discover and deliver life-changing medicines, strengthen how health is understood and managed, and support the communities we serve. This is hard, urgent, selfless work\u2014but it\u2019s work worth doing. If you\u2019re driven by purpose and ready to bring your best to work that truly matters for patients, we invite you to join us. Position Overview The Senior Director, Marketing Strategy and Operations will serve as a strategic operating partner to the LillyDirect Chief Marketing Officer, converting ambitious business objectives into integrated priorities, investment choices, governance and execution. This leader will create the operating system for a growing and global marketing organization: annual and quarterly plans, clear decision rights, disciplined financial and workforce visibility, executive reporting and continuous improvement. This position reports to the Senior Vice President and Chief Marketing Officer, LillyDirect. Key Responsibilities Business strategy, planning and governance Lead global annual and quarterly marketing planning, translating LillyDirect objectives into priorities, milestones, dependencies, resourcing scenarios and measurable outcomes. Design and run the Marketing leadership cadence, including operating reviews, scorecards, portfolio decisions, issue escalation and decision tracking. Frame strategic trade-offs and prepare concise recommendations for the CMO and LillyDirect leadership, with clear owners and follow-through. Investment and operating discipline Coordinate budget development, forecasting, investment cases, agency capacity and workforce planning with Finance, HR and Procurement. Create transparent views of spend, capacity, performance, risk and initiative health; identify opportunities to simplify or redirect resources. Clarify operating interfaces among LillyDirect\u2019s Marketing functions and broader Lilly enterprise capabilities and international affiliates. Organizational effectiveness and execution Partner with Content Operations and Medical/Legal/Regulatory reviewers to improve workflow readiness and review-cycle visibility while preserving their approval authorities. Identify cross-functional dependencies and risks early, and partner with leaders across Lilly to resolve them and keep major initiatives on track. Support organizational planning and change, including team structure, resourcing and ways of working, as the marketing organization scales. Basic Qualifications Bachelor\u2019s degree in business, marketing, finance or a related field, or equivalent relevant experience, subject to HR validation. 10+ years of experience in strategy or management consulting, commercial strategy, marketing strategy, business operations, transformation or chief-of-staff roles. Additional Skills and Preferences Consumer digital, DTC, e-commerce, technology or healthcare operating-model experience. Strong financial planning, portfolio prioritization, executive storytelling, analytics and organizational design skills. Experience scaling a marketing function and coordinating shared enterprise capabilities in a matrixed environment. Excellent problem solving, change leadership, stakeholder influence and disciplined execution. Additional Information Lilly may provide support for or sponsor work authorization or visas for this role for internal applicants only Lilly is dedicated to helping individuals with disabilities to actively engage in the workforce, ensuring equal opportunities when vying for positions. If you require accommodation to submit a resume for a position at Lilly, please complete the accommodation request form (https://careers.lilly.com/us/en/workplace-accommodation) for further assistance. Please note this is for individuals to request an accommodation as part of the application process and any other correspondence will not receive a response. Lilly is proud to be an EEO Employer and does not discriminate on the basis of age, race, color, religion, gender identity, sex, gender expression, sexual orientation, genetic information, ancestry, national origin, protected veteran status, disability, or any other legally protected status. Our employee resource groups (ERGs) offer strong support networks for their members and are open to all employees. Our current groups include: Africa, Middle East, Central Asia (AMECA), Black Employees at Lilly (BE@Lilly), Chinese Culture Network (CCN), EnAble, Evolve, Lilly Indian Network (LIN), Organization of Latinx at Lilly (OLA), Pride (LGBTQ+ Allies), Veterans Leadership Network (VLN) and Women\u2019s Initiative for Leading at Lilly (WILL). Actual compensation will depend on a candidate\u2019s education, experience, skills, and geographic location.\u00a0 The anticipated wage for this position is $166,500 - $244,200 Full-time equivalent employees also will be eligible for a company bonus (depending, in part, on company and individual performance). In addition, Lilly offers a comprehensive benefit program to eligible employees, including eligibility to participate in a company-sponsored 401(k); pension; vacation benefits; eligibility for medical, dental, vision and prescription drug benefits; flexible benefits (e.g., healthcare and/or dependent day care flexible spending accounts); life insurance and death benefits; certain time off and leave of absence benefits; and well-being benefits (e.g., employee assistance program, fitness benefits, and employee clubs and activities).Lilly reserves the right to amend, modify, or terminate its compensation and benefit programs in its sole discretion and Lilly\u2019s compensation practices and guidelines will apply regarding the details of any promotion or transfer of Lilly employees. #WeAreLilly",
+   "salary": "167K-244K Annually",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Healthtech \u2022 Biotech \u2022 Pharmaceutical",
+    "seniority": "Expert/Leader",
+    "workplace": "On-site",
+    "company_url": "https://builtin.com/company/eli-lilly-and-company"
+   },
+   "sources": [
+    "Built In"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 40.2,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (Indianapolis, IN, USA; San Francisco, CA), JD silent on visa"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "770eb27b335cc9e9"
+  },
+  {
+   "source": "Built In",
+   "title": "AI Transformation Director",
+   "company": "Orion180",
+   "url": "https://builtin.com/job/ai-transformation-director/13922726",
+   "location": "Melbourne, FL, USA",
+   "remote": false,
+   "posted_at": "2026-12-24T00:00:00+00:00",
+   "description": "At Orion180, we don\u2019t just stand out for what we do; we shine because of how we do it. Our mission is to deliver an exceptional insurance experience through innovative technology, unparalleled customer service, and a comprehensive suite of products. Our vision is to be the premier global provider of insurance solutions and redefine the insurance industry. O rion180 is proud to call three vibrant cities home. Our headquarters on Florida\u2019s stunning Space Coast in Melbourne offers an exceptional quality of life, with affordable housing, excellent transportation, and close proximity to major cities like Orlando, Tampa, and Miami. Our Irving, Texas, office places us in a dynamic center of culture, business, and entertainment, keeping us closely connected to innovation and growth. Our Draper, Utah, location, nestled in the heart of the Salt Lake Valley, connects us to a rapidly growing tech ecosystem and provides access to the outdoor lifestyle and natural beauty the region is known for. Join our Team as an AI Transformation Director ! The AI Transformation Director will lead the organization's enterprise-wide strategy, governance, and federated adoption of Artificial Intelligence (AI), including traditional machine learning, predictive and algorithmic models, generative AI, large language models (LLMs), and autonomous AI agents. This individual will be responsible for identifying, prioritizing, developing, and deploying AI-driven solutions that fundamentally improve how the organization operates, makes decisions, develops products, serves customers, and delivers technology. The role will bridge business strategy, technology, data science, and operational execution, working directly with department leaders to identify opportunities to leverage AI to improve productivity, reduce operating expenses, enhance customer and agent experiences, accelerate product development, and create competitive advantages. A central component of this position will be driving the adoption of AI agents and agentic workflows throughout the organization, moving beyond individual AI productivity tools toward intelligent systems capable of executing multi-step business processes, coordinating activities, and completing work with appropriate levels of human oversight. The successful candidate will combine strong technical AI expertise with business acumen, organizational leadership, and a proven ability to translate emerging technologies into measurable business outcomes. Key Responsibilities 1. Enterprise AI Strategy & Transformation Develop and execute the organization's enterprise-wide AI strategy, roadmap, and implementation plan. Establish a vision for how AI will transform business operations, technology delivery, customer experiences, and organizational productivity. Identify opportunities to embed AI into existing business processes, applications, and workflows. Partner with executive leadership and department heads to identify high-value AI opportunities. Establish an enterprise AI adoption framework that moves initiatives from experimentation and proof of concept into production. Evaluate emerging AI technologies, platforms, models, and capabilities to determine their applicability and strategic value. Establish measurable objectives and KPIs to track AI adoption, business impact, productivity improvements, and return on investment. 2. AI Agents & Intelligent Automation Lead the organization's adoption of AI agents and agentic AI capabilities across business and technology functions. Identify opportunities to replace or augment manual, repetitive, and resource-intensive workflows with intelligent agents. Design and implement multi-agent workflows that can coordinate activities across systems, departments, and business processes. Establish an enterprise framework for developing, deploying, monitoring, and managing AI agents. Evaluate agent orchestration platforms, model providers, tools, and frameworks. Establish appropriate levels of autonomy, human-in-the-loop oversight, approval requirements, and escalation procedures. Drive the transition from traditional workflow automation and robotic process automation (RPA) toward intelligent, context-aware, AI-driven processes. 3. Algorithmic AI, Predictive Analytics & Machine Learning Lead the development and implementation of algorithmic AI solutions, including predictive modeling, machine learning, computer vision, natural language processing, and decision intelligence. Identify opportunities to apply AI models to insurance-specific business challenges. Partner with Product, Underwriting, Claims, and Data teams to develop models that improve risk selection, pricing intelligence, claims outcomes, fraud detection, and customer retention. Evaluate opportunities to leverage external data sources, proprietary data, and third-party AI models. Establish processes for model development, validation, deployment, performance monitoring, and continuous improvement. Determine when to build proprietary models, leverage commercial AI solutions, or adopt open-source technologies. 4. Technology Architecture & AI Engineering Establish the technical architecture and standards necessary to support enterprise AI adoption. Work closely with software engineering, enterprise architecture, data engineering, and infrastructure teams to integrate AI capabilities into existing applications and systems. Develop a strategy for leveraging commercial AI models, open-source models, and internally developed models. Establish AI integration patterns, APIs, orchestration capabilities, vector databases, retrieval-augmented generation (RAG), and enterprise knowledge repositories. Ensure AI solutions integrate securely with the organization's proprietary insurance platform and supporting applications. Establish reusable AI capabilities and infrastructure to accelerate development and deployment across departments. Drive the adoption of AI-assisted software engineering and quality assurance practices. 5. AI Governance, Security & Responsible AI Establish and maintain the organization's AI governance framework in partnership with Legal, Compliance, Information Security, and executive leadership. Ensure AI implementations adhere to applicable insurance regulations, privacy requirements, cybersecurity standards, and internal policies. Establish controls around data access, model usage, AI-generated decisions, explainability, and auditability. Define governance standards for autonomous AI agents, including permissions, execution boundaries, monitoring, and human approval requirements. Establish processes for evaluating third-party AI providers, model risk, data exposure, and vendor security. Ensure appropriate testing, validation, monitoring, and ongoing oversight of production AI solutions. Partner with business leaders to establish responsible AI adoption practices and employee training. 6. Organizational Adoption & Change Management Serve as the organization's primary AI evangelist and subject matter leader. Drive cultural adoption of AI across all departments and levels of the organization. Work with department heads to establish AI champions and functional adoption plans. Develop and execute an enterprise AI education and training program. Encourage experimentation and innovation while maintaining appropriate governance and risk controls. Establish an AI use-case pipeline that allows employees to identify opportunities and submit ideas for evaluation. Communicate AI successes, lessons learned, and measurable business outcomes to executive leadership. Education & Qualifications : Bachelor's degree in Computer Science, Engineering, or Business (or equivalent experience). 8+ years of experience in technology, software engineering, data science, AI, or digital transformation, with demonstrated leadership experience. Proven experience developing and implementing enterprise AI strategies. Hands-on experience with generative AI, LLMs, machine learning, and AI agent frameworks. Experience designing and deploying AI-powered applications and production solutions. Strong understanding of AI architectures, APIs, cloud platforms, data engineering, and enterprise application integration. Experience with AI orchestration, autonomous agents, RAG, vector databases, and model integration. Demonstrated ability to translate business problems into technology solutions with measurable financial and operational outcomes. Experience leading cross-functional teams and influencing business stakeholders. Strong understanding of AI security, governance, privacy, and responsible AI principles. Preferred Skills: Experience in the insurance or financial services industry. Experience with property and casualty insurance, particularly homeowners insurance. Experience with Microsoft Azure AI services and the Microsoft ecosystem. Experience with Microsoft Foundry, Azure Machine Learning, Azure OpenAI, and Microsoft Fabric. Experience with agent frameworks such as Microsoft Agent Framework, LangGraph, or comparable technologies. \u00b7 Experience with computer vision, predictive modeling, and geospatial or property intelligence. \u00b7 Experience implementing AI in proprietary enterprise software platforms. Experience driving enterprise-wide AI adoption in a mid-sized or large organization. Join Our Team & Make an Impact! At Orion180, we don\u2019t just meet expectations, we exceed them. If you\u2019re ready to take your career to the next level and be part of a growing, forward-thinking company, apply today! Dynamic Environment: On-site role with a fast-paced and collaborative team culture . Results-driven office where your contributions make a real impact. Compensation: Competitive base pay and performance bonuses. Career Growth: M entorship, growth tracks, and professional development. Benefits: Medical, dental, vision, 401k, paid holidays, PTO and more! The office environment is fast-paced and collaborative. An employee must be willing and able to work their regularly assigned work schedule onsite, and in times of need, be able to work an extended schedule depending on company or departmental needs, project requirements, or customer demands. While performing general duties for this position, the employee is regularly required to sit, stand, and/or walk around (including the use of stairs). Other demands include the ability to openly communicate with others by talking, listening, comprehending, and reading; being able to lift light objects (<25 lbs); and using standard office equipment such as computers, printers, and phones.\u202f In addition, there is an occasional need to bend, twist, or squat down to open/close cabinets and reach for files or other standard office-type objects. Orion180 is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, or protected veteran status. Reasonable accommodations are available for qualified individuals with disabilities during the application process.  Applicants who need accommodations may email hr@orion180.com to request assistance.",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Insurance \u2022 Financial Services",
+    "seniority": "Expert/Leader",
+    "workplace": "On-site",
+    "company_url": "https://builtin.com/company/orion180"
+   },
+   "sources": [
+    "Built In"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 29.4,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (Melbourne, FL, USA), JD silent on visa"
+   ],
+   "family": "AI Ops",
+   "extra_links": {},
+   "key": "f755eed9050507aa"
+  },
+  {
+   "source": "Built In",
+   "title": "Director, Corporate AI Transformation",
+   "company": "A Place for Mom",
+   "url": "https://builtin.com/job/director-corporate-ai-transformation/13921660",
+   "location": "New York, NY, USA",
+   "remote": false,
+   "posted_at": "2026-12-24T00:00:00+00:00",
+   "description": "The Position APFM is hiring a Director of Corporate AI Transformation to design and implement AI-driven process improvements across the company. The Director will partner closely with business stakeholders to automate workflows, integrate tools, and deploy practical solutions across functions. This role is ideal for a highly adaptable AI delivery leader who can parachute into different parts of APFM, quickly understand how processes work, and build AI-enabled solutions that deliver measurable financial impact. The Director will report to the CEO\u2019s Chief of Staff as part of a small, nimble team focused on company-wide transformation. This is a hybrid position based in New York City, NY. Key Responsibilities Embed within business functions, working directly with process owners to map existing workflows and translate manual work into automated solutions Identify, size, and prioritize the highest-impact automation opportunities across the company, choosing the simplest effective approach, whether AI, off-the-shelf tools, or process changes Design and implement hands-on AI-driven solutions, including workflow automation, cross-system checks, and multi-step / multi-agent processes Apply AI tools (e.g., LLMs, agents, automation platforms) to reduce manual work and improve accuracy, freeing teams to focus on higher-value work while driving measurable improvements in productivity Own initiatives end to end, from building solutions to driving adoption and measuring impact Operate as a \u201cparachute\u201d resource, moving across functions and tackling different problems with speed and adaptability, while leaving behind solutions that run reliably after handoff Communicate effectively with process owners and the ELT on priorities, progress, tradeoffs, and risks to drive the right business decisions Champion AI adoption by sharing knowledge and successful use cases broadly, helping colleagues at all levels see what\u2019s possible Qualifications and Candidate Background The ideal candidate will have: 6-12+ years of experience in transformation, technology, or AI-enabled initiatives Demonstrated hands-on experience using AI tools (e.g., LLMs, agents, automation workflows) to solve real problems, either professionally or independently Strong technical fluency, with the ability to build, configure, and maintain AI-enabled solutions independently Strong systems thinking and the ability to work across systems and data sources, understanding how processes, tools, and data connect end to end and designing solutions that fit within them A strong bias toward execution over strategy, with a pragmatic, resourceful approach and proven ability to build best-fit solutions in imperfect conditions A product mindset, with the ability to understand user needs, scope the right problem, and deliver solutions people actually adopt High emotional intelligence Experience building strong, productive relationships with non-technical stakeholders across levels of the organization Bachelor\u2019s degree required Compensation $170,000 - $210,000 per year. Bonus: 30% Benefits: 401(k) plus match Dental insurance Health insurance Vision Insurance Paid Time Off About A Place for Mom A Place for Mom is the leading platform guiding families through every stage of the aging journey. Together, we simplify the senior care search with free, personalized support \u2014 connecting caregivers and their loved ones to vetted providers from our network of 15,000+ senior living communities and home care agencies. Since 2000, our teams have helped millions of families find care that fits their needs. Behind every referral and resource is a shared goal: to help families focus on what matters most \u2014 their love for each other. We\u2019re proud to be a mission-driven company where every role contributes to improving lives. Caring isn\u2019t just a core value \u2014 it\u2019s who we are. Whether you\u2019re supporting families directly or driving innovation behind the scenes, your work at A Place for Mom makes a real difference. Our employees live the company values every day: Mission Over Me : We find purpose in helping caregivers and their senior loved ones while approaching our work with empathy. Do Hard Things : We are energized by solving challenging problems and see it as an opportunity to grow. Drive Outcomes as a Team : We each own the outcome but can only achieve it as a team. Win The Right Way : We see organizational integrity as the foundation for how we operate. Embrace Change : We innovate and constantly evolve. Additional Information: A Place for Mom has recently become aware of the fraudulent use of our name on job postings and via recruiting emails that are illegitimate and not in any way associated with us. APFM will never ask you to provide sensitive personal information as part of the recruiting process, such as your social security number; send you any unsolicited job offers or employment contracts; require any fees, payments, or access to financial accounts; and/or extend an offer without conducting an interview. If you suspect you are being scammed or have been scammed online, you may report the crime to the Federal Bureau of Investigation and obtain more information regarding online scams at the Federal Trade Commission. All your information will be kept confidential according to EEO guidelines. A Place for Mom uses E-Verify to confirm the employment eligibility of all newly hired employees. To learn more about E-Verify, including your rights and responsibilities, please visit www.dhs.gov/E-Verify .",
+   "salary": "170K-210K Annually",
+   "apply_url": "",
+   "company_meta": {
+    "seniority": "Expert/Leader",
+    "workplace": "Hybrid",
+    "company_url": "https://builtin.com/company/place-mom"
+   },
+   "sources": [
+    "Built In"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 29.4,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (New York, NY, USA), JD silent on visa"
+   ],
+   "family": "AI Ops",
+   "extra_links": {},
+   "key": "6b011123642ff6c3"
+  }
+ ],
+ "rejects": {
+  "wrong_role": [
+   "Branch:Branch Operations Head @ Axis Bank",
+   "Branch:Branch Head @ Axis Bank",
+   "Artificial Intelligence Co-Founder / Head of Sales (100 % remote) (m/f/d) @ EWOR GmbH",
+   "MedTech Co-Founder / Head of Sales (100 % remote) (m/f/d) @ EWOR GmbH",
+   "Renewable Energy Co-Founder / Head of Sales (100 % remote) (m/f/d) @ EWOR GmbH",
+   "Supply Chain Co-Founder / Head of Engineering (100 % remote) (m/f/d) @ EWOR GmbH",
+   "AI Infrastructure Co-Founder / Head of Product (100 % remote) (m/f/d) @ EWOR GmbH",
+   "Head of Key Account Management / Customer Success @ Rezolv",
+   "Space Tech Co-Founder / Head of Sales (100 % remote) (m/f/d) @ EWOR GmbH",
+   "Mobility Co-Founder / Head of Sales (100 % remote) (m/f/d) @ EWOR GmbH",
+   "Mobility Co-Founder / Head of Engineering (100 % remote) (m/f/d) @ EWOR GmbH",
+   "Industrial Tech Co-Founder / Head of Sales (100 % remote) (m/f/d) @ Ewor",
+   "DeepTech Co-Founder / Head of Sales (100 % remote) (m/f/d) @ Ewor",
+   "Space Tech Co-Founder / Head of Engineering (100 % remote) (m/f/d) @ Ewor",
+   "MedTech Co-Founder / Head of Engineering (100 % remote) (m/f/d) @ Ewor",
+   "Renewable Energy Co-Founder / Head of Engineering (100 % remote) (m/f/d) @ Ewor",
+   "Agentic AI Co-Founder / Head of Product (100 % remote) (m/f/d) @ Ewor",
+   "AI Research Lab Co-Founder / Head of Product (100 % remote) (m/f/d) @ Ewor",
+   "Fintech Co-Founder / Head of Product (100 % remote) (m/f/d) @ Ewor",
+   "Deputy General Manager - Global Network Operations @ Tata Communications",
+   "Deputy General Manager - Core Infra & Services Development - Global Network Operations @ Tata Communications",
+   "Rector (Girls Hostel) @ NMIMS",
+   "Track Manager (Support & Operations) @ HCL Technologies Limited",
+   "Senior General Manager - Finance (36657) @ Voya Financial",
+   "Assistant Manager - C&I Maintenance @ Adani Power",
+   "Assistant Manager- Horticulture @ Hyatt Regency Jaipur",
+   "Responsable strat\u00e9gie et planification @ Cisco",
+   "Head of HR @ Rezolv",
+   "Senior Executive_Cross Country & International Ask HR_Pune @ VOIS (Vodafone Intelligent Solutions)",
+   "Sr Administrator (Support & Operations) @ HCL Technologies Limited",
+   "Director, Manufacturing Modernization @ Nike",
+   "Head of U.S. Sales (m/f/d) Chemical Raw Materials & Specialties - U.S. Market Launch @ ProChema GmbH",
+   "Clean Energy Co-Founder / Head of Engineering (100 % remote) (m/f/d) @ EWOR GmbH",
+   "Clean Energy Co-Founder / Head of Product (100 % remote) (m/f/d) @ EWOR GmbH",
+   "Logistics Co-Founder / Head of Product (100 % remote) (m/f/d) @ EWOR GmbH",
+   "Space Tech Co-Founder / Head of Product (100 % remote) (m/f/d) @ EWOR GmbH",
+   "Semiconductor Co-Founder / Head of Sales (100 % remote) (m/f/d) @ EWOR GmbH",
+   "DevTools Co-Founder / Head of Sales (100 % remote) (m/f/d) @ EWOR GmbH",
+   "Industrial Tech Co-Founder / Head of Sales (100 % remote) (m/f/d) @ EWOR GmbH",
+   "Space Tech Co-Founder / Head of Sales (100 % remote) (m/f/d) @ EWOR GmbH",
+   "Clean Energy Co-Founder / Head of Sales (100 % remote) (m/f/d) @ EWOR GmbH",
+   "Renewable Energy Co-Founder / Head of Engineering (100 % remote) (m/f/d) @ EWOR GmbH",
+   "Mobility Co-Founder / Head of Sales (100 % remote) (m/f/d) @ EWOR GmbH",
+   "Artificial Intelligence Co-Founder / Head of Sales (100 % remote) (m/f/d) @ EWOR GmbH",
+   "DeepTech Co-Founder / Head of Sales (100 % remote) (m/f/d) @ EWOR GmbH",
+   "DeepTech Co-Founder / Head of Engineering (100 % remote) (m/f/d) @ EWOR GmbH",
+   "Industry 4.0 Co-Founder / Head of Sales (100 % remote) (m/f/d) @ EWOR GmbH",
+   "MedTech Co-Founder / Head of Engineering (100 % remote) (m/f/d) @ EWOR GmbH",
+   "Mobility Co-Founder / Head of Engineering (100 % remote) (m/f/d) @ EWOR GmbH",
+   "Sonic Assistant General Manager @ Sonic",
+   "Wingstop Restaurant Supervisor II @ Wingstop",
+   "Wingstop Oakhill Supervisor II $19-$20 @ Wingstop",
+   "Wingstop Guadalupe Supervisor II $20-$21 @ Wingstop",
+   "Maintenance Supervisor @ Hibernation Station",
+   "Assistant Manager @ Sonic Drive-In",
+   "Restaurant General Manager @ Dunkin'",
+   "Assistant General Manager @ El Gaucho",
+   "Hiring Assistant General Manager for Upscale Buckhead Tavern @ Beechwood Tavern",
+   "Assistant General Manager @ Dunkin'",
+   "Compass by Margaritaville Key West - Assistant General Manager OEM @ Aimbridge Hospitality",
+   "Assistant General Manager @ Burger King",
+   "Assistant General Manager @ Team Car Care",
+   "Vision Center Manager @ Walmart",
+   "(USA) Certified Vision Center Manager - ABO @ Walmart",
+   "(USA) Overnight Stocking Coach, Non-Complex, Management @ Walmart",
+   "(USA) Front End Coach @ Walmart",
+   "Lift Operation Supervisor @ Powdr",
+   "Assistant Executive Housekeeper @ Drury Hotels",
+   "Senior Packaging Designer @ Bath and Body Works",
+   "Art Director, Content & Production @ Bath and Body Works",
+   "Assistant Manager @ Houchens Food Group",
+   "Assistant General Manager @ Capstone Logistics LLC",
+   "Deputy Commissioner for Legal Affairs and Prosecution/General Counsel @ New York City Taxi and Limousine Commission",
+   "Crew Leader, Buildings @ City of Shreveport",
+   "General Management Summer Internship Positions @ Cummins Inc.",
+   "Maintenance Director @ Lebanon Nursing & Rehab",
+   "Head of Marketing @ Clipbook",
+   "Analyst, Chief of Staff Office @ Bath and Body Works",
+   "Head of People Operations @ AIM",
+   "Permanent Assistant Manager, Guest Experience | Avenue East Cobb @ lululemon",
+   "Retail Brand Experience Supervisor-COUNTRY CLUB PLAZA @ Bath and Body Works",
+   "Strategic AI Partnerships Lead @ FlowGen Labs",
+   "Senior Manager, AI Program Management @ Ford Motor Company",
+   "Dy. Store Business Head - Operations @ JioMart B2B (Reliance Cash & Carry Limited) [formerly METRO Cash & Carry India]",
+   "Business-Head @ PM Fincap",
+   "Business Development Manager || B2B || Logistics @ Sunrise Job Consultancy Dehradun",
+   "Business Development Manager @ Vashi Electricals",
+   "Sr. Manager - Sales & Business Development (Aerospace) @ Endurance Technologies",
+   "Senior Business Development Manager @ Coreel Technologies",
+   "Senior Manager- Domestic Business Development @ Pakki Appala Surya Narayana",
+   "Manager - International Business Development, Mumbai @ Indiana Group",
+   "Business Development Manager : Staffing Industry @ Consult Asia",
+   "Business Development Manager @ Aabhaas Manpower Services",
+   "Business Development Manager @ TheSqua.re",
+   "Business Development Manager (BDM) @ Willware Technologies",
+   "Senior Business Development Manager @ Tata Motors Insurance Broking And Advisory Services",
+   "Senior Business Development Manager @ Alp Talent Solutions Delhi",
+   "Business Development Manager @ MVZ Green Infra",
+   "Senior Business Development Manager @ Electrohms Pvt Ltd",
+   "Business Development Manager @ SBL KN",
+   "Business Development Manager-Safety & Security (ELV) @ Covansis It Services",
+   "Business Development Manager - Permanent Staffing INDIA @ Prowiz Consulting",
+   "Business Development Manager @ Prosearch",
+   "Business Development Manager @ Headway Enterprises",
+   "Business Development Manager-Casting-Foundry-OEM-MNC -Coimbatore @ Vesat Management",
+   "Manager - Business Development & Tendering @ Tracks & Towers",
+   "International Business Development Manager @ Talish Solutions",
+   "Category & Brand Planner Mumbai interviews @ Capgemini",
+   "Assistant Manager -Sales Finance ( E Commerce & Retails Sales ) @ Vlcc",
+   "Senior Manager - R2R Treasury & Banking @ Tata Motors Global Services Limited",
+   "Manager/Sr Manager - Logistics | Tata Star Bazaar @ Trent Limited",
+   "Brand Manager @ Parag Milk Foods",
+   "Senior Manager -SME Agency @ ICICI Lombard",
+   "Category Specialist - HVDC @ Hitachi Energy",
+   "Senior Manager Administration and Corporate Services @ B K Khare & Co",
+   "Senior Manager/ Manager Governance, Risk & Compliance (Internal Audit) @ Metaphor Infotech Mumbai",
+   "Record To Report Ops Assoc Manager @ Accenture",
+   "Procurement Operations Associate Manager @ Accenture",
+   "Quality Assurance Associate Manager @ Accenture",
+   "Group Product Manager @ Torrent Pharmaceuticals",
+   "Buyer MEP Electrical Capex- Service Contracts @ Reliance Industries (RIL)",
+   "Manager /Sr Manager Talent Acquisition @ Crompton Greaves Consumer Electricals",
+   "Manager/Sr Manager Talent acquisition @ Crompton Greaves Consumer Electricals",
+   "AI/ML Computational Science Sr. Manager @ Accenture",
+   "SENIOR MANAGER DATA GOVERNANCE @ TE Connectivity",
+   "Senior Manager -Civil @ Tata Consulting Engineers",
+   "Marketing Manager @ Fortis",
+   "Senior Manager - Health & QC (Breeder) @ Suguna Foods",
+   "Procurement Practice Associate Manager @ Accenture",
+   "Delivery Operations Associate Manager @ Accenture",
+   "FAAS - ECRA - SM Professional @ EY",
+   "E Commerce Manager - Website @ Metro Brands Limited",
+   "Senior Manager - MFI Human Resources @ Bajaj Finance",
+   "Senior Manager - GL Ops @ Bajaj Finance",
+   "Assistant General Manager @ Vadilal Industries",
+   "Deputy General Manager  Finance controller @ Utkarsh Placement",
+   "Assistant General Manager Procurement @ Shri Bajrang Alliance Limited (Agro Division)",
+   "Assistant General Manager Learning and Development @ Sahrudaya Health Care",
+   "Assistant General Manager - Direct Taxation @ Omam Consultants",
+   "Walk-in || Deputy General Manager @ Silaris Informations",
+   "Production Manager / Factory General Manager, Luxury Apparel / Bridal @ Career Genii Consulting",
+   "General Manager Finance @ Talent Corner Hr Services",
+   "General Manager Finance And Administration @ Mindtech Solutions",
+   "Assistant General Manager Develoment  IT  Technology @ PMS Consulting",
+   "Assistant Manager - Operations ( General Insurance/ Claims Processing) @ WNS Holdings",
+   "Area Sales Manager (ASM) - FMCG Food Co.(General Trade Only)@ Tirupati @ THE Banyan Hr Consults",
+   "Area Manager General Insurance- Commercial Lines - Mumbai @ Talent Leads HR",
+   "Senior Manager Hrbp @ General Diagnostics International",
+   "Account Manager @ Epsilon Electronic Equipment And Components Pvt Lt D",
+   "Manager - Logistics @ Schneider Electric",
+   "Senior Restaurant Manager @ India Gate Restaurant",
+   "Deputy Manager @ UNO MINDA",
+   "City Sales Manager -Food Service @ Excelvana",
+   "Senior Manager _ Accounts & Finance @ Jamna Auto Industries",
+   "Asst Manager Surface Coating Specialist @ Europa Locks",
+   "Finance Manager @ SAS Partners",
+   "Service Manager-Client Technology-Operations and Support @ EY",
+   "Assistant Manager - Operations @ TP",
+   "Operations Business Analyst IV @ Caresource",
+   "Customer Success - Operations Manager @ Regalix",
+   "Business Development Manager @ Technosprout Systems",
+   "Assistant Manager CD IELTS Operations @ IDP",
+   "Regional Business Manager (Bangalore)-Institutional Sales Only @ Medikon India",
+   "Regional Business Manager @ Think People Solutions",
+   "Head - Administration, Facilities & Operations @ Venus Hr Consultancy Surat",
+   "Manager/Senior Manager Operation- Luxury interior design studio @ Dr Agarwals Eye Hospital",
+   "HR+ Liasioning Head @ ANM Consultants",
+   "RBB-Head-EBR @ Hdfc Bank",
+   "E- Commerce Manager @ Ascent Meditech",
+   "Manager HR @ Illusion Dental Laboratory",
+   "City Lead @ TATA 1 MG",
+   "Spare Parts Planning, Inventory & Warehouse Operations - Yelachenahall @ Greaves Electric Mobility",
+   "Manager - Costing & Budgeting @ Godrej Properties",
+   "Area Sales Manager @ Astral Adhesives",
+   "Regional Sales Manager @ Gronsol Inverter Technology",
+   "Marketing Head @ Wishup",
+   "Job Opportunity with Manufacturing Excellence Head_Chh. Sambhajinagar @ Urri Hr India",
+   "SCM Manager @ Ultra Mega Power",
+   "Senior Functional  Consultant  D365 Business Central @ Nexera People Solutions",
+   "Senior Manager  Partnerships & Strategic Alliances @ Niwas Housing Finance",
+   "Sales Professional Role (Wind) @ Le Human Resources Solutions",
+   "S2C - Strategic Sourcing and Contract Services @ Future Domain",
+   "State Head Sales @ Mas Rural Housing and Mortgage Finance Limited",
+   "Zonal Sales Planning Manager @ Ventures Hrd Centre",
+   "Head of Product and Technology - Shopify, D2C Ecommerce @ Grown Diamond",
+   "Manager- Business Development HoReCa @ Bhuloka Fresh Harvest",
+   "Head Human Resource @ Biltube Industries Limited",
+   "Retail State Head @ Matrimony com",
+   "Program Manager @ Azad Engineering",
+   "Chief Human Resource Officer @ Oswaal Books",
+   "Crm Manager @ Eureka Builders",
+   "Marketing Manager @ Vrindavan Midway Inn",
+   "Branch Head @ Axis Bank",
+   "Deputy Manager: Government Sales @ Rajasthan Patrika Private Limited",
+   "Deputy Manager: Government Sales @ Rajasthan Patrika Private Limited",
+   "Assistant Human Resource Manager @ Krishang Pharma",
+   "Retail Transformation Manager @ Crompton @ Crompton Greaves Consumer Electricals",
+   "Executive Assistant To Founder @ Jobs Territory",
+   "Hotel Operations Head @ Hatti Food",
+   "Manager - GL Ops @ Bajaj Finance"
+  ],
+  "location_blocked": [
+   "Head of Index Operations & Transformation @ S&P Dow Jones Indices [New York City, New York, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Industry 4.0 Co-Founder / Head of Growth (100 % remote) (m/f/d) @ EWOR GmbH [Europe or North America or South America (Remote)] -> JD blocks: portal flag: no visa sponsorship",
+   "Industrial Tech Co-Founder / Head of Growth (100 % remote) (m/f/d) @ EWOR GmbH [Milwaukee or United States (Remote)] -> JD blocks: portal flag: no visa sponsorship",
+   "DeepTech Co-Founder / Head of Growth (100 % remote) (m/f/d) @ EWOR GmbH [New Orleans, Louisiana, United States (Remote)] -> JD blocks: portal flag: no visa sponsorship",
+   "DevTools Co-Founder / Head of Growth (100 % remote) (m/f/d) @ EWOR GmbH [Seattle, Washington, United States (Remote)] -> JD blocks: portal flag: no visa sponsorship",
+   "Semiconductor Co-Founder / Head of Growth (100 % remote) (m/f/d) @ EWOR GmbH [Boise, Idaho, United States (Remote)] -> JD blocks: portal flag: no visa sponsorship",
+   "Clean Energy Co-Founder / Head of Growth (100 % remote) (m/f/d) @ EWOR GmbH [Europe or North America or South America (Remote)] -> JD blocks: portal flag: no visa sponsorship",
+   "Artificial Intelligence Co-Founder / Head of Growth (100 % remote) (m/f/d) @ EWOR GmbH [Europe or North America or South America (Remote)] -> JD blocks: portal flag: no visa sponsorship",
+   "Space Tech Co-Founder / Head of Growth (100 % remote) (m/f/d) @ EWOR GmbH [Europe or North America or South America (Remote)] -> JD blocks: portal flag: no visa sponsorship",
+   "Circular Economy Co-Founder / Head of Growth (100 % remote) (m/f/d) @ EWOR GmbH [Europe or North America or South America (Remote)] -> JD blocks: portal flag: no visa sponsorship",
+   "Head of Strategy & Operations (Special Projects Manager II) - Special Duty Assignment @ King County [Seattle, Washington, United States] -> JD blocks: WA 98104.Employees must reside in Washington state an",
+   "General Manager(07065)  1111 S haynes Ave #2 @ Happy People Pizza [Miles City, Montana, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager(06051)  1538 N Main St @ Happy People Pizza [Sheridan, Wyoming, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager(03249) - Berlin NH @ Domino's [Berlin, New Hampshire, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager(01510) - 11240 Manchester Rd @ Domino's [St Louis, Missouri, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager/ Operating Partner @ Sonic [Quincy, Illinois, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager in training @ Pizza Ranch - Altoona [Altoona, Iowa, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Riverside General Manager $55k-$65k plus monthly bonus @ Wingstop [Austin, Texas, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Firehouse Subs [Raymore, Missouri, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Sonic Drive-In [Elsa, Texas, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ WOCS - Wendy's [Henderson, Nevada, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Qdoba Mexican Eats [Round Lake Beach, Illinois, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Papa Johns [McKeesport, Pennsylvania, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager - High-Rise Condominium @ FirstService Residential [Fort Lauderdale, Florida, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Vicious Biscuit [Savannah, Georgia, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "GM @ Arby's [Schererville, Indiana, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Burger King [Abilene, Kansas, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Carlislellc [Hernando, Mississippi, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Little Caesars Pizza [Troy, Alabama, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager in Training - Retail @ Love's Travel Stops & Country Store [Perry, Oklahoma, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Superhost Hospitality Management LLC [Owensboro, Kentucky, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager - Fairmont Breakers Long Beach @ Fairmont Hotels & Resorts [Long Beach, California, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Captain D's [Batesville, Mississippi, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Artificial Intelligence Co-Founder / Head of Growth (100 % remote) (m/f/d) @ EWOR GmbH [Europe or North America or South America (Remote)] -> JD blocks: portal flag: no visa sponsorship",
+   "DeepTech Co-Founder / Head of Growth (100 % remote) (m/f/d) @ EWOR GmbH [Europe or North America or South America (Remote)] -> JD blocks: portal flag: no visa sponsorship",
+   "Senior Director, Marketing Strategy and Operations, LillyDirect @ Lilly [San Francisco or Indianapolis] -> JD blocks: portal flag: no visa sponsorship",
+   "Job Description Senior Program Manager, BPO Strategy and Operations @ 3M [Maplewood, MN, USA] -> JD blocks: untry of employment without sponsorship for employment visa",
+   "Head of Brokerage Operations @ Savvy Wealth [NYC Office, Remote - US] -> remote fenced to a non-India region",
+   "Director, Strategic Growth @ Savvy Wealth [Remote - US] -> remote fenced to a non-India region"
+  ],
+  "comp_below_floor": [
+   "Head Sales & Business Development @ Kovai Ias Academy Coimbatore [\u20b99-10 LPA]",
+   "Business Head - Garment & Riding Gear Division (Helmet Industry) @ Team Recruiters [\u20b912-18 LPA]",
+   "Lead-Zonal Business Head (Retail Customers @ Suzlon Group [\u20b918-20 LPA]",
+   "General Manager @ Evoge Infrastructure Services [\u20b94-8 LPA]",
+   "Deputy General Manager Sales @ Olivaa Grand Infra Llp [\u20b99-12 LPA]",
+   "General Manager - Operations @ Buzzworthy Ventures [\u20b912-18 LPA]",
+   "General Manager Operations @ Prakruti Ayurvedic Health Resort [\u20b93.6-6 LPA]",
+   "General Manager Sales-Real Estate-Raipur @ ANM Consultants [\u20b912-18 LPA]",
+   "General Manager Projects @ Niminomo Pharmaceuticals [\u20b96-7.2 LPA]",
+   "Business Operations Manager IQ/0387 @ Iquest Management Consultants [\u20b96-9 LPA]",
+   "Manager - Business Operations @ Reftech Solutions [\u20b95.5-6.5 LPA]",
+   "Mice Operations Manager @ Acura Solutions [\u20b96-15 LPA]",
+   "Lead  Supply Chain Strategy Transformation @ Larsen & Toubro (L&T) [\u20b913-23 LPA]"
+  ],
+  "too_junior": [
+   "Category Manager / Category Buyer Consumer Electronics Nigeria @ Nawao (3+ yrs)",
+   "Senior Operations Manager - US Business Operations & AI Automation @ Encore Technology Solution (3+ yrs)",
+   "Strategy & AI Operations Lead @ Nowadays (3+ yrs)",
+   "Strategy & Ops Lead @ Lemonade (4+ yrs)",
+   "Strategy & Operations Manager, Annuities @ Ethos (2+ yrs)",
+   "Manager, Founder's Office @ Toddle - Your Teaching Partner (3+ yrs)",
+   "Product Manager, AI Transformation @ Silver Falls Capital (2+ yrs)",
+   "Manager, Corporate AI Transformation @ A Place for Mom (2+ yrs)",
+   "Strategy & Operations Manager - Brokerage @ Savvy Wealth (3+ yrs)"
+  ]
+ }
+}
