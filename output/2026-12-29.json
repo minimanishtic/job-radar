@@ -1,0 +1,347 @@
+{
+ "runlog": {
+  "date": "2026-12-29",
+  "ran_at": "2026-12-29T07:30:41.556593+00:00",
+  "stats": {
+   "fetched": 77,
+   "wrong_role": 63,
+   "location_blocked": 2,
+   "too_junior": 3,
+   "cross_portal_dupes": 1,
+   "already_sent": 3,
+   "ai_reviewed": 0,
+   "today": 4,
+   "backlog": 1
+  },
+  "sources": [
+   {
+    "source": "hiring_cafe",
+    "fetched": 0,
+    "error": "ApifyError: memo23/apify-hiring-cafe-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor r",
+    "secs": 1
+   },
+   {
+    "source": "naukri",
+    "fetched": 28,
+    "error": "",
+    "secs": 585
+   },
+   {
+    "source": "iimjobs",
+    "fetched": 0,
+    "error": "ApifyError: data_daemon/iimjobs-jobs-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor r",
+    "secs": 0
+   },
+   {
+    "source": "instahyre",
+    "fetched": 0,
+    "error": "ApifyError: getascraper/instahyre-jobs-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor",
+    "secs": 0
+   },
+   {
+    "source": "wellfound",
+    "fetched": 0,
+    "error": "ApifyError: memo23/wellfound-jobs-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor runs",
+    "secs": 0
+   },
+   {
+    "source": "builtin",
+    "fetched": 0,
+    "error": "ApifyError: solidcode/builtin-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor runs. Pl",
+    "secs": 0
+   },
+   {
+    "source": "wttj",
+    "fetched": 11,
+    "error": "",
+    "secs": 128
+   },
+   {
+    "source": "yc",
+    "fetched": 4,
+    "error": "",
+    "secs": 23
+   },
+   {
+    "source": "a16z",
+    "fetched": 23,
+    "error": "",
+    "secs": 20
+   },
+   {
+    "source": "remotive",
+    "fetched": 0,
+    "error": "",
+    "secs": 0
+   },
+   {
+    "source": "startup_jobs",
+    "fetched": 0,
+    "error": "RuntimeError: startup_jobs: all actor runs failed: shahidirfan/Startup-Jobs-Scraper: run H5YGwWBJcfPJifyvZ ended FAILED | shahidirfan/Startup-Jobs-Scraper: run 1nv4t4NQY5GV6TcDk ended FAILED | shahidirfan/Startup-J",
+    "secs": 11
+   },
+   {
+    "source": "ventureloop",
+    "fetched": 0,
+    "error": "RuntimeError: ventureloop: every request failed",
+    "secs": 16
+   },
+   {
+    "source": "startups_gallery",
+    "fetched": 11,
+    "error": "",
+    "secs": 8
+   },
+   {
+    "source": "thehub",
+    "fetched": 0,
+    "error": "",
+    "secs": 42
+   }
+  ],
+  "apify_usd": 0.039,
+  "apify_by_actor": {
+   "shahidirfan/Startup-Jobs-Scraper": 0.0002,
+   "clearpath/welcome-to-the-jungle-jobs-api": 0.0156,
+   "valig/naukri-jobs-scraper": 0.0228
+  },
+  "ai_tokens": {
+   "in": 0,
+   "out": 0,
+   "calls": 0
+  }
+ },
+ "today": [
+  {
+   "source": "Naukri",
+   "title": "DY. GM / General Manager _E-Commerce & Quick Commerce",
+   "company": "A V Thomas & Co. Ltd - CPD Division",
+   "url": "https://www.naukri.com/job-listings-dy-gm-general-manager-e-commerce-quick-commerce-a-v-thomas-co-ltd-cpd-division-kochi-coimbatore-10-to-18-years-281226015645",
+   "location": "Kochi, Coimbatore",
+   "remote": false,
+   "posted_at": "2026-12-28T11:13:36.802000+00:00",
+   "description": "Experience: 10-18 Yrs\nBuild the required team and establish dashboards for sales,contribution,availability,advertising efficiency and competitor performance\nExperience: Preferably 10-18 years overall,including 5-7 years in e-commerce. Qualification: Graduate\nPreferred candidate profile . \nLocation and coverage: Kochi or Coimbatore (preference is Coimbatore pan-India responsibility.\n10-18 years experience with 5-7 years in e-commerce, preferably FMCG or digital-first consumer brands; MBA in Marketing or Business Management preferred\nOwn end-to-end e-commerce business growth, manage major marketplaces and quick commerce expansion, lead digital campaigns and pricing strategies\nAnnual CTC \u20b925-50 lakhs depending on designation\nSkills: Ecommerce Development, E-commerce, Market Place, Website Management, Product Listing, Ecommerce Marketing, Listing, Online Promotion",
+   "salary": "\u20b925-40 LPA",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "FMCG",
+    "rating": "4.2",
+    "reviews": "61"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 77.6,
+   "reasons": [
+    "pay \u20b925-40 LPA"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "793a5ca5d3aaeb93"
+  },
+  {
+   "source": "Naukri",
+   "title": "General Manager",
+   "company": "One of the Leading Organization",
+   "url": "https://www.naukri.com/job-listings-general-manager-one-of-the-leading-organization-mumbai-all-areas-10-to-20-years-281226019453",
+   "location": "Mumbai (All Areas)",
+   "remote": false,
+   "posted_at": "2026-12-28T13:12:40.086000+00:00",
+   "description": "Experience: 10-20 Yrs\nDeliver organization Orientation at across locations based on the requirement . \nSuggest areas of improvement wherever required and follow up on constant intervals\nExperience in strategic marketing planning, project management, and corporate communication\nLead project teams, develop and implement marketing strategies, manage budgets, coordinate communications, and oversee SOP implementation\nSkills: Marketing Strategy, Corporate Communication, Marketing Management, Brand Marketing, Team Management, Marketing Campaigns, Marketing Budget, Brand Strategy, Strategic Marketing Planning, Strategic Communication",
+   "salary": "\u20b915-25 LPA",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "NGO / Social Services / Industry Associations",
+    "rating": "2.9",
+    "reviews": "25"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 68.8,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "b8ef02d089d00641"
+  },
+  {
+   "source": "Naukri",
+   "title": "Deputy General Manager",
+   "company": "Thyrocare",
+   "url": "https://www.naukri.com/job-listings-deputy-general-manager-thyrocare-technologies-ltd-navi-mumbai-7-to-10-years-281226914189",
+   "location": "Navi Mumbai",
+   "remote": false,
+   "posted_at": "2026-12-28T10:30:48.304000+00:00",
+   "description": "Experience: 7-10 Yrs\nQualifications & Experience. CA / CMA / MBA (Finance) / MCom / BCom or BE / BTech / MTech (preferably in Computer Science,IT or related disciplines)\nExposure to SAP,Oracle,Microsoft Dynamics or any other ERP platform is a must\nRelevant 7 to 10 years of experience in Finance ERP management,implementation or functional support\nGood communication and coordination skills\nCA/CMA/MBA Finance/M.Com/B.Com or B.E./B.Tech with 7-10 years in Finance ERP management and exposure to SAP, Oracle, or Microsoft Dynamics\nManage ERP for Finance, translate business needs into ERP requirements, coordinate with teams/vendors, automate financial processes, support month/year-end closing, and provide functional ERP support\nSkills: accounting, automation, business requirements, cma, erp, erp system, finance, finance and accounting, finance function, financial data, financial operations, financial processes, functional support, microsoft dynamics, operations, oracle",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Medical Services / Hospital (Diagnostics)",
+    "rating": "3.7",
+    "reviews": "1407"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 68.8,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {
+    "Naukri": "https://www.naukri.com/job-listings-deputy-general-manager-thyrocare-technologies-ltd-navi-mumbai-8-to-13-years-281226914170"
+   },
+   "key": "19bb2837b09470bb"
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "title": "[CDI] Country Manager Belgique / Belgi\u00eb (H/F/X), Bilingue NL / FR",
+   "company": "Koncrete",
+   "url": "https://www.welcometothejungle.com/en/companies/koncrete/jobs/cdi-responsable-operationnel_paris",
+   "location": "Brussels, BE",
+   "remote": false,
+   "posted_at": "2026-12-28T16:05:29+00:00",
+   "description": "Koncrete recrute son premier Country Manager Belgique pour lancer et d\u00e9velopper son activit\u00e9 en Flandre, \u00e0 Bruxelles et en Wallonie. Vous prospecterez clients et partenaires, piloterez les premi\u00e8res livraisons et \u00e9vacuations, assurerez le suivi administratif, puis structurerez les processus et recruterez une \u00e9quipe locale. Le poste requiert un bilinguisme n\u00e9erlandais-fran\u00e7ais et 1 \u00e0 5 ans d\u2019exp\u00e9rience pertinente. CDI \u00e0 temps plein, bas\u00e9 en Belgique, d\u00e9marrage pr\u00e9vu au T1 2027.\n\n\ud83c\uddeb\ud83c\uddf7 Version fran\u00e7aise\n \u00c0 propos de Koncrete\n Koncrete est la plateforme de r\u00e9f\u00e9rence pour la livraison de granulats (sable, gravier, grave, terre\u2026), l\u2019\u00e9vacuation de d\u00e9blais et la location de bennes. Nous accompagnons aussi bien les professionnels du BTP (B2B), des grands groupes comme Vinci, Eiffage, Bouygues, Eurovia, NGE ou Spie Batignolles jusqu\u2019aux PME et artisans, que les particuliers (B2C) pour leurs projets de travaux.\n En forte croissance depuis notre lancement en France, Koncrete aujourd\u2019hui c\u2019est :\n \u2022 100 000 tonnes livr\u00e9es et transport\u00e9es chaque mois en France\n \u2022 +5 000 fournisseurs (carri\u00e8res, plateformes de recyclage, exutoires) et +400 transporteurs partenaires partout en France\n \u2022 4,8/5 sur Google, avec un mod\u00e8le ultra-simple : un devis en 2 minutes, un interlocuteur unique, une app et une facture\n D\u00e9but 2027, Koncrete ouvre la Belgique (Flandre, Bruxelles et Wallonie). Pour porter ce lancement sur le terrain, on cherche notre premier recrutement cl\u00e9 en Belgique.\n Le poste \ud83c\udfaf\n Tu es notre couteau suisse et le v\u00e9ritable chef d\u2019orchestre de Koncrete en Belgique. Au d\u00e9marrage, tu mets les mains dans tout pour faire tourner les premi\u00e8res commandes ; \u00e0 mesure que l\u2019activit\u00e9 grandit, tu recrutes et construis ta propre \u00e9quipe locale (Ops, Sales\u2026).\n 1) D\u00e9veloppement commercial & partenaires (Sales & Supply)\n \u2022 Prospecter et signer nos premiers clients BTP en Belgique (grands groupes, entreprises de travaux publics, terrassiers, artisans) en Flandre, \u00e0 Bruxelles et en Wallonie, tout en accompagnant la mont\u00e9e en puissance de nos commandes B2C (particuliers).\n \u2022 Construire et animer le r\u00e9seau local de carri\u00e8res, centres de recyclage/exutoires et transporteurs belges (n\u00e9gociation des grilles tarifaires, onboarding partenaires).\n \u2022 Assurer le suivi commercial et la fid\u00e9lisation de tes premiers comptes cl\u00e9s.\n 2) Op\u00e9rations & terrain (Ops)\n \u2022 Piloter les premi\u00e8res livraisons de mat\u00e9riaux et \u00e9vacuations de d\u00e9blais/terres de bout en bout (devis, coordination transporteurs/chantiers, r\u00e9solution des impr\u00e9vus en temps r\u00e9el).\n \u2022 Assurer la relation t\u00e9l\u00e9phonique et \u00e9crite en n\u00e9erlandais et en fran\u00e7ais avec nos clients (pros & particuliers), chauffeurs et partenaires belges.\n \u2022 Remonter les sp\u00e9cificit\u00e9s terrain belges aux \u00e9quipes Produit & Ops \u00e0 Paris.\n 3) Administratif, structuration & \u00e9quipe\n \u2022 Accompagner la mise en place op\u00e9rationnelle et administrative locale (suivi des dossiers r\u00e9gionaux, partenaires, facturation).\n \u2022 Structurer les process Belgique et recruter, former puis manager progressivement ton \u00e9quipe locale.\n Modalit\u00e9s \ud83d\udccd\n \u2022 Localisation : Belgique (Bruxelles ou Flandre, d\u00e9placements terrain en Belgique + passages ponctuels au si\u00e8ge \u00e0 Paris).\n \u2022 Contrat : CDI, temps plein.\n \u2022 D\u00e9marrage : d\u00e8s que possible (T1 2027).\n \ud83c\uddf3\ud83c\uddf1 Nederlandse versie\n Over Koncrete\n Koncrete is h\u00e9t digitale platform voor de levering van bouwmaterialen in bulk (zand, grind, steenslag, grond\u2026), de afvoer van uitgegraven grond en bouwpuin, en containerverhuur. Wij bedienen zowel bouwprofessionals (B2B), van grote bouwgroepen zoals Vinci, Eiffage, Bouygues, Eurovia, NGE en Spie Batignolles tot kmo\u2019s en zelfstandige aannemers, als particulieren (B2C) voor hun bouw- en tuinprojecten.\n Na een sterke groei in Frankrijk staat Koncrete vandaag voor:\n \u2022 100.000 ton geleverd en vervoerd per maand in Frankrijk\n \u2022 +5.000 leveranciers (steengroeven, recyclageparken, TOP\u2019s) en +400 transportpartners verspreid over heel Frankrijk\n \u2022 4,8/5 op Google, dankzij een supereenvoudig model: een offerte in 2 minuten, \u00e9\u00e9n aanspreekpunt, \u00e9\u00e9n app en \u00e9\u00e9n factuur\n Begin 2027 lanceert Koncrete in Belgi\u00eb (Vlaanderen, Brussel en Walloni\u00eb). Om deze lancering op het terrein te leiden, zoeken wij onze eerste sleutelmedewerker in Belgi\u00eb.\n De functie \ud83c\udfaf\n Je bent onze allrounder ter plaatse en de motor achter de uitbouw van Koncrete in Belgi\u00eb. In de opstartfase pak je zelf alles aan om de eerste bestellingen en werven vlot te laten draaien; naarmate het volume groeit, werf je aan en bouw je geleidelijk je eigen Belgische team uit (Operations, Sales\u2026).\n 1) Commerci\u00eble ontwikkeling & partnernetwerk (Sales & Supply)\n \u2022 Prospecteren en binnenhalen van onze eerste Belgische bouwklanten (grote bouwgroepen, aannemers, grondwerkers, wegenbouwers, vakmensen) in Vlaanderen, Brussel en Walloni\u00eb, \u00e9n mee ondersteunen van de groei van onze B2C-bestellingen (particulieren).\n \u2022 Uitbouwen en aansturen van ons lokale netwerk van steengroeven, verwerkers/TOP\u2019s en Belgische transporteurs (prijsafspraken, onboarding van partners).\n \u2022 Opvolgen en uitbouwen van een duurzame relatie met onze eerste key accounts.\n 2) Operaties & werfopvolging (Operations)\n \u2022 Co\u00f6rdineren van de eerste materiaalleveringen en grond-/puinafvoeren van A tot Z (offertes, planning met transporteurs en werven, snel schakelen bij onvoorziene situaties).\n \u2022 Vlot telefonisch en schriftelijk communiceren in het Nederlands en Frans met klanten (B2B & B2C), chauffeurs en partners.\n \u2022 Lokale noden en feedback (gewestelijke regelgeving, terminologie, productverbeteringen) terugkoppelen naar het Product- en Ops-team in Parijs.\n 3) Administratie, structuur & teamopbouw\n \u2022 Ondersteunen van de lokale administratieve en operationele opstart (opvolging gewestelijke dossiers, partners, facturatie).\n \u2022 Processen uittekenen voor Belgi\u00eb en op termijn je eigen Belgische team aanwerven, opleiden en aansturen.\n Praktisch \ud83d\udccd\n \u2022 Locatie: Belgi\u00eb (Brussel of Vlaanderen, met regelmatige verplaatsingen in Belgi\u00eb en occasionele trips naar het hoofdkantoor in Parijs).\n \u2022 Contract: vast contract (onbepaalde duur), voltijds.\n \u2022 Startdatum: zo snel mogelijk (Q1 2027).\n\n\ud83c\uddeb\ud83c\uddf7 Profil recherch\u00e9\n \u2022 Bilingue n\u00e9erlandais (flamand) et fran\u00e7ais imp\u00e9ratif (\u00e9crit et oral) : tu dois pouvoir n\u00e9gocier et g\u00e9rer des chantiers aussi naturellement en Flandre qu\u2019en Wallonie et \u00e0 Bruxelles.\n \u2022 Esprit entrepreneur et couteau suisse : tu aimes construire \u00e0 partir de z\u00e9ro et passer sans probl\u00e8me d\u2019un appel transporteur \u00e0 un rendez-vous client puis \u00e0 un suivi administratif.\n \u2022 Orient\u00e9(e) terrain et r\u00e9sultats : premi\u00e8re exp\u00e9rience r\u00e9ussie (1 \u00e0 5 ans) en Business Development, Op\u00e9rations, Logistique, BTP ou lancement en start-up.\n \u2022 \u00c0 l\u2019aise au t\u00e9l\u00e9phone, ultra r\u00e9actif(ve) (les chantiers n\u2019attendent pas) et autonome.\n \u2022 Permis B appr\u00e9ci\u00e9 pour les d\u00e9placements terrain.\n \ud83c\uddf3\ud83c\uddf1 Jouw profiel\n \u2022 Uitstekende tweetaligheid Nederlands (Vlaams) en Frans is een absolute vereiste (mondeling en schriftelijk): je schakelt moeiteloos tussen werven en partners in Vlaanderen, Brussel en Walloni\u00eb.\n \u2022 Ondernemende duizendpoot: je bouwt graag iets op vanaf nul en wisselt vlot tussen een telefoontje met een transporteur, een klantenbezoek en administratieve opvolging.\n \u2022 Hands-on en resultaatgericht: een eerste relevante ervaring (1 tot 5 jaar) in Business Development, Operations, Logistiek, Bouwsector of scale-up expansie.\n \u2022 Sterk aan de telefoon, zeer reactief (werven wachten niet) en zelfstandig.\n \u2022 Rijbewijs B is een pluspunt voor terreinbezoeken.",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Environment / Sustainable Development, Logistics, Building / Public Works",
+    "size": 27,
+    "revenue": "8M-10M\u20ac",
+    "founded": 2023,
+    "contract_type": "full_time",
+    "experience": 3,
+    "language": "fr",
+    "remote_policy": "partial",
+    "hq_country": "FR",
+    "company_website": "www.koncrete.fr"
+   },
+   "sources": [
+    "Welcome to the Jungle"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 45.6,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (Brussels, BE), JD silent on visa"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "0ecdf03b3c187134"
+  }
+ ],
+ "backlog": [
+  {
+   "source": "Welcome to the Jungle",
+   "title": "Chief of Staff to CTO F/M",
+   "company": "Betclic Group",
+   "url": "https://www.welcometothejungle.com/en/companies/betclic/jobs/chief-of-staff-to-cto-f-m_bordeaux",
+   "location": "Bordeaux, FR",
+   "remote": false,
+   "posted_at": "2026-12-29T00:01:21+00:00",
+   "description": "Join Betclic, a leading European sports betting company, as the Chief of Staff to the CTO. In this pivotal role, you will support the CTO in decision-making, drive alignment, and execute key strategic priorities. You will work closely with senior leaders across the company and have unique exposure to executive decision-making. This position offers a dynamic and creative work environment, opportunities for growth, and a healthy work-life balance.\n\nWE ARE BETCLIC\u00a0 \ud83c\udfaf \u00a0\n Betclic, European leader in sports betting, is much more than just an online gaming site!\u00a0Also offering Poker, Horse Racing, and Casino games across various countries and continents,\u00a0it is an inspiring and forward-thinking company: every day brings new challenges in a modern and dynamic environment. As an influential player in the tech industry, with strong and sustained growth over the years,\u00a0we believe in innovation through diversity and inclusion and encourage everyone to reach their full potential. With our multicultural team, we provide\u00a0an optimal,\u00a0safe\u00a0and responsible gaming experience, powered by\u00a0cutting-edge\u00a0technology.\u00a0\n WHY JOIN US?\u00a0 \ud83d\ude80 \u00a0\n At Betclic, success comes from passionate and committed teams.\u00a0Here\u2019s\u00a0why\u00a0you\u2019ll\u00a0love working with us:\u00a0\n \ud83d\udca1An international and creative environment where every project is an opportunity to innovate\u00a0\n \ud83d\udcc8Hypergrowth that brings new challenges and development opportunities every day\u00a0\n \ud83c\udfe1A healthy work-life balance: flexible remote work and workplace well-being are essential pillars for us.\u00a0\u00a0\n \ud83c\udf1fA unique and friendly atmosphere, with 1,600 employees across 5 countries and our headquarters in Bordeaux\u00a0\n Are you passionate about sports and tech? Join us and help shape the future of online gaming!\u00a0\n ENTER THE GAME\u00a0 \ud83c\udfae \u00a0\n As Chief of Staff to the CTO, you will work at the heart of\u00a0Betclic's\u00a0Technology Leadership Team, partnering closely with the CTO to strengthen decision-making, drive alignment and support the execution of key strategic priorities.\u00a0\nYou will play a pivotal role in helping the Technology organization\u00a0operate\u00a0effectively at scale, ensuring that the right topics receive the right attention, that decisions are well prepared and that leadership teams\u00a0remain\u00a0focused on what matters most.\u00a0\n Acting as a trusted advisor and facilitator, you will work across strategy, governance, organizational\u00a0effectiveness\u00a0and cross-functional coordination, collaborating with senior leaders across the company.\u00a0\nThis role offers unique exposure to executive decision-making and the opportunity to influence the evolution of one of Europe's leading technology organizations.\u00a0\n YOUR ROLE WITHIN BETCLIC\u00a0\ud83d\udd25 \u00a0\n In this role, your main missions will be:\u00a0 \n Strengthen governance and leadership effectiveness \u00a0\n Support the CTO in shaping and continuously improving the governance of the Technology organization\u00a0\n Prepare and coordinate leadership meetings, strategic\u00a0reviews\u00a0and decision-making forums\u00a0\n Ensure decisions, commitments and actions are effectively tracked and followed through\u00a0\n Identify\u00a0blockers, dependencies and topics requiring executive attention\u00a0\n Help leadership teams focus on priorities,\u00a0decisions\u00a0and outcomes\u00a0\n Support executive decision-making and prioritization \u00a0\n Identify\u00a0topics requiring alignment,\u00a0decisions\u00a0or arbitration\u00a0\n Gather and synthesize business, organizational and tech inputs\u00a0\n Structure options, assess trade-offs and formulate recommendations\u00a0\n Facilitate stakeholder alignment while ensuring key issues are surfaced and addressed\u00a0\n Support the CTO and leadership team in making informed and\u00a0timely\u00a0decisions\u00a0\n Coordinate tech strategy and priorities \u00a0\n Support the definition and execution of strategic technology priorities\u00a0\n Coordinate planning and review cycles across the Technology organization\u00a0\n Identify\u00a0dependencies,\u00a0risks\u00a0and opportunities across teams\u00a0\n Help translate strategic\u00a0objectives\u00a0into measurable outcomes\u00a0\n Contribute to the preparation of strategic discussions and executive reviews\u00a0\n Foster collective leadership and organizational effectiveness \u00a0\n Help the Technology Leadership Team\u00a0operate\u00a0as a high-performing collective\u00a0\n Facilitate collaboration across teams and domains\u00a0\n Support alignment on shared priorities and objectives\u00a0\n Contribute to a culture of accountability,\u00a0transparency\u00a0and pragmatic execution\u00a0\n Help improve ways of working and organizational effectiveness across the Technology organization\u00a0\n Drive strategic and cross-functional topics \u00a0\n Drive strategic topics requiring strong coordination across multiple stakeholders\u00a0\n Support the resolution of complex organizational or operational challenges\u00a0\n Maintain visibility on key priorities,\u00a0risks\u00a0and dependencies\u00a0\n Identify\u00a0emerging issues and opportunities requiring leadership attention\u00a0\n Help the CTO focus attention where it can create the greatest impact\u00a0\n WHO ARE W E\u00a0LOOKING FOR?\u00a0\ud83d\udd0d\u00a0 \n We are looking for passionate and curious professionals who bring kindness and a touch of enthusiasm!\u00a0\n This job is for you if:\u00a0\n You have 10+ years of experience in strategy consulting, tech strategy & operations, business operations, transformation,\u00a0governance\u00a0or Chief of Staff roles\u00a0\n You have\u00a0significant experience\u00a0in complex tech environments and are comfortable working with senior tech leaders\u00a0\n You have\u00a0demonstrated\u00a0experience driving complex cross-functional topics and influencing without direct authority\u00a0\n You\u00a0possess\u00a0strong analytical and structuring skills, with the ability to synthesize complex topics and support decision-making\u00a0\n You combine strategic thinking with a strong execution mindset\u00a0\n You are highly organized,\u00a0proactive\u00a0and comfortable navigating ambiguity\u00a0\n You have excellent communication and stakeholder management skills\u00a0\n You are fluent in English (professional level\u00a0required)\u00a0\n You have a genuine interest in tech,\u00a0innovation\u00a0and organizational challenges\u00a0\n WHAT ARE THE RECRUITMENT STEPS? \u00a0 \ud83d\udcdd \u00a0\n If your application is shortlisted, a member of our Talent Acquisition team will contact you within a week for\u00a0an initial\u00a0HR screening (30 minutes). Then, you will complete the AssessFirst test (personality,\u00a0motivation\u00a0and cognitive reasoning).\u00a0\nNext, you will meet the CTO, followed by members of the tech leadership.\nFinally, a member of our Talent Acquisition team will conduct a final HR interview to review your AssessFirst results together.\u00a0\n The recruitment process usually takes between 4 to 6 weeks to ensure\u00a0an optimal\u00a0experience for you.\u00a0\n WHAT CAN YOU EXPECT? \u00a0 \ud83c\udf81 \u00a0\u00a0\n \u2705\u00a0 25\u00a0days of paid leave and 10 RTT days\u00a0\n \ud83c\udf7d\ufe0f\u00a0A Ticket Restaurant\u00ae\u00a0card credited with\u00a0\u20ac11 per day (\u20ac6 per day funded by Betclic)\u00a0\n \ud83e\ude7a\u00a0100% health insurance coverage for you and your children\u00a0\n \ud83d\ude86\u00a050% reimbursement of public transport costs or an annual sustainable mobility allowance (\u20ac230 for commuting with sustainable transport)\u00a0\n \ud83c\udfe1\u00a0Hybrid work model\u00a0\n \ud83d\udcda\u00a0Access to a vast training\u00a0catalog, with opportunities for professional development every year\u00a0\n \ud83c\udfe2\u00a0Extraordinary office spaces with a rooftop where you can enjoy sunny breaks with a view of the Cit\u00e9 du Vin\u00a0\n \ud83c\udf89\u00a0Internal events to liven up your daily life\u00a0\n \ud83c\udfcb\ufe0f\u00a0On-site sports classes and organized tournaments (Pilates, circuit training, boxing, yoga, futsal, padel, tennis\u2026)\u00a0 \n Permanent contract, available\u00a0 immediately\u00a0in Bordeaux \u00a0\n \ud83d\udccd\u00a0 Betclic Group \u2013 117 Quai de Bacalan, 33300 BORDEAUX",
+   "salary": "",
+   "apply_url": "https://betclic-group.breezy.hr/p/950379c446ce01-chief-of-staff-to-cto-f-m?source=wttj",
+   "company_meta": {
+    "industry": "Mobile Apps",
+    "size": 1600,
+    "revenue": "1,5BN\u20ac",
+    "founded": 2005,
+    "contract_type": "full_time",
+    "language": "en",
+    "remote_policy": "partial",
+    "hq_country": "FR",
+    "company_website": "https://betclicgroup.com/"
+   },
+   "sources": [
+    "Welcome to the Jungle"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 40.8,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (Bordeaux, FR), JD silent on visa"
+   ],
+   "family": "Chief of Staff",
+   "extra_links": {},
+   "key": "3a385dab587efcc9"
+  }
+ ],
+ "rejects": {
+  "wrong_role": [
+   "Regional Sales Manager - General Trade @ Supreme Consulting",
+   "Regional Sales Manager - General Trade @ Supreme Consulting",
+   "Regional Sales Manager - General Trade @ Supreme Consulting",
+   "Regional Sales Manager - General Trade @ Supreme Consulting",
+   "General Manager Finance-Pharma Co- Bangalore @ HRD House",
+   "Deputy General Manager- Taxation @ ImagicaaWorld Entertainment Limited",
+   "Assistant General Manager @ Aeroaids Corporation",
+   "Customer Success Manager, Founder s Office @ India Health Link",
+   "Fullstack Engineer (AI & Digital Transformation) @ Bennett University",
+   "Technical Lead (AI & Digital Transformation) @ Bennett University",
+   "Delivery Operations Team Lead @ Accenture",
+   "Delivery Operations Team Lead @ Accenture",
+   "Property Manager - Co-working & Managed Office @ Big Oh Tech",
+   "Sr. Consultant - Microsoft Dynamics CRM @ Yash Technologies",
+   "Engineering & Product Enablement Partner @ Gitlab",
+   "AI Solution Architect @ iOPEX",
+   "Aveva PI/Energy Components Consultant @ Infosys",
+   "AI Solution & Implementation Manager @ Fossil Group",
+   "Engagement Manager @ Kings Professionals Vision",
+   "Data Architect @ Kings Professionals Vision",
+   "AI / ML Engineer @ Accenture",
+   "I&F Decision Sci Practitioner Specialist @ Accenture",
+   "AI / ML Engineer @ Accenture",
+   "Technology Platform Engineer @ Accenture",
+   "Senior Sales and Strategy Operations Analyst @ PagerDuty",
+   "Head of People Operations @ Joko",
+   "Transformation Lead Manager @ Writer",
+   "Digital/IT Transformation Project Manager @ AtkinsR\u00e9alis",
+   "Consultant Exp\u00e9riment\u00e9 Transformation Finance F/H @ Deloitte",
+   "Stage Consultant IA & Business Transformation F/H @ Deloitte",
+   "Member of Policy Staff (Defense Focus) @ Locke",
+   "AI Marketing Strategist Intern - Berlin (German Speaking) @ Uplane",
+   "Senior Data Lead @ Epsilab",
+   "Director, Chief of Staff, Chief People Officer @ Lyft",
+   "Member of Technical Staff - AI Research @ Phylo",
+   "Staff Partner Success Manager @ Everlaw",
+   "Senior Manager, Production Test, Electromagnetic Warfare @ Anduril",
+   "Manager, Provider Partnerships - Springfield, MA @ Talkiatry",
+   "EHS Programs Manager @ Hadrian",
+   "Professional Services Delivery Manager @ Treeline",
+   "Client Success Manager @ Treeline",
+   "Staff ML Accelerator Architect @ Waymo",
+   "Capture Strategist @ Northwood Space",
+   "Partner Procurement Manager @ Flexport",
+   "Experience Program Manager, Events @ Reddit",
+   "Senior Manager, GL Accounting @ Instacart",
+   "Channel Account Manager (Distributor) @ Box",
+   "Field Marketing Manager @ hyperexponential",
+   "Staff Product Manager @ hyperexponential",
+   "Senior Account Executive, Strategic Pod @ hyperexponential",
+   "GTM Generalist @ Atlys",
+   "GTM Manager @ Atlys",
+   "GTM Associate @ Atlys",
+   "Entrepreneur in Residence @ Atlys",
+   "Head of Pricing (East Coast Based) @ n8n",
+   "Senior Financial Planning & Strategy Analyst @ Owner",
+   "Growth Marketing Manager, Programs @ Linear",
+   "Deal Strategy Associate, EMEA @ Profound",
+   "Senior Manager- Supply Chain Planning and Operations @ 1X",
+   "Provider Growth Associate @ Nourish",
+   "People Operations and Workplace Manager @ Dash0",
+   "Business Development Representative @ Sona",
+   "Strategic Account Executive- Atlanta @ Sweet Security"
+  ],
+  "location_blocked": [
+   "Chief of Staff M/F/Mx @ Trustpair [Paris, FR] -> JD blocks: itions in Trustpair must be legally authorized to work in the country which t",
+   "Head of Business Development, Japan (R3905) @ Shield AI [Tokyo, Japan / Tokyo, Tokyo, Japan] -> JD blocks: g relevant national security clearance. Master\u2019s degree"
+  ],
+  "too_junior": [
+   "Business Operations Manager @ Array Labs (3+ yrs)",
+   "GTM Strategy & Operations Manager, Post-Sales @ n8n (4+ yrs)",
+   "GTM Strategy & Operations Manager, EMEA @ n8n (4+ yrs)"
+  ]
+ }
+}
