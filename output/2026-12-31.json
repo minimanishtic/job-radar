@@ -1,0 +1,1217 @@
+{
+ "runlog": {
+  "date": "2026-12-31",
+  "ran_at": "2026-12-31T06:59:25.484617+00:00",
+  "stats": {
+   "fetched": 614,
+   "wrong_role": 481,
+   "location_blocked": 91,
+   "comp_below_floor": 2,
+   "too_junior": 5,
+   "cross_portal_dupes": 1,
+   "already_sent": 10,
+   "ai_reviewed": 0,
+   "today": 21,
+   "backlog": 3
+  },
+  "sources": [
+   {
+    "source": "hiring_cafe",
+    "fetched": 400,
+    "error": "",
+    "secs": 319
+   },
+   {
+    "source": "naukri",
+    "fetched": 18,
+    "error": "",
+    "secs": 428
+   },
+   {
+    "source": "iimjobs",
+    "fetched": 97,
+    "error": "",
+    "secs": 32
+   },
+   {
+    "source": "instahyre",
+    "fetched": 0,
+    "error": "ApifyError: getascraper/instahyre-jobs-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor",
+    "secs": 0
+   },
+   {
+    "source": "wellfound",
+    "fetched": 0,
+    "error": "ApifyError: memo23/wellfound-jobs-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor runs",
+    "secs": 0
+   },
+   {
+    "source": "builtin",
+    "fetched": 0,
+    "error": "ApifyError: solidcode/builtin-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor runs. Pl",
+    "secs": 0
+   },
+   {
+    "source": "wttj",
+    "fetched": 8,
+    "error": "",
+    "secs": 57
+   },
+   {
+    "source": "yc",
+    "fetched": 4,
+    "error": "",
+    "secs": 19
+   },
+   {
+    "source": "a16z",
+    "fetched": 66,
+    "error": "",
+    "secs": 45
+   },
+   {
+    "source": "remotive",
+    "fetched": 0,
+    "error": "",
+    "secs": 0
+   },
+   {
+    "source": "startup_jobs",
+    "fetched": 0,
+    "error": "RuntimeError: startup_jobs: all actor runs failed: shahidirfan/Startup-Jobs-Scraper: run sK3JNeBlspwlKqIsW ended FAILED | shahidirfan/Startup-Jobs-Scraper: run DG0QFu5iaSvRhWewT ended FAILED | shahidirfan/Startup-J",
+    "secs": 11
+   },
+   {
+    "source": "ventureloop",
+    "fetched": 0,
+    "error": "RuntimeError: ventureloop: every request failed",
+    "secs": 16
+   },
+   {
+    "source": "startups_gallery",
+    "fetched": 21,
+    "error": "",
+    "secs": 13
+   },
+   {
+    "source": "thehub",
+    "fetched": 0,
+    "error": "",
+    "secs": 41
+   }
+  ],
+  "apify_usd": 0.844,
+  "apify_by_actor": {
+   "shahidirfan/Startup-Jobs-Scraper": 0.0001,
+   "clearpath/welcome-to-the-jungle-jobs-api": 0.0182,
+   "valig/naukri-jobs-scraper": 0.0152,
+   "data_daemon/iimjobs-jobs-scraper": 0.486,
+   "blackfalcondata/hiringcafe-scraper": 0.3245
+  },
+  "ai_tokens": {
+   "in": 0,
+   "out": 0,
+   "calls": 0
+  }
+ },
+ "today": [
+  {
+   "source": "IIMJobs",
+   "title": "True Balance - Head - Business Alliances",
+   "company": "Balancehero India Pvt. Ltd.",
+   "url": "https://www.iimjobs.com/j/true-balance-head-business-alliances-1755546",
+   "location": "Gurgaon/Gurugram",
+   "remote": false,
+   "posted_at": "2026-12-30T10:16:24.578000+00:00",
+   "description": "Experience: 13-17 Yrs\nAbout the Role:\n\nWe are looking for a Head of Business Alliances to lead all of the company's lending partnerships. The role owns our relationships with the banks and NBFCs already active on our platform across FLDG, co-lending and lead-gen models for personal loans and credit cards. The Head of Business Alliances will keep these relationships strong, find ways to grow and improve the business with each partner, and bring in new lending partners that fit the company's overall growth plans.\n\nRoles and responsibilities:\n\n- Own and manage all business partnership alliances for the company across FLDG, co-lending and lead-gen models, for personal loans and credit cards.\n\n- Manage relationships with existing lending partners (banks and NBFCs): set up a regular governance cadence (monthly reviews, QBRs), manage senior stakeholders and resolve escalations.\n\n- Grow the business with existing partners: increase disbursal volumes, approval rates and share of wallet; improve commercials, payouts and unit economics; find and fix underperforming partnerships.\n\n- Bring in new partners: identify, evaluate and onboard banks, NBFCs and card issuers that fit the company's growth plans; build and maintain a healthy partner pipeline.\n\n- Structure and negotiate partnership deals: FLDG/DLG arrangements, co-lending agreements, lead-gen payout models, term sheets and agreements, together with Legal, Finance and Risk.\n\n- Make sure all partnerships comply with RBI Digital Lending Directions, the DLG framework, co-lending guidelines and data/KYC norms, together with the Compliance team.\n\n- Work with Product, Tech, Credit/Risk, Collections, Operations and Finance on partner integrations, go-lives, credit policy alignment, reconciliation and payouts.\n\n- Track partner-level performance: volumes, revenue, portfolio quality/delinquency, FLDG utilisation and invocation. Report partnership MIS and insights to management.\n\n- Track the market and competition, and bring new partnership opportunities and product ideas to leadership.\n\n- Lead, mentor and build the business alliances team.\n\nRequired Experience:\n\n- At least 13 years of experience in a similar role (lending alliances - lender partnerships - co-lending - business alliances).\n\n- Must be from the lending industry: banks, NBFCs or digital lending platforms/fintechs.\n\n- Proven track record of managing and growing multiple lender relationships, and of bringing new banks/NBFCs onto a platform.\n\n- Hands-on experience with FLDG/DLG arrangements, co-lending (CLM) partnerships and lead-generation - DSA-type partnerships.\n\n- Product exposure to unsecured personal loans and credit cards (essential).\n\n- Strong working knowledge of RBI Digital Lending Directions, the DLG framework and co-lending guidelines.\n\n- Experience negotiating commercials and agreements, and owning partner-level revenue and P&L.\n\n- Experience leading a team of partnership - alliance managers.\nSkills: BFSI Sales, Sales Head, Business Head, P&L, P&L Head, Banking, Corporate Banking, Retail Banking, Business Alliances, Sales",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "rating": 3.7,
+    "domain": "balancehero.com",
+    "recruiter": "None (Senior Manager - HR)",
+    "applicants": 63
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 70.4,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "2d5f1bb2b59772c5"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "Business Head - Building Material",
+   "company": "Agami Advisory",
+   "url": "https://www.iimjobs.com/j/business-head-building-material-1755516",
+   "location": "Delhi NCR, Delhi",
+   "remote": false,
+   "posted_at": "2026-12-30T08:28:51.562000+00:00",
+   "description": "Experience: 15-25 Yrs\n1. Business Strategy & P&L Management:\n\n- Develop and execute short-term and long-term business strategies aligned with organisational objectives.\n\n- Assume complete ownership of P&L, revenue, EBITDA, profitability and working capital management.\n\n- Drive annual business planning, budgeting, forecasting and performance reviews.\n\n- Identify new business opportunities, growth avenues and strategic partnerships.\n\n- Ensure optimum utilisation of resources and improvement in overall business efficiency.\n\n2. Sales & Business Development:\n\n- Drive revenue growth across retail, institutional, project and B2B sales channels.\n\n- Develop and implement strategies to increase market share and geographic penetration.\n\n- Strengthen relationships with key customers, developers, builders, architects, consultants and contractors.\n\n- Drive customer acquisition, retention and key account management.\n\n- Develop effective pricing strategies to maximise revenue and profitability.\n\n3. Channel & Distribution Management:\n\n- Build, strengthen and expand the dealer, distributor and retail network across target markets.\n\n- Develop channel strategies to enhance product availability and market reach.\n\n- Establish robust channel partner engagement and performance management mechanisms.\n\n- Drive primary and secondary sales, channel productivity and dealer profitability.\n\n- Ensure effective credit management and timely collections.\n\n4. Marketing & Brand Development:\n\n- Drive brand positioning, market visibility and customer engagement initiatives.\n\n- Develop go-to-market strategies for existing and new product categories.\n\n- Monitor market trends, customer preferences and competitor activities.\n\n- Lead product launches, trade marketing and demand-generation initiatives.\n\n- Strengthen brand preference among architects, influencers and industry stakeholders.\n\n5. Operations & Supply Chain Management:\n\n- Work closely with manufacturing, procurement, logistics and supply chain teams to ensure operational efficiency.\n\n- Ensure optimum inventory management, demand forecasting and product availability.\n\n- Drive cost optimisation and margin improvement initiatives.\n\n- Ensure adherence to product quality, service delivery and customer satisfaction standards.\n\n- Establish robust business processes and performance monitoring systems.\n\n6. Team Leadership & Organisation Development:\n\n- Build, lead and mentor a high-performing cross-functional team.\n\n- Establish clear performance objectives, accountability and review mechanisms.\n\n- Develop leadership capabilities and succession planning across critical functions.\n\n- Foster a culture of customer centricity, innovation, collaboration and performance excellence.\n\n- Drive organisational transformation and change management initiatives.\nSkills: Business Head, P&L, P&L Head, Sales Head, Sales, Key Account Management, Channel Management, Marketing, Brand Management, Building Material Sales",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "domain": "agamiadvisory.com",
+    "recruiter": "None (HR)",
+    "applicants": 146
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 70.4,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "75819cf1b95e12ff"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "Business Lead - Spices - Europe & US Region",
+   "company": "A Client of Rural Management Consultants Pvt LTrd",
+   "url": "https://www.iimjobs.com/j/business-lead-spices-europe-us-region-1755623",
+   "location": "Bangalore",
+   "remote": false,
+   "posted_at": "2026-12-31T05:49:30.953000+00:00",
+   "description": "Experience: 10-15 Yrs\nRole Overview:\n\nWe are looking for an experienced Spices Business Lead to drive business growth and expand the company's presence across international markets, particularly Europe and the United States. The ideal candidate should have strong experience in B2B sales, international business development, and exposure to the spices industry.\n\nKey Responsibilities:\n\n- Drive international B2B sales and business development for the spices business across Europe and the US.\n\n- Identify and develop new customers, distributors, importers, and strategic business partners in international markets.\n\n- Manage and strengthen relationships with existing international clients.\n\n- Develop and execute market expansion strategies to achieve revenue and business growth targets.\n\n- Handle key accounts, commercial negotiations, pricing, and contract closures.\n\n- Identify new market opportunities, industry trends, and potential business segments.\n\n- Coordinate with internal teams to ensure timely execution of customer requirements and orders.\n\nSkills & Experience:\n\n- 10 - 15 years of experience in B2B Sales / International Business Development.\n\n- Strong experience in international sales and export markets.\n\n- Prior exposure to European and US markets will be highly preferred.\n\n- Experience in the spices industry or food ingredients business will be an added advantage.\n\n- Strong understanding of export business, international trade, and customer relationship management.\n\n- Excellent negotiation, communication, and business development skills.\n\n- Proven track record of developing international clients and driving revenue growth.\nSkills: Sales, B2B Sales, International Sales, Key Account Management, Sales Strategy",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "domain": "ruralnaukri.com",
+    "recruiter": "None (HR Consultant)",
+    "applicants": 21
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 70.4,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "824bd989b0433724"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "General Manager - Power Sector Advisory - Consulting",
+   "company": "WES Consultancy and Services",
+   "url": "https://www.iimjobs.com/j/general-manager-power-sector-advisory-consulting-1755577",
+   "location": "Anywhere in India/Multiple Locations",
+   "remote": false,
+   "posted_at": "2026-12-30T12:49:58.749000+00:00",
+   "description": "Experience: 12-16 Yrs\nRoles and Responsibilities:\n\n- Manage a team of consultants to deliver high-quality advisory services to clients across various industries.\n\n- Develop and execute business strategies, plans, and initiatives for clients in the power sector.\n\n- Provide expert advice on project management, operations optimization, and process improvements to enhance client performance.\n\n- Collaborate with cross-functional teams to identify opportunities for growth and improvement in client organizations.\n\n- Ensure timely delivery of projects while maintaining quality standards.\nSkills: Consulting - Energy Sector, Strategy Consulting, Project Management",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "domain": "wesindia.com",
+    "recruiter": "None (Decision Maker)",
+    "applicants": 26
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 68.8,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "af24bb4b9d1119f5"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "Wrap2Earn - Head of Operations - BTL & Experiential",
+   "company": "Wrap2EarnTechnologies",
+   "url": "https://www.iimjobs.com/j/wrap2earn-head-of-operations-btl-experiential-1755534",
+   "location": "Mumbai",
+   "remote": false,
+   "posted_at": "2026-12-30T11:39:21.849000+00:00",
+   "description": "Experience: 10-15 Yrs\nJD - Head of Operations, BTL, Experiential & Events\n\nRole snapshot\n\nAbout us:\n\nWrap2Earn Technologies is an integrated media and experiential company headquartered in Mumbai, with offices in Delhi, Kolkata and Bangalore. We work in 45+ cities and have served 300+ brands over 10 years. Our agency brand, BuzzOmni, delivers BTL activations, experiential marketing, installations, launches and events for enterprise brands. Typical projects run from 5L to 20L, and marquee builds go up to 1Cr+.\n\nAbout the role:\n\nWe are looking for a Head of Operations to own and scale our on-ground execution across BTL activations, experiential marketing, brand experiences and large-scale events. This is a senior leadership role. You will own every project from brief to close, build and lead the operations team, and bring and grow a strong vendor ecosystem across India. You will also make sure that what we pitch is thought through, costed right and delivered on time, on budget and on brand. We want a hands-on operator who has delivered large projects on ground and has built a team that can deliver without them being there every time.\n\nKey responsibilities:\n\n1. Operations and execution:\n\n- Lead end-to-end execution of BTL campaigns, brand activations, experiential projects and events.\n\n- Plan and run projects across multiple cities and locations.\n\n- Oversee fabrication, production, installation, logistics, on-ground execution and dismantling.\n\n- Deliver every project on time, on quality and on budget.\n\n- Be on ground for marquee launches, reveals and large builds.\n\n2. Brief to solution, and costing:\n\n- Interrogate every brief: the real objective, the constraints, permissions, footprint and the actual budget.\n\n- Push the team past the brief with options at different budget tiers, including at least one idea that could grow the project or become a yearly property.\n\n- Sign off every costing before it goes to the client, and build the large ones yourself.\n\n- Protect project margin at or above our 20% standard.\n\n- Close every project with actual versus quoted cost, and use that to improve future costing.\n\n3. Vendor management and network development:\n\n- Bring, build and maintain a strong network of reliable vendors and production partners across India, covering: Fabrication and production, AV, LED and technical infrastructure, Stage, trussing and event setup, Manpower and staffing, Permissions and government liaison, Transport, warehousing and logistics.\n\n- Maintain rate cards by category and city, and negotiate competitive and annual rates.\n\n- Keep at least two qualified vendors per major category in each key city.\n\n- Review vendor performance after every project and build long-term partnerships.\n\n4. Team building and leadership:\n\n- Structure the operations department and identify the talent it needs.\n\n- Hire, mentor and develop project managers, production teams and execution staff.\n\n- Set clear KPIs, review performance weekly, and drive accountability and ownership.\n\n- Build a bench so delivery doesn't depend on one or two people.\n\n5. Process, systems and reporting:\n\n- Set SLAs for each stage, from brief and costing through proposal, execution and close, and hold the team to them.\n\n- Put in place minutes-of-meeting discipline, QA checkpoints and playbooks for recurring formats.\n\n- Use our CRM (Bigin by Zoho) as the single source of truth for project status, and report to leadership on delivery, margin and SLAs.\n\n- Use AI and digital tools to speed up planning, costing and reporting.\n\n6. Partnership with Sales:\n\n- Work closely with the CRO and Sales team to turn client briefs into executable, winning plans.\n\n- Join client presentations on experiential and marquee projects.\n\n- Help revive stalled deals with revised costing, alternative formats or site visits.\nSkills: Operations, Event Management, Vendor Management, Media Operations",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "domain": "wrap2earn.com",
+    "recruiter": "None (HR Manager)",
+    "applicants": 16
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 68.8,
+   "reasons": [],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "109f3832b6361e9c"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "Head - Strategy & Market Expansion - Management Consulting",
+   "company": "Saimedha Technologies",
+   "url": "https://www.iimjobs.com/j/head-strategy-market-expansion-management-consulting-1755680",
+   "location": "Gurgaon/Gurugram",
+   "remote": false,
+   "posted_at": "2026-12-31T06:41:24.115000+00:00",
+   "description": "Experience: 10-15 Yrs\nJob Details\n\n1. Future-Back Market & Expansion Strategy:\n\n- Define the long-term national expansion strategy, anticipating shifts in consumers, markets, competition and channels.\n\n- Build scalable market playbooks while identifying whitespace and new growth opportunities.\n\n- Challenge legacy assumptions and translate future trends into clear choices on where and how we grow.\n\n- Shape a multi-year growth portfolio that balances core-market penetration with strategic bets on emerging markets, formats and channels.\n\n2. Network Planning & Portfolio Economics:\n\n- Anchor growth and portfolio decisions in unit economics, franchisee returns and investment discipline.\n\n- Shape the long-term footprint across formats, channels, relocations, remodels and alternate assets.\n\n- Drive robust site selection and portfolio governance to improve network health and sustainable returns.\n\n- Define portfolio investment choices and capital allocation priorities to maximize long-term network value and quality of growth.\n\n3. Enterprise, Franchisee & People Leadership:\n\n- Act as a strategic partner to franchisees, jointly shaping ambitious and sustainable development plans while challenging investment, growth or performance assumptions where required.\n\n- Influence senior stakeholders and connect development choices with brand, operations, digital and financial priorities, protecting long-term enterprise value.\n\n- Demonstrate future-back thinking, commercial judgment and courage to make difficult long-term choices.\n\n- Build trusted senior partnerships across franchisees and the enterprise to mobilize investment and alignment behind the long-term growth agenda.\n\n- Build a strong leadership bench and develop the capability and succession required to progressively lead the broader Development agenda.\n\n4. Technology & Data-Led Development:\n\n- Bring technology, analytics and AI into market planning, site selection and portfolio decisions.\n\n- Build predictive capability using consumer, transaction, mobility, demographic and competitive data.\n\n- Move development decision-making from historical analysis to forward-looking insight.\n\n- Define the technology and data roadmap for Development, building differentiated capabilities that improve the quality, speed and predictability of growth decisions.\n\n5. Development Excellence & Governance:\n\n- Lead end-to-end development with accountability for pipeline quality, speed, delivery and new-store performance.\n\n- Strengthen governance, partner ecosystems and execution discipline across the portfolio.\n\n- Simplify and digitize processes to improve speed, transparency and quality of execution.\nSkills: Corporate Strategy, Strategy Head, Business Head, P&L, P&L Head, Business Operations",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "domain": "antal.com",
+    "recruiter": "None (Senior Consultant)",
+    "applicants": 7
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 67.2,
+   "reasons": [],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "feff7d00fb85fffc"
+  },
+  {
+   "source": "Hiring Cafe",
+   "title": "Deputy General Manager - Structures",
+   "company": "Godrej Properties",
+   "url": "https://hiring.cafe/job/82dygqwgbloybl2b",
+   "location": "Gurugram, Haryana, India",
+   "remote": false,
+   "posted_at": "2026-12-30T00:00:00+00:00",
+   "description": "Job Requirements About Godrej Industries Group (GIG)At the Godrej Industries Group, we are privileged to serve over 1.1 billion consumers globally through our businesses with market leadership positions in the consumer products, real estate, agriculture, financial services and chemicals industriesTo know more, visit www.godrejindustries.com About Godrej Properties Limited (GPL)Godrej Properties brings the Godrej Group philosophy of innovation, sustainability, and excellence to the real estate industry. Each Godrej Properties development combines the over 125-year legacy of excellence and trust with a commitment to cutting-edge design, technology, and sustainability.To know more, visit www.godrejproperties.com.Key ResponsibilitiesUndertake static and dynamic structural analysis and design of foundations, columns, shear walls, slabs, beams, and retaining walls.Evaluate RCC, structural steel, and composite construction systems to identify technically feasible and cost-effective solutions.Assess structural systems, including framed structures, shear walls, flat slabs, flat plates, and waffle slabs.Review and optimize construction technologies such as Mivan, tunnel formwork, and precast systems.Drive structural design optimization through value engineering and efficient material utilization.Coordinate with architects, structural consultants, and project execution teams to ensure design efficiency and constructability.Ensure compliance with applicable IS codes, engineering standards, internal processes, and project timelines.Identify and implement process improvements to enhance design quality, productivity, and cost efficiency.Qualifications & ExperienceM.Tech in Structural Engineering preferred.12-15 Years of experience in structural design and engineering within the real estate or construction industry.Strong understanding of RCC, steel structures, foundation systems, and construction methodologies.Proficiency in structural analysis and design tools such as ETABS, STAAD.Pro, and SAFE.Work Experience 12-15 yearsBenefits Be an equal parentChildcare benefits for the birthing parent, commissioning parent (in case of surrogacy) or adoptive parent, and their partners- 6 months of paid leave for primary caregivers, flexible work options on return for primary caregivers- 2 months paid leave for secondary caregivers- Caregiver travel for primary caregivers to bring a caregiver and children under a year old, on work travelCoverage for childbirth and fertility treatment No place for discrimination at GodrejGender-neutral anti-harassment policySame sex partner benefits at par with married spousesCoverage for gender reassignment surgery and hormone replacement therapyCommunity partnerships and advocacyPersons with Disability (PwD) careWe are selfish about your wellnessComprehensive health insurance plans, as well as accident coverage for you and your family, with top-up optionsElder care for those who might need to extend support to senior family membersPreventative healthcare supportOutpatient Department (OPD) coverage, including vaccinations, dental, vision, etc.Uncapped sick leaveFlexible work options, including remote working and part-time workMental wellness and self-care programmes, resources and counselling Celebrating wins, the Godrej WayStructured recognition platforms for individual, team and business-level achievementsDigital and offline instant recognition platforms An inclusive GodrejBefore you go, there is something important we want to highlight. There is no place for discrimination at Godrej. Diversity is the philosophy of who we are as a company. And has been for over a century. It\u2019s not just in our DNA and nice to do. Being more diverse - especially having our team members reflect the diversity of our businesses and communities - helps us innovate better and grow faster. We hope this resonates with you. We take pride in being an equal opportunities employer. We recognise merit and encourage diversity. We do not tolerate any form of discrimination on the basis of nationality, race, colour, religion, caste, gender identity or expression, sexual orientation, disability, age, or marital status and ensure equal opportunities for all our team members. \n\nBe an equal parentChildcare benefits for the birthing parent, commissioning parent (in case of surrogacy) or adoptive parent, and their partners- 6 months of paid leave for primary caregivers, flexible work options on return for primary caregivers- 2 months paid leave for secondary caregivers- Caregiver travel for primary caregivers to bring a caregiver and children under a year old, on work travelCoverage for childbirth and fertility treatment No place for discrimination at GodrejGender-neutral anti-harassment policySame sex partner benefits at par with married spousesCoverage for gender reassignment surgery and hormone replacement therapyCommunity partnerships and advocacyPersons with Disability (PwD) careWe are selfish about your wellnessComprehensive health insurance plans, as well as accident coverage for you and your family, with top-up optionsElder care for those who might need to extend support to senior family membersPreventative healthcare supportOutpatient Department (OPD) coverage, including vaccinations, dental, vision, etc.Uncapped sick leaveFlexible work options, including remote working and part-time workMental wellness and self-care programmes, resources and counselling Celebrating wins, the Godrej WayStructured recognition platforms for individual, team and business-level achievementsDigital and offline instant recognition platforms An inclusive GodrejBefore you go, there is something important we want to highlight. There is no place for discrimination at Godrej. Diversity is the philosophy of who we are as a company. And has been for over a century. It\u2019s not just in our DNA and nice to do. Being more diverse - especially having our team members reflect the diversity of our businesses and communities - helps us innovate better and grow faster. We hope this resonates with you. We take pride in being an equal opportunities employer. We recognise merit and encourage diversity. We do not tolerate any form of discrimination on the basis of nationality, race, colour, religion, caste, gender identity or expression, sexual orientation, disability, age, or marital status and ensure equal opportunities for all our team members.",
+   "salary": "",
+   "apply_url": "https://careers.godrejindustries.com/us/en/job/P-102328",
+   "company_meta": {
+    "visa_sponsorship": false,
+    "relocation": false,
+    "worldwide_ok": false,
+    "workplace_countries": [
+     "IN"
+    ],
+    "workplace_type": "Onsite",
+    "seniority": "Senior Level",
+    "min_yoe": 12,
+    "role_type": "People Manager",
+    "job_category": "Engineering",
+    "stage": "Private",
+    "size": 21903,
+    "industry": "Holding Companies & Conglomerates, Consumer Packaged Goods, Real Estate, Chemicals Manufacturing, Machinery Manufacturing",
+    "hq_country": "IN",
+    "founded": 1897,
+    "tagline": "A real estate company bringing innovation, sustainability, and excellence to the industry.",
+    "website": "godrej.com",
+    "requirements_summary": "12-15 years of structural design and engineering experience in real estate or construction; M.Tech in Structural Engineering preferred; proficiency in ETABS, STAAD.Pro, and SAFE; strong understanding of RCC, steel structures, and foundation systems."
+   },
+   "sources": [
+    "Hiring Cafe"
+   ],
+   "loc_tag": "India",
+   "score": 66.4,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "51fd14cd4b0bbbc2"
+  },
+  {
+   "source": "Hiring Cafe",
+   "title": "Deputy General Manager- MAAS",
+   "company": "Adani Group",
+   "url": "https://hiring.cafe/job/ae4bw68d7iyvh614",
+   "location": "Ahmedabad, Gujarat, India",
+   "remote": false,
+   "posted_at": "2026-12-29T09:47:46+00:00",
+   "description": "About Business:\nAdani Group: In recent years, we have evolved from a new player in power generation to India\u2019s largest private thermal power producer, with a capacity of 15,250 MW and a 40 MW solar project in Gujarat. It has created a world-class logistics and utility infrastructure portfolio that has a pan-India presence. Adani Group is headquartered in Ahmedabad, in the state of Gujarat, India. Over the years, Adani Group has positioned itself to be the market leader in its logistics and energy businesses focusing on large-scale infrastructure development in India with O & M practices benchmarked to global standards. With four IG-rated businesses, it is the only Infrastructure Investment Grade issuer in India.\nJob Purpose: Team Lead - MAAS is responsible for executing and managing day-to-day audit activities across multiple business units, including overseeing third-party auditors, supporting compliance initiatives, conducting focused risk assessments, and ensuring audit quality and efficiency. The role involves close collaboration with the Sector Head to achieve the audit function\u2019s goals in alignment with organizational and regulatory requirements.\nResponsibilitiesTeam Lead - MAAS\nAudit and Compliance:\nExecute the internal audit plan as defined by the Sector Head, managing the operational details to ensure comprehensive audit coverage across assigned business units.\nOversee and coordinate with third-party auditors, ensuring alignment with the internal audit framework and resolving any discrepancies between internal and external audit findings.\nConduct compliance checks and monitor adherence to internal policies and regulatory requirements, escalating critical compliance risks to the Sector Head.\nMaintain detailed records of audit activities, ensuring all audit findings are accurately documented and communicated effectively to internal stakeholders and external auditors.\nRecommend operational improvements and process efficiencies based on audit findings, working to implement changes in collaboration with internal teams.\nCorporate Governance and Risk Management:\nIdentify and report operational and compliance risks specific to each business unit, providing insights to help shape the Sector Head's risk management strategy.\nCollaborate with unit leaders to address high-risk areas identified through audits.\nAct as the point of contact for business unit managers on governance and compliance matters, ensuring timely responses to risk and compliance inquiries.\nSupport sector heads in engaging with the Audit Committee and Risk Management Committee to comprehend their expectations and ensure that the necessary follow-up actions are executed, including aspects such as the internal audit budget, resource allocation, and co-sourcing strategies\nM&A Advisory Support:\nManage integration audits for acquired entities to ensure their processes align with the internal governance and compliance framework.\nInternal Investigations:\nManage the operational aspects of investigations into compliance violations, ensuring all evidence is collected systematically and securely.\nHandle whistleblower cases under the guidance of the Sector Head, managing the process to ensure compliance with internal protocols and confidentiality standards.\nCompile detailed investigation findings and summaries for review by the Sector Head, outlining key issues and potential corrective actions.\nQuality Assurance and Control:\nMonitor the quality of audit processes, implementing corrective actions and improvements as needed to maintain high standards.\nEnsure that internal audit methodologies, as set by the Sector Head, are applied consistently across all audits, adjusting based on specific unit needs.\nTrack and report on key performance indicators related to audit effectiveness, efficiency, and stakeholder satisfaction, providing feedback to the Sector Head.\nKey Stakeholders - Internal\nBusiness CEOs\nBusiness CFOs\nBusiness HODs\nGroup Finance Team\nGroup Legal Team\nKey Stakeholders - External\nAudit Agencies\nRegulatory Bodies\n QualificationsEducational Qualification:\nCA / CPA / CIA\nMBA - Finance (desired)\nWork Experience (Range of years):\n10+ years of work experience",
+   "salary": "",
+   "apply_url": "https://eibd.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/63516",
+   "company_meta": {
+    "visa_sponsorship": false,
+    "relocation": false,
+    "worldwide_ok": false,
+    "workplace_countries": [
+     "IN"
+    ],
+    "workplace_type": "Onsite",
+    "seniority": "Senior Level",
+    "min_yoe": 10,
+    "role_type": "People Manager",
+    "job_category": "Finance and Accounting",
+    "stage": "Post-IPO Equity",
+    "size": 40000,
+    "industry": "Holding Companies & Conglomerates, Electric Power & Utilities, Renewable Energy, Logistics & Supply Chain Services, Ports & Marine Services",
+    "funding": {
+     "type": "Post-IPO Equity",
+     "amount": 150000000000,
+     "year": 2026
+    },
+    "hq_country": "IN",
+    "founded": 1988,
+    "tagline": "India's largest private thermal power producer with a world-class logistics and utility infrastructure portfolio.",
+    "website": "adani.com",
+    "requirements_summary": "CA, CPA, or CIA required; MBA in Finance desired; 10+ years of work experience; strong audit, compliance, risk management, and stakeholder management skills."
+   },
+   "sources": [
+    "Hiring Cafe"
+   ],
+   "loc_tag": "India",
+   "score": 66.4,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "bf1e836eb2efbd6b"
+  },
+  {
+   "source": "Hiring Cafe",
+   "title": "Deputy General Manager",
+   "company": "Adani Group",
+   "url": "https://hiring.cafe/job/w0ev106e7gvvl0s7",
+   "location": "Mundra, Gujarat, India",
+   "remote": false,
+   "posted_at": "2026-12-29T08:53:57+00:00",
+   "description": "ResponsibilitiesIT Strategy\n\u25ba Contribute to business IT strategy formulation and building of business IT roadmap by providing inputs from site perspective\n\u25ba Lead strategic initiatives for IT function at site level aligned with business requirements and site priorities\n\u25ba Engage with business stakeholders at the site level to gather business expectation and translate into technical IT requirements for the site\n\u25ba Understand business expectations with respect to site IT services, assess current level of IT functionalities, identify and communicate gaps and scope of improvements to the business team; Devise a strategic plan to meet and deliver IT solutions and services in line with site related requirements\nIT Budgeting & Cost control\n\u25ba Prepare site IT budget as per budget guidelines shared by the business IT; Finalize budget with business IT Head ands eek approval\nIT Operation Management\n\u25ba Adopt and implement IT polices at the site in alignment with the business direction and Adani ITIL framework\n\u25ba Ensure ongoing compliance to IT policies and protocols & get sign-offs for any exceptions or non-compliance\n\u25ba Lead effective deployment of IT assets, systems, procedures and processes with respect to consistency, reliability and effectiveness\n\u25ba Oversee performance and capacity of site IT services and solutions and ensure adherence to IT service level agreements; Resolve and escalate issues in case of non-adherence\n\n \u25ba Evaluate and report service-level attainment at the site as per established frameworks and metrics; Escalate issues where necessary\n\n \u25ba Conduct partner performance reviews from an operational perspective with respect to agreed SLAs and escalate deviations if any; Provision adequate partner support for smooth operations\n\n \u25ba Lead development / up-gradation of site IT systems, procedures & processes to cater to evolving needs and enhancing effectiveness and efficiency of operations\n\nSecurity Operation BCP & DR\n\n \u25ba Implement processes and systems for maintaining security of IT solutions and services in line with standard operating procedures\n\n \u25ba Ensure prompt resolution/ escalation of security incidents; Record and maintain log of security incidents and exception handling\n\n \u25ba Establish and maintain backup/ recovery measures for exigencies, in line with Crisis Management and Disaster recovery plans as part of overall Business Continuity framework\n\nDemand Management & Procurement\n\n \u25ba Facilitate demand management analysis by capturing demand for infrastructure/ application related IT services and solutions at the site and identifying consumption patterns\n\n \u25ba Implement the sourcing plan for the BU and timely raise of PRs for procurement of site assets/ applications\n\nService Desk & Incident Management\n\n Manage IT incidences, inquiries/ requests by users of site IT services; Ensure resolution within established TAT levels; Consult business team/ group COEs and collaborate with external partners to resolveissues as and when required\n\nInfrastructure & Applicaiton Management\n\u25ba Ensure maintenance of IT hardware (Network, ServerArchitecture andInventory) applications and systems at the site-level\n\u25ba Ensure all IT related documentation is well maintained at the site (User Manuals, Operations guidesetc.)\n\u25ba Monitor the validity of site-related infrastructure, applications and systems licenses and ensure timely renewal\n\u25ba Drive rationalization of site application/infrastructure inventory in adherence to the inventory management directives and in consultation with BU/ group team\nProject Management\n\u25ba Drive site IT projects with respective partners and internal stakeholders in a collaborative and time bound manner; Escalate issues if any in a timely manner and ensure that requisite support is provided\n\u25ba Ensure smooth executionof all phases of project life cycle at the site level ( site design requirements / testing / implementation / knowledge transfer)\n\u25ba Plan for the site related IT infrastructure projects & get it budgeted & approved\n\u25ba Execute the plant related IT project in timely & effective manner\n\n \u25ba Execute the central driven projects & roll out to all site locations as applicable\n\n\u25ba MIS & other report preparation and submission for respective cluster & sites\nIT Asset & Software / License Management\n\n Keep the Service Now CMDB up to date\n Ensure the IT asset gets issued to new onboarded employee as per agreed TAT\n Ensure smooth onboarding and offboarding of employee from IT perspective\n Allocation / deallocation of software license as per business need\n Maintain optimum stock of hardwar & Software as per business need\n\nGovernance, Risk Management & IT Audit\n\u25ba Implementinformation security,privacy anddata protectioncontrols (people/process/ technology)to adequatelymitigate securityrisks andprovide feedbackon their effectiveness\n\u25ba Facilitateinternal & external IT audits as per the BU defined framework; Implement recommendations basedon audit report findings for the site in order to bridge the gaps and ensure compliance\n\u25ba Implementgovernance systemsand processesat thesite in alignment to the governance framework\n\u25ba Track andensure ITbudget adherenceat thesite level; Timely report budget overruns if any\n\u25ba Tracksite-level IT performance metrics and frameworks and IT service levels and ensure adherence to defined standards/SLAs\nStakeholder Management \n\u25ba Partnerwith business team and other site IT heads in periodic review meetings; Share/ gather insights regarding resolution or discuss preventive plans for chronic issue and critical incidences\n\u25ba Regular connect with Business Cluster head, Business function head & other stack holder to understand the business requirement & align the business & IT.\n\u25ba Expectation management with business leader to deliver the IT operation & IT support services in a effective manner.\n\n \u25ba Regular review with business on the ongoing projects & major operation update.\n\n\u25ba MIS & other report preparation and submission for respective cluster & sites\nPeople Management\n\u25ba Assist the IT Team in setting goals and conducting KRA workshops and review their performance in a structured manner and provide performance feedback\n\u25ba Nominate IT team members for learning programs and ensureL&D interventions areexecuted as per development plan\n QualificationsA candidate must have M.Tech / B. Tech/MCA in Computer Science/ Computer Application / Information Technology or equivalent\nWith 12 to 15 years of similar experience in Managing IT Infrastructure & Operation for a large Manufacturing industry.\nPreferred Certification - ITIL, CCNA, MCSE, PMP, SIAM COBIT, PRINCE etc.",
+   "salary": "",
+   "apply_url": "https://eibd.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/63761",
+   "company_meta": {
+    "visa_sponsorship": false,
+    "relocation": false,
+    "worldwide_ok": false,
+    "workplace_countries": [
+     "IN"
+    ],
+    "workplace_type": "Onsite",
+    "seniority": "Senior Level",
+    "min_yoe": 12,
+    "role_type": "People Manager",
+    "job_category": "Information Technology",
+    "stage": "Post-IPO Equity",
+    "size": 40000,
+    "industry": "Holding Companies & Conglomerates, Electric Power & Utilities, Renewable Energy, Logistics & Supply Chain Services, Ports & Marine Services",
+    "funding": {
+     "type": "Post-IPO Equity",
+     "amount": 150000000000,
+     "year": 2026
+    },
+    "hq_country": "IN",
+    "founded": 1988,
+    "tagline": "A large manufacturing conglomerate managing IT infrastructure and operations at its sites.",
+    "website": "adani.com",
+    "requirements_summary": "M.Tech/B.Tech/MCA in Computer Science, Computer Application, or IT; 12-15 years managing IT infrastructure for large manufacturing; preferred certifications ITIL, CCNA, MCSE, PMP, SIAM, COBIT, PRINCE."
+   },
+   "sources": [
+    "Hiring Cafe"
+   ],
+   "loc_tag": "India",
+   "score": 66.4,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "ebd41a4478f30044"
+  },
+  {
+   "source": "Hiring Cafe",
+   "title": "Associate Director - Business Strategy and Operations",
+   "company": "JioStar",
+   "url": "https://hiring.cafe/job/9tswj7wq7ikpf3fv",
+   "location": "Mumbai, Maharashtra, India",
+   "remote": false,
+   "posted_at": "2026-12-30T00:00:00+00:00",
+   "description": "Role PurposeThe Associate Director will support the CEO\u2019s Office on high-priority business and strategic matters across JioStar\u2019s TV and Digital businesses. The role will work across functions to bring clarity to ambiguous issues, develop fact-based recommendations, align stakeholders, and ensure important priorities translate into measurable progress.Success requires strong judgment, discretion, and the ability to operate with high agency: anticipating what is needed, navigating the organization to get it done, and keeping work moving without waiting for perfect information or formal authority. Key Responsibilities CEO\u2019s Office & Enterprise PrioritiesSupport the CEO\u2019s Office on cross-business priorities, strategic reviews, and emerging issues requiring enterprise-wide analysis or coordinationUnderstand the context behind a leadership question, frame the core decision, and identify the analysis, stakeholders, and actions neededSynthesize inputs from across the organization into clear perspectives and recommendations for senior leadershipTrack priority decisions and initiatives through to follow-through, surfacing delays, risks, and decisions requiredHandle sensitive information and leadership matters with sound judgment, confidentiality, and discretion Strategic Problem-SolvingIndependently structure ambiguous business problems into hypotheses, workplans, and decision-oriented analyses.Lead market, competitive, financial, and operating analysis across TV and Digital to inform leadership decisions.Identify performance drivers, emerging opportunities, and risks; Develop practical recommendations that reflect both enterprise priorities and business realities. Cross-Functional Execution & InfluenceWork across programming, distribution, sales, marketing, finance, product, and engineering to align teams around shared prioritiesInfluence senior stakeholders without relying on formal authority; build trust, challenge assumptions constructively, and help resolve competing viewsNavigate organizational dependencies proactively\u2014finding the right people, forums, and routes to move work forwardLead multiple strategic workstreams, maintaining clear ownership, milestones, and outcome measuresEscalate thoughtfully when decisions or trade-offs are needed, rather than relying on repeated follow-ups alone Leadership CommunicationOwn concise, insight-led materials and narratives for CEO and leadership discussions, strategic reviews, board updates, investor communications, and town halls, as requiredTurn complex analysis into a clear message: what is happening, why it matters, what choices exist, and what action is neededEnsure leadership communications are accurate, consistent, appropriately tailored, and handled with discretion Team Leadership & Analytical StandardsGuide junior colleagues and analysts on problem framing, analysis, and executive communication.Set a high bar for analytical rigor, accuracy, and timely delivery.Improve recurring analyses and leadership processes so they become more useful, scalable, and repeatable.Education & ExperienceMBA from a premier institute or qualified CA; equivalent experience may also be consideredTypically 5\u20136 years of relevant experience in strategy, consulting, corporate planning, business operations, or a related analytical roleDemonstrated experience leading complex, cross-functional initiatives and engaging senior stakeholders.Evidence of turning analysis into recommendations and driving follow-through in a complex organization.Strong academic and professional track recordSkills & CapabilitiesExceptional structured thinking, synthesis, and commercial judgment.High agency, ownership, and persistence; able to create momentum in ambiguous situations.Strong senior-stakeholder presence and influence without authority.Advanced Excel skills, including financial modeling and scenario analysis; strong PowerPoint and executive storytelling skills.Sound judgment, discretion, resilience, and comfort handling sensitive matters.Ability to manage multiple priorities, bring others along, and coach junior team members.Working knowledge of Databricks, Redash, Mixpanel/Amplitude, YUMI, Power Pivot, or macros is useful, but not essential.",
+   "salary": "",
+   "apply_url": "https://jiostar.wd102.myworkdayjobs.com/jiostar/job/x/associate-director---business-strategy-and-operations_jr12789",
+   "company_meta": {
+    "visa_sponsorship": false,
+    "relocation": false,
+    "worldwide_ok": false,
+    "workplace_countries": [
+     "IN"
+    ],
+    "workplace_type": "Onsite",
+    "seniority": "Senior Level",
+    "min_yoe": 5,
+    "role_type": "People Manager",
+    "job_category": "Business Operations",
+    "stage": "Private",
+    "size": 2397,
+    "industry": "Broadcasting & Streaming, Film, TV & Music Production, Marketing & Advertising, Internet Platforms & Digital Services",
+    "hq_country": "IN",
+    "founded": 2024,
+    "tagline": "A leading global media and entertainment company reaching over 750 million viewers weekly through its television network and streaming service.",
+    "website": "jiostar.com",
+    "requirements_summary": "MBA from premier institute or qualified CA; 5-6 years experience in strategy, consulting, corporate planning, or business operations; strong analytical, stakeholder management, and executive communication skills; advanced Excel and PowerPoint proficiency."
+   },
+   "sources": [
+    "Hiring Cafe"
+   ],
+   "loc_tag": "India",
+   "score": 64.8,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "cbf78fb0ab0b5545"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "Category Lead - Shopper Marketing  - FMCG - IIM/XLRI/SPJIMR/FMS/MDI",
+   "company": "Executive Hiring",
+   "url": "https://www.iimjobs.com/j/category-lead-shopper-marketing-fmcg-iimxlrispjimrfmsmdi-10-12-yrs-1755485",
+   "location": "Mumbai",
+   "remote": false,
+   "posted_at": "2026-12-30T06:32:18.150000+00:00",
+   "description": "Experience: 10-12 Yrs\nLooking for a Category Lead and Shopper Marketing for an FMCG, based in Mumbai.\n\nPost Grad in Marketing from IIM's / XL/SPJIMR/FMS/MDI etc. with 10-12 years mix of Shopper & Category Mktg / eComm / MT & GT with at least 1 year of Brand Mktg. experience in an FMCG is mandatory.\n\nRESPONSIBILITIES:\n\n- Devise, Own and Lead Trade strategy for the categories in India\n\n- Understand the category and make BTL investment decisions\n\n- Own the BTL budget for the brands and influence brand P&L outcomes.\n\n- Leverage the GTM to maximize the brand potential across channels.\n\nSKILL SETS :\n\n- Strong planning and project management skills along with sound commercial acumen.\n\n- Ability to - Get hands Dirty when needed- and execute\n\n- Great stakeholder management - good interpersonal communication skills\n\n- Cross functional understanding of the work processes between Sales, Marketing, Customer Service, Finance, HR\n\nEntrepreneurial and \"hands-on\" .\nSkills: FMCG Marketing, Marketing, Trade Marketing, Trade Promotion, Brand Management, Category Management",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "domain": "executivehiring.in",
+    "recruiter": "None (Business Head)",
+    "applicants": 5721
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 64.8,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "d9d31bba57d749a1"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "Chief of Staff - IIM/IIT",
+   "company": "Verified Company",
+   "url": "https://www.iimjobs.com/j/chief-of-staff-iimiit-1755511",
+   "location": "Delhi NCR",
+   "remote": false,
+   "posted_at": "2026-12-30T08:01:34.625000+00:00",
+   "description": "Experience: 6-8 Yrs\nJob Description: Chief of Staff\n\nJob Title: Chief of Staff (Senior Manager / AGM - depending on experience)\n\nReports to: Managing Director / CXO Team\n\nLocation: NCR\n\nBrief:\n\nThe ideal candidate will have 5 - 8 years of work experience (must have some experience in the Metals industry). The person will be working along with the senior management and will be responsible for developing and reviewing strategies to drive growth, innovation, and profitability within existing operations; as well as developing new businesses / ideas.\n\nKey Responsibilities:\n\n- Develop and execute business strategies to achieve company goals and objectives.\n\n- Lead and manage cross-functional teams to drive innovation, growth, and profitability.\n\n- Foster a culture of innovation, collaboration, and continuous improvement.\n\n- Build and maintain relationships with key stakeholders, including investors, customers, and partners.\n\n- Make strategic decisions on resource allocation, investments, and partnerships.\n\n- Monitor and analyze market trends, competitor activity, and customer needs.\n\n- Ensure effective risk management and compliance with regulatory requirements.\n\n- Collaborate with MD and the Board of Directors to set company vision and strategy.\n\nRequirements:\n\n- MBA qualification from a reputable institution, preferably from IIM A/B (No compromise here).\n\n- Minimum 6 years, maximum 8 years of experience.\n\n- B.Tech from IIT or equivalent (No compromise here).\n\n- Strong leadership and management skills, with experience in building and managing high-performing teams.\n\n- Ability to work in a fast-paced environment and adapt to changing circumstances.\nSkills: Corporate Strategy, Strategy Head, Business Head, General Management, Chief of Staff, Strategy Consulting",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "confidential": true,
+    "applicants": 118
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 64.0,
+   "reasons": [],
+   "family": "Chief of Staff",
+   "extra_links": {},
+   "key": "e9c2b2dbf982d7d2"
+  },
+  {
+   "source": "Y Combinator",
+   "title": "Founder's Office (Special Projects Lead)",
+   "company": "Perit.AI",
+   "url": "https://www.ycombinator.com/companies/peritai/jobs/SSuGvFy-founder-s-office-special-projects-lead",
+   "location": "Remote",
+   "remote": true,
+   "posted_at": "2026-12-30T07:00:13+00:00",
+   "description": "Perit (YC F26) sources expert data for frontier AI labs. We have over $11M in contracted revenue across six AI labs, five months in. We're hiring a few special projects leads to join the Founder's Office and work directly with Kshitij and Poorva. You'll own projects from the first client call to final delivery.\n\nWhat you'll do\n- Run go-to-market work and talk to researchers at frontier AI labs to understand exactly what data they need.\n- Work with our engineers to build the workflows behind that data.\n- Talk to experts, vendors and suppliers to source that data quickly and at the highest quality.\n\nWho we're looking for\nThis role is for fresh graduates and people with up to one year of experience. We care much more about how you work than what's on your resume.\n\n- You communicate crisply in English. You'll be talking to very technical researchers, so this matters most.\n- You have high agency and are resourceful. You find a way without waiting to be told.\n- You already run your day on AI tools, such as AI assistants, sales tools like Instantly and Zapmail, and Granola for meetings.\n- You're technical enough to have built things on your own.\n- You follow new models, benchmarks and AI events because you can't help it.\n\nIf you've built RL environments, created datasets or trained models, that's a big plus.\n\nDetails\n- Full-time, remote in India\n- Salary: \u20b96L to \u20b910L per year\n\nWhen you apply, tell us about one thing you've built and how you use AI tools every day.",
+   "salary": "\u20b9600K - \u20b91M INR",
+   "apply_url": "https://www.workatastartup.com/jobs/133763",
+   "company_meta": {
+    "investors": "Y Combinator",
+    "batch": "F26",
+    "one_liner": "Expert-collected voice and RL training data for frontier AI labs",
+    "size": 47,
+    "industry": "Data Labeling",
+    "visa": "US citizenship/visa not required",
+    "min_experience": "Any (new grads ok)",
+    "job_type": "Full-time",
+    "role": "Operations"
+   },
+   "sources": [
+    "Y Combinator"
+   ],
+   "loc_tag": "Remote",
+   "score": 64.0,
+   "reasons": [
+    "remote, no region fence found"
+   ],
+   "family": "Chief of Staff",
+   "extra_links": {},
+   "key": "e603d1ad0f68e937"
+  },
+  {
+   "source": "Hiring Cafe",
+   "title": "Founder's Office",
+   "company": "Bolna.ai",
+   "url": "https://hiring.cafe/job/oip31l3b2erukfsy",
+   "location": "Bengaluru, Karnataka, India",
+   "remote": false,
+   "posted_at": "2026-12-29T10:56:21.430000+00:00",
+   "description": "We\u2019re looking for a technical force multiplier to work directly with the founders at Bolna.ai.This is not a traditional Chief of Staff, PM, or engineering role. It sits at the intersection of strategy + product + engineering.Your job: find the work that should run itself, build the systems that run it, and make sure they actually work.What you'll doFind the highest-leverage workflows across Engineering, Product, Growth and Operations, and turn them into multi-agent systems that run end to end.Build the guardrails that make them trustworthy: evals, checks, monitoring, and clear points where a human steps in.Decide what not to automate, and why.Dig into product, business, growth and engineering data to find what matters, and turn it into clear recommendations or working systems.Remove bottlenecks so that output grows much faster than headcount.Pick up ambiguous, high-leverage problems and drive them end to end.One day could mean trying a new agent framework in the morning, wiring it into a real workflow in the afternoon, and having it run overnight without you.Who we're looking forIdeally an ex-technical founder or founding engineer, with high agency and a founder's mindset.Technical enough to build and ship real systems, with strong product and business intuition.You've already run agent workflows beyond the demo stage: you know where they break, what they cost, and how to catch failures before users do.You can reason from messy data and write clearly.You'd rather skip a one-hour meeting to chase a curiosity that could create 10x the impact.You don't wait for perfectly scoped tasks. Depending on the problem, you'll research, code, analyze data, talk to customers, test the product, or coordinate a team.Most importantly, you have good judgment about what is worth pursuing.We believe AI, applied skillfully to the right problems, creates disproportionate gains, not incremental ones. Pedigree matters less than your ability to figure things out.How to applyNo resumes. Show us a multi-agent workflow you set up that ran end to end with minimal hand-holding. Any tool counts: Claude Code, Codex, Devin, Cursor, or your own setup.A session link or transcript (remove anything sensitive)Rough tokens or $ spent on the run5 lines: what it did, how often you stepped in, what broke and how you caught it, what you deliberately didn't automate, and time saved vs doing it by handWhy this role?You'll work directly with the founders, operate at the frontier of AI, and shape how Bolna scales into 2027.High ownership. High context. Very little bureaucracy.",
+   "salary": "",
+   "apply_url": "https://jobs.ashbyhq.com/bolna/a001799a-515e-4616-ab3e-ed2ffe66d71e",
+   "company_meta": {
+    "visa_sponsorship": false,
+    "relocation": false,
+    "worldwide_ok": false,
+    "workplace_countries": [
+     "IN"
+    ],
+    "workplace_type": "Onsite",
+    "seniority": "Senior Level",
+    "role_type": "Individual Contributor",
+    "job_category": "Business Operations",
+    "stage": "Seed",
+    "size": 48,
+    "industry": "Software & SaaS, Internet Platforms & Digital Services",
+    "funding": {
+     "type": "Seed",
+     "amount": 6300000,
+     "year": 2026,
+     "investors": [
+      "General Catalyst"
+     ]
+    },
+    "hq_country": "US",
+    "founded": 2024,
+    "tagline": "An AI company building multi-agent systems to automate workflows.",
+    "website": "bolna.ai",
+    "requirements_summary": "Technical founder or founding engineer with high agency; experience running agent workflows beyond demo stage; strong product and business intuition; ability to reason from messy data and write clearly; application requires a multi-agent workflow example."
+   },
+   "sources": [
+    "Hiring Cafe"
+   ],
+   "loc_tag": "India",
+   "score": 62.4,
+   "reasons": [],
+   "family": "Chief of Staff",
+   "extra_links": {},
+   "key": "3db190d8aa5e5d41"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "Regional Business Head - Corporate Sales - Insurance Broking Firm",
+   "company": "Youth4 Talent Solutions",
+   "url": "https://www.iimjobs.com/j/regional-business-head-corporate-sales-insurance-broking-firm-8-15-yrs-1755615",
+   "location": "Mumbai",
+   "remote": false,
+   "posted_at": "2026-12-30T19:45:57.701000+00:00",
+   "description": "Experience: 8-15 Yrs\nWe are seeking a dynamic Corporate Sales Manager to join our team at an Insurance Broking Firm in Goregaon (W), Mumbai. This role demands a professional with a proven track record in sales, business development, and a deep understanding of the General Insurance and Broking industry.\n\nKey Responsibilities:\n\n- Responsible for acquiring Corporate and developing business through them. Ensuring top and bottom line achievement of numbers and budgets are achieved for the vertical.\n\n- Drawing the budget and formulate strategies to control acquisition cost\n\n- Focus on forming teams for Zonal / Regional Level and retaining for best results.\n\n- Driving the channel sales and owning the responsibility of its overall performance including the profitability and achievement of the budget.\n\n- Assist operational managers in their sales initiatives by bringing in support from the head office\n\n- Work closely with various departments within the company to smoothen operational procedures to facilitate faster closure of sales related matters.\n\n- Should have thorough knowledge of the market (Insurance broking), must be aware of competition practices and should provide regular feedback to business heads for advance planning.\n\n- Should be well aware of the company's underwriting, claim and operation procedures and all other aspects required to ensure achievement of desired objectives and drive corporate underwriting and claim teams for achieving the targets.\n\n- Responsible for monthly reviews and analysis with the Director.\n\nRequirements:\n\nExperience:\n\n- At least 15 years relevant experience of Sales and Business Development in Insurance Broking Industry and 10 years in Large Corporates & SMEs.\n\n- Advance knowledge of all types of insurance, inclusive of General and life Insurance.\n\nSkills:\n\n- Excellent communication and interpersonal skills.\n\n- Strong presentation and key account management skills.\n\n- Ability to overcome sales objections and close deals effectively.\n\n- Strategic partnership development to drive revenue and profitability\n\nInterested candidate may reach directly at +91 99531 38435 for quick response\nSkills: Corporate Sales, Business Alliances, Sales, BFSI Sales, Sales Head, Sales Planning, Sales Strategy, Broking",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "domain": "youth4talentsolutions.co.in",
+    "recruiter": "None (Director)",
+    "applicants": 99
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 61.6,
+   "reasons": [
+    "sales/BD-led role"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "9105964109986ffc"
+  },
+  {
+   "source": "Hiring Cafe",
+   "title": "General Manager, Grand Mercure Chandigarh Kakrali",
+   "company": "Accor",
+   "url": "https://hiring.cafe/job/9kgyaasmkftaclou",
+   "location": "Chandigarh, Punjab, India",
+   "remote": false,
+   "posted_at": "2026-12-30T08:28:06.096000+00:00",
+   "description": "Company Description:\"Why work for Accor?We are far more than a worldwide leader. We welcome you as you are and you can find a job and brand that matches your personality. We support you to grow and learn every day, making sure that work brings purpose to your life, so that during your journey with us, you can continue to explore Accor\u2019s limitless possibilities.\nBy joining Accor, every chapter of your story is yours to write and together we can imagine tomorrow's hospitality. Discover the life that awaits you at Accor, visit https://careers.accor.com/\nDo what you love, care for the world, dare to challenge the status quo! #BELIMITLESS\"Job Description:WHAT YOU WILL BE DOING:Functions as the primary strategic business leader with overall responsibility of operations of Hotel to achieve customer (guests, employees, corporate and owners) satisfaction and quality service while meeting/exceeding financial goals..Personally drive and support the sales, Marketing and Distribution.Drive voice of Guest Score and Guest satisfaction as a key deliverables for HODs.Act as an Accor Ambassador aiming to enhance the company image and market reputation.Attract, train, retain & coach leadership team members and leadership team members who demonstrate strong functional expertise, creativity and entrepreneurial leadership to meet the business needs of the operation.Qualifications:YOUR EXPERIENCE AND SKILLS INCLUDE:Strong process orientation;Strong Leadership abilities and organizational skills;Entrepreneurial, thinks out of the box;Must be strategic, creative and able to clearly communicate how plans will deliver on overall goalsOutstanding PR and social integration skills to develop strong customer relationsAble to drive change and look for operational efficiencies/synergies across the networkGo-getter; comfortable taking ownership of projects and expanding scope of responsibilities.12 + years\u2019 industry experience in international brands with minimum 2 years of experience in similar role.Strong F&B and Sales background will be an added advantageProven track record in making the hotel operation profitableAdditional Information:WHAT IS IN IT FOR YOU:Come As You AreWork With PurposeGrow, Learn and EnjoyExplore Limitless Possibilities",
+   "salary": "",
+   "apply_url": "https://jobs.smartrecruiters.com/accorhotel/ac3a9f5b-8a37-4537-a314-a5da6ef788f6",
+   "company_meta": {
+    "visa_sponsorship": false,
+    "relocation": false,
+    "worldwide_ok": false,
+    "workplace_countries": [
+     "IN"
+    ],
+    "workplace_type": "Onsite",
+    "seniority": "Senior Level",
+    "min_yoe": 12,
+    "min_mgmt_yoe": 2,
+    "role_type": "People Manager",
+    "job_category": "Business Operations",
+    "stage": "Post-IPO Debt",
+    "size": 250000,
+    "industry": "Hotels & Resorts, Restaurants, Property Management, Travel Agencies & Tour Operators",
+    "funding": {
+     "type": "Post-IPO Debt",
+     "year": 2025
+    },
+    "hq_country": "FR",
+    "founded": 1967,
+    "tagline": "A worldwide hospitality leader offering a range of hotel brands and services.",
+    "website": "accor.com",
+    "requirements_summary": "12+ years industry experience in international brands with minimum 2 years in a similar role; strong leadership, strategic, communication, and PR skills; proven track record in making hotel operations profitable."
+   },
+   "sources": [
+    "Hiring Cafe"
+   ],
+   "loc_tag": "India",
+   "score": 59.2,
+   "reasons": [
+    "junior band (2+ yrs)"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "9a95d95407e11ba4"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "General Manager - Supply & Operations Planning - FMCG",
+   "company": "Executive Hiring",
+   "url": "https://www.iimjobs.com/j/general-manager-supply-operations-planning-fmcg-14-16-yrs-1755484",
+   "location": "Metros",
+   "remote": false,
+   "posted_at": "2026-12-30T06:32:06.169000+00:00",
+   "description": "Experience: 14-16 Yrs\nExecutive Hiring is looking for a GM - Supply & Operations Planning for an FMCG.\n\nPost Grad in IE / IM / Ops. or MBA in Ops from NITIE / SPJIMR / XLRI / IIM, Kozhikode with 14 - 16 years of exp. (of which atleast last 3 - 4 years at the Leadership level) in the Supply Chain Planning, especially in Demand, Logistics & Warehousing, Replenishment in a Top Rung FMCG.\n\nRole Overview:\n\nAs the General Manager of Supply & Operations Planning, you will serve as the strategic architect of our end-to-end supply chain ecosystem. You will lead the orchestration of demand forecasting, inventory optimization, and capacity planning, ensuring that our operational output aligns seamlessly with aggressive business growth targets. This role sits at the intersection of commercial strategy and logistics execution, requiring you to partner closely with Sales, Finance, and Procurement leadership to drive cross-functional alignment. By transforming complex data into actionable supply chain insights, you will directly influence our bottom-line profitability, service levels, and market responsiveness, ultimately ensuring that our products reach customers with maximum efficiency and minimal friction.\n\nKey Responsibilities:\n\n- Lead the end-to-end Sales and Operations Planning (S&OP) process to harmonize demand signals with supply capabilities, ensuring optimal inventory health across all regional nodes.\n\n- Design and implement robust forecasting models that leverage historical trends and market intelligence to improve accuracy and reduce stock-out risks for key product lines.\n\n- Oversee complex logistics and distribution networks to streamline operational workflows, thereby reducing lead times and enhancing overall service delivery standards.\n\n- Collaborate with senior stakeholders across Sales and Finance to translate commercial goals into actionable supply chain strategies that support long-term business scalability.\n\n- Drive continuous improvement initiatives by identifying bottlenecks in the supply chain and deploying data-driven solutions to optimize operational costs and resource allocation.\n\n- Mentor and lead high-performing teams, fostering a culture of accountability and analytical rigor to meet evolving market demands.\n\nRequired Skillset:\n\n- Demonstrated expertise in managing complex Supply Planning and Demand Planning frameworks, with a proven track record of scaling operations in high-growth environments.\n\n- Exceptional ability to synthesize large datasets into strategic narratives, allowing for informed decision-making at the executive level.\n\n- Strong interpersonal and leadership skills, with the ability to influence cross-functional stakeholders and navigate organizational complexities to achieve consensus.\n\n- A deep understanding of modern logistics and supply chain technology stacks, coupled with the ability to adapt to hybrid work environments in major metropolitan hubs.\n\n- A Master's degree in Supply Chain Management, Operations, or an MBA from a premier business school, providing the foundational knowledge required to manage large-scale operations.\n\n- Proven capability to lead with a global mindset, ensuring that supply chain strategies remain resilient against market volatility and shifting consumer behaviors.\n\nIn case this of interest to you, please share your updated resume mentioning CTC.\nSkills: Supply Chain, Supply Chain Head, Demand Planning, Logistics, Operations, Inventory Management, Supply Planning, Logistics Head, Operations Head",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "domain": "executivehiring.in",
+    "recruiter": "None (Business Head)",
+    "applicants": 1614
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 56.8,
+   "reasons": [
+    "junior band (3+ yrs)"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "b5b01ddc17c0aabe"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "JSW Steel - Head - Growth & Business Development",
+   "company": "JSW Steel",
+   "url": "https://www.iimjobs.com/j/jsw-steel-head-growth-business-development-1755628",
+   "location": "Mumbai",
+   "remote": false,
+   "posted_at": "2026-12-31T04:33:19.225000+00:00",
+   "description": "Experience: 10-20 Yrs\nRole & responsibilities:\n\n- Lead Leaps overall business strategy, long-term growth plans and organisational priorities.\n\n- Drive business expansion through new centre launches, site feasibility, market assessment and operational readiness across India.\n\n- Oversee performance of existing centres, focusing on enrolments, revenue growth, profitability, retention and operational efficiency.\n\n- Own financial planning, budgeting, forecasting, financial modelling and centre-level unit economics.\n\n- Build strategic partnerships with schools, corporates, CSR organisations and institutions to expand access and secure funding.\n\n- Develop scholarship programmes and initiatives to promote grassroots gymnastics and athlete development.\n\n- Strengthen competitive gymnastics pathways through partnerships with sports federations, coach development and athlete support programmes.\n\n- Lead cross-functional teams and establish scalable systems, governance, performance metrics and organisational processes.\n\nPreferred candidate profile:\n\n- Minimum 10 years of professional experience, including 4+ years in a senior strategy, business leadership or finance role.\n\n- Proven experience in scaling and managing multi-location businesses across sectors such as consumer brands, education, hospitality, healthcare, fitness or sports.\n\n- Strong expertise in business strategy, financial planning, budgeting, P&L management and commercial operations.\n\n- Experience in business expansion, new centre launches, market assessment and operational scaling.\n\n- Demonstrated ability to drive revenue growth, profitability and operational excellence.\n\n- Experience in strategic partnerships, CSR funding, sponsorships or institutional collaborations will be an advantage.\n\n- Strong leadership, stakeholder management, decision-making and team-building capabilities.\n\n- Passion for sports, youth development and making sports accessible to children from diverse backgrounds.\n\n- Willingness to travel extensively across India.\nSkills: Business Head, P&L, P&L Head, Sales Head, Financial Planning, Budgeting, Financial Modeling",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "rating": 3.9,
+    "domain": "jsw.in",
+    "recruiter": "None (NA)",
+    "applicants": 23
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 56.5,
+   "reasons": [
+    "sales/BD-led role",
+    "junior band (4+ yrs)"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "bbaf90e06f15366e"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "Chief of Staff - Managing Partner Office - Professional Search",
+   "company": "James Douglas Professional Search India",
+   "url": "https://www.iimjobs.com/j/chief-of-staff-managing-partner-office-professional-search-1755604",
+   "location": "Mumbai",
+   "remote": false,
+   "posted_at": "2026-12-30T16:00:45.132000+00:00",
+   "description": "Experience: 2-8 Yrs\nCompany: James Douglas, an EMA Partners Company\n\nReporting to: Managing Partner\n\nLocation: Mumbai\n\nExperience: Minimum 2+ years\n\nFunction: Managing Partner Office\n\nIndustry: Professional Search & Leadership Hiring\n\nAbout James Douglas:\n\nJames Douglas is fully owned by EMA Partners India, the only listed executive search firm in India. We are a mid-to-senior professional search firm helping organisations identify and attract high-impact talent across functions and industries. We combine the agility of a growing business with the credibility, resources and global reach of EMA Partners.\n\nTogether with EMA Partners (Board and CXO search) and Taggd (RPO and volume hiring), we are one of India's largest recruitment groups, and all three businesses are 100% homegrown.\n\nAbout the Role:\n\nThe Chief of Staff is a strategic extension of the Managing Partner and the connective tissue across James Douglas and its sister businesses. The role combines strategy, business operations, performance management and cross-company collaboration, with global exposure from Mumbai.\n\nThis is not a traditional coordination or executive-assistant role. You will help the Managing Partner make better decisions, accelerate execution and create synergy across teams and businesses, so that the Managing Partner can concentrate on strategy, clients, growth, partnerships and high-value external relationships.\n\nKey Responsibilities:\n\n1. Managing Partner Office & Strategic Agenda:\n\n- Be a thought partner: Advise the Managing Partner on strategic, commercial and organisational matters.\n\n- Own the operating rhythm: Run the Managing Partner Office so priorities become plans, owners, milestones and outcomes.\n\n- Lead strategic planning: Run annual and quarterly planning; cascade priorities into functional goals and OKRs/KRAs with measurable outcomes.\n\n- Prepare for decisions: Create briefs, decision papers, presentations and strategic analyses.\n\n- Keep one clear view: Maintain a consolidated view of the Managing Partner's priorities and ensure timely follow-through.\n\n2. Cross-Company Coordination & Collaboration:\n\n- Build strong relationships: Work closely with stakeholders and leadership teams across James Douglas and the EMA Partners group.\n\n- Coordinate initiatives: Align priorities, decisions and actions on cross-company initiatives sponsored by the Managing Partner.\n\n- Find the synergies: Cross-selling, shared capabilities, technology, talent, knowledge and partnerships.\n\n- Unblock decisions: Bring the right leaders together to resolve cross-business issues and move faster.\n\n- Close the loop: Track commitments and outcomes to closure, without creating unnecessary bureaucracy or becoming a bottleneck.\n\n3. Business Performance, KPIs & Operating Cadence:\n\n- Set the cadence: Establish regular KPI/KRA monitoring across the James Douglas business and relevant group initiatives.\n\n- Build the dashboards: Revenue, profitability, pipeline, clients, consultant productivity, delivery, people and strategic initiatives.\n\n- Read the trends: Review performance, identify gaps and recommend corrective actions.\n\n- Make reviews count: Ensure leadership reviews result in clear decisions, accountability and action closure.\n\n- Identify operational efficiencies: Review how work gets done, find ways to simplify processes and remove duplication, and see improvements through.\n\n4. Financial & Commercial Management:\n\n- Plan and forecast: Partner with the Managing Partner and Finance leadership on annual budgets, forecasts and monthly business reviews.\n\n- Know the drivers: Understand what moves revenue, margin, profitability and productivity.\n\n- Track performance: Measure against budget, forecast and strategic objectives; highlight risks and opportunities.\n\n- Build the business case: Scenario models and structured go/no-go recommendations for strategic decisions.\n\n5. Growth Strategy & Business Development:\n\n- Support the growth agenda: Growth strategy, geographic expansion, new service lines and strategic account initiatives.\n\n- Read the market: Analyse markets, competitors and emerging trends in professional search and leadership hiring.\n\n- Spot opportunities: Identify cross-border and cross-company growth opportunities.\n\n- Develop partnerships: Support strategic partnerships and ecosystem development, from opportunity through to execution.\n\n6. Marketing, Client & Candidate Strategy:\n\n- Drive the marketing agenda: Work with the Managing Partner to set marketing priorities, and see campaigns and content through to delivery.\n\n- Shape client strategy: Help define priority clients and sectors, and how James Douglas wins, serves and grows them.\n\n- Shape candidate strategy: Help define how James Douglas attracts, engages and stays connected with mid-to-senior talent.\n\n- Keep the message consistent: Align marketing, client and candidate communication around one clear James Douglas story.\n\n7. Data, Technology & Management Information:\n\n- Inform decisions: Ensure the Managing Partner has timely, reliable management information.\n\n- Go real time: Drive the development of real-time dashboards and analytical reports.\n\n- Improve data quality: Work with functional and technology teams on data quality and management reporting.\n\n- Use AI and automation: Identify opportunities to improve productivity and decision-making with AI, automation and technology.\n\n8. Professional Search Business Interface:\n\n- Master the business model: Consultant productivity, client acquisition, search execution, revenue, margins, key accounts and geographic growth.\n\n- Improve performance: Work with Partners and business leaders to identify opportunities to improve commercial performance and operating effectiveness.\n\n- Connect knowledge: Facilitate knowledge sharing, cross-border collaboration and cross-company opportunities.\n\nExperience and Education:\n\n- Minimum 2+ years' experience, with substantial exposure to strategy, business operations, CEO Office, management consulting, corporate strategy, corporate development or business leadership.\n\n- Senior exposure: strong experience working directly with CEOs, Founders, CXOs and/or Boards.\n\n- Complex initiatives: demonstrated experience managing complex, cross-functional and preferably multi-business strategic initiatives.\n\n- Education: graduate/postgraduate degree from a Premier-1 category institution, with a preference for IITs, IIMs, ISB or other globally reputed Tier-1 institutions, and a strong academic record combined with demonstrable professional excellence.\n\n- Strongly preferred: an MBA or equivalent postgraduate qualification from a premier institution; experience in a global, multi-geography or matrixed organisation.\n\n- Highly valued: prior Chief of Staff, Strategy, Business Operations, Corporate Strategy or CEO Office experience.\n\nTechnical and Functional Skills:\n\n- Strategy: Corporate and business strategy; annual and long-range planning; market entry and expansion.\n\n- Problem solving: Structured problem solving, hypothesis-driven analysis and strategic prioritisation.\n\n- Performance management: KPI/KRA/OKR design, operating cadence, PMO and performance management.\n\n- Finance: Financial modelling, P&L understanding, budgeting, forecasting, scenario planning and business cases.\n\n- Growth: Revenue growth, GTM, pricing, client/account strategy, new service lines and partnerships.\n\n- Analytics and storytelling: Executive dashboards, business analytics, advanced Excel and PowerPoint/executive storytelling.\n\n- Technology: CRM, BI, analytics and enterprise technology orientation; strong interest in AI and automation.\n\n- Communication: CXO communication and decision papers.\nSkills: Chief of Staff, Corporate Strategy, Business Operations, Performance Management, Financial Analysis",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "domain": "jamesdouglas.co.in",
+    "recruiter": "None (Senior Director)",
+    "applicants": 95
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 56.3,
+   "reasons": [
+    "junior band (2+ yrs)"
+   ],
+   "family": "Chief of Staff",
+   "extra_links": {},
+   "key": "886f549efe3bb3a4"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "Friss India - Sales Head - Revenue & Business Development",
+   "company": "Friss India",
+   "url": "https://www.iimjobs.com/j/friss-india-sales-head-revenue-business-development-1755434",
+   "location": "Vadodara/Baroda, Gujarat",
+   "remote": true,
+   "posted_at": "2026-12-30T04:48:10.661000+00:00",
+   "description": "Experience: 3-8 Yrs\nSALES HEAD - REVENUE, BUSINESS DEVELOPMENT & STRATEGIC GROWTH\n\nCompany: Friss India AI\n\nPosition: Sales Head\n\nExperience: 3 - 8 Years of Relevant Experience\n\nLocation: Vadodara, Gujarat\n\nJoining: Immediate | Female Candidates Preferred | Male Candidates Welcome\n\nTHE MANDATE - BUILD BUSINESS, OWN REVENUE, DELIVER RESULTS:\n\nFriss India AI is looking for a high-calibre Sales Head with a strong commercial mindset, proven business-generation capabilities and the confidence to independently drive business expansion. This is not a routine corporate sales vacancy, nor are we looking for someone who simply manages a sales team, follows up on leads or prepares reports. We are looking for a commercially aggressive, strategically capable professional who can take complete ownership of business development, establish market presence, unlock corporate opportunities and generate measurable revenue from the very beginning. You must have a proven history of personally converting business opportunities into actual paying clients.\n\nBUSINESS VERTICALS - MULTIPLE OPPORTUNITIES, ONE REVENUE RESPONSIBILITY:\n\nThe selected leader will be responsible for driving commercial growth across Friss India AI's diverse business ecosystem, including eCommerce, EdTech, HRTech, Retail & Wholesale Technology, ready-to-deploy NexGen AI Products, AI Hub Expansion, Enterprise AI Solutions and customised AI/technology development projects. You will identify high-value corporate accounts, approach business owners, founders, CEOs and decision-makers, unlock enterprise-level opportunities, develop strategic alliances and close high-ticket B2B deals. We expect you to understand how to take technology to the market, identify business problems and position our solutions as commercially valuable offerings. Your responsibility is not restricted to selling existing products; you will also identify new revenue channels and create business opportunities across industries.\n\nLEADERSHIP OWNERSHIP - INDEPENDENCE, STRATEGY & EXECUTION:\n\nFriss India AI operates on a lean organisational structure with a GTM-focused business approach. Initially, this will be an independent leadership mandate with direct access to the CEO and ownership of business development and market execution. You must be comfortable building business verticals from scratch, creating your own sales strategy, developing a qualified corporate pipeline, negotiating commercial agreements and driving opportunities through to closure. We value fast learners, sharp commercial thinkers, solution-oriented professionals and individuals who execute without waiting for instructions. Strong corporate relationships, an established professional network, enterprise sales exposure and the ability to convert relationships into revenue will be major advantages. We need someone who brings solutions, creates opportunities and delivers business - not someone who brings excuses.\n\nTHE PROFILE WE ARE LOOKING FOR - PERFORMANCE OVER DESIGNATION:\n\nCandidates must have 3 - 8 years of relevant professional experience with demonstrable achievements in B2B sales, enterprise business development, corporate partnerships, strategic alliances or revenue generation. You must be able to substantiate your previous business performance through deal closures, revenue contribution, client acquisition and measurable achievements. Excellent communication and negotiation skills in English, Hindi and at least one regional language are mandatory. Compensation will be highly competitive and determined by professional capability, demonstrated achievements and business-generation potential. Female candidates will be preferred; strong male candidates are equally encouraged to apply. This is an immediate leadership requirement. Candidates must be willing and available to attend the final face-to-face discussion in Vadodara. If travelling to Vadodara for the final selection round is not possible, please do not apply.\n\nSELECTION PROCESS - ONLY SERIOUS & QUALIFIED PROFILES:\n\nApplications must include an updated professional resume, a recent photograph and a detailed cover letter explaining why you want to join Friss India AI, what measurable business value you can bring and how you intend to generate revenue across our business verticals. Shortlisted candidates will undergo a 30-minute online assessment, followed by a practical business case study evaluating commercial intelligence, market understanding, strategic planning, problem-solving and revenue-generation capabilities. Candidates successfully clearing both stages will be invited for a final face-to-face discussion with the CEO in Vadodara. Only immediate joiners with genuine business-generation capabilities should apply. Please do not apply simply to explore an opportunity or negotiate a designation. We are not hiring someone to occupy a position. We are looking for a leader who can create business, build market presence, establish strategic relationships and take complete ownership of revenue growth. If you have the capability to deliver, we want to hear from you. If you don't, please respect your time and ours.\nSkills: IT Sales, IT Sales Head, B2B Sales, Corporate Sales, Solutions Sales, Business Head, P&L, P&L Head",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "domain": "frissindia.in",
+    "recruiter": "None (Senior Human Resource)",
+    "applicants": 32
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 52.5,
+   "reasons": [
+    "sales/BD-led role",
+    "junior band (3+ yrs)"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "86f67bd84a3c0791"
+  },
+  {
+   "source": "Naukri",
+   "title": "Operations Manager, REO Title Settlement",
+   "company": "Altisource",
+   "url": "https://www.naukri.com/job-listings-operations-manager-reo-title-settlement-altisource-india-10-to-18-years-291226018308",
+   "location": "India",
+   "remote": true,
+   "posted_at": "2026-12-29T09:55:34.316000+00:00",
+   "description": "Experience: 10-18 Yrs\nJob Title: Operations Manager Title & Settlement \n Position Summary \n The Operations Manager is responsible for providing strategic and operational leadership across the Title & Settlement function, ensuring consistent delivery of high-quality services, regulatory compliance, and scalable operational performance. This role oversees multiple teams and Team Leads across Pre-Closing, Closing, Funding, Recording, and Post-Closing operations, and is accountable for end-to-end operational outcomes, financial performance, risk management, and workforce effectiveness.\n The Operations Manager partners closely with Compliance, Underwriting, Technology, Sales, and Senior Leadership to drive standardization, transformation, and continuous improvement across settlement operations.\n Key Responsibilities \n Operational Leadership & Delivery\n Own end-to-end operational performance across Title & Settlement workflows, including Pre-Closing, Closing, Funding, Recording, and Post-Closing.\n Set and manage service delivery standards, SLAs, turn times, productivity benchmarks, and quality metrics across teams.\n Ensure consistent execution of operations in compliance with ALTA Best Practices, state-specific regulations, underwriter guidelines, and client SLAs.\n Drive operational scalability to support volume growth, onboarding of new clients, and legacy portfolio transitions.\n Act as the final escalation point for complex operational, client, underwriter, or regulatory issues.\n People Management & Organizational Effectiveness\n Lead and manage Team Leads and/or Supervisors, providing direction, coaching, and performance oversight.\n Establish clear performance expectations, conduct performance reviews, and manage succession planning.\n Drive workforce planning, capacity modeling, and staffing strategies aligned with business forecasts.\n Build a strong leadership bench through targeted development, cross-training, and mentoring.\n Foster a culture of accountability, operational discipline, collaboration, and continuous improvement.\n Process Excellence & Transformation\n Own process standardization, documentation, and governance across all settlement workflows.\n Identify systemic gaps, root causes of defects, and inefficiencies; lead large-scale process improvement initiatives.\n Partner with Technology and Product teams to drive automation, workflow enhancements, and system optimization.\n Lead change management efforts for new systems, regulatory changes, or operational model shifts.\n Ensure SOPs, playbooks, job aids, and control documents are current, audit-ready, and consistently applied.\n Quality, Compliance & Risk Management\n Embed quality and risk management frameworks within daily operations.\n Partner with Compliance to support regulatory exams, client audits, and underwriter reviews.\n Ensure timely corrective action and remediation plans for audit findings and operational risks.\n Track and reduce error rates, rework, customer complaints, and operational losses.\n Ensure strong internal controls across settlement, funding, recording, and post-closing processes.\n Client & Stakeholder Management\n Serve as an operational partner for key clients, lenders, and underwriters.\n Provide operational insights, performance reporting, and risk assessments to internal and external stakeholders.\n Support client onboarding, implementation, and ongoing relationship management from an operational perspective.\n Collaborate cross-functionally with Sales, Customer Success, Compliance, Legal, and Vendor Management teams.\n Financial & Performance Management\n Own operational KPIs, dashboards, and management reporting.\n Support budgeting, cost management, and productivity optimization initiatives.\n Analyze volume trends, capacity utilization, and cost drivers to inform strategic decisions.\n Drive continuous improvement to balance cost, quality, speed, and customer experience.\n Qualifications \n Education\n Bachelor\u2019s degree in Business, Operations Management, Finance, or a related field (preferred).\n Experience \n 8\u201312 years of progressive experience in Title, Escrow, or Settlement Services operations.\n Demonstrated experience leading scaled operations, complex workflows, and cross-functional initiatives.\n Experience working with national title underwriters, large lenders, or institutional clients preferred.\n Knowledge & Skills \n Deep understanding of:\n Title search, examination, curative, and closing operations\n Escrow, funding, recording, and post-closing processes\n Title insurance underwriting concepts\n ALTA Best Practices, RESPA, and state-specific regulatory requirements\n Quality assurance, audit, and risk control frameworks\n Strong people leadership, coaching, and stakeholder management skills\n Data-driven mindset with strong analytical and problem-solving capabilities\n Experience with title/settlement systems (e.g., ResWare, Qualia, or proprietary platforms)\n Excellent written and verbal communication skills\n Ability to operate effectively in a fast-paced, high-volume, regulated environment\n Core Competencies \n Strategic & Operational Leadership\n Workforce & Performance Management\n Process Standardization & Optimization\n Risk, Quality & Compliance Management\n Stakeholder & Client Engagement\n Change Management\n Data-Driven Decision Making\n Customer-Focused Execution\n8-12 years in Title/Escrow/Settlement operations with expertise in ALTA Best Practices, title insurance underwriting, and title/settlement systems like ResWare or Qualia\nLead end-to-end Title & Settlement operations, manage teams, ensure compliance, drive process improvements, and oversee client and stakeholder relationships\nSkills: Real Estate Sales, Title Insurance, US Mortgage, Default Management, Post Closing, Title Closing, Closing",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "BPM / BPO",
+    "rating": "3.4",
+    "reviews": "1041"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 46.6,
+   "reasons": [
+    "manager-level title"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "bb5c573c3c2dcf76"
+  }
+ ],
+ "backlog": [
+  {
+   "source": "IIMJobs",
+   "title": "Head - Modern Trade Operations - FMCG",
+   "company": "Executive Hiring",
+   "url": "https://www.iimjobs.com/j/head-modern-trade-operations-fmcg-10-12-yrs-1755472",
+   "location": "Mumbai",
+   "remote": false,
+   "posted_at": "2026-12-30T06:27:23.061000+00:00",
+   "description": "Experience: 10-12 Yrs\n- Executive Hiring is looking for a Head - Modern Trade Ops for an FMCG, based at Mumbai.\n\n- Post Grad im Mktg with 10-12 years exp. of which at least 3-4 years in MT KAM role with solid understanding of the Ops. in an FMCG.\n\n- The Modern Trade Operations Head will be a pivotal leader responsible for driving flawless execution of retail strategies and key business drivers across all modern trade outlets in India.\n\n- This role demands a hands-on approach to translating strategic objectives into tangible in-store actions, ensuring optimal brand visibility, product availability, merchandising standards, and promotional execution. The successful candidate will be instrumental in enhancing the shopper experience, maximizing sales potential, and leadership in the Indian modern retail landscape through operational excellence.\n\nKey Responsibilities:\n\nStrategic Execution & Planning:\n\n- Translate national modern trade strategies and commercial plans into detailed, actionable in-store execution plans for various retail formats (e.g., hypermarkets, supermarkets, beauty chains).\n\n- Develop and implement operational guidelines and standard operating procedures (SOPs) for in-store activities, including merchandising, planogram compliance, promotional setups, and inventory management.\n\n- Collaborate with the sales, marketing, and supply chain teams to ensure seamless execution of product launches, promotions, and seasonal campaigns.\n\nIn-Store Excellence & Compliance:\n\n- Oversee and ensure rigorous adherence to merchandising, planograms, and visual merchandising standards across all modern trade stores.\n\n- Monitor and optimize product availability, freshness, and display quality, identifying and addressing any gaps promptly.\n\n- Ensure perfect execution of all promotional activities, including display setups, pricing, and point-of-sale (POS) material deployment, ensuring maximum impact and ROI.\n\n- Regularly conduct store visits and audits to assess execution quality, identify areas for improvement, and provide constructive feedback to field teams.\n\nTeam Leadership & Capability Building:\n\n- Lead, mentor, and develop a team of regional area sales managers, fostering a culture of high performance, accountability, and continuous improvement.\n\n- Design and implement training programs for field teams on best practices in retail execution, merchandising, and customer engagement.\n\n- Set clear performance targets for the operations team and conduct regular performance reviews.\n\nPerformance Monitoring & Analysis:\n\n- Establish robust metrics and reporting systems to track key operational performance indicators (KPIs) such as planogram compliance, promotional execution rates, stock availability, and merchandising quality.\n\n- Analyze performance data to identify trends, opportunities, and challenges, providing actionable insights to the Modern Trade Head and other stakeholders.\n\n- Prepare regular reports and presentations on operational performance, highlighting successes and recommending corrective actions.\n\nStakeholder Collaboration & Relationship Management:\n\n- Work closely with key modern trade account managers to align on execution priorities and resolve operational bottlenecks with retailers.\n\n- Liaise with supply chain teams to ensure timely and accurate product delivery to stores.\n\n- Collaborate with marketing teams to ensure effective deployment and utilization of POS materials and brand assets.\n\n- Build strong working relationships with retail partners' store operations teams to facilitate smooth execution.\n\nInnovation & Best Practices:\n\n- Stay abreast of industry trends, retail technology, and best practices in modern trade operations.\n\n- Proactively identify opportunities for process improvements, automation, and innovation to enhance efficiency and effectiveness of in-store execution.\n\nJob Benefits:\n\n- Opportunity to be a part of one of the most dynamic and fast evolving customer cluster\n\n- Opportunity to engage internal and external leadership\n\n- Opportunity to learn and gain knowledge of both online and offline levers which drive the business with the customer\n\n- Accountability and ownership of all KPIs related to the accounts managed leading to incremental learning\n\n- Chance to work with multiple stakeholders both within and outside the organization which will give the incumbent a full view of 'drivers' leading to business success\nSkills: Modern Trade, Store Operations, Channel Management, Retail Operations",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "domain": "executivehiring.in",
+    "recruiter": "None (Business Head)",
+    "applicants": 1026
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 54.2,
+   "reasons": [
+    "junior band (3+ yrs)"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "f74b4b886aacb2dd"
+  },
+  {
+   "source": "Startup Gallery",
+   "title": "VP Operations M/F",
+   "company": "Alice & Bob",
+   "url": "https://jobs.lever.co/alice-bob/c98085a6-0045-4bad-971d-e668d97513c3",
+   "location": "Paris",
+   "remote": false,
+   "posted_at": "2026-12-29T00:00:00+00:00",
+   "description": "Alice & Bob is developing the first universal, fault-tolerant quantum computer to solve the world\u2019s hardest problems. \n The quantum computer we envision building is based on a new kind of superconducting qubit: the Schr\u00f6dinger cat qubit \ud83d\udc08\u200d\u2b1b . In comparison to other superconducting platforms, cat qubits have the astonishing ability to implement quantum error correction autonomously! \n We're a diverse team of 250+ brilliant minds from over 35 countries united by a single goal: to revolutionise computing with a practical fault-tolerant quantum machine. Are you ready to take on unprecedented challenges and contribute to revolutionising technology? Join us, and let's shape the future of quantum computing together! \n About the Role\n Alice & Bob is entering its scale-up phase, and we are looking for the engine of that scale: a VP Operations who will take full ownership of our support functions, build ahead of the curve and make the whole company run faster. Reporting directly to the head of the company and sitting on the executive committee, you will lead Finance, People, Procurement, Legal, Compliance & IP, IT and Security, the internal platform that carries our technical and business teams.\n This is a permanent position, mainly on site at our Paris-area locations, with a flexible remote policy.\n Responsibilities:\n Drive the company's scale \n Anticipate hiring, workplace, IT, procurement and finance needs ahead of headcount growth, so that support functions never slow teams down\n Launch and land the initiatives the next stage of growth requires, with full autonomy within your scope\n Get the support functions ready for the company's next steps, including the integration of any new entity\n Contribute to company strategy, budget and arbitration between departments as a member of the executive committee\n Transform how the company runs \n Treat every employee as a client: set service standards, measure them with data, and own the cost and quality of your department's services\n Give leadership teams a clear financial view with the Head of Finance, and give managers streamlined HR processes from hiring to review cycles\n Simplify and automate support processes and tools, with AI agents doing a significant share of the run\n Deliver visible improvements within the first weeks, then transform execution speed, accountability and service quality in depth\n Lead and build your department \n Lead your department and its leadership team, co-steering it with the heads of Finance and People, and directly manage IT, Procurement, Legal, Compliance & IP, and Security\n Decide on organisation, priorities, processes and resources based on business impact, risk and cost\n Design the target organisation for the next stage of growth, with clear roles and right-sized teams\n Staff key roles early and give each lead a clear mandate and autonomy\n Be the single point of accountability for your department's results and service quality\n Requirements: \n Minimum 10 years of professional experience, including senior operations leadership in fast-growing companies (e.g. COO, operations director, deputy CEO, founder running operations)\n An entrepreneurial track record: you have founded a company, launched a business or built something significant from scratch\n Experience scaling a company from the inside (ideally from about 100 to 1,000 employees), including a major reorganisation\n Proven leadership of several support functions and of senior function heads\n Solid grasp of finance, HR, legal, IT, security, procurement and workplace topics, with strong budget steering skills\n A data-driven, hands-on approach to service quality, process automation and AI\n High energy, autonomy and ownership, with pragmatic judgement and clear, humble communication\n Master's degree or equivalent\n Proficient in English and excellent command of French\n Nice to have:\u00a0 Fundraising due diligence, post-merger integration, regulated or defence environments, multi-country operations (incl. the US) or R&D-intensive settings\n Benefits: \n - Our success is your success: own it with our BSPCE\u00a0 plan \n - Direct IP Compensation: \u00a0Earn substantial bonuses for driving the core patents that define our quantum architecture. \n - Flexible\u00a0 remote\u00a0 policy, up to 40 % a month \n - A P arental plan \u00a0including additional benefits such as cr\u00e8che support or additional days-off to take care of under 12 years old children \n - Subsidized membership with \u00a0 Urban Sports Club \n - Mental health \u00a0support with\u00a0 moka.care \n - 25-day vacation policy (as per French law) + RTT \n - Half of transportation cost coverage (as per French law), or yearly allowance for the die-hard bicycle users \n - Competitive health coverage, with Alan. \n - Meal vouchers with Swile, as well as access to a fully equipped and regularly stocked kitchen \n - French language courses covered by the company for those interested \n Research \u00a0shows that women might feel hesitant to apply for this job if they don't match 100% of the job requirements listed. This list is a guide, and we'd love to receive your application even if you think you're only a partial match. We are looking to build teams that innovate, not just tick boxes on a job spec. \n You will join of one of the most innovative startups in France at an early stage, to be part of a passionate and friendly team on its mission to build the first universal quantum computer! \n We love to share and learn from one another, so you will be certain to innovate, develop new ideas, and have the space to grow.",
+   "salary": "",
+   "apply_url": "https://jobs.lever.co/alice-bob/c98085a6-0045-4bad-971d-e668d97513c3/apply",
+   "company_meta": {
+    "funding": "$104M",
+    "industry": "DevTools",
+    "founded": "2020",
+    "website": "https://alice-bob.com/",
+    "tagline": "Building the first quantum computer.",
+    "gallery_url": "https://startups.gallery/companies/alice-bob",
+    "department": "Strategy",
+    "employment_type": "CDI",
+    "workplace": "hybrid",
+    "ats": "lever"
+   },
+   "sources": [
+    "Startup Gallery"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 36.6,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (Paris), JD silent on visa"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "193185730a4db2d2"
+  },
+  {
+   "source": "Welcome to the Jungle",
+   "title": "Head of Growth Marketing",
+   "company": "Otter.ai",
+   "url": "https://www.welcometothejungle.com/en/companies/otter-ai/jobs/head-of-growth-marketing_san-francisco_3w4esk4t",
+   "location": "San Francisco, US",
+   "remote": null,
+   "posted_at": "2026-12-31T00:17:27+00:00",
+   "description": "Otter is hiring a Head of Growth Marketing to lead B2C growth across acquisition, activation, and monetization, managing paid media and lifecycle teams while owning performance targets. You\u2019ll drive paid and organic growth, website optimization, retention, and rigorous experimentation in partnership with product, engineering, and data teams. Candidates should bring roughly 8\u201312 years in growth marketing, including 3+ years managing teams; the role is hybrid in Mountain View or San Francisco, with competitive compensation and equity.\n\nGrowth Strategy & Team Leadership\n Own the B2C growth motion end to end including acquisition, activation, and monetization, as one accountable system rather than a set of disconnected channels\n Lead our paid media and lifecycle marketing teams directly; hire, coach, and scale the team as the motion matures\n Set and own the targets that matter: signups, activation rate, signup-to-first-time-payer (FTP) conversion, CAC and payback by channel, and retention/expansion signal within the B2C base\n Report growth performance and roadmap clearly to marketing and company leadership, translating dashboards into decisions, not just observations\n Paid Media & Acquisition\n Own paid social, paid search, and display, including budget allocation, bidding strategy, and creative testing across channels\n Drive CAC and ROAS to target by channel and audience, and know when to push spend, pull back, or shift it entirely\n Partner with data/analytics to close measurement gaps that quietly cap performance, for example, ensuring conversion events (like trial-to-paid) fire completely and reach ad platforms as a clean signal, not a partial one\n Build self-serve acquisition campaigns that scale independently of sales-assisted motion, while staying coordinated with brand and demand gen\n Lifecycle & Retention Marketing\n Own lifecycle strategy across email, in-product messaging, and push, from onboarding through activation, monetization, and win-back\n Build the automated journeys that move users from signup to first-time payer faster, and from first-time payer to retained, expanding customer\n Partner with data science on the customer journey view (page view \u2192 signup \u2192 activation \u2192 FTP \u2192 ARR) so lifecycle programs are targeted at the cohorts and drop-off points that matter most\n Website, CRO, SEO & AEO\n Own the website as a growth product: information architecture, landing page strategy, and a disciplined CRO testing roadmap, not one-off promo tests run without a plan\n Own SEO end to end: diagnose and reverse organic traffic and ranking softness with root-cause rigor (content, technical, and link factors), rather than treating \u201cSEO is a problem\u201d as an answer in itself\n Build our answer engine optimization (AEO) approach from the ground up as a forward-looking extension of organic growth\n Partner with brand, content, and web engineering to ship a site that\u2019s fast, well-instrumented, and continuously improving\n Growth Product & Engineering Partnership\n Partner with Growth Product Management and Engineering to build a shared experimentation roadmap spanning acquisition, activation, and monetization\n Raise experiment velocity and rigor across the funnel: sharper hypotheses, faster build-and-ship cycles, and clean read-outs grounded in statistical significance\n Help close tracking and instrumentation gaps that limit experimentation and attribution (for example, incomplete event coverage or platform SDK migrations), working with engineering to prioritize fixes that unblock growth work\n Champion a test-and-learn culture: clear prioritization frameworks, a visible experiment backlog, and consistent distribution of what was learned, win or lose\n Cross-Functional Leadership\n Partner with Brand & Storytelling, Product Marketing, and Sales/RevOps to keep growth work aligned with how Otter is positioning itself as it moves upmarket and into new product surfaces\n Represent the B2C growth motion in company planning, bringing a clear point of view on where investment should go next\n Benefits\n Compensation: With highly competitive salaries and equity option packages, everyone\u2019s an owner here.\n Hybrid Working: You can mix and match working from our Mountain View or San Francisco office, plus a couple days from home.\n Social Gatherings: Quarterly gatherings in the Bay Area for some team real fun and authentic connection.\n Health and Wellness: Comprehensive medical, dental, vision, life insurance, disability, and wellness benefits that start the first day you do.\n PTO: Start with a minimum of 15 days of paid time off, plus up to 18 weeks for maternity leave and 8 weeks for paternity leave.\n 401(k): Plans to help meet your retirement goals because we care about your future.\n\nHas scaled B2C or PLG-motion growth marketing at a SaaS or consumer-subscription company, ideally one moving from a single hero product toward a broader platform, the way Otter is\n Has directly led paid media and lifecycle/CRM teams, with a track record of measurably improving CAC, payback, and activation-to-monetization conversion\n Treats the website as a growth channel they own, not a marketing asset they request changes to, with real CRO and SEO chops, and a point of view on where AEO is headed\n Partners fluently with growth PMs, data science, and engineers to build and run a high-velocity, statistically rigorous experimentation program, not just individual A/B tests\n Is comfortable in the data: SQL literacy, dashboard fluency, and enough experiment-design rigor to tell a real result from noise\n Has experience diagnosing funnel problems end to end, from broken tracking and soft organic traffic at the top, down to trial-to-paid conversion at the bottom, rather than optimizing channels in isolation\n Brings roughly 8\u201312 years in growth or performance marketing, including 3+ years managing teams\n Operates with a bias to ship and a comfort with ambiguity: a working growth roadmap this month beats a perfect one next quarter\n Is energized by category change, you want to help take Otter from best-known meeting transcription tool to the system people rely on to turn every conversation into action",
+   "salary": "USD 275000-320000 yearly",
+   "apply_url": "https://otter.ai/careers?gh_jid=8225344003",
+   "company_meta": {
+    "industry": "Software, Artificial Intelligence / Machine Learning, Media",
+    "size": 273,
+    "contract_type": "full_time",
+    "experience": 5,
+    "language": "en",
+    "remote_policy": "unknown",
+    "hq_country": "US",
+    "company_website": "https://otter.ai"
+   },
+   "sources": [
+    "Welcome to the Jungle"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 34.8,
+   "reasons": [
+    "junior band (3+ yrs)",
+    "abroad, visa unknown",
+    "abroad (San Francisco, US), JD silent on visa"
+   ],
+   "family": "Growth",
+   "extra_links": {},
+   "key": "b9ee727ed0f319db"
+  }
+ ],
+ "rejects": {
+  "wrong_role": [
+   "Branch:Branch Head @ Axis Bank",
+   "Branch:Branch Operations Head @ Axis Bank",
+   "GCG - State Head @ Axis Bank",
+   "CBG:Centre Head @ Axis Bank",
+   "Bharat Banking : State Head - FI @ Axis Bank",
+   "WBO:Head - Digital Transformation & Strategic Initiative @ Axis Bank",
+   "Treasury & Markets: FMSG - Corporate and FI Regional Head @ Axis Bank",
+   "Deputy Head of WHO Country Office @ World Health Organization",
+   "Practice Head-DPO @ HCL Technologies Limited",
+   "Head of Collections @ FairMoney",
+   "Head - HR & Admin @ Adani Group",
+   "Zonal Head @ PhonePe",
+   "Section Head - Plant Admin (6048) @ Jindal Steel & Power",
+   "Senior Associate, City Head, Corporate Employee Program, Consumer Banking Group @ DBS",
+   "Head - Sales & marketing (ALFD) @ Ashok Leyland Limited",
+   "Team Head, CA & Income Processing @ Avaloq",
+   "AVC:Virtual RM-Priority @ Axis Bank",
+   "RB-LS:Business Development Manager - Corporate Salary Relationship @ Axis Bank",
+   "Bharat Banking:Sales Manager - Bharat Enterprises @ Axis Bank",
+   "RB-LS:Service RM - Corporate Salary @ Axis Bank",
+   "RB - Cards:CC Sales Manager @ Axis Bank",
+   "RB-LS:Business Development Manager-SA @ Axis Bank",
+   "RB-LS:Key Account Manager-OneAxis @ Axis Bank",
+   "RB-LS:Sales Manager-CASA @ Axis Bank",
+   "RB-LS: Assistant Manager Sales - Corporate Salary Relationship @ Axis Bank",
+   "Require a Relationship Manager in Mumbai @ SquadStack",
+   "Channel Sales Manager - HOM (57772) @ TATA AIG",
+   "Channel Sales Manager - HOM (57551) @ Tata AIG General Insurance",
+   "Marketing Manager-Enterprise @ Sophos",
+   "Director - Engineering, AI Security @ The Hartford",
+   "TECHNICAL SPECIALIST - Front End Developer @ HSBC",
+   "TECHNICAL LEAD - Front End Developer @ HSBC",
+   "HEAD OF DIGITAL SOLUTIONS @ HSBC",
+   "Unit Sales Manager - Branch Banking (180834) @ ICICI Lombard",
+   "Marketing Lead @ HAMMOQ",
+   "Assistant General Manager - Retail Design @ Phoenix",
+   "Assistant General Manager - Retail Design @ Phoenix",
+   "Assistant General Manager - Sales @ K Raheja Corp Pvt Ltd",
+   "General Manager - Internal Audit @ Sun Pharmaceutical Industries Ltd",
+   "AGM - Projects @ Kalpataru",
+   "DGM - Projects and Facilities @ Mahindra & Mahindra",
+   "Head , Engine & Generator Refurbishment @ Mahindra & Mahindra",
+   "Technician @ Narayana Hrudayalaya Limited",
+   "AI IMAGERY & PRODUCTION SYSTEMS LEAD @ Glassworks London",
+   "Senior AI Data Engineer @ BNP Paribas India Solutions",
+   "General Manager-Engineering @ Sembcorp Industries",
+   "API Europe - Manager @ Hetero",
+   "Team Member - Civil Maintenance @ Ashok Leyland Limited",
+   "ASM Enterprise Sales @ Tata Play Fiber",
+   "Lead Assistant Manager @ EXL Service",
+   "Vice President @ The Citco Group Limited",
+   "IN_RBIN_Senior Manager/ Deputy General Manager_ BidP1/MOE21 @ Bosch Group",
+   "Executive Assistant to the General Manager @ Hyatt Regency Ahmedabad",
+   "Manager - Group Accounting & reporting @ Marcura",
+   "Head of Collections - Strategy, Analytics & Innovation @ FairMoney",
+   "HEAD - HR OPERATIONS @ NIIT",
+   "Delivery Lead Manager @ Accenture",
+   "Director - Operations, Travel, Facilities & Real Estate (IND & APAC) @ JFrog",
+   "Dy.Manager-Sales @ Commercial Vehicle Group",
+   "Senior Manager - Sales @ Digitide",
+   "Sr. Finance Systems Manager (Exp in Oracle Cloud Financial Suite implementation mandate) @ Visa",
+   "Lead Software Engineer- LLM, Gen AI, ML @ Gartner",
+   "Service Delivery Manager @ HCL Technologies Limited",
+   "AI Native Engineer @ Standard Chartered",
+   "Head of Property Operations @ Collective Residential",
+   "LVC Warfare Commander Facilitator @ SAIC",
+   "**Executive Director / Head of School  Life Prep Christian Academy** @ Life Prep Christian Academy",
+   "Head of People @ Fortus Federal Technologies, Inc.",
+   "Head of Event Partnerships @ Qwoted",
+   "Head of Investment Management @ Arden Trust Company",
+   "Head of SEO @ Hook & Ladder",
+   "Head of Benefits @ Uline",
+   "Retail Back End Department Head @ PGA TOUR Superstore",
+   "Vice President, Head of Capital Markets @ Nasdaq",
+   "Head of US Natural Gas Trading @ EQT Corporation",
+   "Dash Head Equipment Manager @ Houston Dash",
+   "Staff Accountant II- Residences at Vail Cascade @ Grand Hyatt Vail",
+   "Sales Manager @ Dream South Beach",
+   "Food and Beverage Manager @ Hyatt Centric",
+   "Event Planning Manager @ Hyatt Regency Atlanta",
+   "Accounts Payable Coordinator @ Associa",
+   "Porter @ Associa",
+   "Wingstop Restaurant Supervisor II - West Valley Locations! @ Wingstop",
+   "Wingstop Restaurant Supervisor II - East Valley Locations! @ Wingstop",
+   "Wingstop Restaurant Supervisor II - Tucson Locations! @ Wingstop",
+   "Restaurant General Manager @ Desert De Oro Foods Inc - Pizza Hut",
+   "Assistant General Sales Manager @ Bandon Fitness",
+   "General Sales Manager @ Anytime Fitness",
+   "Assistant General Manager @ Andre-Boudin Bakeries",
+   "Cafe Assistant Manager @ Andre-Boudin Bakeries",
+   "Associate Technical Product Manager (AI Builder) @ North Haven Solutions",
+   "Case Manager @ Vynca",
+   "Sanitation Lead- 2nd Shift @ Claremont Foods",
+   "Assistant Manager @ Sonic Drive-In",
+   "Co Manager @ Sonic Drive-In",
+   "Restaurant General Manager @ Shake Shack",
+   "Assistant General Manager @ Shake Shack",
+   "Licensed Manager- Electrical - Sign On Bonus! @ Walmart",
+   "General Dentist @ Dentologie",
+   "Associate Dentist @ Dentologie",
+   "Multi-unit Restaurant Operations Manager @ SSP America",
+   "Bus Equipment Attendant Leadworker @ City of Fresno",
+   "Head Night Stocker @ Haggen",
+   "Overnight Assistant Crew Chief @ Albertsons Companies",
+   "Overnight Crew Chief @ Shaw's",
+   "Associate Marketing Director @ Balanced Body Inc",
+   "Assistant General Manager @ Unknown Restaurant Operator",
+   "Assistant General Manager @ Southwest Foodservice Excellence",
+   "General Dentist - Starting Annual Salary $275k+ (Marina/Seaside) @ CaliDental",
+   "General Dentist - Full-time ($275,000-$600,000) @ CaliDental",
+   "Associate Director of Development @ Outreach Development Corporation",
+   "Thrift Store Processing Supervisor @ BridgeWorks",
+   "Senior Management Analyst @ MissionFed95, LLC",
+   "Landscape Crew Leader @ The Davey Tree Expert Company",
+   "Legal Assistant (1st Party Property Damage) @ Kanner & Pintaluga",
+   "Director of Maintenance/Plant Operations @ Miramont Pointe",
+   "Accounting Manager @ Kiwa",
+   "PW ROADSIDE VEGITATION/TURF MANAGEM @ City of Tupelo",
+   "Associate General Counsel (United States) @ Karat",
+   "Controller / Accounting Manager @ United Home Experts, Inc",
+   "Manager-Environmental Services (Rankin County) @ Baptist",
+   "AI and Automation Cross-Business Lead, Google Store Fi, Google One Photos, gUP Platforms and Devices @ Google",
+   "Group Product Manager, Commerce, Shopping Core Quality Lead @ Google",
+   "Maintenance Supervisor @ Peachtree Group",
+   "Assistant General Manager @ Hampton Inn Baltimore",
+   "Digital Account Manager @ KWSM",
+   "General Manager - Meadowview Psychiatric Hospital @ Whitsons Culinary Group",
+   "Team/Crew Leader @ Sonic",
+   "Wastewater-Field Service Supervisor @ City of Denton",
+   "Assistant General Manager @ Sonic Drive-In",
+   "Assistant General Manager @ Portillo's",
+   "Assistant General Manager @ Buffalo Wild Wings",
+   "Crew Supervisor Building Maintenance Programs @ New Jersey Department of Health",
+   "Service Manager @ Hilltop Residential Management",
+   "Art Director @ MB2 Dental",
+   "Assistant General Manager | CASA NEOS @ Riviera Dining Group",
+   "Assistant General Manager | CLAUDIE @ Riviera Dining Group",
+   "Casualty Adjuster @ Ledgebrook",
+   "Office Coordinator @ Culligan Ultrapure",
+   "Lead Maintenance Person @ Fond du Lac Band",
+   "VP of Marketing @ Boom",
+   "Supervisor IS @ HPC-Industrial",
+   "Autoclave Foreman @ Clean Harbors",
+   "IS Foreman @ HPC-Industrial",
+   "Preconstruction Manager, Electrical @ Prime Data Centers",
+   "Operations Admin II - CA-1 @ Federal Express Corporation",
+   "Operations Admin II @ Federal Express Corporation",
+   "Sr Operations Admin @ Federal Express Corporation",
+   "Assistant General Manager @ Hilton Grand Vacations",
+   "Senior Proposal Manager @ Akerman LLP",
+   "Assistant General Manager @ Victra",
+   "General Manager - Store - Mr. Mikes @ Global Partners",
+   "DWM Watershed Plant Operator Supervisor (Intrenchment Creek) @ City of Atlanta",
+   "Lead Receiving Unloader @ Furniture Mart USA",
+   "Sanitation Manager @ Kerry Group",
+   "Marketing Manager, Brand & Growth @ Authentic",
+   "Assistant General Manager @ Yugo",
+   "Commissioning Manager @ Loenbro",
+   "Mechanical General Foreman @ Loenbro",
+   "Electrical General Foreman @ Loenbro",
+   "General Superintendent (Electrical) @ Loenbro",
+   "Sawmill Supervisor @ Collins Pine Company",
+   "Project Coordinator - AHN Cardiology - Allegheny General Hospital - Full Time @ Highmark Health",
+   "Assistant Nurse Manager - CTSICU, Allegheny General @ Allegheny Health Network",
+   "Fertilizer Plant Lead @ Central United Cooperative",
+   "Global Head, Foundational Solutions @ NTT DATA Americas Inc.",
+   "Maintenance Director @ Spring Senior Assisted Living",
+   "Clinical Lab Scientist, Lead @ Lifepoint Health",
+   "Maintenance Technician (59221) @ Cirrus Asset Management",
+   "Production Lead - Non-Ferrous Scrap Yard @ Metalico",
+   "Demand Generation Lead @ Agave",
+   "Assistant General Manager @ Marriott",
+   "Senior Sales Manager @ The Ritz-Carlton",
+   "Restaurant Assistant General Manager - Corner @ White Lodging",
+   "Supervisor, Operations I - ABF Freight @ ABF Freight",
+   "Project Manager \u2013 Power Generation @ HDR",
+   "Assistant General Manager | Luxury High-Rise Residential - Turtle Creek Area @ Worth Ross Management Company",
+   "Commercial Lines Account Manager @ Higginbotham",
+   "Commercial Lines Account Manager - Oil & Gas @ Higginbotham",
+   "Laboratory General Supervisor @ MainStreet Family Care",
+   "Maintenance Foreman @ Vulcan Materials Company",
+   "Assistant General Manager @ Atrium Hospitality",
+   "Summer Internship - IT Service Delivery @ Shore United Bank",
+   "Commercial Foreman @ MCL Construction",
+   "Senior Project Manager @ MCL Construction",
+   "Project Executive - Commercial Construction @ MCL Construction",
+   "Project Manager - Commercial Construction @ MCL Construction",
+   "Material Handler I USA (D Crew/PM Shift) @ First Solar",
+   "Restaurant General Manager | Good Evans Kearny, NE @ Good Evans",
+   "Facility Team Lead @ MAC.BID",
+   "Community Manager Assistant @ Sentry Management",
+   "Administrative Assistant @ Landers McLarty",
+   "Head Preschool Teacher @ NBCC",
+   "Partner - General Liability @ Cipriani & Werner",
+   "Grain Elevator Superintendent @ Farmers Cooperative",
+   "General Store Retail Associate @ Palmetto Dunes General Store",
+   "Material Handler Team Lead @ Gibson",
+   "Administrative Assistant @ FAC Services",
+   "CLNR SUP @ Carolina Services of the Triad",
+   "Full-Time Merchandise Processing Supervisor @ The Salvation Army Central Territory"
+  ],
+  "location_blocked": [
+   "General Manager, APAC @ AdAction [Asia (Remote)] -> JD blocks: portal flag: no visa sponsorship",
+   "Head of Claims Operations @ Ledgebrook [United States (Remote)] -> JD blocks: thorization. We are unable to offer sponsorship at this time.Ledgeb",
+   "Head of Customer Operations, Atlanta @ Harper [Atlanta, Georgia, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Head of Enterprise IP & Business Services @ University of California, San Francisco [San Francisco, California, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Head of Client Operations, North America @ EML Payments Limited [Overland Park, Kansas, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Head of GTM Operations @ Steer [United States (Remote)] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Smoothie King [Omaha, Nebraska, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Associa [Washington, District of Columbia, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Wingstop General Manager - East Valley Locations! @ Wingstop [Mesa or Queen Creek or Gilbert] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager - 6032 @ El Pollo Loco [El Monte, California, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ 24 Hour Fitness USA, LLC [Long Beach, California, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager - Floater @ 24 Hour Fitness USA, LLC [Mansfield, Texas, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager - Temporary @ 24 Hour Fitness USA, LLC [Corona, California, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager(08185) - 3560 W Temple Ave @ Domino's [Pomona, California, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager (Kailua-Kona) - 18028 @ Domino's [Kailua-Kona, Hawaii, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager in Training(08029) @ Domino's [Castroville, Texas, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager(05684) - 2547 Jefferson Davis HWY @ Domino's [Warrenville, South Carolina, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Wingstop - FWS [Yelm, Washington, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Sonic Drive-In [Abilene, Texas, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager - BWI @ Southwest Airlines [Baltimore, Maryland, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Wingstop [McAllen, Texas, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ KRG [Pensacola, Florida, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Papa Johns [Randallstown, Maryland, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Airline General Manager @ Trego Dugan Aviation [Grand Junction, Colorado, United States] -> JD blocks: tional coordination.Must be legally authorized to work in the United States u",
+   "General Manager Job Template - Presale @ Ultimate Longevity Center [Goodyear, Arizona, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager - Denver West, CO @ Riser Fitness [Lakewood, Colorado, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager - Aliso Viejo, CA @ Riser Fitness [Aliso Viejo, California, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager - Wheat Ridge, CO @ Riser Fitness [Wheat Ridge, Colorado, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager - Sloan's Lake, CO @ Riser Fitness [Edgewater, Colorado, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager, Android Services and Growth @ Google [Mountain View, California, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Donatos Pizza [Cincinnati, Ohio, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Sonic [Columbus, Texas, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Sonic [Little Rock, Arkansas, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager/ Operating Partner @ Sonic [Carrollton, Texas, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Tropical Smoothie Cafe [West Palm Beach, Florida, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Buffalo Wild Wings [Secaucus, New Jersey, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Culligan Ultrapure [Columbia, Missouri, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Automotive General Manager - Audi/Volkswagen @ Ciocca Management Company Inc [State College, Pennsylvania, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Automotive General Manager - Mercedes-Benz @ Ciocca Management Company Inc [State College, Pennsylvania, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager - Let's Play Soccer, Ogden @ Let's Play Soccer [Ogden, Utah, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager - Let's Play Soccer, Grand Blanc @ Let's Play Soccer [Grand Blanc, Michigan, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager - Let's Play Soccer, Centennial @ Let's Play Soccer [Centennial, Colorado, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Victra [Gretna, Nebraska, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Senior General Manager @ Victra [San Angelo, Texas, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Swig [Tooele, Utah, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Recycling Operations General Manager @ Radius Recycling [Birmingham, Alabama, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager-Washington DC @ Barcelona Wine Bar [Washington, District of Columbia, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager 4 - Environmental Services / Custodial @ Sodexo [Pleasanton, California, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager 3 - Food @ Sodexo [Fort Lauderdale, Florida, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ CAVA - Ford Parkway [Saint Paul, Minnesota, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Grimaldi's Coal Brick Oven [Peoria, Arizona, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Vina Hospitality LLC [Streetsboro, Ohio, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Nuvia Dental Implant Center [Lemont, Illinois, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager III - Distribution @ DHL Supply Chain [Indianapolis, Indiana, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Licensed Optician - General Manager @ National Vision [Largo, Florida, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Superior Auto [Sandusky, Ohio, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ HOME2 SUITES - BALTIMORE/ABERDEEN [Aberdeen, Maryland, United States] -> JD blocks: k.Must meet company security clearance requirements.Requir",
+   "General Manager @ Culver's [Holland, Michigan, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager | Plum Market DTW Airport @ Paradies Lagard\u00e8re [Romulus, Michigan, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Moe's Southwest Grill - 141 [Suwanee, Georgia, United States] -> JD blocks: d driver\u2019s license. Must be eligible to work in The United States.",
+   "General Manager @ SupplyHouse.com [Farmers Branch, Texas, United States] -> JD blocks: is. SupplyHouse.com will not sponsor applicants for work",
+   "Vice President, Product Manager \u2013 Business Banking-Client and Frontline Experience @ JPMorgan Chase [Columbus, Ohio, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager - Regal Starlight 14, Anderson, SC @ Regal [Anderson, South Carolina, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Regal Pinnacle - General Manager @ Regal [Knoxville, Tennessee, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Planet Fitness [Succasunna, New Jersey, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Marco's Pizza [Euclid, Ohio, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Nissan of Cumming [Cumming, Georgia, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Ast. General Manager @ Prime Corporate Apartments [Cohoes, New York, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Vina Hospitality LLC [Streetsboro, Ohio, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager (co-located w/Residences), The Ritz-Carlton, Washington D.C. @ The Ritz-Carlton [Washington, District of Columbia, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Pizza Hut [Hoover, Alabama, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Retail General Manager, Irvine Spectrum @ Vuori, Inc [Irvine, California, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager-5+ years experience railroad industry w/ supervisor exp. required! @ Genesee & Wyoming [Dallas, Texas, United States] -> JD blocks: history Relocation:Must live within 50 miles of assigne",
+   "HD-Assist General Manager @ Hardee's [White House, Tennessee, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Stress-Free Auto Care [Orangevale, California, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "K9 Resorts General Manager @ K9 Resorts [Scottsdale, Arizona, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ EquipmentShare [Memphis, Tennessee, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Delta Lodging Group [Greenwood, Mississippi, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Playa Bowls [Nashville, Tennessee, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Knight's Companies Inc. [Summerville, South Carolina, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager - Boston @ Tatte [Boston or Charlestown or Brookline or Cambridge] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ High 5 Hospitality LLC [Easton, Maryland, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Crunch Fitness [Hixson, Tennessee, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Chipotle Mexican Grill [Sedalia, Missouri, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ JEM Wellness Brand, LLC [Redding, California, United States] -> JD blocks: JEM Wellness Brands does not offer visa sponsorship or support visa tra",
+   "General Manager II @ HMSHost [Saint Louis, Missouri, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager I @ Murlarkey Distillery [Dulles, Virginia, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Taco Bell [Syracuse, Indiana, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Pizza Hut [Wadesboro, North Carolina, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "U-Haul Moving Center General Manager @ U-Haul [Garner, North Carolina, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Head of Business Development, Japan (R3905) @ Shield AI [Tokyo, Japan / Tokyo, Tokyo, Japan] -> JD blocks: g relevant national security clearance. Master\u2019s degree"
+  ],
+  "comp_below_floor": [
+   "Head Business Development @ Larosa Enterprises Llp [\u20b94-7.5 LPA]",
+   "Category Head - Research & Development For Blended Seasonings @ Vesat Management [\u20b915-20 LPA]"
+  ],
+  "too_junior": [
+   "Operations Manager @ Tata Consultancy Services (3+ yrs)",
+   "Growth Lead - Retention & LTV @ HR LOBBY (4+ yrs)",
+   "Business Operations Manager @ Array Labs (3+ yrs)",
+   "Solutions Operations Manager, North America @ Mistral (3+ yrs)",
+   "Senior Research Operations Manager - 15 Month Contract @ 1Password (4+ yrs)"
+  ]
+ }
+}
