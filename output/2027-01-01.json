@@ -1,0 +1,831 @@
+{
+ "runlog": {
+  "date": "2027-01-01",
+  "ran_at": "2027-01-01T07:25:14.397435+00:00",
+  "stats": {
+   "fetched": 200,
+   "wrong_role": 139,
+   "too_junior": 6,
+   "location_blocked": 4,
+   "cross_portal_dupes": 7,
+   "already_sent": 26,
+   "ai_reviewed": 0,
+   "today": 1,
+   "backlog": 17
+  },
+  "sources": [
+   {
+    "source": "hiring_cafe",
+    "fetched": 0,
+    "error": "ApifyError: memo23/apify-hiring-cafe-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor r",
+    "secs": 0
+   },
+   {
+    "source": "naukri",
+    "fetched": 0,
+    "error": "ApifyError: valig/naukri-jobs-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor runs. Pl",
+    "secs": 0
+   },
+   {
+    "source": "iimjobs",
+    "fetched": 0,
+    "error": "ApifyError: data_daemon/iimjobs-jobs-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor r",
+    "secs": 0
+   },
+   {
+    "source": "instahyre",
+    "fetched": 0,
+    "error": "ApifyError: getascraper/instahyre-jobs-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor",
+    "secs": 0
+   },
+   {
+    "source": "wellfound",
+    "fetched": 0,
+    "error": "",
+    "secs": 41
+   },
+   {
+    "source": "builtin",
+    "fetched": 96,
+    "error": "",
+    "secs": 355
+   },
+   {
+    "source": "wttj",
+    "fetched": 5,
+    "error": "",
+    "secs": 23
+   },
+   {
+    "source": "yc",
+    "fetched": 3,
+    "error": "",
+    "secs": 22
+   },
+   {
+    "source": "a16z",
+    "fetched": 62,
+    "error": "",
+    "secs": 41
+   },
+   {
+    "source": "remotive",
+    "fetched": 0,
+    "error": "",
+    "secs": 0
+   },
+   {
+    "source": "startup_jobs",
+    "fetched": 0,
+    "error": "RuntimeError: startup_jobs: all actor runs failed: shahidirfan/Startup-Jobs-Scraper: run edIZUwtBBE6TfT9yA ended FAILED | shahidirfan/Startup-Jobs-Scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-ru",
+    "secs": 11
+   },
+   {
+    "source": "ventureloop",
+    "fetched": 0,
+    "error": "RuntimeError: ventureloop: every request failed",
+    "secs": 16
+   },
+   {
+    "source": "startups_gallery",
+    "fetched": 33,
+    "error": "",
+    "secs": 19
+   },
+   {
+    "source": "thehub",
+    "fetched": 1,
+    "error": "",
+    "secs": 40
+   }
+  ],
+  "apify_usd": 0.106,
+  "apify_by_actor": {
+   "shahidirfan/Startup-Jobs-Scraper": 0.0002,
+   "clearpath/welcome-to-the-jungle-jobs-api": 0.0001,
+   "memo23/wellfound-jobs-scraper": 0.01,
+   "solidcode/builtin-scraper": 0.0961
+  },
+  "ai_tokens": {
+   "in": 0,
+   "out": 0,
+   "calls": 0
+  }
+ },
+ "today": [
+  {
+   "source": "Built In",
+   "title": "Head of AML Operations (Relocation to Luxembourg)",
+   "company": "Satispay",
+   "url": "https://builtin.com/job/head-aml-operations-relocation-luxembourg/14057620",
+   "location": "Barcelona, Catalu\u00f1a, ESP",
+   "remote": false,
+   "posted_at": "2026-12-31T00:00:00+00:00",
+   "description": "Please note that this job requires mandatory relocation to Luxembourg. About us Traditional banking has never really given people control over their financial life. Satispay exists to change that: to empower people through finance . That means making financial services easy and accessible for millions of users. We started with payments, then benefits, investing, cards... and we\u2019re not done. Not even close. Same logic every time: find a real problem, solve it properly, then look for the next one. The destination? To build the most loved financial platform in the world. Getting there takes leaders who own outcomes across teams, not just tasks, and set the tone for refusing the \u201csomeone else will fix this\u201d culture. If that's how you lead, you'll fit right in. What you'll be doing As our Head of AML Operations, you\u2019ll be the person who leads, grows, and manages our 1st line AML/CTF operations team, translating compliance policies into smooth, actionable risk management processes across the entire customer lifecycle. Here's what your day-to-day will look like: Customer Risk Management - Owning and maintaining the Customer Risk Assessment Frameworks, ensuring risk scoring and categorization accurately reflect financial crime realities. Lifecycle & Periodical Reviews - Leading periodical and event-driven reviews across the customer portfolio to dynamically reassess customer risk categorizations. Oversight Over Due Diligence Activities - Overseeing onboarding and ongoing monitoring activities executed by KYC and KYB teams, aligning internal controls with regulatory expectations. Product Requirements & UX Optimization - Partnering closely with Product teams to define actionable onboarding requirements that balance regulatory compliance with a frictionless user experience. Surveillance & Detection Management - Overseeing end-to-end transaction monitoring for all AML/CTF typologies, including timely assessments, escalations, and scenario calibrations. Team Leadership & Stakeholder Management - Mentoring and scaling a team of AML/CTF analysts, driving operational excellence, and regularly reporting risk metrics to senior management. Compliance Translation - Acting as the primary liaison to the 2nd Line Compliance team, proactively translating regulatory updates into scalable operational workflows. Reporting to the FIU - Serving as the final 1st line approver for Suspicious Activity Reports (SARs) and Suspicious Transaction Reports (STRs). Audit & Regulatory Liaison - Preparing operational documentation and data for internal audits, external regulatory reviews, and inquiries from competent authorities. You will lead and mentor high-performing teams, collaborate closely with peers with structured communication and transparency, demonstrating a commitment to integrity and ownership. Who we're looking for We need a problem-solver who loves teamwork and gets things done. If you're curious and ready for real ownership, you'll fit in! Does this sound like you? Experience - 6+ years in AML/CTF operations within Fintech, digital banking, or payment processing environments, with 2+ years of experience leading and managing dedicated teams. Regulatory Knowledge - Profound understanding of EU AML Directives and FATF recommendations, with strong knowledge of Luxembourg regulatory requirements (knowledge of Italian regulations is a plus). Certifications - Professional certification such as CAMS, ICA, or equivalent is highly expected. Operational Framework Mastery - Proven track record managing transaction monitoring systems, reviewing/approving SARs/STRs, and designing practical customer risk-rating frameworks. Stakeholder & Communication Skills - Exceptional ability to negotiate, collaborate across functions, and liaise seamlessly with 2nd line compliance teams. Data-Driven Leadership - Strong analytical mindset capable of leveraging KPIs and data tools (such as HEX, SQL, or Splunk) to optimize operational queues and assess resource needs. Change Management Mindset - Agility to lead teams through hyper-growth, shifting regulations, and tech upgrades while maintaining high morale and performance. We recognise that exceptional leadership comes in many forms. If you believe you have the vision, experience, and drive to help us shape the future of money, we encourage you to apply. We value the unique perspectives and strengths that exceptional leaders bring, even if their experience doesn't align with every listed requirement. Why this is your place This is a unique opportunity to leverage your experience and leadership to make a profound impact on a company poised for significant future growth. We operate on a principle of reciprocity: significant strategic impact are met with meaningful rewards and opportunities. Own outcomes that reach millions . Lead functions where the results show up directly in the experience of 7M+ people and the businesses they pay every day. Operate in high-growth. You'll make high-stakes calls without waiting for perfect information, in an environment that changes fast as we launch and scale new products. Significant equity participation. Directly share in Satispay's success through a competitive Stock Option Plan designed to reward leadership and contribution to company growth and raise the bar for collective success. Lead exceptional teams. Build, mentor, and collaborate with high-performing teams in a culture of ownership, collective success, and continuous improvement fueled by feedback. You will learn from the best and lead alongside founders who are hands-on. CareAbout: how we support your impact We move fast, and evolution never stops. It\u2019s a fun ride, but it can be challenging. To make sure our people truly thrive, we\u2019re committed to making their lives easier, both in the office and out in the world. That\u2019s why we created CareAbout: \u2764\ufe0f Health: private insurance for you and your family, psychological support with Serenis, mental health workshops. \ud83d\udcb0 Financial resources: Stock Option Plan, meal vouchers, relocation support if you\u2019re moving countries. \u2699\ufe0f Growth and development: professional development programs, internal mobility, language courses with Preply. \ud83c\udf31 Flexibility: unlimited PTO, hybrid working policy*, flexible working hours. \ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67 Family: enhanced parental leave, additional leave for child sickness. * We embrace three days per week in-office (Tuesday and Thursday + 1 of your choice), with the option to request extra remote time. Equal opportunity employer At Satispay, we're proud to be an equal opportunity employer. We celebrate diversity and inclusion, welcoming individuals of all backgrounds. This opportunity is open to everyone, regardless - for instance - of race, colour, religion, sex, gender identity, sexual orientation, and national origin. Join us in a workplace where everyone belongs! Learn more about us Curious what it's actually like here? Our values and pillars shape how we work every day: explore them here . #LI-HYBRID #LI-VR1 By submitting this application, I acknowledge that I have read and understood the content of the Privacy Policy",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Fintech \u2022 Payments \u2022 Financial Services",
+    "seniority": "Expert/Leader",
+    "workplace": "Hybrid",
+    "company_url": "https://builtin.com/company/satispay"
+   },
+   "sources": [
+    "Built In"
+   ],
+   "loc_tag": "Visa/Relocation",
+   "score": 52.6,
+   "reasons": [
+    "junior band (2+ yrs)",
+    "lan, meal vouchers, relocation support if you\u2019re moving co"
+   ],
+   "family": "BizOps",
+   "extra_links": {
+    "Built In": "https://builtin.com/job/head-aml-operations/14057619"
+   },
+   "key": "43e0b239551f400c"
+  }
+ ],
+ "backlog": [
+  {
+   "source": "Built In",
+   "title": "Section Head, Client Business Solutions",
+   "company": "RHB Banking Group",
+   "url": "https://builtin.com/job/section-head-client-business-solutions/14054833",
+   "location": "Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur, MYS",
+   "remote": false,
+   "posted_at": "2026-12-31T00:00:00+00:00",
+   "description": "Job Description About the Role We are seeking a highly motivated Section Head, Client Business Solutions to join our team at RHB Asset Management. In this leadership role, you will be responsible for driving strategic support initiatives for the Family Office business, working closely with Sales & Marketing teams to achieve sales, revenue, and Assets Under Management (AUM) targets. You will lead a team in delivering bespoke investment solutions and ensuring seamless execution of end-to-end business activities for High Net Worth and Ultra High Net Worth clients. What you will be doing Lead a support team to enable Sales & Marketing in achieving sales, revenue, and AUM targets for the Family Office business Plan and implement effective support strategies for the nationwide Sales & Marketing team Lead and motivate a team to support Relationship Bankers in delivering bespoke investment services and solutions to High Net Worth clients Attract, hire, and develop talent to enhance sales coverage, product sophistication, and advisory capabilities Drive product support initiatives and identify new revenue streams through internal and external partnerships Collaborate with stakeholders (Operations, Finance, Investment Team, Regional Product Team) to establish robust end-to-end processes aligned with RHB standards, policies, and procedures Ensure smooth execution of all Family Office business activities through effective solutions and process management Uphold client experience excellence, ensuring strong wealth preservation and minimizing complaints, financial losses, or litigation risks Optimize manpower allocation to support Relationship Bankers nationwide Monitor and manage Sales force P&L to ensure sustainable revenue growth relative to cost Build and maintain strong relationships with Ultra High Net Worth clients by delivering high-touch, bespoke solutions Drive continuous business process improvements and bridge gaps across stakeholders within the Family Office ecosystem Ensure full compliance with regulatory requirements and guidelines issued by Bank Negara Malaysia (BNM), Securities Commission, and Bursa Malaysia What we're looking for Strong leadership experience in private banking, wealth management, investment banking, or related financial services Proven ability to lead and develop high-performing teams Strong understanding of Family Office structures, High Net Worth and Ultra High Net Worth client needs Excellent strategic thinking, planning, and organizational skills Strong analytical and problem-solving capabilities Deep knowledge of capital markets, investment products, and regulatory frameworks in Malaysia Strong stakeholder management and communication skills Driven, results-oriented, and passionate about delivering client excellence What we offer At RHB Banking Group, we are committed to fostering a collaborative and inclusive work environment that empowers our employees to reach their full potential. We offer competitive remuneration, comprehensive benefits, and ample opportunities for professional development and career growth. If you're ready to be a part of our transformative journey, we encourage you to apply now.",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Fintech \u2022 Financial Services",
+    "seniority": "Expert/Leader",
+    "workplace": "On-site",
+    "company_url": "https://builtin.com/company/rhb-banking-group"
+   },
+   "sources": [
+    "Built In"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 42.6,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (Kuala Lumpur, Wilayah Persekutuan Kuala ), JD silent on visa"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "ef648c2baa0f6e23"
+  },
+  {
+   "source": "Built In",
+   "title": "Chief of Staff",
+   "company": "Idera",
+   "url": "https://builtin.com/job/chief-staff/14066749",
+   "location": "Austin, TX, USA",
+   "remote": false,
+   "posted_at": "2027-01-01T00:00:00+00:00",
+   "description": "About Idera Idera, Inc. is a global B2B software company with over 30 brands. We sell tools to technical users, including data professionals, application developers, IT teams, DevOps engineers, and QE teams. We grow both organically and through acquisitions. The opportunity We are hiring a Chief of Staff to help run and grow one or more of our software brands. You will work directly with senior leadership and own initiatives from first analysis through to results. Your brand assignment will depend on business needs and your strengths, and it may change over time. We are looking for someone who can learn a new product, market, and team quickly. This is a high-visibility, high-responsibility role with a development path to becoming a Brand General Manager. What you will do Track and forecast the business. Monitor bookings, pipeline, and renewals. Give leadership a clear weekly view of progress, risks, and what you recommend. Drive growth. Lead initiatives such as cross-sell and upsell campaigns, new-customer programs, partnerships, and pricing or packaging changes. Improve retention. Work with Sales and Customer Success to spot at-risk renewals early and act on them. Turn data into decisions. Obtain the data, analyze it, and summarize what it means and what to do next. Lead across functions. Keep Sales, Marketing, Product, Customer Success, Support, Legal, and Finance aligned and moving, often without direct authority. Find and fix problems. Identify opportunities to improve how the brand operates, and own the execution. Prepare leadership communications. Build clear presentations and updates for executives, customers, and partners. What you bring Experience in a demanding analytical or operating role, such as investment banking, consulting, private equity, or operations at a software company Strong analytical skills: you ask the right questions of data and persist until you have a clear answer Excellent written and oral communication: you write clear emails, build organized and compelling PowerPoint slides, and can lead a team call Evidence that you can lead people and projects across functions and deliver results Helpful, but not required \u00b7 Familiarity with the software industry and how software companies operate Experience with Salesforce or similar CRM data Practical use of AI tools to speed up analysis and everyday work What it takes to succeed Learner\u2019s mindset: You adapt quickly and are not intimidated by getting thrown into the deep end. Focus on Results: You are a self-starter, and you are motivated by outstanding results. Idera rewards those who deliver. Resourcefulness and persistence: You find a way to get things across the finish line. Prioritization: You focus on what matters most when several things compete for your time. Hands-on leadership: You roll up your sleeves, and you bring others with you. An Equal Opportunity Employer - All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, or status as a protected veteran. By submitting your application, you acknowledge that Idera, Inc. will process and retain your resume and related personal information solely for recruitment and hiring purposes. Resumes of unsuccessful candidates will be securely deleted within twelve (12) months\u00a0of the hiring decision, unless a longer period is required by law or you provide explicit consent for continued retention (e.g., for consideration for future opportunities). In compliance with applicable privacy laws, including the EU General Data Protection Regulation (GDPR), you have the right to request access to, correction of, or deletion of your personal information at any time by contacting\u00a0 compliance@idera.com. Idera, Inc. does not sell candidate data and will ensure that all personal information is processed securely and in accordance with relevant data protection regulations.",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "seniority": "Expert/Leader",
+    "workplace": "On-site",
+    "company_url": "https://builtin.com/company/idera"
+   },
+   "sources": [
+    "Built In"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 42.0,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (Austin, TX, USA), JD silent on visa"
+   ],
+   "family": "Chief of Staff",
+   "extra_links": {},
+   "key": "66b527254fdfc132"
+  },
+  {
+   "source": "Startup Gallery",
+   "title": "Head of Creative Strategy",
+   "company": "Superpower",
+   "url": "https://jobs.ashbyhq.com/superpower/50df9c1d-492a-44bb-a307-ffc779484229",
+   "location": "San Francisco",
+   "remote": false,
+   "posted_at": "2026-12-31T00:00:00+00:00",
+   "description": "About Superpower\n Superpower is building a new health system to extend and enhance human life. We bring advanced lab testing, personalized insights, and ongoing care together to help people understand their health and take action earlier.\n About the role\n We\u2019re looking for a Head of Creative Strategy to lead the creative work that turns customer insight into effective acquisition campaigns.\n You\u2019ll own our performance creative strategy and the system for developing, producing, testing, and improving ads. You\u2019ll combine sharp creative judgment with a clear understanding of customer acquisition economics, partnering closely with the Head of Performance, brand, and product teams.\n This is a hands-on leadership role. You\u2019ll develop concepts, improve scripts and briefs, give precise feedback on edits, and help the team understand why a piece of creative worked. You\u2019ll build a repeatable process that produces fresh ideas and improves quality as output grows.\n What you\u2019ll own\n Customer and audience insight. Turn interviews, customer language, product knowledge, and campaign results into compelling propositions, angles, and stories.\n Creative strategy. Set the testing agenda across audiences, messages, formats, hooks, and offers. Balance new concepts with thoughtful iteration on proven work.\n Concepts and execution. Develop briefs, scripts, storyboards, and creative references. Work with writers, designers, editors, creators, and production partners to bring ideas to market.\n Creative measurement. Partner with performance and analytics on tests and interpretation. Connect creative decisions to conversion, acquisition cost, and customer quality, while accounting for distribution and measurement limits.\n Production and learning. Build a reliable workflow from research through launch and review. Make the findings useful for the next brief and maintain an organized library of creative and lessons.\n Team leadership. Set standards, coach creative specialists, and coordinate internal and external partners. Stay close to the work and take responsibility for what ships.\n Brand and clinical collaboration. Make complex health ideas clear and engaging, with appropriate review of health claims and consistency across the customer journey.\n What we\u2019re looking for\n Evidence of leading performance creative for a consumer business, with examples of concepts you personally developed and results you can explain.\n Strong direct-response writing, visual judgment, storytelling, and a practical understanding of paid social formats.\n Experience turning customer research into creative briefs and guiding work through production, editing, testing, and iteration.\n Fluency in creative testing and acquisition economics; you can distinguish useful evidence from misleading platform signals.\n Experience leading and improving a creative team or partner network while contributing directly to execution.\n Clear communication, sound prioritization, and the ability to build a disciplined process without slowing the work down.\n Why Superpower\n Build a creative function with a direct connection to customer insight, product development, and business results. Help more people discover a proactive approach to their health through work that earns attention and builds trust.",
+   "salary": "",
+   "apply_url": "https://jobs.ashbyhq.com/superpower/50df9c1d-492a-44bb-a307-ffc779484229/application",
+   "company_meta": {
+    "industry": "Health & Wellness",
+    "seniority": "Expert/Leader",
+    "workplace": "OnSite",
+    "company_url": "https://builtin.com/company/superpower",
+    "funding": "$30M",
+    "founded": "2022",
+    "website": "https://superpower.com/",
+    "tagline": "The most advanced platform to optimize your health.",
+    "gallery_url": "https://startups.gallery/companies/superpower",
+    "department": "Marketing",
+    "employment_type": "FullTime",
+    "ats": "ashby"
+   },
+   "sources": [
+    "Built In",
+    "Startup Gallery"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 40.2,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (San Francisco), JD silent on visa"
+   ],
+   "family": "BizOps",
+   "extra_links": {
+    "Built In": "https://builtin.com/job/head-creative-strategy/14055276",
+    "Startup Gallery": "https://jobs.ashbyhq.com/superpower/50df9c1d-492a-44bb-a307-ffc779484229"
+   },
+   "key": "88c003a41dba6631"
+  },
+  {
+   "source": "Built In",
+   "title": "General Manager",
+   "company": "SciPlay",
+   "url": "https://builtin.com/job/general-manager/14027674",
+   "location": "Tel Aviv, ISR",
+   "remote": false,
+   "posted_at": "2026-12-30T00:00:00+00:00",
+   "description": "SciPlay is a leading developer and publisher of digital games on mobile and web platforms, providing highly entertaining free-to-play games that millions of people play every day for their authenticity, engagement and fun. SciPlay currently offers nine core games, including social casino games Jackpot Party Casino, Gold Fish Casino Slots, Hot Shot Casino and Quick Hit Slots, and casual games MONOPOLY Slots, Bingo Showdown, 88 Fortunes Slots, Backgammon Live and Solitaire Pet Adventure with offices all over the world! Position Summary We are looking for a General Manager to lead Quick Hit Slots, one of SciPlay's social casino games, with full ownership of its performance, product strategy and long-term growth. You will oversee the full game lifecycle (product, development, resources and communication) as part of the game management team, shaping vision, strategy and culture while leading, mentoring and growing a team of talented leaders. The role combines business ownership, product leadership, data-driven decision-making and the use of AI tools to improve efficiency, accelerate execution and find new growth opportunities. Key Responsibilities Provide a clear, transparent product vision and own the roadmap, aligned with business objectives, player needs and long-term growth. Make final decisions on release scope, bug fixes and feature direction. Be accountable for game identity, game design strategy, monetization strategy and execution. Drive performance, engagement, retention and monetization through data-driven strategies and continuous optimization. Work with executives to secure alignment and buy-in from key stakeholders on product direction. Ensure strong talent at lead and director levels; partner with department heads on performance reviews and talent development. Maintain and foster a positive culture aligned with SciPlay values. Define the project's organizational structure, including team structure and resource allocation. Own the game's P&L and drive sustainable growth aligned with company goals. Advocate for innovation, continuous improvement and positive organizational change. Champion AI-powered tools across product development, analytics and operational workflows to improve productivity, decision-making and innovation. Mentor, develop and lead high-performing teams and leaders. Requirements Proven experience as a General Manager, Studio Manager, Studio Leader or equivalent leadership role. Proven track record managing large-scale, cross-functional teams. Strong experience in social casino or free-to-play mobile games, with deep understanding of engagement, retention and monetization. Strong product or production background. Solid understanding of data, business performance and marketing metrics. Deep understanding of free-to-play monetization models, game economies, LiveOps and player lifecycle management. Hands-on experience using AI tools to improve workflows, support decision-making and drive efficiency and innovation. Strong critical thinking, strategic mindset and creative problem-solving skills. Proven ability to lead multiple projects and priorities simultaneously. Demonstrated ability to own and manage a P&L.",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Gaming \u2022 Marketing Tech \u2022 Mobile \u2022 Software \u2022 App development",
+    "seniority": "Expert/Leader",
+    "workplace": "On-site",
+    "company_url": "https://builtin.com/company/sciplay"
+   },
+   "sources": [
+    "Built In"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 39.0,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (Tel Aviv, ISR), JD silent on visa"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "ea441032f4b61b71"
+  },
+  {
+   "source": "Built In",
+   "title": "Chief of Staff to the CEO, TetraScience",
+   "company": "TetraScience",
+   "url": "https://builtin.com/job/chief-staff-ceo-tetrascience/14061535",
+   "location": "Cambridge, MA, USA",
+   "remote": false,
+   "posted_at": "2026-12-31T00:00:00+00:00",
+   "description": "Boston, MA \u00b7 Full-time | Extraordinary Opportunity for an Extraordinary Candidate About TetraScience TetraScience is the Scientific Data and AI Company and developer of Tetra OS, the operating system for Scientific Intelligence. We are pursuing one of the most consequential opportunities of our time\u2014fundamentally changing the economics, velocity, and productivity of scientific discovery, development, and manufacturing through the application of AI. Realizing this ambition requires solving a constellation of extraordinarily difficult and interdependent problems spanning science, computer science, data engineering, AI, and organizational transformation. We have spent the past seven years building a vertically integrated intelligence stack specifically designed to solve these problems at industrial scale. TetraScience\u2019s customers include many of the world\u2019s largest biopharmaceutical companies, and its growing ecosystem of strategic partners includes NVIDIA, Databricks, and Thermo Fisher. TetraScience is a Series C growth company, and its venture capital backers include Insight Partners, Underscore_VC, Alkeon Capital, Flume Ventures, Rivalry Capital, and Impetus Ventures. In connection with your candidacy, you will be asked to carefully review \u201cThe Tetra Way\u201d and \u201cUnvarnished,\u201d each authored by our CEO, Patrick Grady. These writings will help you determine whether our mission, culture, and expectations are right for you. The Opportunity We are seeking an extraordinary individual who combines the intellectual curiosity and analytical rigor of a scientist, the commercial instincts of an entrepreneur, and the execution discipline of a world-class operator. As Chief of Staff to the CEO, you will work directly with Patrick, TetraScience\u2019s Co-Founder, Chairman, and CEO, a serial technology entrepreneur and technology pioneer with more than three decades of experience in applied AI, enterprise software, and category building. You will operate at the intersection of science, technology, commerce, capital, and public policy at a particularly consequential juncture in TetraScience\u2019s evolution. You will work alongside Patrick to advance the Scientific Intelligence category, architect and advance transformational nine-figure partnerships with some of the world\u2019s largest and most sophisticated enterprises, engage with senior government stakeholders, and work closely with TetraScience\u2019s executive team. You will be expected to develop an intimate understanding of our business, technology, customers, partners, and markets, form independent judgments, challenge prevailing assumptions, anticipate problems and opportunities, and assume personal responsibility for advancing some of the company\u2019s most consequential initiatives. The breadth of this mandate, the caliber of the individuals with whom you will engage, the complexity of the problems you will tackle, and the velocity at which you will be expected to learn and contribute make this an extraordinary professional development opportunity. For an individual who aspires to build, lead, or invest in transformational technology companies, it would be difficult to design a more comprehensive or demanding apprenticeship. What You Will Do Architect and advance transformational partnerships Work directly with Patrick to develop and advance transformational nine-figure partnerships with global biopharmaceutical companies and strategic partners. Develop a sophisticated understanding of each prospective partner\u2019s scientific ambitions, technology architecture, economic objectives, organizational dynamics, and decision-making processes. Construct business cases, develop economic models, shape partnership structures, and participate in commercial negotiations. Engage directly with senior scientific, technology, and business executives to establish alignment around shared objectives, commitments, and measurable outcomes. Assume responsibility for advancing critical elements of these partnerships from inception through negotiation, execution, and realization of their intended value. Inform and advance CEO and executive team decisions Independently investigate complex strategic, scientific, technological, competitive, and financial questions of consequence to TetraScience. Develop rigorous analyses, decision memos, presentations, and recommendations for Patrick and the executive team. Identify flawed assumptions, second- and third-order consequences, competing incentives, and material risks that may otherwise escape consideration. Engage directly with members of the executive team\u00a0 on matters of strategic importance. Translate decisions into clearly defined objectives, ownership, milestones, and measures of success, and ensure that commitments are fulfilled. Operate at the intersection of science, technology, and public policy Develop a deep understanding of the architectural principles underpinning Tetra OS, the economics of Scientific Intelligence, and the implications of AI for scientific discovery, development, and manufacturing. Evaluate developments across the scientific, technological, commercial, regulatory, and geopolitical landscapes and assess their implications for TetraScience, its customers, and its partners. Work with Patrick to develop and articulate perspectives on consequential topics, including Scientific AI, the industrialization of scientific data, and Sovereign Scientific Intelligence. Engage with scientists, industry executives, technology leaders, policymakers, and investors to advance initiatives of mutual strategic importance. Own and execute mission-critical initiatives Assume direct ownership of strategic initiatives that transcend traditional functional and organizational boundaries. Work with Patrick and the executive team to identify emerging opportunities, organizational impediments, and issues requiring disproportionate attention. Bring structure and clarity to ambiguous, complex, and often poorly understood problems. Mobilize the requisite expertise and resources across TetraScience, resolve competing priorities, and drive initiatives through to measurable outcomes. Anticipate what requires the CEO\u2019s attention and determine what you can independently resolve. Requirements Who You Are Scientifically trained and commercially sophisticated You hold a PhD in a scientific discipline and possess a demonstrated ability to understand complex scientific and technological concepts well beyond your area of expertise. You have professional experience in management consulting or investment banking. You have substantive client- or customer-facing experience and can engage credibly with senior scientific, technology, financial, and business executives. You possess strong financial and commercial acumen, including the ability to construct economic models, evaluate investment decisions, and understand the incentives that govern organizational and individual behavior. You are as interested in the commercialization and application of scientific and technological advances as you are in the advances themselves. Intellectually curious, independent, and rigorous You possess exceptional intellectual clock speed, insatiable curiosity, and an uncommon capacity to absorb, interrogate, and synthesize information across disparate disciplines. You reason from first principles, think in systems, and instinctively examine the interdependencies and second- and third-order consequences of decisions. You are equally comfortable descending into extraordinary levels of detail and ascending to the highest levels of abstraction. You possess the intellectual independence and courage to challenge conventional wisdom, organizational consensus, and the CEO. You possess the authentic humility to abandon even your most deeply held convictions when confronted with compelling evidence to the contrary. An exceptional communicator You write with extraordinary clarity, precision, and economy. You can distill highly complex scientific, technological, and commercial concepts into compelling arguments without sacrificing intellectual integrity or substantive nuance. You can move seamlessly between a technical discussion with a scientist, a commercial negotiation with a senior executive, and a strategic discussion with a Board member or government official. You listen carefully, ask incisive questions, and distinguish between what people say, what they mean, and what their incentives suggest they are likely to do. An owner and operator You have a pronounced bias for action, an extraordinary sense of urgency, and a relentless commitment to seeing things through to completion. You thrive in environments characterized by ambiguity, complexity, rapidly evolving priorities, and consequential decisions. You exercise sound judgment in determining when to act independently, when to collaborate, and when to escalate. You are willing to undertake whatever work is required to achieve an important outcome, irrespective of its perceived prestige or intellectual appeal. You are prepared to maintain a flexible schedule, respond rapidly to emerging priorities, and travel domestically and internationally as the business requires. A low-ego, high-standards teammate You are exceptionally ambitious, both for yourself and for the organization of which you are a part. You derive genuine satisfaction from making those around you more effective and contributing to outcomes for which others may receive considerable credit. You actively seek candid feedback and are equally comfortable giving and receiving it, irrespective of title or organizational hierarchy. Your discretion, integrity, and trustworthiness are beyond reproach. You understand that extraordinary accomplishments require extraordinary levels of individual commitment and continuous collaboration. Aligned with The Tetra Way You are motivated by the opportunity to contribute to a mission of profound consequence to science, patients, and society. You are energized by the prospect of working alongside exceptionally talented individuals who hold themselves and one another to exacting standards. You are prepared to internalize and live The Tetra Way, including its commitments to first principles thinking, radical transparency, intellectual honesty, and extreme ownership. Benefits Competitive cash compensation Stock options in a venture-backed Series C growth company 100% employer-paid benefits for all eligible employees and immediate family members 401(k) Unlimited paid time off (PTO) Flexible working arrangements Company-paid life insurance and short- and long-term disability insurance We are not currently providing visa sponsorship for this position The salary range for this position is $240K-$330K USD. The salary range posted reflects our target baseline for this role. Final compensation is determined by a thorough evaluation of factors including the candidate\u2019s specific experience, localized market data, and internal team equity.",
+   "salary": "240K-330K Annually",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Cloud \u2022 Software \u2022 Database",
+    "seniority": "Expert/Leader",
+    "workplace": "On-site",
+    "company_url": "https://builtin.com/company/tetrascience"
+   },
+   "sources": [
+    "Built In"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 39.0,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (Cambridge, MA, USA), JD silent on visa"
+   ],
+   "family": "Chief of Staff",
+   "extra_links": {},
+   "key": "629bfbdc8acf0d62"
+  },
+  {
+   "source": "Built In",
+   "title": "Head of Customer Operations, Atlanta",
+   "company": "Harper (harperinsure.com)",
+   "url": "https://builtin.com/job/head-customer-operations-atlanta/14032875",
+   "location": "Atlanta, GA, USA",
+   "remote": false,
+   "posted_at": "2026-12-30T00:00:00+00:00",
+   "description": "About Harper Harper is an AI-native commercial insurance brokerage for small businesses. We built our own software for nearly every step, so our people spend their time where trust matters. We use AI to earn that trust. Our AI handles more of customer operations every month. You build the Atlanta team that handles the rest, and run it without San Francisco in the room. It is the second week of the first cohort. At the 8 a.m. review you see the oldest urgent item is four days old while the floor works today's. You change the queue order that morning, put a team lead on the backlog, and by the evening review it is cleared. The next week you send San Francisco the three problems that broke three times, with the evidence attached. At most companies, a new office inherits a playbook from headquarters and waits for decisions. Here you hire most of the team, set the rhythm, and decide what great looks like. What you'll do Hire in cohorts. Three to five at a time, screened for learning speed first. Insurance is taught here. Own the ramp. Four days of training and a certification before anyone touches a live account, licenses on schedule, and a quality check on every new hire's work. Run the daily rhythm. Two shifts covering both coasts, a morning and evening review, urgent items cleared every day, and anything over 30 minutes flagged. Hold the quality bar. Every case has one owner, one current state, and one promised update. Measure it and fix what slips. Grow leaders from the floor. Promote team leads, and build insurance specialists who teach, not just escalate. Bridge to San Francisco. What breaks three times in Atlanta becomes a request to our AI operators, with the evidence attached. What you need You have run a high-volume, customer-facing operation of 25 or more people: contact center, claims, logistics, marketplace, or fintech operations. You hire well and can show us people you grew. You use data and AI tools yourself, and you can run an office on your own while staying tightly in sync with leadership. Insurance experience helps, and it is not required. We teach the insurance and how Harper runs. If you meet most of this, apply. The reality: read this before you apply This job is building the office while it runs. The first cohorts start this month, and what we learned the hard way in San Francisco applies: a cadence can hold the urgent pile but not fix the system, and too many hands on one account means nobody closes it. You work across both shifts as the floor needs. This is not the seat if you want to manage managers and stay off the floor, if you want a mature process to maintain, or if you need a remote or hybrid schedule. It is the seat if building a team, rather than inheriting one, sounds like the work you want. How we hire A call with a founder. We reply within 48 hours at every stage. A working session: our real volume and staffing numbers, and how you would run the first 90 days. A day in the office with the team, then references. We decide within a week. The basics Pay: $160,000 to $200,000 base. Bonus and equity eligible. Where: On-site, five days a week, in the room with the team, with regular trips to San Francisco. Atlanta. Reports to Tushar Nair, co-founder, until our VP of Customer Success starts. Hours: Across both shifts as the floor needs, Monday through Friday. License:  Harper pays for the training and the exam. Benefits: Health, dental, and vision. Atlanta adds meals at the office and parking or commuter support. How to apply Send your resume and tell us about an operation you built or turned around. Tell us how many people, the numbers before and after, and the one decision that mattered most. Equal Opportunity Employer Harper is an equal opportunity employer. We consider all qualified applicants for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, or any other characteristic protected by applicable law. Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.",
+   "salary": "160K-200K Annually",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Artificial Intelligence \u2022 Insurance",
+    "seniority": "Expert/Leader",
+    "workplace": "On-site",
+    "company_url": "https://builtin.com/company/harper-harperinsurecom"
+   },
+   "sources": [
+    "Built In"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 37.8,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (Atlanta, GA, USA), JD silent on visa"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "7ba52ea0a1fad70e"
+  },
+  {
+   "source": "Built In",
+   "title": "Head of Business Development",
+   "company": "Mazad",
+   "url": "https://builtin.com/job/head-business-development/14054512",
+   "location": "Manama, Capital, BHR",
+   "remote": false,
+   "posted_at": "2026-12-31T00:00:00+00:00",
+   "description": "About the job We are looking for a Head of Business Development to\ndrive commercial growth, identify new opportunities, and expand Mazad's buyer\nand seller networks across multiple industries and asset categories. The role requires a commercially driven, entrepreneurial,\nand hands-on leader who can open doors, build relationships, develop creative\nsolutions, and convert opportunities into successful transactions. The successful candidate will have broad commercial\nexposure across sectors such as real estate, automotive, number plates, watches\nand luxury goods, scrap, industrial equipment, and B2B, B2C, and C2C markets,\nwith the ability to pursue opportunities within Bahrain and internationally. We are seeking a dealmaker, relationship builder, and\nproblem-solver who combines executive presence with strong commercial instincts\nand a proactive sales approach. Key Responsibilities Business Development & Commercial Growth Identify, approach, and secure new clients, sellers,\nasset owners, and commercial opportunities. Develop and execute business development plans to drive\nrevenue and market expansion. Build a strong sales pipeline, lead negotiations, and\nclose high-value transactions. Develop long-term customer relationships and identify\nopportunities for repeat business. Multi-Sector Opportunities & Market Expansion Pursue opportunities across real estate, vehicles, number\nplates, luxury goods, scrap, industrial equipment, and other asset categories. Develop creative and commercially viable solutions\ntailored to customer needs and market conditions. Expand buyer and seller networks across Bahrain, the GCC,\nand international markets. Identify alternative sales channels and opportunities to\nmaximise asset value and commercial outcomes. Relationship Management & Commercial Execution Build strong relationships with business owners,\nexecutives, investors, dealers, and key decision-makers. Actively engage potential customers through direct\noutreach, client visits, and networking. Lead commercial presentations, negotiations, and\nstrategic deal closures. Collaborate with internal teams to deliver effective\ncommercial solutions. Leadership & Performance Lead, coach, and develop a results-oriented business\ndevelopment team. Establish commercial targets, manage sales pipelines, and\nmonitor revenue performance. Promote a proactive sales culture focused on business\norigination, relationship building, and deal execution. Requirements Bachelor's degree in Business Administration, Marketing,\nFinance, or a related field. 10\u201315 years of experience in business development, sales,\nor commercial management, including senior leadership experience. Proven track record in generating new business,\nnegotiating, and closing commercial transactions. Experience across multiple sectors, preferably including\nB2B sales, trading, asset sales, auctions, automotive, or real estate. Strong commercial judgment, negotiation skills, and the\nability to develop innovative solutions. Established business network in Bahrain; regional and\ninternational exposure is an advantage. Excellent written and spoken Arabic and English. Strong leadership, communication, presentation, and\nrelationship-building skills. Entrepreneurial, proactive, and results-driven, with a\npolished professional presence and hands-on sales mentality.",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "eCommerce \u2022 Information Technology \u2022 Professional Services",
+    "seniority": "Expert/Leader",
+    "workplace": "On-site",
+    "company_url": "https://builtin.com/company/mazad"
+   },
+   "sources": [
+    "Built In"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 37.2,
+   "reasons": [
+    "sales/BD-led role",
+    "abroad, visa unknown",
+    "abroad (Manama, Capital, BHR), JD silent on visa"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "f2f6c557a3874bc2"
+  },
+  {
+   "source": "Built In",
+   "title": "Head of Operations PU EFT",
+   "company": "Alfa Laval",
+   "url": "https://builtin.com/job/head-operations-pu-eft/14033860",
+   "location": "Lund, SWE",
+   "remote": false,
+   "posted_at": "2026-12-30T00:00:00+00:00",
+   "description": "Alfa Laval\u00b4s Portfolio Unit Electrolyzer & Fuel Cell Technologies is looking for a Head of Operations Every day, we get opportunities to make a positive impact \u2013 on our colleagues, partners, customers and society. Together, we\u2019re pioneering the solutions of the future and unlocking the full potential of precious resources. Trusted to act on initiative, we challenge conventional thinking to develop world-leading technologies that inspire progress in vital areas, including energy, food, water and shipping. As we push forward, the innovative, open spirit that fuels our 140-year-old start-up culture and rapid growth also drives our personal growth. So, as we shape a more resourceful, less wasteful world, we build our careers too. Background The Energy Division is transforming towards clean technologies, creating new business opportunities, and a need to strengthen our team. Alfa Laval is active across the hydrogen value chain, where our heat transfer technologies and deep know-how are core components. Our proprietary technologies and heat transfer expertise, combined with global manufacturing capabilities, are essential to accelerating the hydrogen economy and enabling affordable, efficient solutions at an industrial scale. Together with our customers, we are increasing our focus on innovative electrolyzer and fuel cell technologies. The Portfolio Unit Electrolyzer & Fuel Cell Technologies is part of the Energy Division and works to advance solutions for producing green hydrogen and delivering clean power from fuel cells. By supporting customers as they develop and scale hydrogen projects, the unit contributes to the energy transition. About the role As Head of Operations for the Portfolio Unit Electrolyzer & Fuel Cell Technologies , you will develop, lead and optimize the unit\u2019s operational performance while driving the industrialization and rollout of new products. You will ensure the seamless integration of products and processes\u2014from concept through to full-scale production. In doing so, you will balance the needs of mature operations with the agility required to introduce new products and concepts. Your leadership will help build the operational capabilities needed to support the unit\u2019s growth and deliver effective solutions for customers developing and scaling hydrogen projects. Key responsibilities for this role entail: Build a future-ready operational setup, leveraging Group capabilities and innovative manufacturing. Lead new products from development through industrialization, launch, and handover to serial production. Advance process innovation, digitalization, and automation. Implement best practices and lead change initiatives, fostering innovation, learning and adaptability. Establish scalable processes that meet manufacturability, quality, and cost targets. Lead day-to-day manufacturing, supply chain and logistics for existing and new products Lead change management initiatives to ensure smooth adoption of new processes, technologies, and ways of working. Drive operational excellence, cost efficiency, and compliance with safety, quality, and regulatory standards. Develop and motivate teams by fostering accountability and continuous improvement. Partner with R&D, Product Management, Sales and other functions to deliver business objectives. Ensure operational readiness for product launches, including pilot production and ramp-up. Track and report KPIs for industrialization and operational performance. This position will be based in Lund, Sweden and will report to the BU President of Portfolio Unit Electrolyzer & Fuel Cell Technologies . What You Know You hold a university degree in Engineering, Operations Management, or a related discipline, and have proven experience leading operations in a manufacturing or industrial environment. You have a strong track record in new product industrialization, process development, or New Product Introduction (NPI), supported by excellent project management skills. You bring expertise in lean mass production, manufacturing automation, and flow processes, along with a sound understanding of supply chain principles. You\u2019re also familiar with production methods used in metal-based industries and have a solid grounding in materials science. With strong financial acumen, you can analyze data and make informed, evidence-based decisions. Who You Are You are a confident cross-functional leader who communicates clearly and builds strong relationships with stakeholders. You lead change in a collaborative way, bringing people together to achieve shared goals. You excel in problem-solving and decision-making, with a focus on innovation and continuous improvement. Additionally, your cultural awareness and ability to thrive in an international environment make you a valuable asset. As a strong team player and true networker, you foster cross-functional collaboration across different areas of the business to achieve shared success. What\u2019s in it for you? We offer a challenging position in an open and innovative environment where we help each other to develop and create value. Your work will have a true impact on a sustainable future and Alfa Laval\u2019s future success. Assessment practicalities We care about diversity, inclusion, and equity in our recruitment processes.\u202fWe also believe behavioral traits can provide important insights into a candidate's fit to a role.\u202fTo help us achieve\u202fthis\u202fwe apply\u202fPymetrics\u202fassessments, and upon application you will be invited to play the assessment games. Playing the\u202fgames\u202fis mandatory. As part of our commitment to\u202fmaintaining\u202fa safe and secure workplace, we conduct background checks on final candidates for this role. Alcohol and drug testing As part of Alfa Laval\u2019s commitment to a safe and healthy workplace, alcohol and drug testing are applied during the\u202fpre-employment\u202fprocess. For further information please contact: Pol Dunoyer, BU President of Portfolio Unit Electrolyzer & Fuel Cell Technologies, Pol.Dunoyer@alfalaval.com Tanja Sukaj, Talent Acquisition Partner, tanja.sukaj@alfalaval.com For union information, please contact: Monica Anderberg,\u202fUnionen, at Monica.Anderberg@alfalaval.com Johan\u00a0Ranh\u00f6g, Akademikerna at Johan.Ranh\u00f6g@alfalaval.com Stefan Sandell, Ledarna at Stefan.Sandell@alfalaval.com Claes Kronsell, IF Metall, Claes.Kronsell@alfalaval.com Submit your application as soon as possible, and no later than 30th of November 2026, as we are reviewing candidates on an ongoing basis. We are conducting a continuous review of the applications received. We do not accept applications via email, due to General Data Protection Regulation (GDPR).",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "seniority": "Expert/Leader",
+    "workplace": "On-site",
+    "company_url": "https://builtin.com/company/alfa-laval"
+   },
+   "sources": [
+    "Built In"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 36.6,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (Lund, SWE), JD silent on visa"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "b754f8c49642585e"
+  },
+  {
+   "source": "Built In",
+   "title": "Head of CSP & CD Ops, Foods Sri Lanka",
+   "company": "Unilever",
+   "url": "https://builtin.com/job/head-csp-cd-ops-foods-sri-lanka/14028224",
+   "location": "Colombo, LKA",
+   "remote": false,
+   "posted_at": "2026-12-30T00:00:00+00:00",
+   "description": "Foods Job Description Earlier this year, Unilever announced an agreement to combine its Foods business with McCormick & Company , creating a scaled global flavour powerhouse. The proposed combination would bring together iconic Foods brands, including Hellmann\u2019s and Knorr, with McCormick\u2019s portfolio to create a global leader across spices, seasonings, condiments and complementary food categories, supported by strong retail and foodservice platforms. McCormick brings more than 135 years of heritage, a presence in 150+ countries and territories, and a portfolio of trusted brands. The transaction remains subject to regulatory approvals and other customary closing conditions, with completion estimated for mid-2027. Job Title : Head of CSP & CD Ops, Foods Sri Lanka Function: Customer Development Scope: Country leadership for Customer Strategy and Planning and Customer Development Operations across the Foods business Country Location and Worksite Details Colombo, Sri Lanka JOB PURPOSE This role translates the Foods strategy into customer, channel and commercial plans that deliver sustainable, profitable growth in Sri Lanka. The Head of CSP & Customer Development Operations connects category strategy with customer execution, leads commercial planning, optimises trade investment and ensures delivery of the in-year plan. The role leads Customer Strategy and Planning (CSP) and Customer Development (CD) Operations, covering channel strategy, integrated business planning, net revenue management, promotion effectiveness, shopper and customer insights, innovation deployment, sales operations and execution governance. It links Marketing, Customer Development, Supply Chain and Finance to turn strategic priorities into clear plans for customers and the field organisation. KEY RESPONSIBILITIES Develop and implement the country customer, channel and category growth strategy. Translate global and market Foods priorities into clear commercial choices, customer propositions and execution plans. Own channel strategy and execution standards across Modern Trade, General Trade, e-commerce, foodservice and other relevant channels. Lead annual and in-year commercial planning to deliver turnover, market share, gross margin and profitability objectives. Bring category, channel, customer and operational inputs into one plan. Lead Customer Development inputs into Integrated Business Planning (IBP) and Sales and Operations Planning (S&OP), aligning forecasts, risks, opportunities and gap-closing actions with Account Management, Marketing, Finance and Supply Chain. Lead sales diagnostics and performance analysis to understand shoppers, customers, channels and competitors. Use market, customer, shopper and sales data to identify growth opportunities and corrective actions. Turn these insights into category growth strategies, compelling trade stories and Joint Business Planning inputs. Lead Net Revenue Management across pricing, promotion, pack-price architecture, mix, trade terms and customer and channel investment. Manage trade promotions and govern trade investment, ensuring transparent budget allocation and strong returns. Lead the commercialisation of innovations as the single point of contact for Customer Development. Ensure customer sell-in, channel prioritisation, launch readiness, distribution build-up and post-launch evaluation. Own the Perfect Store and in-market execution agenda. Set execution standards for availability, visibility, assortment, merchandising, pricing, planograms, share of shelf and promotional compliance. Establish a regular Customer Development review process covering performance tracking, sales reporting, promotion reviews, customer investment governance and corrective actions. Simplify and digitise processes and reporting to speed up decisions and improve data quality, productivity and commercial effectiveness. Build and develop a high-performing CSP and CD Operations team with strong category, customer, analytical and commercial capabilities. Role model the highest standards of safety, ethics, compliance, financial governance and the Code of Business Principles in all customer and commercial activities. REQUIRED QUALIFICATIONS Significant experience in Customer Development, Customer Strategy and Planning, Category Management, Sales Operations, Key Account Management or a comparable commercial leadership role. Strong commercial and financial acumen, including practical experience in revenue management, pricing, trade terms, promotional investment, customer profitability and forecasting. Proven ability to translate category and brand strategies into customer, channel and in-market execution plans. Strong understanding of customers, shoppers, channels and route-to-market dynamics in a complex consumer goods environment. Experience leading integrated commercial planning processes, including IBP, S&OP, annual planning, customer planning and performance reviews. Advanced analytical skills to turn customer, category, shopper and financial data into strategic choices and actions. Proven experience leading cross-functional initiatives with Customer Development, Marketing, Finance, Supply Chain and customer operations. Demonstrated ability to lead, coach and develop teams while creating high standards of accountability and execution. Strong influencing, communication and stakeholder-management skills, with the credibility to challenge constructively and align senior stakeholders. PREFERRED QUALIFICATIONS Beyond the required commercial experience, experience leading a CSP, Commercial Excellence, Category, Sales Operations or Revenue Growth Management function is an advantage. This includes managing multiple channels and balancing customer, category, portfolio and profitability priorities in a complex market. Direct experience in Foods, fast-moving consumer goods, retail or foodservice is an advantage, in addition to the required understanding of consumer goods customers, shoppers, channels and route-to-market dynamics. Exposure to digital commerce, customer data, trade-promotion analytics, category-management tools or digitally enabled sales operations. Experience supporting business transformation, separation, integration or operating-model redesign. LEADERSHIP EXPECTATIONS Lead with purpose and service, connecting commercial performance with value creation for consumers, customers and the business. Think strategically while maintaining strong operational discipline and personal ownership of delivery. Make informed choices, set clear priorities and help teams focus on the activities that matter most. Cultivate curiosity, resilience and continuous learning, using data and market insight to challenge established approaches. Build strong partnerships across functions and customers through trust, constructive challenge and shared accountability. Develop commercial talent with the capabilities needed for the future. Create an inclusive environment where people are empowered to perform and grow. \u201cOur commitment to Equality, Diversity & Inclusion\u201d Unilever embraces diversity and encourages applicants from all walks of life! This means giving full and fair consideration to all applicants and continuing development of all employees regardless of age, disability, gender reassignment, race, religion or belief, sex, sexual orientation, marriage and civil partnership, and pregnancy and maternity. Note: \"All official offers from Unilever are issued only via our Applicant Tracking System (ATS). Offers from individuals or unofficial sources may be fraudulent\u2014please verify before proceeding.\" Unilever is an organisation committed to equity, inclusion and diversity to drive our business results and create a better future, every day, for our diverse employees, global consumers, partners, and communities. We believe a diverse workforce allows us to match our growth ambitions and drive inclusion across the business. At Unilever we are interested in every individual bring ing their \u2018Whole Self\u2019 to work and this includes you! Thus if you require any support or access requirements, we encourage you to advise us at the time of your application so that we can support you through your recruitment journey.",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "seniority": "Expert/Leader",
+    "workplace": "On-site",
+    "company_url": "https://builtin.com/company/unilever"
+   },
+   "sources": [
+    "Built In"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 36.6,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (Colombo, LKA), JD silent on visa"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "79d84fea79ab182e"
+  },
+  {
+   "source": "Built In",
+   "title": "Head of Investment Operations Service Oversight",
+   "company": "Legal & General",
+   "url": "https://builtin.com/job/head-investment-operations-service-oversight/14064128",
+   "location": "London, England, GBR",
+   "remote": false,
+   "posted_at": "2027-01-01T00:00:00+00:00",
+   "description": "Company Description Legal & General (L&G) is a leading UK financial services group and major global investor. We\u2019ve been safeguarding people\u2019s financial futures since 1836, and strive to build a better society, while improving the lives of our customers and creating value for shareholders. We are one of the world\u2019s largest asset managers and provide powerful asset origination capabilities. Together, these underpin our retirement and protection solutions: we are an international player in pension risk transfer, in UK and US life insurance, and in UK workplace pensions and retirement income. L&G Institutional Retirement looks after around 700,000 institutional customers who have their retirement benefits secured with us. Operating continuously in the UK market from our entrance in 1987, we are the UK\u2019s longest-running insurer. Our Institutional Retirement business is the UK\u2019s longest-serving active bulk annuity provider. Who we are Institutional Retirement is the only insurer to have been operating continuously in the UK market from our entrance in 1987 to the present day. Our UK retirement annuity book stands at an estimated \u00a386.1 billion at 31 December 2023. Across our retail and institutional retirement businesses, we look after more than 1 million customers, around c.700,000 of whom are institutional customers who have had their retirement benefits secured with us. Job Description We're looking for a Head of Investment Operations Service Oversight to join our Institutional Retirement business at Legal & General. This is an exciting opportunity to lead a specialist team responsible for overseeing the investment operations services delivered by our internal and external asset management partners. You'll play a key role in ensuring these services operate effectively, meet agreed standards and provide the governance, controls and operational oversight needed to support our investment activities. Working closely with senior stakeholders across Institutional Retirement, Asset Management and external service providers, you'll combine your investment operations expertise with strong relationship management and leadership skills to drive service performance, strengthen operational controls and provide effective oversight across a range of investment products, including public and private assets, fixed income and derivatives. As our business continues to evolve, you'll also have the opportunity to help shape the future direction of the team, developing its capabilities and supporting our longer-term ambitions for international expansion and increasingly outsourced investment operating models. What you'll be doing: Leading and developing a specialist Investment Operations Service Oversight team, setting clear priorities, building capability and ensuring effective oversight of services delivered by internal and external providers Overseeing the operational services provided by asset managers and other third-party providers, ensuring effective governance, accountability and delivery against agreed service level agreements (SLAs) and key performance indicators (KPIs) Building and maintaining strong relationships with internal and external asset management partners, leading regular service reviews, strategic engagement and constructive challenge to drive performance and accountability Providing oversight of investment operations activities and trading controls across public and private assets, including fixed income, derivatives and associated collateral management processes Monitoring and assessing operational performance, risks and controls, identifying service issues and working with providers to resolve weaknesses, strengthen resilience and maintain appropriate standards Developing and enhancing service governance frameworks, management information, performance reporting and escalation processes to provide meaningful insights and assurance to senior stakeholders Identifying and driving opportunities to improve operational oversight, strengthen third-party relationships and enhance the effectiveness of outsourced investment operations services Supporting the longer-term development of the team's capabilities and oversight model, contributing to strategic initiatives and future international expansion as the business evolves Who we're looking for: Significant experience in investment operations oversight, service governance or third-party investment service management within asset management, insurance, pensions or another regulated financial services environment Strong understanding of investment operations and outsourced operating models, with experience overseeing services delivered by asset managers, custodians or other external investment service providers Proven experience leading and developing teams, with the ability to provide strategic direction, build capability and balance operational priorities with longer-term business objectives Broad knowledge of investment products and their associated operational processes and controls, particularly fixed income and public and private assets, with experience in derivatives oversight and collateral management being highly advantageous Experience managing investment service provider relationships, including overseeing SLAs, KPIs, service reviews, operational performance and the resolution of service issues Good understanding of operational risk, governance and control frameworks, with the ability to identify weaknesses, challenge service providers and drive improvements to operational effectiveness Strong stakeholder management, communication and influencing skills, with the confidence to engage senior leaders, manage complex relationships and provide constructive challenge across internal and external organisations A strategic and forward-thinking approach, with the ability to identify opportunities to strengthen service delivery, develop team capabilities and support evolving or international investment operating models Whatever your role, we reward performance and behaviour with a package that looks after all the things that are important to you. Here are some of the benefits we offer: The opportunity to participate in our annual, performance -related bonus plan and valuable share schemes Generous pension contribution Life assurance Healthcare Plan (permanent employees only) At least 25 days holiday, plus public holidays, 26 days after 2 years\u2019 service. There\u2019s also the option to buy and sell holiday Competitive family leave Participate in our electric car scheme, which offers employees the option to hire a brand-new electric car through tax efficient salary sacrifice (permanent employees only) There are many discounts we offer \u2013 both for our own products and at a range of high street stores and online We\u2019re creating net\u2011zero carbon workplaces by 2030 by investing in our sustainable, modern offices across the UK, all designed to bring people together and elevate the in\u2011person experience Additional Information At L&G, we believe it's possible to generate positive returns today while helping to build a better future for all. If you join us, you\u2019ll be part of a welcoming, inclusive culture, with opportunities to collaborate with people of diverse backgrounds, views, and experiences. Guided by leaders with integrity who care about your future and wellbeing. Empowered through initiatives which support people to develop their careers and excel. We care passionately about outcomes rather than attendance and are therefore open to discussing all kinds of flexible working options including part-time and job shares.\u00a0Although some roles have limited flexibility due to customer demand, we accommodate requests when we can. It doesn\u2019t matter if you don\u2019t meet every single criterion in this advert. Instead, think about what you excel at and what else you can bring in terms of strengths, potential and connection to our purpose.",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Insurance \u2022 Financial Services",
+    "seniority": "Expert/Leader",
+    "workplace": "Hybrid",
+    "company_url": "https://builtin.com/company/legal-general"
+   },
+   "sources": [
+    "Built In"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 36.5,
+   "reasons": [
+    "junior band (2+ yrs)",
+    "abroad, visa unknown",
+    "abroad (London, England, GBR), JD silent on visa"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "c4754c9228e7ac91"
+  },
+  {
+   "source": "Built In",
+   "title": "Special Projects, Office of the Chief of Staff",
+   "company": "Harper (harperinsure.com)",
+   "url": "https://builtin.com/job/special-projects-office-chief-staff/14032866",
+   "location": "San Francisco, CA, USA",
+   "remote": false,
+   "posted_at": "2026-12-30T00:00:00+00:00",
+   "description": "About Harper Harper is an AI-native commercial insurance brokerage for small businesses. We built our own software for nearly every step, so our people spend their time where trust matters. We use AI to earn that trust. Our AI helps the company move fast. You make sure every team, commitment, and decision actually lands while it grows. In Monday's leadership sync, three decisions get made. By noon each has an owner and a deadline. On Wednesday you notice the handoff between sales and underwriting is quietly breaking, pull five people from three teams into a room, and land the fix by Friday. Nobody had to escalate it. At most companies, a Chief of Staff's office advises. Here it operates: you are measured on what got done, not what you recommended. What you'll do Carry part of the operating load. Own a real share of priorities, follow-ups, and escalations outright. Find gaps before they find us. Spot where work stalls or ownership is unclear, and diagnose it with data. Create structure. Give messy, half-owned problems clear owners, a definition of done, and a check-in rhythm. Do the work when that is fastest. Pick up the phone, work a backlog, build the model, or write the doc. Run cross-functional initiatives. New-market launches, org changes, hiring pushes, and war rooms, driven to done. Build systems so nothing breaks twice. Cadences, dashboards, trackers, and AI tools that replace the manual parts. What you need Two to three years somewhere intense, such as banking, consulting, PE, BizOps at a scaling startup, or your own company. Analytical horsepower plus the willingness to make the 40 calls, and you hold a lot of context without dropping threads. A track record of organizing people who do not report to you and driving cross-functional work to completion. Insurance, founder-facing, or AI tooling experience helps, and none is required. If you meet most of this, apply. The reality: read this before you apply A real share of this job is chasing: follow-ups, unblocking, and holding people to what they said. You will ask senior people to move before you have earned it, and you earn it by being right and doing the work. Your week gets rewritten by whatever broke on Tuesday. This is not the seat if chasing sounds beneath you, if you need a fixed lane, if you would rather produce a deliverable than own an outcome, or if you need a remote or hybrid schedule. It is the seat if learning how a company is actually run, from the inside, sounds like the work you want. How we hire A screen with the People team on fit and alignment. A Chief of Staff screen on how you think and operate. A superday in the office, with a case exercise and real work with the team. The basics Pay: $125,000 to $150,000 base. Bonus and equity eligible. Where: On-site, five days a week, in the room with the team. San Francisco at 425 Market Street. Benefits: Health, dental, and vision. San Francisco adds three meals a day in the office, commuter benefits, and a gym membership. How to apply Send your resume and a short note about a time you took a messy, half-owned problem and got people organized around it. Tell us what you set up and what got done. Equal Opportunity Employer Harper is an equal opportunity employer. We consider all qualified applicants for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, age, disability, veteran status, or any other characteristic protected by applicable law. Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.",
+   "salary": "125K-150K Annually",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Artificial Intelligence \u2022 Insurance",
+    "seniority": "Junior",
+    "workplace": "On-site",
+    "company_url": "https://builtin.com/company/harper-harperinsurecom"
+   },
+   "sources": [
+    "Built In"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 35.4,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (San Francisco, CA, USA), JD silent on visa"
+   ],
+   "family": "Chief of Staff",
+   "extra_links": {},
+   "key": "906b4d4a1d86d1dc"
+  },
+  {
+   "source": "Built In",
+   "title": "BCSO Chief of Staff",
+   "company": "Buncombe County",
+   "url": "https://builtin.com/job/bcso-chief-staff/14039444",
+   "location": "Asheville, NC, USA",
+   "remote": false,
+   "posted_at": "2026-12-30T00:00:00+00:00",
+   "description": "This job posting expires at 11:59PM on\u00a0January 28, 2027.\u00a0No applications can be submitted after 11:59PM on\u00a0January 28, 2027. Job Title:\u00a0\u00a0BCSO Chief of Staff Department: External Hiring Range:\u00a0\u00a0- Compensation Grade:\u00a03011 Posted Internally and Externally Department: Sheriff\u2019s Office Program: FLSA Status: Executive-Exempt Business Title: Chief of Staff Classification Title: Chief Deputy Grade: \u00b7 Purpose of the position: The purpose of this position is to be a trusted advisor to the Sheriff who champions evidence-based solutions to the Buncombe County Sheriff\u2019s Office (BCSO) toughest challenges. The Chief of Staff oversees, coordinates, and leads the Sheriff Office\u2019s non-sworn/sworn Administrative and Operation divisions pursuant to directions of the Sheriff. These divisions include but are not limited to: Finance/Business Operation, Information Technology, Human Resources, Legal Department, and Detention Program Services, and Special Projects. The Chief of Staff reports to the Sheriff and serves as part of the BCSO Executive Staff. Additional duties to include the Sheriff's statutory responsibilities for upholding general statues and county ordinances, the execution and return of all summons, judicial orders and judgements, writs or other processes legally issued and directed to the Sheriff are met, even in the absence of the Sheriff. Ensures the care and custody of all jail facilities and residents incarcerated and orderly proceedings both criminals and civil are carried out in secured courthouses. Ensures effective and efficient administrative functions supporting the operational needs for over 400 employees located in multi-functional facilities are provided. \u00b7 Essential Functions of the position: Develop and execute strategies designed to expand and grow the capacity of the BCSO. Provide day-to-day leadership to a cross-functional team of non-sworn directors, managers, and support staff. Assist the Sheriff in planning and developing all policies, programs and procedures of the BCSO that relates to the Administrative and Operation division. Confer regularly with the Sheriff on the implementation of policies, programs, and procedures for Administrative and Operation division and areas as designated by the Sheriff. Conduct or direct complex studies pertaining to a variety of administrative and operational problems; determine actions appropriate for improvements; advise management on findings and methods of effective solution. Attend and represent the BCSO at various governmental and citizen group meetings; make presentations on various programs and services provided. Personally perform the more responsible and difficult administrative tasks and other special technical activities. Monitor current trends and anticipate future trends and developments to anticipate future operating and capital needs. Ensure the BCSO has an adequate working budget and operates within the budget on an annual basis. Champion, oversee, and coordinate the BCSO\u2019s day-to-day relationship with Buncombe County business units. Ensure all risk management measures are in place. Performs other related duties as assigned. undefined\u00b7 Typical Work Schedule: \u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Adheres to assigned work schedule as outlined in the Department and County attendance policies and procedures.\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Regular, predictable attendance is essential. Note: This position has been identified as an emergency essential position and as such employees in this position may be needed to work, including after-hours, weekends and during a public emergency (to include but not limited to floods, ice storms, disease outbreak, terrorist attack, etc.). \u00b7 Supervision Received: Receives direction from the elected Sheriff.\u00b7 Supervisory/Leadership Responsibilities: Supervise a division, program or process with accountability for operations and results, responsibility for employee development, assignment and flow of work, and appraisal. Work activities involve managerial decisions that directly affect the efficiency, costs, reputation and service quality of the division, program, or process. May assist with developing budgets and/or distributing budgeted funds.\u00b7 Decision Making and Problem Solving: Problems may be of a more ambiguous level requiring a range of possible solutions. Decisions are based on understanding of policies and procedures and require critical thinking. May develop new strategies to deal with problems.\u00b7 Knowledge, Skills & Abilities: undefinedBudgetary principlesHuman ResourcesFederal, State, and local laws, rules, and regulationsLocal or State Government AdministrationLaw Enforcement AdministrationGovernmental accounting proceduresGenerally Accepted Accounting PrinciplesPrinciples and processes for providing excellent customer serviceNC General StatutesPersonnel LawsAmerican Correctional Association Standards and Best PracticeResearch and Statistical MethodologyBudget Process and Resource AllocationState Administrative CodeCase Law related to detention and confinement facilitiesUnderstanding of Criminal Justice SystemOrders, Judgements and other civil processes issued by the courtundefinedProficiency in financial analysisInterpretation of financial documentsQualitative and quantitative analysisGiving full attention to what other people are saying, taking time to understand the points being made, asking questions as appropriate, and not interrupting.Talking to others to convey information effectively.Using logic and reasoning to identify the strengths and weaknesses of alternative solutions, conclusions or approaches to problems.undefinedAnalyze, plan and direct budget preparation;Develop, monitor, and direct a fiscal system which complies with various local, State, and federal laws, rules, and regulations;Analyze organization, administration, and budgetary matters and recommend effective courses of action;Plan, organize, and direct the activities of varied Sheriff and administrative functions;Audit and evaluate programs and projects;Implement and enforce departmental policies and philosophy;Establish and maintain effective working relationships within BCSO, the County and State and with representatives of other entities;Communicate clearly and concisely, and make effective presentations of information, findings, and recommendations.undefinedProficient in various computer applications including Microsoft Office Suite\u00b7 Organization Conformance Standards for all positions: \u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Interact with other employees, customers, and partners in an effective manner, with professionalism and cultural competency; work effectively and efficiently as a team contributor including interacting and communicating clearly and effectively both orally and in writing.\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Maintain knowledge of the agency organizational rules, policies, procedures, services, and mission.\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Plan, prioritize, and organize work effectively to produce quality work with measurable results and within identified deadlines; Function in highly stressful circumstances and demonstrate the ability to adapt to changing priorities, deadlines, and directions; ability to maintain calm demeanor while dealing with stressful situations and customers.\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Demonstrate the County\u2019s core values through performance and conduct. This expectation extends beyond the workplace and County systems to include off-site, and off-duty conduct that undermines an employee\u2019s creditability as a representative of the County; Conduct business in an ethical manner at all times while maintaining a high level of professionalism and confidentiality.\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Coordinate work efforts with other employees and organizations to accomplish a common task; responsible for managing matters affecting employment and completing personnel-related activities timely and according to County policy.\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Safely and successfully perform the essential job functions consistent with ADAAA, FMLA and other federal, state, and local standards, including meeting qualitative and/or quantitative productivity standards.\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Maintain regular, punctual attendance consistent with ADAAA, FMLA and other federal state and local standards.\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 Ability to successfully pass a drug screen and criminal background check. Minimum Education, Training and/or Experience (required at time of hire): undefined Possession of a Bachelor's degree from an accredited college or university, preferably with a major in public or business administration, economics, finance, or a related field. undefined Ten (10) years of progressive leadership/supervisory experience with three (3) years of managing accounting, finance, budgeting experience and/or related field. Minimum of 10 years in Law Enforcement Combination of relevant education and relevant experience accepted?: Yes undefined Additional/Preferred Education, Training and/or Experience: Master's degree in related field Strong knowledge of local government Knowledge of law enforcement administration Basic Law Enforcement Certification/Sworn undefined License or Certification Required by Statute or Regulation: Annual Motor Vehicle Record (MVR) check required undefined Physical Requirements: undefined undefined undefined Must be able to remain in a stationary position 50% of the time.undefinedThe person in this position needs to move about from point X to point Y.undefinedundefinedundefinedAscends/Descends a ladder to perform duties or operate equipment.undefinedThe person in this role is required to positionthemselves to maintain equipment such as computers, servers, machinery, etc.undefinedThe person in this role frequently communicates and must be able to exchange and convey information.undefinedMust be able to review information on paper orcomputer.undefinedMust be able to discern information from longdistances.undefinedMust be able to detect or distinguish flavor orsmells.undefined undefined undefined undefined undefined Must be able to carry/move equipmentundefinedundefinedMust be able to carry/move equipmentundefinedundefinedMust be able to carry/move equipmentundefinedundefinedMust be able to carry/move equipmentundefinedundefinedMust be able to carry/move equipmentundefinedundefined During a State of Emergency, and at the discretion of the County Manager, county employees may be called in for service.\u00a0 This includes both essential and non-essential personnel. The above statements are intended to describe the general nature and level of the work being performed by an employee assigned to this work. This is not an exhaustive list of all duties and responsibilities, and the County reserves the right to amend or change responsibilities to meet business and organizational needs Buncombe County Government realizes the importance of a diverse professional workforce and the need to foster a responsive and innovative organizational culture, one that fully engages all of our employees, honoring and building on each employee's unique experiences, opinions, and perspective. It is the policy of Buncombe County to provide equal employment opportunities (EEO) to all persons regardless of race, natural hair or hairstyles, ethnicity, creed, color, sex, sexual orientation, gender identity or expression, national origin or ancestry, marital or familial status, pregnancy, veteran status, religious belief or non-belief, age, or disability or any other legally protected class under federal or NC State law. EEO practices and employment decisions regarding recruitment, hiring, assignment, promotion and compensation shall not be based on any of these protected classes. In addition, the County expressly prohibits any form of workplace harassment or discrimination.",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Information Technology \u2022 Professional Services \u2022 Social Impact \u2022 Agriculture",
+    "seniority": "Expert/Leader",
+    "workplace": "On-site",
+    "company_url": "https://builtin.com/company/buncombe-county"
+   },
+   "sources": [
+    "Built In"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 34.2,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (Asheville, NC, USA), JD silent on visa"
+   ],
+   "family": "Chief of Staff",
+   "extra_links": {},
+   "key": "e30141ba9530f00b"
+  },
+  {
+   "source": "Built In",
+   "title": "Head of Operations Controlling (m/f/d)",
+   "company": "Aumovio",
+   "url": "https://builtin.com/job/head-operations-controlling-m-f-d/14055581",
+   "location": "Brand\u00fds nad Labem-Star\u00e1 Boleslav, Praha-v\u00fdchod, St\u0159edo\u010desk\u00fd kraj, CZE",
+   "remote": false,
+   "posted_at": "2026-12-31T00:00:00+00:00",
+   "description": "Company Description Since its spin-off in September 2025 AUMOVIO continues the business of the former Continental group sector Automotive as an independent company. The technology and electronics company offers a wide-ranging portfolio that makes mobility safe, exciting, connected, and autonomous. This includes sensor solutions, displays, braking and comfort systems as well as comprehensive expertise in software, architecture platforms, and assistance systems for software-defined vehicles. In the fiscal year 2024 the business areas, which now belong to AUMOVIO, generated sales of 19.6 billion Euro. The company is headquartered in Frankfurt, Germany and has about 87.000 employees in more than 100 locations worldwide. Job Description Lead global Operations Controlling and functionally steer Plant Controllers across BA UX. Partner with Operations Management to drive profitability, cost competitiveness, and strategic targets. Own operational performance transparency, KPI steering, and improvement initiatives. Coordinate budgeting, forecasting, financial reporting, and performance reviews. Drive corrective actions, continuous improvement, and Controlling process excellence. Develop and lead a high-performing international Controlling organization. Qualifications Degree in Finance, Controlling, Business Administration, or equivalent. 5\u20137 years of relevant experience, including at least 3 years in automotive and 3 years in leadership. Strong expertise in plant controlling, financial planning, and operational performance management. Excellent analytical, communication, and leadership skills. Proficiency in SAP, financial\u00a0reporting tools and digitalization fluent English. Additional Information Further desireable experiences: International manufacturing and cross-functional management experience. Proven track record in cost optimization, performance improvement, and change management. Strategic mindset, strong business partnering skills, and ability to challenge the status quo. Experience with digital Controlling and advanced analytics is an advantage. Ready to take your career to the next level? The future of mobility isn\u2019t just anyone\u2019s job. \u200bMake it yours! \u200bJoin AUMOVIO. Own What\u2019s Next.\u200b",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Automotive \u2022 Hardware \u2022 Information Technology \u2022 Software",
+    "seniority": "Expert/Leader",
+    "workplace": "On-site",
+    "company_url": "https://builtin.com/company/aumovio"
+   },
+   "sources": [
+    "Built In"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 33.4,
+   "reasons": [
+    "junior band (3+ yrs)",
+    "abroad, visa unknown",
+    "abroad (Brand\u00fds nad Labem-Star\u00e1 Boleslav, Praha-), JD silent on visa"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "d422a474a383814b"
+  },
+  {
+   "source": "Built In",
+   "title": "Head of ICT Operations",
+   "company": "Malta International Airport plc",
+   "url": "https://builtin.com/job/head-ict-operations/14055384",
+   "location": "Maleta, Balaka, Southern Region, MWI",
+   "remote": true,
+   "posted_at": "2026-12-31T00:00:00+00:00",
+   "description": "Malta International Airport is seeking an experienced technology leader to oversee ICT Operations, Network Services and Operational Technology (OT). The successful candidate will lead multidisciplinary teams and ensure the resilience, performance, governance and continuous improvement of the airport\u2019s critical technology infrastructure and services. Duties & Responsibilities: Lead, mentor and develop the managers and teams across ICT Operations, Network Services and OT. Oversee ICT service delivery, technical support, network infrastructure and security, data centres and critical airport operational systems. Ensure service excellence, system availability and regulatory compliance through effective service management, KPIs and service level agreements (SLAs). Manage outsourced service providers, contractors, vendor relationships and ICT contracts. Lead major incident response, escalation and post-incident reviews, ensuring effective emergency support arrangements. Oversee technology projects, service transitions, change management and asset lifecycle management, ensuring delivery on time, within budget and to scope. Prepare and manage annual capital and operational expenditure budgets. Lead operational risk management, audits, business continuity and disaster recovery planning and testing. Drive continuous improvement, automation and adherence to ITIL, ISO 9001, ISO 27001 and ISO 20000-1 standards, while maintaining strong stakeholder relationships. Requirements A degree (MQF Level 6) in ICT, Computer Engineering, Network Engineering, Electrical/Electronics Engineering or a related field. A minimum of 15 years\u2019 relevant experience in ICT operations, network engineering or OT/systems management, including 3\u20135 years in a managerial or leadership role overseeing multidisciplinary technical teams. Proven experience managing outsourced ICT services, contractors, vendors, contracts and SLAs. Working knowledge of ISO 9001 and ISO 20000-1, with knowledge of ITIL, networking and cybersecurity. Strong leadership, communication, stakeholder management, analytical and problem-solving skills, with the ability to make sound decisions under pressure. Sound budgeting, financial management, organisational and prioritisation skills, with a results-driven approach to service excellence and continuous improvement. Experience in large infrastructure or regulated operational environments would be a strong asset. A networking specialisation or Master\u2019s qualification (MQF Level 7), ITIL certification and familiarity with project management methodologies (PMP, PRINCE2 or Agile) would be considered assets. Networking (CCNA/CCNP or equivalent) and/or cybersecurity certifications are highly desirable.",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Aerospace \u2022 Professional Services \u2022 Transportation \u2022 Travel",
+    "seniority": "Expert/Leader",
+    "workplace": "Remote",
+    "company_url": "https://builtin.com/company/malta-international-airport-plc"
+   },
+   "sources": [
+    "Built In"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 33.4,
+   "reasons": [
+    "junior band (3+ yrs)",
+    "abroad, visa unknown",
+    "abroad (Maleta, Balaka, Southern Region, MWI), JD silent on visa"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "fa7dd733dee77339"
+  },
+  {
+   "source": "Built In",
+   "title": "Head of Growth, Xoom",
+   "company": "PayPal",
+   "url": "https://builtin.com/job/head-growth-xoom/14027776",
+   "location": "San Jose, CA, USA",
+   "remote": false,
+   "posted_at": "2026-12-30T00:00:00+00:00",
+   "description": "The Company PayPal is on a mission to transform our global two-sided network into the financial partner customers trust. We are aligned around one central vision: to help people and businesses thrive financially in a rapidly changing world. We operate a global, two-sided network at scale that connects hundreds of millions of merchants and consumers. We help merchants and consumers connect, transact, and complete payments, whether they are online or in person. PayPal is more than a connection to third-party payment networks. We provide proprietary payment solutions accepted by merchants that enable the completion of payments on our platform on behalf of our customers. We offer our customers the flexibility to use their accounts to purchase and receive payments for goods and services, as well as the ability to transfer and withdraw funds. We enable consumers to exchange funds more safely with merchants using a variety of funding sources, which may include a bank account, a PayPal or Venmo account balance, PayPal and Venmo branded credit products, a credit card, a debit card, certain cryptocurrencies, or other stored value products such as gift cards, and eligible credit card rewards.\u00a0 Our PayPal, Venmo, and Xoom products also make it safer and simpler for friends and family to transfer funds to each other. We offer merchants an end-to-end payments solution that provides authorization and settlement capabilities, as well as instant access to funds and payouts. We also help merchants connect with their customers, process exchanges and returns, and manage risk. We enable consumers to engage in cross-border shopping and merchants to extend their global reach while reducing the complexity and friction involved in enabling cross-border trade. Our beliefs are the foundation for how we conduct business every day.\u00a0 We live each day guided by our core values of Inclusion, Innovation, Collaboration, and Wellness. Together, our values ensure that we work together as one global team with our customers at the center of everything we do \u2013 and they push us to ensure we take care of ourselves, each other, and our communities. Job Summary: As Head of Growth for Xoom, you\u2019ll lead our global remittance growth strategy and be accountable for delivering commercial objectives across priority corridors. You\u2019ll decide which corridors to prioritize, recommend where to invest, and define how Xoom competes in each market. You\u2019ll turn customer and competitive insights into go-to-market plans and lead cross-functional execution. Job Description: Essential Responsibilities: Drive revenue growth and global market expansion by identifying and cultivating strategic partnerships, channels, and opportunities Lead the negotiation with external partners and engage cross-functional support colleagues to ensure the successful delivery of solutions for large complex partnerships. Develop and execute an overall business strategy to identify and cultivate strategic partnerships, channels, and opportunities to drive revenue growth and global market expansion. Influence the negotiation with external partners, engaging cross-functional support colleagues, to ensure successful delivery of solutions for large complex partnerships. Align product and business levers (such as pricing and FX) to maximize revenue and market expansion opportunities. Engage closely with product, engineering, and architecture teams to drive the architectural runway and determine the best technical implementation/design. Represent the end customer on an ongoing basis and use this knowledge to drive effective prioritization and decision-making. Collaborate and influence product outcomes in a matrix organization with multiple stakeholders such as Engineering, Operations, Risk, Legal, Sales, Business Development, Marketing, Finance, and Banking Partners. Minimum Qualifications: 10+ years relevant experience and a Bachelor\u2019s degree OR Any equivalent combination of education and experience. Additional Responsibilities & Preferred Qualifications : Additional Responsibilities Drive commercial performance. Set corridor-level growth targets, track performance, and adjust plans based on results. Own the growth plan. Prioritize corridors and recommend investment across markets and channels based on customer opportunity, competitive position, and expected return. Use performance data to recommend where to increase, reduce, or redirect investment. Lead go-to-market strategy and execution. Define Xoom\u2019s value proposition for each priority corridor and tailor messaging, offers, and investment plans to local markets and diaspora communities. Lead cross-functional teams to launch growth initiatives, measure their impact, and improve performance. Shape pricing and promotions. Partner with the Pricing Lead to assess competitiveness and develop corridor-level pricing and promotions that support our commercial objectives. Grow through partnerships. Support Business Development in partner meetings, identify distribution and co-marketing opportunities, and shape joint go-to-market plans with partners and Xoom\u2019s co-marketing team. Preferred Qualifications Deep experience in cross-border remittances, including corridor economics, FX and fees, payout networks, and customer behavior across send and receive markets. A track record of driving profitable growth across multiple markets, with direct accountability for commercial outcomes. Experience recommending investment across markets and channels, measuring incremental returns, and adjusting recommendations based on performance. Experience developing go-to-market plans for diverse customer and diaspora communities, including adapting messaging, investment mix, and partnerships to local markets. Hands-on experience launching, measuring, and scaling growth initiatives with cross-functional partners. Subsidiary: PayPal Travel Percent: 0 Visa Sponsorship through PayPal is not available for this position now or any time in the future. - The base pay for this role will depend on where you work and the relevant experience and expertise you bring. The expected range of pay for this role by location is: Primary Location | Pay Range: San Jose, California: ($176,500.00 - $262,350.00 Annually) Additional Location(s) | Pay Range: No other locations are assigned to this requisition currently.\n\nAdditional compensation for this role may include an annual performance bonus, equity, or other incentive compensation, as applicable. PayPal does not charge candidates any fees for courses, applications, resume reviews, interviews, background checks, or onboarding. When making an application directly, we will never ask you to share passwords, one-time passcodes (OTP), or verification codes. \u00a0Any such request is a red flag and likely part of a scam. All communication regarding your application will come from official PayPal email domains. If you suspect fraudulent activity, please report it immediately. \u00a0To learn more about how to identify and avoid recruitment fraud please visit https://careers.pypl.com/contact-us. For the majority of employees, PayPal's balanced hybrid work model offers 3 days in the office for effective in-person collaboration and 2 days at your choice of either the PayPal office or your home workspace, ensuring that you equally have the benefits and conveniences of both locations. Our Benefits: At PayPal, we\u2019re committed to building an equitable and inclusive global economy. And we can\u2019t do this without our most important asset-you. That\u2019s why we offer comprehensive, choice-based programs, to support all aspects of personal wellbeing\u2014physical, emotional, and financial\u2014delivering meaningful value where it matters most.\u202fWe strive to create a flexible, balanced work culture with a holistic approach to benefits, including generous paid time off, healthcare coverage for you and your family, and resources to create financial security and support your mental health. Who We Are: Click Here to learn more about our culture and community. Commitment to Diversity and Inclusion PayPal provides equal employment opportunity (EEO) to all persons regardless of age, color, national origin, citizenship status, physical or mental disability, race, religion, creed, gender, sex, pregnancy, sexual orientation, gender identity and/or expression, genetic information, marital status, status with regard to public assistance, veteran status, or any other characteristic protected by federal, state, or local law.\u00a0 In addition, PayPal will provide reasonable accommodations for qualified individuals with disabilities. \u00a0If you are unable to submit an application because of incompatible assistive technology or a disability, please contact us by submitting a contact from here . Belonging at PayPal: Our employees are central to advancing our mission, and we strive to create an environment where everyone can do their best work with a sense of purpose and belonging. Belonging at PayPal means creating a workplace with a sense of acceptance and security where all employees feel included and valued. We are proud to have a diverse workforce reflective of the merchants, consumers, and communities that we serve, and we continue to take tangible actions to cultivate inclusivity and belonging at PayPal. Any general requests for consideration of your skills, please Join our Talent Community. We know the confidence gap and imposter syndrome can get in the way of meeting spectacular candidates. Please don\u2019t hesitate to apply.",
+   "salary": "177K-262K Annually",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Fintech \u2022 Payments",
+    "seniority": "Expert/Leader",
+    "workplace": "On-site",
+    "company_url": "https://builtin.com/company/paypal"
+   },
+   "sources": [
+    "Built In"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 33.0,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (San Jose, CA, USA), JD silent on visa"
+   ],
+   "family": "Growth",
+   "extra_links": {},
+   "key": "f4235652e0eb65f9"
+  },
+  {
+   "source": "Built In",
+   "title": "Vice President, AI Transformation & Change",
+   "company": "ServiceNow",
+   "url": "https://builtin.com/job/vice-president-ai-transformation-change/14027763",
+   "location": "Austin, TX, USA",
+   "remote": true,
+   "posted_at": "2026-12-30T00:00:00+00:00",
+   "description": "About us It all started when engineer Fred Luddy wrote code that automated a tedious task for his coworker, Phyllis. She cried tears of joy. That moment inspired Fred to build a company that could do that for everyone-freeing people from busywork so they could focus on meaningful work. Today, ServiceNow is the Super Intelligence Control Tower for business reinvention. Our ServiceNow AI platform brings together any AI, any data, and any workflow-helping 85% of the Fortune 500\u00ae work smarter, faster, and better. We're building an AI-native culture where technology and talent are unstoppable together. And we're just getting started. Join us to put AI to work for people. The role Make our global Field organization a leading example of how people and agents work together, and ServiceNow's proof point as Customer Zero. This VP owns both halves of the agentic transformation: the blueprint (what we build and why) and the change leadership that makes it stick (how people adopt, adapt, and perform differently). Covering the full global Field and GTM organization from the start, including Operations, Sales Support, Pre-Sales, Field Sales, Post-Sales, and Partners, the leader architects and delivers the agentic roadmap while leading the change strategy behind it, including readiness, skilling, communications, and the shift to new consumption and transaction models. Success is measured by faster cycles, redeployed capacity, sustained adoption, and better customer and team-member experience. The VP is the face of change: using AI visibly in their own work, coaching leaders, and building a culture where people feel confident and supported. Key Responsibilities Set strategy and roadmap. Own the agentic blueprint and prioritized portfolio. Sequence investments by business impact, feasibility, readiness, risk, and reuse, and shape funding decisions with executive sponsors. Decide which agents to scale, redirect, or stop based on user value, adoption, cost, and expected return. Reimagine workflows and the operating model. Simplify end-to-end GOAT processes, decisions, and human-agent handoffs before and during automation. Translate the blueprint into a target operating model, working with HR Business Partners on the roles and skills it requires. Deliver agents that create measurable value. Build and lead a multidisciplinary team that takes priority agents from concept to production and sustained use, starting with the Approvals Agent within three months. Hold business owners to baseline outcomes and intervene early on delivery and value risks. Own the change strategy for the roadmap. Set the change approach for each roadmap item moving to production, including stakeholder impact assessment, sponsor alignment, readiness criteria, and go-live support. Make change readiness a gate in the lifecycle playbook. Lead field readiness and AI-native skilling. Own field readiness and GTM readiness for new tools, processes, and agents. Partner with Sales Enablement and HR Business Partners on skills, role expectations, and manager coaching. Lead the consumption change agenda. Guide the organization through the shift to consumption-based motions, including the consumption transaction process, quota credit handling, pricing and packaging readiness, and the training, comms, and process changes sellers and ops teams need. Timing is TBD, to be confirmed through the roadmap process. Govern a repeatable way to build and scale. Stand up and lead the AI CoE/Pod as the Field's default approach, including a cross-functional AI Board with decision rights and responsible AI controls, an accelerator catalog, a lifecycle playbook, and candid lessons learned. Run the change network and connect change to value. Build and sustain a champion network across regions and functions, with feedback loops, adoption telemetry, and visible recognition of wins. Track adoption and behavior change alongside delivery, and use the evidence to decide what to scale, redirect, or stop. Turn what works, and what doesn't, into Customer Zero proof points for customers. What you'll bring Executive track record leading transformation across multiple regions or functions, building multidisciplinary teams in matrixed organizations, and redesigning GTM or Field workflows with lasting business outcomes. Demonstrated delivery of AI-enabled products, digital or business process transformation, or other technology and innovation adoption, from concept to production, scaled adoption, and measurable outcomes. Genuine people leader who grows high-performing teams, practices AI in their own work, and earns trust across diverse teams. Credible with C-suite peers; able to shape investment decisions, drive change, and influence across functions and regions without direct authority. Experience establishing a CoE or comparable capability with reusable standards and adoption mechanisms. Additional information Work Personas We approach our distributed world of work with flexibility and trust. Work personas (flexible, remote, or required in office) are categories that are assigned to ServiceNow employees depending on the nature of their work and their assigned work location. Learn more here . To determine eligibility for a work persona, ServiceNow may confirm the distance between your primary residence and the closest ServiceNow office using a third-party service. Equal Opportunity Employer ServiceNow is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, creed, religion, sex, sexual orientation, national origin or nationality, ancestry, age, disability, gender identity or expression, marital status, veteran status, or any other category protected by law. In addition, all qualified applicants with arrest or conviction records will be considered for employment in accordance with legal requirements. Accommodations We strive to create an accessible and inclusive experience for all candidates. If you require a reasonable accommodation to complete any part of the application process, or are unable to use this online application and need an alternative method to apply, please contact globaltalentss@servicenow.com for assistance. Export Control Regulations For positions requiring access to controlled technology subject to export control regulations, including the U.S. Export Administration Regulations (EAR), ServiceNow may be required to obtain export control approval from government authorities for certain individuals. All employment is contingent upon ServiceNow obtaining any export license or other approval that may be required by relevant export control authorities. From Fortune. \u00a92025 Fortune Media IP Limited. All rights reserved. Used under license.",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Artificial Intelligence \u2022 Cloud \u2022 HR Tech \u2022 Information Technology \u2022 Productivity \u2022 Software \u2022 Automation",
+    "seniority": "Expert/Leader",
+    "workplace": "Hybrid",
+    "company_url": "https://builtin.com/company/servicenow"
+   },
+   "sources": [
+    "Built In"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 33.0,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (Austin, TX, USA), JD silent on visa"
+   ],
+   "family": "AI Ops",
+   "extra_links": {},
+   "key": "7868f0add7519632"
+  },
+  {
+   "source": "Built In",
+   "title": "Chief Of Staff",
+   "company": "Rocketlane",
+   "url": "https://builtin.com/job/chief-staff/14029753",
+   "location": "San Francisco, CA, USA",
+   "remote": false,
+   "posted_at": "2026-12-30T00:00:00+00:00",
+   "description": "About Rocketlane Rocketlane is a fast-growing, category-defining SaaS company transforming customer onboarding and professional services automation. Our mission is simple: help B2B companies deliver a seamless, consistent, and efficient onboarding experience \u2014 reducing chaos and driving better customer outcomes. Today, we\u2019re a team of 300+ passionate builders creating a product that teams genuinely love to use. Backed by leading investors like 8VC, Z47, Nexus Venture Partners, and Insight Partners, we\u2019ve raised over $105M to fuel our growth. The role As Chief of Staff, you\u2019ll work as an extension of our CEO, Sri. You\u2019ll carry his context, follow through on what he\u2019s driving with the executive team, go deep on the questions that matter most, and build the projects he wants to bring to life. For your first few months you\u2019ll be in most of his meetings. The goal is for you to understand the business, the people and the trade-offs as well as he does. After that, you\u2019ll make the calls he would make when he isn\u2019t in the room. This is a role for someone who thinks from first principles, writes clearly, ships, and earns the respect of a senior team through the quality of their work. You\u2019ll be based in San Francisco and work as a peer to the leadership team and to our Founder\u2019s Office in Chennai. What you\u2019ll do Carry the CEO\u2019s agenda with the execs. Sri engages the leadership team on many threads at once, across Sales, Customer Success, Professional Services, Product and Engineering. You\u2019ll own the follow-through: making sure what was decided happens, spotting where things are stuck, and pushing for resolution without adding a layer of reporting. Think and decide like the CEO. Build the same mental model Sri carries: customers, the market, the numbers, the people. Make the day-to-day calls that keep agreed priorities moving. Bring the ones that need his judgment with clear options and a recommendation. Represent him with customers, partners and investors when needed. Go deep and bring back insight. Take on the questions Sri doesn\u2019t have time to chase himself. Talk to customers, dig into data, study the market, and come back with a point of view, not just a summary. Build new things from scratch. Own special projects from idea to launch. Examples of what\u2019s on deck: Leadership hiring. Partner with Sri on senior searches: shaping the roles, finding and assessing candidates, and closing them. Propel 2027. Help shape the theme, narrative and keynote for our annual conference for professional services leaders. Driving AI across Rocketlane. Lead how every team uses AI to change the way it works, from finding the opportunities to getting them adopted and measuring the results. Own the Nitro scoreboard. Build and run a clear view of how fast customers are moving their delivery onto Nitro: adoption, outcomes, expansion and blockers. Give leaders an early read on where to step in. Board and investor work. Shape board and investor materials together with the Founder\u2019s Office. You\u2019ll own the story and the hard questions; the Founder\u2019s Office will own pulling the materials together. How you\u2019ll work with the Founder\u2019s Office Our Founder\u2019s Office team in Chennai also reports to Sri. They run the company\u2019s operating cadence: leadership rhythms, reviews and tracking. You\u2019ll be close partners. You\u2019ll lean on the team for analysis and execution on your projects, and you\u2019ll co-own board preparation with them. You won\u2019t have direct reports. Your influence comes from the quality of your thinking and your follow-through. What success looks like In 6 months: Sri trusts you to stand in for him on most topics. The exec team sees you as the person who gets things unstuck. You\u2019ve delivered at least one deep dive that changed a decision, and you\u2019ve shipped a meaningful project. In 12 months: You\u2019ve led a senior hire, shaped Propel 2027, and visibly changed how Rocketlane uses AI. Leaders seek out your view. After that: For the right person this role is a launchpad. Past 24-30 months we expect you to go on to run a function or a new business line. What this role isn\u2019t It isn\u2019t a project-management, executive-assistant or reporting role. This role is for people who want to think, decide and build. What you bring An exceptional track record. Usually 4\u20137 years in strategy, consulting, investing, product, or operating roles at a high-growth B2B software company. Your early rise and the size of what you\u2019ve owned matter more to us than your years of experience. First-principles thinking. You break down hard, messy problems and reach a clear point of view quickly. Excellent writing. You make complex things simple for executives, boards and customers. Ownership. You\u2019ve built something from nothing: a product, a business line, a startup, an initiative. You see things through. Business acumen. You understand AI/SaaS and services economics, such as ARR, net retention, margins and utilization, and you can tie numbers to decisions. Credibility with senior people. You can challenge execs constructively and earn their trust without formal authority. AI fluency. You use AI tools every day and can show work you\u2019ve automated. Judgment and discretion. High integrity, low ego, and care with confidential information. What will give you an edge Experience in, or selling to, professional services, implementation or customer success organizations. Experience founding a company, or being an early employee at one. Exposure to private equity, such as portfolio operating reviews or value-creation plans. Experience in executive recruiting or designing events and content. Experience working across teams in the US and India. A natural fit with how we work: action bias, helpfulness, freedom with accountability, and craftsmanship in everything we ship. Why join us? At Rocketlane, we\u2019re all about building a great product and a great place to work. Here\u2019s why you\u2019ll actually look forward to Mondays: Impact and ownership : You won\u2019t just be another cog in the machine; here, you\u2019re more like a turbocharged engine part. Bring your ideas, make them happen. Work with the best: We\u2019re a team of passionate, quirky, and ridiculously talented people. Come for the work, stay for the memes. Celebrate wins: Whether we\u2019re hitting major milestones or celebrating new funding, we like to mix it up. From rap videos to team outings, we believe in celebrating big. Learn and grow: We\u2019re all about learning\u2014we\u2019re not just talking about the latest SaaS trends. You\u2019ll grow your career, pick up new skills, and learn a lot about AI. Flexibility and balance: While we love collaborating in the office five days a week, we know everyone has their own rhythm. That\u2019s why we offer flexibility around hours\u2014so you can bring your best energy, whether you\u2019re an early bird or a night owl. Pajamas optional (at least outside the office).",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "seniority": "Expert/Leader",
+    "workplace": "On-site",
+    "company_url": "https://builtin.com/company/rocketlane"
+   },
+   "sources": [
+    "Built In"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 29.6,
+   "reasons": [
+    "junior band (4+ yrs)",
+    "abroad, visa unknown",
+    "abroad (San Francisco, CA, USA), JD silent on visa"
+   ],
+   "family": "Chief of Staff",
+   "extra_links": {},
+   "key": "72a2492fec8b850b"
+  }
+ ],
+ "rejects": {
+  "wrong_role": [
+   "Director, Strategic Partnerships & Business Development - Head Office (Yorkdale Mall) @ Retailors",
+   "Head of Business Administration Department @ Hapag-Lloyd",
+   "Head Of Small Business Credit @ Nationwide Building Society",
+   "Head of Business Systems and Revenue Operations @ Openforce",
+   "General Manager - Millennium Hilton New York One UN Plaza @ Hilton",
+   "General Ledger Manager @ Proskauer Rose LLP",
+   "General Sales Manager | Performance Based - Eastside Subaru @ Gee Automotive Companies",
+   "Assistant Clinical Manager, Perioperative Services, General/Trauma/Robotics/GYN @ Brown University Health",
+   "Senior Manager, General Brokerage Operations @ Fidelity Investments",
+   "General Sales Manager @ Hutch Auto Group",
+   "Assistant Nurse Manager - CTSICU, Allegheny General @ Highmark Health",
+   "General Contractor Project Manager @ AlphaX",
+   "General Sales Manager @ Southern Industries Home Improvements",
+   "Site Manager- General Applications @ Blue Falls Car Wash",
+   "General Sales Manager @ #1 Cochran",
+   "General Store Manager @ Western Automotive Ventures, Inc.",
+   "Automotive General Sales Manager @ Berman Auto Group",
+   "Senior Lead Business Execution Consultant - Global Operations Strategy and Transformation @ Wells Fargo",
+   "Senior Associate, Strategy & Operations, Point of Care, Remote @ Aledade",
+   "ASSOCIATE DIRECTOR, OPERATIONS STRATEGY & ADMINISTRATION @ Cresset",
+   "Strategy & Operations Lead, Customer Success @ Stealth HealthTech Startup",
+   "Strategy & Operations Analyst II @ Akamai Technologies",
+   "Sales Strategy & Operations Analyst @ Ashby",
+   "Senior Director, Financial Services (Chief of Staff - Finance) @ Mayo Clinic",
+   "Technical Chief of Staff @ Eridu AI",
+   "Director, Chief of Staff, Chief People Officer @ Lyft",
+   "Head of Global People Operations and Technology @ Cin7",
+   "Head of IT Operations @ Cash Depot Ltd",
+   "Head - Operations Compliance & Risk @ Hong Leong Bank Berhad",
+   "Head of Property Operations @ Collective Residential",
+   "Head of BSO Tax Operations, EMEA @ The LEGO Group",
+   "Head of Revenue Operations @ Cartesia",
+   "Head of Partnerships & New Channel Growth @ Pfizer",
+   "Country Talent Acquisition Manager @ Ericsson",
+   "Country People Manager @ Heifer International",
+   "Manager, Country Project Management (Core Banking System Rollout) @ ABeam Consulting Southeast Asia (SEA)",
+   "Enterprise Data & AI Architect - CRM Transformation @ Capco",
+   "People Business Partner \u2013 AI Transformation - 2 Year FTC @ Frasers Group",
+   "People Business Partner \u2013 AI Transformation @ Frasers Group",
+   "Business Transformation & AI Consultant @ First Horizon Bank",
+   "AI Growth Transformation Associate @ HRtechX",
+   "AI Growth Transformation Analyst @ HRtechX",
+   "AI Growth Transformation Associate @ United Media",
+   "AI Growth Transformation Analyst @ United Media",
+   "AI Growth Transformation Associate @ Private Equity Insights",
+   "AI Growth Transformation Analyst @ Private Equity Insights",
+   "AI Technical Transformation Lead @ ICS AI Ltd",
+   "AI Architect, Marketing & Growth Transformation @ Pebl",
+   "Head of Digital Transformation & AI @ Karo Healthcare",
+   "AI & Work Transformation Lead @ Robin Radar Systems",
+   "Responsable Performance, Progr\u00e8s et Transformation - Division Solutions @ Safran Aircraft Engines",
+   "Smart Connectivity - Consultant\u00b7e Junior en Transformation Digitale - CTO Advisory \u2013 stage de fin d'\u00e9tudes @ Wavestone",
+   "IA & Digital Workplace - Consultant\u00b7e Junior en Transformation Digitale - CTO Advisory \u2013 stage de fin d'\u00e9tudes @ Wavestone",
+   "COMPTABLE GENERAL - TRANSFORMATION DIGITALE & IA F/H @ Euris",
+   "Stage de fin d'\u00e9tudes | Account Manager Junior \u2022 IA & Transformation \u2022 Grands Comptes @ Wavestone",
+   "Account Executive @ Shoptiques",
+   "Content and Growth Lead @ Before Health",
+   "Manager, Data Operations @ Lime",
+   "Manager, Data Operations @ Lime",
+   "Manager, Data Operations @ Lime",
+   "Revenue Operations Manager @ Databricks",
+   "Senior Growth Marketing Manager, Offline/Emerging Channels @ Talkiatry",
+   "Operations Specialist @ Lime",
+   "Senior Financial Analyst, North America Sales & Operations Finance @ Flexport",
+   "Senior Financial Analyst, North America Sales & Operations Finance @ Flexport",
+   "Vice President of Canada Sales @ Okta",
+   "Director, Government Pricing, GTN Operations, and Contract Operations (Biosimilars) @ Thyme Care",
+   "Enterprise Account Director, Department of Defense @ Yubico",
+   "Product Operations @ ModernFi",
+   "Director, People Systems and Processes @ Talkiatry",
+   "Finance Operations Associate @ Prosper AI",
+   "Healthcare & Business Support Associate, Support Operations @ Lyft",
+   "Director of Sales, Strategic Accounts @ Dynamic Labs, Inc.",
+   "Communications Lead, MENA @ Mistral",
+   "Operations Specialist @ Lime",
+   "Deal Operations, AMER @ OpenAI",
+   "Payment Operations Specialist @ Jeeves",
+   "Manager, Recruiting Operations @ Kong",
+   "Manager, Recruiting Operations @ Kong",
+   "Event Operations @ Kalshi",
+   "Manager, AI Deployment @ ClickUp",
+   "Senior Program Manager @ Loop",
+   "SAP Integration Architect @ Tessera Labs",
+   "Demand Gen - General @ Cognition",
+   "Strategic Sourcing and Contracts Manager @ Shield AI",
+   "PR & Communications Manager @ Mirage",
+   "Payroll Administrator @ Shield AI",
+   "Senior Customer Success Manager - East @ Box",
+   "Senior Staff Technical Program Manager - Avionics (6880) @ Shield AI",
+   "Executive Assistant @ General Medicine",
+   "AML Manager, EU @ Lightspark",
+   "Sales Manager, Mid Market @ Harvey",
+   "Sales Manager, Mid Market @ Harvey",
+   "Sales Manager, Mid Market @ Harvey",
+   "Controller @ Prosper AI",
+   "External Job Title @ Shield AI",
+   "Senior Field Marketing Manager, North America @ Mistral",
+   "Manager, SDR, Mobility @ Deel",
+   "Infrastructure Manager @ Apex Space",
+   "Autonomous Equipment Operator @ Mariana Minerals",
+   "Analytics Manager @ Lyft",
+   "Senior Communications Manager, Australia (R6089) @ Shield AI",
+   "Legal Intern @ Cowboy Space Corporation",
+   "Sr. Strategic Core Account Executive - Telco @ Databricks",
+   "Sales Manager, Mexico City @ Flexport",
+   "Client Success, Property Accounting | Housing @ EliseAI",
+   "Member of Technical Staff - Evals & Environments, New Graduates @ Preference Model",
+   "Senior Manager, Karachi @ Fleek",
+   "Program Manager, Strategic Support @ Stripe",
+   "Field Marketing Manager @ Talkiatry",
+   "Executive Assistant @ Protege",
+   "Strategic Account Executive Auth0 @ Okta",
+   "Procurement Category Manager, GPU as a Service @ Mistral",
+   "In-house Videographer / Director @ Superpower",
+   "Medical Director @ Superpower",
+   "Director of SEO @ Superpower",
+   "Head of Performance @ Superpower",
+   "Director, CMC Program Lead (Technical Development) @ NewLimit",
+   "Head of Corporate FP&A @ Owner",
+   "Director, Quality @ NewLimit",
+   "Revenue Operations Lead @ Bluefish",
+   "Product Director - Brokerage @ Savvy Wealth",
+   "Director, Revenue Accounting @ Savvy Wealth",
+   "Director of Portfolio Management @ Savvy Wealth",
+   "Enterprise Sales Director, Financial Services @ Sierra",
+   "Director of Brand @ Superpower",
+   "Director, People Business Partners @ Vast",
+   "Commercial Account Executive, Acquisition | Remote | Netherlands @ Grafana Labs",
+   "Affiliate Growth @ Superpower",
+   "Manager, Strategic Implementations - Americas @ Ashby",
+   "Sr. Revenue Enablement Manager @ Engine",
+   "Deal Operations Consultant @ Sydecar",
+   "Finance Operations Associate @ Prosper AI",
+   "Strategic Growth Manager (Account Executive) @ Savvy Wealth",
+   "Senior Revenue Operations Manager @ Savvy Wealth",
+   "Senior Growth Marketing Manager @ Savvy Wealth",
+   "Senior Business Development Representative @ Savvy Wealth",
+   "Business Development Representative (NYC) @ Savvy Wealth",
+   "Co-founder, Sales & Marketing @ DigiMedals"
+  ],
+  "too_junior": [
+   "Business Manager - Strategy & Operations @ Two Sigma (3+ yrs)",
+   "Manager, Strategy & Operations \u2013 ECG-AI @ Tempus AI (4+ yrs)",
+   "Strategy and Operations Manager, Customer Delivery @ Revspire (3+ yrs)",
+   "Solutions Operations Manager, North America @ Mistral (3+ yrs)",
+   "Creative Operations Manager @ Profound (4+ yrs)",
+   "Strategy & Operations Manager - Brokerage @ Savvy Wealth (3+ yrs)"
+  ],
+  "location_blocked": [
+   "Senior Director, Sales Strategy & Operations @ Ethos [US] -> remote fenced to a non-India region",
+   "Director of ERP Strategy and Operations @ Industrial Electric Manufacturing (IEM) [US] -> remote fenced to a non-India region",
+   "Head of Brokerage Operations @ Savvy Wealth [NYC Office, Remote - US] -> remote fenced to a non-India region",
+   "Director, Strategic Growth @ Savvy Wealth [Remote - US] -> remote fenced to a non-India region"
+  ]
+ }
+}
