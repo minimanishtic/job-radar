@@ -1,0 +1,1401 @@
+{
+ "runlog": {
+  "date": "2027-01-02",
+  "ran_at": "2027-01-02T06:54:05.295720+00:00",
+  "stats": {
+   "fetched": 1113,
+   "wrong_role": 900,
+   "location_blocked": 107,
+   "too_junior": 9,
+   "comp_below_floor": 16,
+   "cross_portal_dupes": 14,
+   "already_sent": 36,
+   "ai_reviewed": 0,
+   "today": 25,
+   "backlog": 6
+  },
+  "sources": [
+   {
+    "source": "hiring_cafe",
+    "fetched": 400,
+    "error": "",
+    "secs": 295
+   },
+   {
+    "source": "naukri",
+    "fetched": 247,
+    "error": "",
+    "secs": 169
+   },
+   {
+    "source": "iimjobs",
+    "fetched": 35,
+    "error": "",
+    "secs": 21
+   },
+   {
+    "source": "instahyre",
+    "fetched": 313,
+    "error": "",
+    "secs": 641
+   },
+   {
+    "source": "wellfound",
+    "fetched": 1,
+    "error": "",
+    "secs": 21
+   },
+   {
+    "source": "builtin",
+    "fetched": 0,
+    "error": "ApifyError: solidcode/builtin-scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"message\": \"By launching this job you will exceed your limit of 5 concurrent Actor runs. Pl",
+    "secs": 0
+   },
+   {
+    "source": "wttj",
+    "fetched": 0,
+    "error": "",
+    "secs": 2
+   },
+   {
+    "source": "yc",
+    "fetched": 3,
+    "error": "",
+    "secs": 20
+   },
+   {
+    "source": "a16z",
+    "fetched": 103,
+    "error": "",
+    "secs": 68
+   },
+   {
+    "source": "remotive",
+    "fetched": 0,
+    "error": "",
+    "secs": 0
+   },
+   {
+    "source": "startup_jobs",
+    "fetched": 0,
+    "error": "RuntimeError: startup_jobs: all actor runs failed: shahidirfan/Startup-Jobs-Scraper: start failed 402 {\n  \"error\": {\n    \"type\": \"concurrent-runs-limit-exceeded\",\n    \"mes | shahidirfan/Startup-Jobs-Scraper: start ",
+    "secs": 1
+   },
+   {
+    "source": "ventureloop",
+    "fetched": 0,
+    "error": "RuntimeError: ventureloop: every request failed",
+    "secs": 16
+   },
+   {
+    "source": "startups_gallery",
+    "fetched": 9,
+    "error": "",
+    "secs": 6
+   },
+   {
+    "source": "thehub",
+    "fetched": 2,
+    "error": "",
+    "secs": 35
+   }
+  ],
+  "apify_usd": 1.631,
+  "apify_by_actor": {
+   "valig/naukri-jobs-scraper": 0.0532,
+   "data_daemon/iimjobs-jobs-scraper": 0.176,
+   "memo23/wellfound-jobs-scraper": 0.012,
+   "blackfalcondata/hiringcafe-scraper": 0.365,
+   "getascraper/instahyre-jobs-scraper": 1.0251
+  },
+  "ai_tokens": {
+   "in": 0,
+   "out": 0,
+   "calls": 0
+  }
+ },
+ "today": [
+  {
+   "source": "Naukri",
+   "title": "Business Head - Real Estate - Jaipur",
+   "company": "Workoid Consultants",
+   "url": "https://www.naukri.com/job-listings-business-head-real-estate-jaipur-workoid-consultants-jaipur-10-to-20-years-311226012895",
+   "location": "Jaipur",
+   "remote": false,
+   "posted_at": "2026-12-31T07:51:18.305000+00:00",
+   "description": "Experience: 10-20 Yrs\nDrive revenue,collections,pricing,HNI / NRI sales,brand positioning,customer experience & operational excellence\nExperience in P&L management, luxury branded residences, HNI/NRI sales, and business strategy\nLead business strategy, sales, marketing, CRM, revenue, collections, pricing, brand positioning, and customer experience for a luxury residential project\nSkills: Branded Residences, Luxury Residential, Real Estate, Hospitality, PNL Management, Profit and Loss, Business Strategy, Business Operations, Budgeting & Forecasting, Sales & Marketing, Luxury Hospitality, Residential Operations, HNI Client Handling",
+   "salary": "\u20b950-70 LPA",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Real Estate",
+    "posted_by": "consultant",
+    "hiring_for": "Real Estate Builder Group"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 72.0,
+   "reasons": [
+    "pay \u20b950-70 LPA"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "d839613d1b8fecac"
+  },
+  {
+   "source": "Naukri",
+   "title": "Head Strategy",
+   "company": "Mindmentors Consultant",
+   "url": "https://www.naukri.com/job-listings-head-strategy-mindmentors-consultant-gurugram-10-to-15-years-311226012251",
+   "location": "Gurugram",
+   "remote": false,
+   "posted_at": "2026-12-31T07:19:59.457000+00:00",
+   "description": "Experience: 10-15 Yrs\nDefine the long-term national expansion strategy,anticipating shifts in consumers,markets,competition and channels\nPreferred candidate profile . Future-Back Strategic Thinking : Anticipates market,consumer and channel shifts and translates them into long-term growth choices\nExpertise in future-back strategic thinking, enterprise commercial acumen, and stakeholder partnership\nDefine long-term expansion strategy, drive portfolio economics, lead franchisee partnerships, and integrate technology and data into market planning\nSkills: Strategy Formulation, Strategic Business Planning, Strategic Initiatives",
+   "salary": "\u20b970-80 LPA",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Hotels & Restaurants",
+    "posted_by": "consultant",
+    "hiring_for": "MNC"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 72.0,
+   "reasons": [
+    "pay \u20b970-80 LPA"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "0bab077106b32af5"
+  },
+  {
+   "source": "Naukri",
+   "title": "Head Operations",
+   "company": "ComartOne",
+   "url": "https://www.naukri.com/job-listings-head-operations-comartone-coimbatore-10-to-20-years-311226013544",
+   "location": "Coimbatore",
+   "remote": false,
+   "posted_at": "2026-12-31T08:28:07.841000+00:00",
+   "description": "Experience: 10-20 Yrs\nLead ComartONE\u2019s international packaging pre-media business, driving people, customers, revenue, profitability and cash flow while protecting client relationships, ensuring delivery excellence and expanding business through new accounts.Key Responsibilities\nBusiness Planning: Agree the annual plan with the Executive Chairman and set targets by client, market and service\nCommercial Leadership\nOperational Excellence\nPeople & Technology\nExperience in international packaging pre-media business leadership\nLead business planning, commercial leadership, operational excellence, and people & technology management\nSkills: Production Operations, Business Operations, Operational Excellence",
+   "salary": "\u20b925-30 LPA",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Packaging & Containers",
+    "rating": "3.4",
+    "reviews": "33"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 70.4,
+   "reasons": [
+    "pay \u20b925-30 LPA"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "b9ef9a32e3806fcc"
+  },
+  {
+   "source": "Naukri",
+   "title": "Business Head",
+   "company": "Unison International Consulting",
+   "url": "https://www.naukri.com/job-listings-business-head-unison-international-consulting-solan-10-to-12-years-301226014421",
+   "location": "Solan",
+   "remote": false,
+   "posted_at": "2026-12-30T07:47:48.726000+00:00",
+   "description": "Experience: 10-12 Yrs\nExperience : 10 +years. CTC: 40 to 50 LPA\n10+ years experience in retail/fashion with expertise in P&L management and silver jewellery business\nLead revenue growth, manage P&L, sales strategy, retail & ecommerce expansion, vendor relations, and cross-functional teams\nCTC \u20b940 to 50 LPA\nSkills: Profit and Loss, Revenue Expansion, Business Strategy, Business Expansion, Business Development Operations, Business Development Management, Business Management, Business Operations, PNL Management, Business Growth",
+   "salary": "\u20b932.5-45 LPA",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Textile & Apparel (Fashion)",
+    "posted_by": "consultant",
+    "hiring_for": "Unison International Consulting"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 68.8,
+   "reasons": [
+    "pay \u20b932.5-45 LPA"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "a837b28b3add3191"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "General Manager - Demand Planning - SCM & Operations",
+   "company": "ABC Consultants",
+   "url": "https://www.iimjobs.com/j/general-manager-demand-planning-scm-operations-15-20-yrs-1755803",
+   "location": "Delhi NCR",
+   "remote": false,
+   "posted_at": "2027-01-01T15:48:15.706000+00:00",
+   "description": "Experience: 15-20 Yrs\nRole Overview:\n\nAs the General Manager of Demand Planning, you will serve as the strategic architect of our supply chain ecosystem, bridging the gap between market volatility and operational execution. You will lead the end-to-end demand planning function, orchestrating complex S&OP cycles while collaborating closely with Sales, Marketing, Finance, and Manufacturing leadership to ensure organizational alignment. By leveraging advanced analytics and robust forecasting models, you will drive inventory optimization and production efficiency, directly impacting the company's bottom line and service levels. Your leadership will be pivotal in transforming data-driven insights into actionable business strategies that sustain our competitive edge in a fast-paced market.\n\nKey Responsibilities:\n\n- Lead the integrated Sales and Operations Planning (S&OP) process to harmonize demand signals with supply capacity, ensuring optimal resource allocation across the business.\n\n- Design and implement sophisticated forecasting methodologies that improve accuracy and reduce variance, thereby minimizing stock-outs and excess inventory costs.\n\n- Oversee the end-to-end inventory management strategy, balancing working capital requirements with customer service level targets to maximize operational profitability.\n\n- Spearhead the digital transformation of planning workflows within the SAP environment, driving process automation and data integrity to enhance decision-making speed.\n\n- Mentor and develop a high-performing team of planners and analysts, fostering a culture of accountability, continuous improvement, and cross-functional collaboration.\n\n- Partner with senior stakeholders to translate market trends and business intelligence into robust production plans that support long-term growth objectives.\n\nRequired Skillset:\n\n- Demonstrated expertise in managing complex supply chain networks, with a proven track record of optimizing demand planning processes for large-scale operations.\n\n- Advanced proficiency in SAP and analytical tools, with the ability to translate complex data sets into clear, strategic narratives for executive leadership.\n\n- Exceptional leadership capabilities, characterized by the ability to influence cross-functional teams and drive consensus in high-pressure environments.\n\n- Strong business acumen with a focus on financial outcomes, specifically regarding inventory valuation, cost-to-serve, and margin protection.\n\n- Excellent communication and stakeholder management skills, essential for navigating the complexities of a matrixed organizational structure.\n\n- A postgraduate degree in Supply Chain Management, Operations, or an MBA from a premier institute is highly preferred.\n\n- Proven adaptability to lead and inspire teams in a hybrid work environment, maintaining high levels of engagement and operational excellence across distributed locations.\nSkills: Supply Chain, Demand Planning, Supply Chain Head, Inventory Management, Operations Head, Operations",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "rating": 3.9,
+    "domain": "abcconsultants.in",
+    "recruiter": "None (Engagement Manager)",
+    "applicants": 1451
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 68.8,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "889bb271b98d697d"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "Country Manager - International University Partnerships - Education",
+   "company": "Gurukirpa",
+   "url": "https://www.iimjobs.com/j/country-manager-international-university-partnerships-education-1755812",
+   "location": "Mohali, Punjab",
+   "remote": false,
+   "posted_at": "2027-01-02T04:28:31.866000+00:00",
+   "description": "Experience: 8-18 Yrs\nRole Overview:\n\nThe Country Manager will lead the expansion of the international university network by originating, negotiating and stewarding strategic partnerships, institutional alliances and student recruitment agreements with reputed universities, colleges and educational institutions in key markets.\n\nAs the principal representative in international markets, the incumbent will cultivate trusted relationships with university representatives, international recruitment teams, admissions departments and institutional decision-makers, and convert these relationships into mutually beneficial partnerships and new business opportunities.\n\nKey Responsibilities:\n\n1. International University Partnerships:\n\n- Identify and build relationships with reputed universities, colleges and educational institutions across the United Kingdom, Canada, Australia, New Zealand, Germany and other European markets.\n\n- Engage university representatives, international admissions teams, recruitment managers and institutional decision-makers.\n\n- Negotiate and secure institutional partnership agreements, Memoranda of Understanding (MoUs) and student recruitment contracts.\n\n- Identify institutions offering relevant programmes, competitive tuition fees, scholarships and suitable student opportunities.\n\n- Expand the university portfolio and sustain long-term institutional relationships.\n\n2. International Business Development:\n\n- Assess international markets and pursue opportunities for business expansion.\n\n- Forge strategic partnerships with universities, educational institutions and authorised recruitment networks.\n\n- Generate opportunities through international networking, education expos, conferences and institutional visits.\n\n- Negotiate commercial terms, student recruitment commissions and partnership agreements.\n\n- Formulate strategies to grow student enrolments through newly established partnerships.\n\n3. International Representation and Relationship Management:\n\n- Undertake international business visits to meet university representatives and prospective institutional partners.\n\n- Represent the organisation at education fairs, conferences, seminars and networking events.\n\n- Lead institutional meetings to explore collaboration opportunities.\n\n- Maintain regular communication with international partners and drive the execution of agreements.\n\n- Build and sustain a strong network of institutional contacts across assigned countries.\n\n4. Capability Building and Knowledge Transfer:\n\n- Lead product and programme training for internal counsellors and sales teams.\n\n- Train teams on programmes, admission requirements, eligibility criteria, tuition fees, scholarships and application procedures.\n\n- Keep counsellors informed about newly onboarded universities and their offerings.\n\n- Coordinate university-led webinars, virtual training sessions and admission updates.\n\n- Share market-specific insights to strengthen student counselling and conversions.\n\n5. Partnership Governance and Business Coordination:\n\n- Work with admissions and operations teams to ensure smooth processing of student applications.\n\n- Monitor partnership performance and identify opportunities for improvement.\n\n- Ensure institutional agreements, commission structures and partnership terms are documented.\n\n- Maintain records of university contacts, agreements, communications and business opportunities.\n\n- Track student enrolments generated through partner institutions.\n\nQualifications and Experience:\n\n- Bachelor's degree in Business Administration, International Business, Marketing, Education Management or a related discipline.\n\n- An MBA or postgraduate qualification in International Business or Management will be an advantage.\n\n- Minimum 8 years of experience in international business development, university partnerships, education recruitment or institutional relationship management.\n\n- Proven record of establishing university tie-ups and negotiating institutional agreements.\n\n- Established professional connections with universities, international admissions teams and educational institutions.\n\n- Experience of international business travel and institutional negotiations.\n\n- Sound understanding of international education markets, admission processes and student recruitment channels.\nSkills: International Marketing, Client Engagement, Education Sales, Sales, Business Alliances",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "domain": "gurukirpaimmigration.in",
+    "recruiter": "None (HR Head)",
+    "applicants": 5
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 68.8,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "ab4e8ffd882f3e1a"
+  },
+  {
+   "source": "Instahyre",
+   "title": "Head of US Healthcare Operations RCM",
+   "company": "HRL Infotechs",
+   "url": "https://www.instahyre.com/job-697504-head-of-us-healthcare-operations-rcm-at-hrl-infotechs-jaipur/",
+   "location": "Jaipur",
+   "remote": false,
+   "posted_at": "2027-01-02T06:54:08.089000+00:00",
+   "description": "Experience: 10-14 Yrs\nWe are looking for an experienced and result-oriented Head of Revenue Cycle Management (RCM) / Director of Operations to establish, lead and scale our India-based healthcare RCM delivery operations supporting U.S. medical and dental practices.\nThe ideal candidate will have strong expertise in U.S. healthcare revenue cycle management, offshore operations leadership, team development, client transitions and process optimization.\nThis individual will be responsible for building a high-performing delivery organization, ensuring operational excellence, maintaining service quality, achieving client SLAs and collaborating with product engineering teams to implement AI-driven automation across RCM workflows.\nKey Responsibilities:\n1. Operations Leadership & Delivery Management: Design, establish and manage end-to-end RCM delivery operations.\nDevelop operational SOPs, workflows, staffing models and training frameworks.\nOversee front-end operations, medical coding, charge entry, billing, payment posting, denial management and accounts receivable (A/R).\nEnsure operational efficiency, productivity, accuracy and achievement of client SLAs.\nMonitor operational costs, resource utilization and overall delivery performance.\n2. Client Onboarding & Transition Management: Lead end-to-end onboarding and transition of U.S. physician-practice and dental accounts.\nDevelop transition plans, implementation timelines and operational readiness checklists.\nEstablish queue ownership, escalation procedures and exception-handling mechanisms.\nManage client communication, operational reviews, reporting and issue resolution.\nBuild strong relationships with U.S. healthcare clients and stakeholders.\n3. Team Building & People Management: Recruit, develop and lead experienced RCM professionals and team leaders.\nBuild scalable teams across billing, coding, posting, denials and A/R functions.\nEstablish performance management systems, productivity benchmarks and quality standards.\nConduct regular team meetings, coaching sessions and performance reviews.\nDevelop training programs to strengthen technical and operational capabilities.\n4. Quality Assurance, Compliance & Process Improvement: Establish independent quality assurance (QA) frameworks and audit mechanisms.\nEnsure adherence to HIPAA requirements, data privacy and information security procedures.\nMonitor revenue cycle KPIs and implement corrective actions.\nDrive continuous improvement initiatives to reduce errors, rework and turnaround times.\nEnsure proper financial controls, payment reconciliations and operational reporting.\n5. Technology & Automation: Collaborate with product engineering teams to identify opportunities for RCM automation.\nWork with medical and dental SMEs to validate payer rules and AI-driven workflows.\nIdentify repetitive manual processes suitable for automation.\nSupport the implementation of technology solutions that improve productivity, accuracy and operational scalability.\nMeasure automation outcomes through efficiency, quality and financial performance metrics.\nDaily Operational Responsibilities: Conduct daily team huddles to review client queues, staffing, deadlines and escalations.\nAllocate work and establish priorities across operational teams.\nMonitor productivity, quality, revenue and service-level KPIs.\nResolve operational bottlenecks and support team leaders.\nCoordinate with U.S.-based clients and stakeholders.\nReview daily performance reports and identify operational risks.\nMaintain an action tracker and ensure timely closure of outstanding issues.\nEscalate recurring process challenges to the relevant product and process owners.\nRequired Qualifications & Experience: 10-18 years of overall experience in healthcare RCM operations.\nMinimum 5 years of leadership experience managing U.S. healthcare RCM delivery operations.\nProven experience building, managing or scaling offshore RCM teams.\nDemonstrated experience transitioning and managing U.S. physician-practice accounts.\nStrong understanding of the complete U.S. healthcare revenue cycle.\nHands-on knowledge of EDI transactions, particularly 837P and 835.\nStrong expertise in claims processing, payment posting, denial management, appeals, eligibility verification, prior authorizations and A/R management.\nExperience managing multispecialty healthcare operations.\nStrong understanding of financial KPIs, reconciliations, quality controls and operational reporting.\nExcellent verbal and written English communication skills.\nStrong leadership, stakeholder management, problem-solving and decision-making abilities.\nProven ability to manage staffing, capacity planning, operational budgets and delivery costs.\nPreferred Qualifications: Experience in U.S. dental RCM operations.\nExposure to surgical and behavioral health specialties.\nCPC, CPB or other relevant healthcare management certifications.\nExperience with Athenahealth, eClinicalWorks or similar practice management systems.\nKnowledge of RCM automation, AI-based workflows and process optimization.\nExperience managing multi-client offshore delivery environments.\nKey Performance Indicators (KPIs):\nThe successful candidate will be accountable for: Client SLA achievement and turnaround times.\nClaims submission accuracy and first-pass acceptance rate.\nDenial rate and denial resolution performance.\nA/R days and aged A/R reduction.\nPayment posting accuracy and reconciliation.\nTeam productivity and resource utilization.\nQuality audit scores and error reduction.\nClient satisfaction and retention.\nSuccessful onboarding and transition of new accounts.\nOperational cost efficiency and automation-driven productivity improvements.\nSkills: Billing, Denial Management, Healthcare, Medical Coding, Operations, RCM, Revenue Cycle",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "size": 10,
+    "founded": 2021,
+    "tagline": "Harness the power of marketing, analytics, and insights together!",
+    "category": "Operations"
+   },
+   "sources": [
+    "Instahyre"
+   ],
+   "loc_tag": "India",
+   "score": 68.8,
+   "reasons": [],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "66d2263a4b92c6a0"
+  },
+  {
+   "source": "Instahyre",
+   "title": "Lead-Business Initiatives (Strategy Team)",
+   "company": "Angel One",
+   "url": "https://www.instahyre.com/job-696608-lead-business-initiatives-strategy-team-at-angel-one-3-mumbai/",
+   "location": "Mumbai",
+   "remote": false,
+   "posted_at": "2027-01-02T06:54:08.089000+00:00",
+   "description": "Experience: 7-11 Yrs\nWe are seeking a high-caliber professional to work closely with senior leadership on strategic initiatives, business incubation opportunities, special projects, inorganic growth opportunities, and cross-functional transformation programs. The role sits at the intersection of strategy and execution, requiring the individual to translate strategic priorities into measurable business outcomes.\nThe incumbent will partner with business, product, technology, finance, legal, and operations teams to drive critical organizational priorities, support board and investor-related initiatives, evaluate new growth opportunities, and lead complex cross-functional programs from concept to execution. The role demands a highly adaptable individual who can navigate ambiguity, influence senior stakeholders, and deliver outcomes in a fast-evolving environment.\nStrategic Initiatives & CEO Office Programs: Drive enterprise-wide strategic initiatives aligned with the organization's growth priorities.\nPartner with senior leadership to define, structure, and execute high-impact business programs.\nLead special projects requiring cross-functional coordination and executive oversight.\nTranslate strategic objectives into actionable workstreams, governance frameworks, and measurable outcomes.\nBusiness Incubation & New Opportunities: Identify, evaluate, and support incubation of new business opportunities across fintech, wealth, capital markets, lending, insurance, and adjacent ecosystems.\nDevelop business cases, operating models, and go-to-market strategies for emerging opportunities.\nDrive pilot launches and scaling plans for new initiatives.\nMonitor market developments and competitive trends to identify future growth avenues.\nInorganic Growth & Strategic Partnerships: Evaluate inorganic opportunities including acquisitions, investments, partnerships, and strategic alliances.\nSupport commercial assessments, due diligence activities, valuation analysis, and deal execution.\nCoordinate with internal and external stakeholders during transaction processes.\nAssist leadership in developing integration and value realization plans.\nBoard, Investor & Governance Support: Support preparation of board presentations, strategic reviews, investor materials, and leadership updates.\nDevelop high-quality analytical reports and executive communication documents.\nTrack strategic priorities and ensure follow-through against commitments made to leadership, board members, and investors.\nSupport governance mechanisms to drive accountability across business functions.\nPolicy & Strategic Projects: Lead and support organization-wide policy, transformation, and process-improvement initiatives.\nDrive projects involving regulatory developments, industry developments, and ecosystem-level opportunities.\nCollaborate with internal stakeholders to ensure effective implementation of strategic decisions.\nStakeholder & Cross-Functional Management: Partner with business and functional leaders to drive execution of key initiatives.\nInfluence stakeholders across multiple teams without direct reporting authority.\nResolve execution bottlenecks and ensure alignment across diverse workstreams.\nEstablish strong working relationships with leadership teams and external ecosystem partners.\nWho you are:\nEducation: MBA from Tier-1 institute preferred\nCA/CFA would be an added advantage\nExperience: 7-12 years experience in: Strategy Consulting\nCEO's Office / Chairman's Office\nCorporate Strategy\nBusiness Transformation\nStrategic Planning\nProgram Management\nVenture Building\nBusiness Operations\nM&A / Inorganic Growth\nFintech / BFSI Strategy\nSkills Required: Strategic Thinking & Problem Solving\nProgram Management & Execution Excellence\nStakeholder Management & Influencing\nBusiness Case Development & Commercial Acumen\nCross-functional Leadership\nExecutive Communication & Presentation Skills\nBoard & Investor Engagement\nBusiness Incubation & Growth Strategy\nM&A / Strategic Partnerships Exposure\nStrong Analytical & Decision-Making Skills\nSkills: M&a, Strategic Planning, Strategy, Venture Building",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "size": 1000,
+    "founded": 1996,
+    "tagline": "Building intelligent experiences for every financial journey",
+    "category": "General Management"
+   },
+   "sources": [
+    "Instahyre"
+   ],
+   "loc_tag": "India",
+   "score": 67.2,
+   "reasons": [],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "c4f91b6676350123"
+  },
+  {
+   "source": "Hiring Cafe",
+   "title": "Deputy General Manager",
+   "company": "Cadila Pharmaceuticals Ltd",
+   "url": "https://hiring.cafe/job/u241ebk27fm6mukj",
+   "location": "Dholka, Gujarat, India",
+   "remote": false,
+   "posted_at": "2027-01-01T00:00:00+00:00",
+   "description": "\u2022 Responsible for Global Sourcing &amp; Procurement of Key raw materials, Intermediates and specialty Chemicals R&amp;D. Lead p1'ice techno-commercial negotiations to ensure competitive pricing while maintaining high quality, service levels and drive cost reduction initiatives while meeting production tirrielines and quality standards.\r\n\u2022 Accountable to manage delivei'y (Max OTIF-95%) of the materials for the project within stipulated scope and cost, which is not impacting on delay of production.\r\n\u2022 Exploring new vendor identification, evaluation and diligence and alternate development of raw materials right from source to contract and source to pay enabling to derisking materials and cost advantage.\r\nResponsible for Global Sourcing &amp; Procurement of Key raw materials, Intermediates and specialty Chemicals R&amp;D.\r\n Lead price techno-commercial negotiations to ensure competitive pricing while maintaining high quality, service levels and drive cost reduction initiatives while meeting production timelines and quality standards.\r\n Create and implement best practices, purchase vision, strategy, polices, processes and procedures to aid and improve business performance.\r\n Accountable to manage delivery (Max OTIF-95%) of the materials for the project within stipulated scope and cost, which is not impacting on delay of production.\r\n To oversee, manage and lead whole gamut of day-to-day procurement activities right from PR to Pay process related. (RFQ, Final negotiation &amp; authorization for supplier performance rating).\r\n Exploring new vendor identification, evaluation and diligence andalternate development of raw materials right from source to contract and source to pay enabling to derisking materials and cost advantage.\r\n Organizing vendor qualification documents as per regulatory requirement (US, Europe &amp;Row market) and coordination with vendors and QA for audit, execute audit with audit compliance reports successfully.\r\n To assess, assist vendor qualifications, diligence and quality audit time to time for new and existing materials.\r\n Build and maintain vendor's strategic alliances by entering into commercial, quality agreements and CDA to ensure smooth supplies of materials in-line with organizational strategic goals\r\nConstant re \u2019ie v of end ore bases and their qua1it; ratings on stipJal res and t'\u203a c! sure tinsel responses to the vendors on \u2019ariotis needs and tinacly issuance oT\u2019 payments.\r\n Regulatory Compliance: Inter lace with i'egulatory function to ensure all suppl chain activities comply with cGMP, FDA, EMA and other regulatory requirements.\r\n Lay down processes, procedures of procurement and constant revie\u00bb\u2022, refine for a betterment and align with company polices.\r\n Design, develop, delivery operational excellence by driving key dept. Objectives on cost improvement, low or minimum or optimum price /performance ratios.\r\n Undertake cost improvement and operational excellence towards the organizational growth. Manage and maintain quality, regulatory, statutory, legal and ethical compliance on procurement.\r\n Cross Functional collaboration: Collaborating with internal stakeholders, projects, planning, regulatory, production and quality to ensure alignment to execute smooth flow of requirement.\r\n Track relevant markets on its know-how, gather required information globally on pricing, supply demand and utilize the same in sourcing and buying decisions of materials.\r\n Providing periodic reporting for management on overall procurement, savings, inventory and other reports required by management in every week and month /as per requirement.\r\n Highlight to key risks to senior management well in advance in order to take suitable decisions to meet requirements and Ensure quick turnaround for new business opportunities and timings to market.\r\nConstant re \u2019ie v of end ore bases and their qua1it; ratings on stipJal res and t'\u203a c! sure tinsel responses to the vendors on \u2019ariotis needs and tinacly issuance oT\u2019 payments.\r\n Regulatory Compliance: Inter lace with i'egulatory function to ensure all suppl chain activities comply with cGMP, FDA, EMA and other regulatory requirements.\r\n Lay down processes, procedures of procurement and constant revie\u00bb\u2022, refine for a betterment and align with company polices.\r\n Design, develop, delivery operational excellence by driving key dept. Objectives on cost improvement, low or minimum or optimum price /performance ratios.\r\n Undertake cost improvement and operational excellence towards the organizational growth. Manage and maintain quality, regulatory, statutory, legal and ethical compliance on procurement.\r\n Cross Functional collaboration: Collaborating with internal stakeholders, projects, planning, regulatory, production and quality to ensure alignment to execute smooth flow of requirement.\r\n Track relevant markets on its know-how, gather required information globally on pricing, supply demand and utilize the same in sourcing and buying decisions of materials.\r\n Providing periodic reporting for management on overall procurement, savings, inventory and other reports required by management in every week and month /as per requirement.\r\n Highlight to key risks to senior management well in advance in order to take suitable decisions to meet requirements and Ensure quick turnaround for new business opportunities and timings to market.",
+   "salary": "2,200,000 INR-3,850,000 INR yearly",
+   "apply_url": "https://careers.cadilapharma.com/us/en/job/26876",
+   "company_meta": {
+    "visa_sponsorship": false,
+    "relocation": false,
+    "worldwide_ok": false,
+    "workplace_countries": [
+     "IN"
+    ],
+    "workplace_type": "Onsite",
+    "seniority": "Senior Level",
+    "min_yoe": 5,
+    "role_type": "People Manager",
+    "job_category": "Supply Chain / Logistics / Procurement",
+    "stage": "Private",
+    "size": 10300,
+    "industry": "Pharmaceutical Manufacturing, Biotechnology, Wholesale & Distribution, Machinery Manufacturing",
+    "hq_country": "IN",
+    "founded": 1952,
+    "tagline": "A pharmaceutical company focused on manufacturing and global sourcing of raw materials and specialty chemicals.",
+    "website": "cadilapharma.com",
+    "requirements_summary": "Advanced degree required; 5+ years procurement experience; demonstrated negotiation and vendor management skills; regulatory compliance (cGMP, FDA, EMA); cross-functional collaboration; reporting and risk management."
+   },
+   "sources": [
+    "Hiring Cafe"
+   ],
+   "loc_tag": "India",
+   "score": 66.4,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {
+    "Hiring Cafe": "https://hiring.cafe/job/u241ebk27fm6mukj"
+   },
+   "key": "4ba7cf291330d6a3"
+  },
+  {
+   "source": "Hiring Cafe",
+   "title": "MedTech Co-Founder / Head of Growth (100 % remote) (m/f/d)",
+   "company": "EWOR GmbH",
+   "url": "https://hiring.cafe/job/6a7pv05ymvq90g58",
+   "location": "Kolkata, West Bengal, India (Remote)",
+   "remote": true,
+   "posted_at": "2027-01-01T17:47:21+00:00",
+   "description": "We are looking to hire ambitious entrepreneurs to start and scale their own startups. We are serial entrepreneurs, for example Paul M\u00fcller (founder Adjust, \u20ac1.2B exit) and Petter Made (founder SumUp, \u20ac8B) who are eager to support outlier personalities and serial entrepreneurs to build \u20ac1B+ companies. Our offer: A salary while you build your startup as you will directly be employed by us. Alternatively, you can opt for up to \u20ac500k in funding. 1:1 sparring with unicorn founders on a weekly basis Community: Access to the top 0.1% of founders, peers and investors Team building: Hiring top notch talent supported through our network (over 50,000 professionals) Distribution: Support in reaching product-market-fit and building up a sales force / marketing machine Funding support for securing a multi-million euro funding round within 12 months (on average, EWOR Fellows raise > \u20ac2M after our Grand Pitch) One of our fellows set a record for Europe\u2019s largest pre-seed round by a first-time founder, securing a \u20ac12M pre-seed investment. Tasks You will own, build, and run your startup in fields such as MedTech You will embark on an extensive personal development journey crafted by unicorn founders and follow a fully customised programme enhancing your goal, time, and energy management You will receive support in hiring through our network to over 50,000 professionals and advice as well as best practices from serial entrepreneurs You will receive intensive coaching to make your startup ready to raise millions in funding You will iterate your product with us until having reached product-market-fit and receive support in building up a sales force or creating a marketing engine respectively Requirements You are based in Europe or the Americas or open to relocate You are willing to take full responsibility for your own startup and scale it to \u20ac100M+ in revenues You have excellent communication skills in the English language Join us and build a \u20ac1B+ company with us!",
+   "salary": "",
+   "apply_url": "https://job-boards.greenhouse.io/ewor/jobs/5091593101",
+   "company_meta": {
+    "visa_sponsorship": false,
+    "relocation": false,
+    "worldwide_ok": false,
+    "workplace_countries": [
+     "IN"
+    ],
+    "workplace_type": "Remote",
+    "seniority": "Senior Level",
+    "role_type": "Individual Contributor",
+    "job_category": "Business Operations",
+    "stage": "Seed",
+    "size": 50,
+    "industry": "Management Consulting, Education Services & Tutoring, Private Equity & Venture Capital",
+    "funding": {
+     "type": "Seed",
+     "amount": 3000000,
+     "year": 2023
+    },
+    "hq_country": "DE",
+    "founded": 2020,
+    "tagline": "A startup incubator supporting entrepreneurs to build and scale their own companies.",
+    "website": "ewor.com",
+    "requirements_summary": "Based in Europe or the Americas or open to relocate; willing to take full responsibility for a startup and scale it to \u20ac100M+ revenues; excellent English communication skills."
+   },
+   "sources": [
+    "Hiring Cafe"
+   ],
+   "loc_tag": "India",
+   "score": 64.8,
+   "reasons": [],
+   "family": "Growth",
+   "extra_links": {},
+   "key": "40160380dbf57384"
+  },
+  {
+   "source": "Naukri",
+   "title": "Business Head / BH / Regional Sales Manager - Hyderabad",
+   "company": "Sundyota Numandis Pharmaceuticals",
+   "url": "https://www.naukri.com/job-listings-business-head-bh-regional-sales-manager-hyderabad-sundyota-numandis-pharmaceuticals-hyderabad-7-to-12-years-010127007061",
+   "location": "Hyderabad",
+   "remote": false,
+   "posted_at": "2027-01-01T10:58:12.502000+00:00",
+   "description": "Experience: 7-12 Yrs\n100% target achievement. Leading the team on fundamentals,ensuring implementation of Marketing strategies, value addition during in-clinic presentation, demonstrating, bringing solutions & making the team successful in the organization.\nExperience in team leadership and marketing strategy implementation\nLead team to achieve 100% targets, implement marketing strategies, and enhance in-clinic presentations\nSkills: Regional sales manager, Team Management, Business Head, BH, RSM, Second line manager, Marketing",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Pharmaceutical & Life Sciences",
+    "rating": "3.8",
+    "reviews": "183"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 61.6,
+   "reasons": [
+    "sales/BD-led role"
+   ],
+   "family": "Business Head",
+   "extra_links": {
+    "Naukri": "https://www.naukri.com/job-listings-business-head-bh-regional-sales-manager-patna-sundyota-numandis-pharmaceuticals-patna-7-to-12-years-010127007022"
+   },
+   "key": "28fda7e4e59a0663"
+  },
+  {
+   "source": "Naukri",
+   "title": "Head Sales & Business Development",
+   "company": "Address & Beyond",
+   "url": "https://www.naukri.com/job-listings-head-sales-business-development-address-beyond-noida-10-to-20-years-010127007284",
+   "location": "Noida",
+   "remote": false,
+   "posted_at": "2027-01-01T11:37:00.061000+00:00",
+   "description": "Experience: 10-20 Yrs\nEnsure efficient utilisation of marketing leads and sales resources. s. Graduate in any discipline\nThe ideal candidate should have a proven track record in real estate sales,strong leadership capabilities and the ability to convert prospective clients into successful transactions. . Key Responsibilities. \n MBA in Marketing preferred\nExperience: 10-20 years\n10-20 years in real estate sales with Noida market expertise, MBA in Marketing preferred, experience managing sales teams and handling HNI/UHNI clients\nLead sales strategy, manage and mentor sales team, drive client acquisition and high-value property transactions, oversee sales operations and reporting\nCompetitive fixed compensation with performance-based incentives\nSkills: Management Skills, Real Estate Sales, Team Management, Deal Closure, sales pipeline management, Business Development, Revenue Generation, Customer Handling, Customer Acquisition, Target Achievement, Market Knowledge",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Real Estate"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 61.6,
+   "reasons": [
+    "sales/BD-led role"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "3af27589daa82f46"
+  },
+  {
+   "source": "Naukri",
+   "title": "Head Marketing And Business Development",
+   "company": "Modern Vidya Niketan",
+   "url": "https://www.naukri.com/job-listings-head-marketing-and-business-development-modern-vidya-niketan-gurugram-10-to-15-years-020127001418",
+   "location": "Gurugram",
+   "remote": false,
+   "posted_at": "2027-01-02T03:06:20.944000+00:00",
+   "description": "Experience: 10-15 Yrs\nBachelors degree in Business Administration,Marketing,Commerce or any relevant discipline\nPreferred candidate profile : . MBA in Marketing,Business Administration or related field preferred\n10-15 years of overall experience in Marketing and Business Development,preferably in the Real Estate industry\nMBA or Bachelor's in Marketing/Business with 10-15 years in real estate marketing and business development\nDevelop and execute marketing strategies, manage digital and traditional campaigns, lead brand positioning, oversee budgets and vendor relations, and coordinate with sales to drive growth\nSkills: Marketing Management, Brand Management, Marketing Campaigns, Strategic Marketing Planning, Lead Generation, Team Management, Branding, Marketing Planning",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Real Estate",
+    "rating": "3.9",
+    "reviews": "29"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 61.6,
+   "reasons": [
+    "sales/BD-led role"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "80c9f478ce5b8d50"
+  },
+  {
+   "source": "Naukri",
+   "title": "General Manager",
+   "company": "Jones Lang LaSalle Property Consultants (India) Pv       t. Ltd.",
+   "url": "https://www.naukri.com/job-listings-general-manager-jones-lang-lasalle-property-consultants-india-pv-t-ltd-gurugram-8-to-10-years-301226922555",
+   "location": "Gurugram",
+   "remote": false,
+   "posted_at": "2026-12-30T12:12:08.149000+00:00",
+   "description": "Experience: 8-10 Yrs\n8-10 years of progressive experience in commercial real estate transactions and business development.\n8-10 years in commercial real estate with expertise in office leasing advisory and advanced financial modeling\nLead business development and complex office leasing transactions, prepare strategic presentations, mentor junior staff, and manage high-value deals\nSkills: ai, artificial intelligence, asset allocation, business development, commercial real estate, customer satisfaction, financial analysis, financial modeling, investment management, leasing, legal, marketing, networking, office leasing, operations",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Real Estate",
+    "rating": "4.1",
+    "reviews": "8004"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 61.6,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "1a34b1446ce7a092"
+  },
+  {
+   "source": "IIMJobs",
+   "title": "Head - Private Equity & Business Development Group",
+   "company": "Talent Leads HR Solutions",
+   "url": "https://www.iimjobs.com/j/head-private-equity-business-development-group-15-25-yrs-1755797",
+   "location": "Mumbai",
+   "remote": false,
+   "posted_at": "2027-01-01T13:05:54.345000+00:00",
+   "description": "Experience: 15-25 Yrs\nDESIGNATION - Head  Private Equity and Business Development Group\n\nREPORTING TO MD & CEO\n\nEXPERIENCE RANGE Post qualification experience of 20-25 years in Investment Banking\n\nCRITICAL EXPERIENCE 20-25 years in private equity, investment banking, or M&A advisory, with a strong focus on sell-side transactions.\n\n- Demonstrated success in closing complex mid-to-large market deals (INR 200+ CR up to 1000+ CR)\n\n- Complete knowledge on Investment Banking Verticals (ECM, M&A, PE, Debt Syndication & Advisory Group, DCM)\n\nESSENTIAL QUALIFICATIONS MBA - Finance / CA / CFA level 3\n\nCTC (Per Annum) Commensurate with experience\n\nJob Responsibilities\n\n- End-to-end management of private equity sell-side mandates, including asset sales, portfolio exits, GP-led secondary processes, and structured transactions.\n\n- Serve as the lead advisor to private equity clients and portfolio companies during the sale process, offering strategic insight and deal structuring expertise.\n\n- Oversee the preparation of transaction materials (IMs, teasers, process letters), buyer list development, data room setup, and due diligence coordination.\n\n- Mentor a team of PE execution professionals (associates, analysts, and AVP/DVPs) to ensure timely and high-quality execution of all phases of the transaction.\n\n- Engage with a wide network of strategic and financial buyers (domestic and international); maintain strong relationships to drive buyer participation and competitive tension.\n\n- Monitor market trends, valuation metrics, and M&A activity within relevant sectors to provide timely and data-driven advice.\n\n- Ensure all transactions comply with legal, regulatory, and internal compliance standards.\n\n- Responsible for the Business Development Groups annual business target achievement.\n\n- Responsible for the Teams performance towards M&A, Private Equity/ Venture Capital, Advisory, Corporate Finance, Corporate Advisory sourcing to on-boarding.\n\n- Evaluates existing partnerships and sales efforts by the Business Development team. Ensures team maintains relationships with customers for repeat business. Oversees key client relationships and works to build new ones,\n\n- Expand the profile and reach of the company.\n\n- Develop and strengthen internal and external relationships to increase lead generation and market share. Build cross- functional teams to guide and nourish sustainable, long- term growth.\n\n- Track emerging markets and trends, Propose and develop strategic partnerships.\n\n- Fulfil requests for proposals (RFPS) from potential partners and customers.\n\n- Evaluate existing partnerships and sales efforts with an eye toward building on what works and changing what doesn't.\n\n- Attend and participate in client meetings along with the team member and contribute to building and maintaining client relationships\n\nSKILLS AND TRAITS\n\n- Excellent deal management and project execution skills\n\n- Strong negotiation and communication abilities\n\n- Deep understanding of valuation, structuring, and investor dynamics\n\n- Leadership and mentoring capabilities\nSkills: Private Equity, BFSI Sales, Banking, Banking Head, Sales, Sales Head",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "rating": 5,
+    "domain": "talentleads.co.in",
+    "recruiter": "None (MD & CEO)",
+    "applicants": 98
+   },
+   "sources": [
+    "IIMJobs"
+   ],
+   "loc_tag": "India",
+   "score": 61.6,
+   "reasons": [
+    "sales/BD-led role"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "92f58895dce5274f"
+  },
+  {
+   "source": "Instahyre",
+   "title": "Associate General Manager - Learning & Development",
+   "company": "Vista Rooms",
+   "url": "https://www.instahyre.com/job-696572-associate-general-manager-learning-development-at-vista-rooms-lonavala/",
+   "location": "Lonavala",
+   "remote": false,
+   "posted_at": "2027-01-02T06:54:08.089000+00:00",
+   "description": "Experience: 4-8 Yrs\nYour Role:\nAs an Associate General Manager at StayVista, you will be responsible for building and driving a structured Learning & Development ecosystem for StayVista's luxury resorts and residences, equipping frontline employees and property management teams to deliver consistent, high-quality hospitality. You will own the end-to-end L&D lifecycle, including training content development, delivery, LMS adoption, skill assessments, mystery audits and capability-building initiatives, while translating luxury hospitality standards into practical and effective learning solutions for the resort and residency operating environment.\nAbout You: Design and develop role-based learning modules for frontline employees, including Housekeeping, F&B, Front Office, Security, Caretakers, Property Managers and SEMs.\nCreate practical and engaging training content, including videos, SOPs, checklists, demonstration guides, quizzes and assessments.\nDevelop and deliver training programmes on grooming, communication, service etiquette, guest interaction, upselling, safety and luxury hospitality standards.\nConduct F&B training covering restaurant and in-room dining, table setup, menu knowledge, order taking, service sequence, food presentation and guest interaction.\nDevelop and deliver Housekeeping training covering room cleaning, bed-making, linen management, turndown service, room inspections, hygiene and luxury room-readiness standards.\nTrain Front Office teams on the complete guest journey, including pre-arrival, check-in, guest coordination, in-stay communication, check-out and post-stay engagement.\nDevelop training modules on guest grievance handling, complaint resolution, escalation management, service recovery and effective guest communication.\nConduct role plays, practical demonstrations and scenario-based assessments to improve employee confidence and service delivery.\nDrive LMS adoption through structured learning paths, mandatory modules, refresher training, assessments and certifications.\nMonitor LMS usage, training completion, assessment scores and employee learning progress.\nDesign and conduct mystery audits across resorts and residences to evaluate service quality, operational standards and guest experience.\nIdentify operational gaps through guest feedback, audit observations and performance data, and implement targeted training interventions.\nConduct regular property visits and deliver classroom, virtual and on-the-job training to frontline employees.\nDevelop internal trainers and departmental champions to ensure consistent training implementation across properties.\nCollaborate with SEMs, Property Managers, Operations, HR and Guest Experience teams to improve service quality and operational performance.\nDrive employee capability-building and guest experience improvement initiatives across resorts and residences.\nMaintain training MIS, LMS dashboards, assessment records, audit reports and performance trackers.\nMonitor training effectiveness, operational audit scores, grievance resolution and guest feedback to measure improvements in service delivery.\nEnsure timely completion of assigned L&D projects, training initiatives and operational improvement programmes.\nBuild a culture of consistent luxury hospitality standards by ensuring that training translates into measurable improvements in employee performance and guest experience.\nThis position includes tasks supporting Owner and Guest Management, as determined by organizational needs.\nBonus Points - These are non-essential, but a bonus if you have them!: Prior experience in luxury hotel chains or premium resorts, with hands-on exposure to multi-property training, LMS implementation and hospitality service-quality audits.\nKey Metrics: What you will drive and achieve: PM Training\nHK & F&B Training\nMystery Audits\nLMS Adoption and drive\nNew Projects\nOur Core Values: Are you a CURATER? Curious: Here, your curiosity fuels innovation.\nUser-Centric: You'll anticipate the needs of all our stakeholders and exceed expectations.\nResourceful: You'll creatively optimise our resources with solutions that elevate experiences in unexpected ways.\nAspire: Keep learning, keep growing, because we're all about continuous improvement.\nTrust: Trust is our foundation. You'll work in a transparent, reliable, and fair environment.\nEnjoy: We believe in having fun while building something extraordinary.\nStayVista Spirit: Our Behavioral Competencies - How We Work Together: Business Acumen: You know our services, business drivers, and industry trends inside out. You anticipate challenges in your area, weigh the impact of decisions, and track competitors to stay ahead, viewing risk as a chance to excel.\nChange Management: You embrace change and actively look for opportunities to improve efficiency. You navigate ambiguity well, promote innovation within the team, and take ownership of implementing fresh ideas.\nLeadership: You provide direction, delegate effectively, and empower your team to take ownership. You foster passion and pride in achieving goals, holding yourself accountable for the team's successes and failures.\nCustomer Centricity: You know your customers' business and proactively find solutions to resolve their challenges. By building rapport and anticipating issues, you ensure smooth, win-win interactions while keeping stakeholders in the loop.\nTeamwork: You actively seek input from others, work across departments, and leverage team diversity to drive success. By fostering an open environment, you encourage constructive criticism and share knowledge to achieve team goals.\nResult Orientation: You set clear goals for yourself and your team, overcoming obstacles with a positive, solution-focused mindset. You take ownership of outcomes and make informed decisions based on cost-benefit analysis.\nPlanning and Organizing: You analyze information systematically, prioritize tasks, and delegate effectively. You optimize processes to drive efficiency and ensure compliance with organizational standards.\nCommunication: You communicate with confidence and professionalism, balancing talking and listening to foster open discussions. You identify key players and use the right channels to ensure clarity and gain support.\nSkills: LMS, Training",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "size": 50,
+    "founded": 2015,
+    "tagline": "Stay at the finest holiday homes",
+    "category": "Education & Training"
+   },
+   "sources": [
+    "Instahyre"
+   ],
+   "loc_tag": "India",
+   "score": 60.8,
+   "reasons": [
+    "junior band (4+ yrs)"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "e07b26fdf7b9723a"
+  },
+  {
+   "source": "Naukri",
+   "title": "Business Head Agri Business",
+   "company": "Suguna Foods",
+   "url": "https://www.naukri.com/job-listings-business-head-agri-business-suguna-foods-coimbatore-10-to-20-years-301226028467",
+   "location": "Coimbatore",
+   "remote": false,
+   "posted_at": "2026-12-30T17:34:30.751000+00:00",
+   "description": "Experience: 10-20 Yrs\nPlan the seasonal working capital requirement (own funds,customer margin money and bank loans) with the Finance team,and monitor funding limits,tenor and cash flows\nPreferred candidate profile . \nMinimum 10 years of commodity trading / operations / procurement experience,including P&L responsibility in a leadership role. \nExperience in handling overseas / export markets.\n10+ years in commodity trading with P&L responsibility, expertise in Agri Trading & Procurement, structured trade finance and collateral management knowledge\nDesign and implement agri trading strategy, manage trade execution, risk, compliance, financials, and lead regional sales team\nSkills: Commodity Trading, Agribusiness, Procurement Management",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Food Processing (Meat / Poultry)",
+    "rating": "3.9",
+    "reviews": "1827"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 60.0,
+   "reasons": [],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "118526be8a1e6756"
+  },
+  {
+   "source": "Naukri",
+   "title": "Associate Vice President - Operations Strategy",
+   "company": "Anika Industries",
+   "url": "https://www.naukri.com/job-listings-associate-vice-president-operations-strategy-anika-industries-mumbai-10-to-15-years-301226010562",
+   "location": "Mumbai",
+   "remote": false,
+   "posted_at": "2026-12-30T05:41:21.092000+00:00",
+   "description": "Experience: 10-15 Yrs\nBTech / BE / BArch with an MBA from a premier institute \n10+ years of experience,including a demonstrated track record of leading teams and functions,with strong leader-like maturity and intellect \nExperience navigating technical and project management teams\nB.Tech/B.E./B.Arch with MBA, 10+ years in real estate or institutional asset management, expertise in project actualization and strategic planning\nLead operations strategy for project portfolio, manage governance, stakeholder escalation, and cross-functional delivery, drive process improvements and cost optimization\nSkills: Business Strategy, Operational Excellence, Control, Operations Improvement, Project Monitoring, Operations Strategy, Cost Control, Value Engineering, Cost Optimization, Planning, Operations Planning",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Real Estate",
+    "rating": "4.5",
+    "reviews": "6"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 53.6,
+   "reasons": [],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "7c3d836d3c1f1680"
+  },
+  {
+   "source": "Instahyre",
+   "title": "Operations Manager",
+   "company": "Klimb.io",
+   "url": "https://www.instahyre.com/job-448066-operations-manager-at-klimb-ghaziabad-noida/",
+   "location": "Ghaziabad, Noida",
+   "remote": false,
+   "posted_at": "2027-01-02T06:54:08.089000+00:00",
+   "description": "Experience: 10-14 Yrs\nThe Operations Manager (OM) will manage day-to-day operational activities of our key business clients by following proven processes to nurture the business accounts. The OM will conduct high-level conversations with senior executives about their business, their problems, and their operations. The successful candidate will be a strongly self-motivated and driven individual who is goal-oriented, methodical, and tenacious, and can effectively interact with a team. The role involves managing merchant relationships, program implementation and managing internal stakeholders.\nResponsibilities: Manage all the required Operational activities.\nEnsure that our processes and procedures are followed smoothly, and timelines are met.\nLead continuous improvement initiatives, identify inefficiencies, streamline processes and implement best practices across ICC to drive operational excellence.\nEvaluate current workflows to identify areas of improvement, implement changes to enhance efficiency, and ensure scalability.\nCreate and maintain SOPs, process documents, and operational controls.\nDevelop tools and processes for existing clients such as the tracking and delivery of commitments, and metric reporting.\nOrchestrate discussions with senior execs around their business needs.\nCollaborate with internal and external stakeholders to ensure operational excellence and alignment with ICC goals.\nLead and mentor operations teams handling daily processing and validation activities.\nEstablish operational best practices and an ownership culture.\nOwn end-to-end communication and resolution with partners and internal support team to solve queries and ensure seamless operations.\nSkills: operations",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "size": 10,
+    "founded": 2015,
+    "tagline": "For Proactive Organisations Who Want Better Control Of Recruiting Outcomes",
+    "category": "Operations",
+    "posted_by": "agency (Neemtree)"
+   },
+   "sources": [
+    "Instahyre"
+   ],
+   "loc_tag": "India",
+   "score": 50.6,
+   "reasons": [
+    "manager-level title"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "b0932ea693d32cb7"
+  },
+  {
+   "source": "Instahyre",
+   "title": "CSC Chat Operations Manager",
+   "company": "U.S. Bank",
+   "url": "https://www.instahyre.com/job-697009-csc-chat-operations-manager-at-us-2-chennai/",
+   "location": "Chennai",
+   "remote": false,
+   "posted_at": "2027-01-02T06:54:08.089000+00:00",
+   "description": "Experience: 8-10 Yrs\nLead supervisors who manage the day-to-day Chat operation. Own customer experience, service levels, operational controls, leader development, and execution of staffing and training plans.\nBasic Qualifications: Bachelor's degree, or equivalent work experience\nTypically eight or ten years of relevant experience\nPreferred Skills/Experience:\nExperience leading leaders; coaching and accountability; operational judgment; interpreting metrics; managing competing priorities; concise written communication; customer experience and process discipline\nStrong Background of Financial services or banking services\nConsistently coach and manage to expectations; the operation meets customer, quality, control and efficiency goals while scaling safely\nResponsibilities: Experience in reviewing SLA, KPI, handle time, speed of answer, quality, accuracy and customer outcomes; set priorities and close gaps.\nCoach and develop Service Managers: calibrations, accountability, feedback, action plans and follow-up.\nCustomer experience and process improvement: identify friction, prevent repeat contacts, improve accuracy and efficiency.\nStaffing, readiness and change management: coverage, onboarding, training, schedule risks and launch readiness.\nPartner coordination and written communication: updates, issue resolution, action tracking and cross-functional alignment.\nExperience in accurate servicing; measurable performance; strong team and supervisor management, customer-centered decisions\nSkills: Banking, Financial Services",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "size": 1000,
+    "founded": 1863,
+    "tagline": "The fifth-largest commercial bank in the United States",
+    "category": "Customer Service"
+   },
+   "sources": [
+    "Instahyre"
+   ],
+   "loc_tag": "India",
+   "score": 50.6,
+   "reasons": [
+    "manager-level title"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "09e2c668034afbde"
+  },
+  {
+   "source": "Naukri",
+   "title": "Operations Manager",
+   "company": "R1 RCM",
+   "url": "https://www.naukri.com/job-listings-operations-manager-r1-rcm-global-private-limited-hyderabad-9-to-14-years-311226917891",
+   "location": "Hyderabad",
+   "remote": false,
+   "posted_at": "2026-12-31T09:32:50.489000+00:00",
+   "description": "Experience: 9-14 Yrs\n24*7 Environment,Open for night shifts Good analytical skills and proficiency with MS Word,Excel,and PowerPointQualifications: Graduate in any discipline from a recognized educational institute\nCandidate should have knowledge of Medicare and Medicaid\nGood communication Skills (both written & verbal)Skill Set: Candidate should have good healthcare knowledge\nGraduate with healthcare knowledge and experience in Medicare and Medicaid billing\nProcess medical accounts and payer rejections accurately within defined timelines, including night shifts\nSkills: Ai, Analytics, Automation, Communication Skills, Customer Success, Employee Benefits, Healthcare, Healthcare Industry, Healthcare Systems, Medicaid, Medical Billing, Medicare, Ms Word, Operations, Operations Manager, Orchestration",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "BPM / BPO",
+    "rating": "3.7",
+    "reviews": "5621"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 48.2,
+   "reasons": [
+    "manager-level title"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {
+    "Naukri": "https://www.naukri.com/job-listings-operations-manager-r1-rcm-global-private-limited-gurugram-6-to-11-years-311226917882"
+   },
+   "key": "55940b43018aff0d"
+  },
+  {
+   "source": "Naukri",
+   "title": "Operations Manager",
+   "company": "Meru International School",
+   "url": "https://www.naukri.com/job-listings-operations-manager-meru-international-school-hyderabad-8-to-13-years-311226503052",
+   "location": "Hyderabad",
+   "remote": false,
+   "posted_at": "2026-12-31T09:47:11+00:00",
+   "description": "Experience: 8-13 Yrs\nProven experience in operations management or a related field. . Strong leadership and management skills. \nExperience with process improvement and optimization techniques. . Strong understanding of organizational policies and procedures. . DISCLAMER: This job posting has been aggregated from external source\nProven experience in operations management or a related field. . Strong leadership and management skills. \nExperience with process improvement and optimization techniques. . Strong understanding of organizational policies and procedures. . DISCLAMER: This job posting has been aggregated from external source\nSkills: compliance, operations, operations management, operations manager, optimization techniques, process improvement",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Education / Training",
+    "rating": "3.8",
+    "reviews": "59"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 48.2,
+   "reasons": [
+    "manager-level title"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "98cd589833fb15dd"
+  },
+  {
+   "source": "Naukri",
+   "title": "OPERATIONS MANAGER",
+   "company": "Probe Information Services",
+   "url": "https://www.naukri.com/job-listings-operations-manager-probe-mumbai-10-to-15-years-311226504963",
+   "location": "Mumbai",
+   "remote": false,
+   "posted_at": "2026-12-31T10:46:41+00:00",
+   "description": "Experience: 10-15 Yrs\nBachelor s degree in Petroleum . .,Mechanical or another relevant Engineering discipline preferred\nOversee MPD equipment and system readiness,including rotating control devices,choke manifolds,flow measurement and control systems,pressure testing,certification,maintenance and critical spares\nQualifications Experience\nBachelor s degree in Petroleum . .,Mechanical or another relevant Engineering discipline preferred\nOversee MPD equipment and system readiness,including rotating control devices,choke manifolds,flow measurement and control systems,pressure testing,certification,maintenance and critical spares\nQualifications Experience\nSkills: compliance, control systems, customer feedback, drilling, equipment maintenance, logistics, maintenance, operational risk, operations, operations manager, qhse, revenue recognition, service operations, service quality, supply chain, tender",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "IT Services & Consulting",
+    "rating": "3.5",
+    "reviews": "36"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 48.2,
+   "reasons": [
+    "manager-level title"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "d219a531ab277bc3"
+  },
+  {
+   "source": "Naukri",
+   "title": "Head of Growth and Business Development",
+   "company": "JSW Sports",
+   "url": "https://www.naukri.com/job-listings-head-of-growth-and-business-development-jsw-sports-mumbai-suburban-mumbai-all-areas-10-to-20-years-311226007478",
+   "location": "Mumbai Suburban, Mumbai (All Areas)",
+   "remote": false,
+   "posted_at": "2026-12-31T04:29:13.697000+00:00",
+   "description": "Experience: 10-20 Yrs\nProven experience in scaling and managing multi-location businesses across sectors such as consumer brands,education,hospitality,healthcare,fitness or sports\nPreferred candidate profile \nMinimum 10 years of professional experience,including 4+ years in a senior strategy,business leadership or finance role\nWillingness to travel extensively across India\n10+ years experience with 4+ years in senior strategy or business leadership; expertise in financial planning, P&L management, and multi-location business scaling\nLead business strategy and growth, manage centre launches and operations, oversee financial planning and partnerships, develop sports programmes and lead cross-functional teams\nSkills: Business Growth, Operations, Business Development, Business Operations, Growth Strategy",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Sports / Leisure & Recreation",
+    "rating": "3.9",
+    "reviews": "9892"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 47.7,
+   "reasons": [
+    "sales/BD-led role",
+    "junior band (4+ yrs)"
+   ],
+   "family": "Business Head",
+   "extra_links": {},
+   "key": "ab4730ff50ae1254"
+  },
+  {
+   "source": "a16z Jobs",
+   "title": "Product Strategy and Operations, Director - New Verticals | Housing",
+   "company": "EliseAI",
+   "url": "https://jobs.a16z.com/jobs/eliseai/802cb467-799d-4977-97d9-5727eea39643--product-strategy-and-operations-director-new-verticals-housing",
+   "location": "New York City / New York, NY, United States / Toronto / Toronto, Ontario, Canada",
+   "remote": false,
+   "posted_at": "2027-01-01T20:30:51.186000+00:00",
+   "description": "About EliseAI \n At EliseAI, we're improving the industries that matter most: housing and healthcare. Everyone needs a place to live and access to quality healthcare, yet both are often harder to secure than they should be. \nBy integrating AI agents deeply into existing workflows, we make them more efficient, reduce costs, and improve the experience for everyone.\n Housing : We simplify how renters tour apartments, sign leases, submit maintenance requests, and stay connected with their property team\u2014bringing everything they need for their home into one place.\n Healthcare : We make it easy to schedule appointments, complete intake forms, and we help patients communicate with providers, so everyone can focus on health instead of paperwork.\n With EliseAI, organizations reduce manual work, improve accessibility, and deliver a seamless experience across essential services. We recently raised a $350 million funding round at a $4 billion valuation led by Andreessen Horowitz (a16z) and Bessemer Venture Partners to accelerate this mission.\nLearn more about our Engineering, Product, and Research teams and how we build at EliseAI here .\n About The Role \n As Director of New Verticals, you will lead a team focused on identifying, incubating, and scaling new products and market opportunities from concept through launch (\u201czero to one\u201d) and growth (\u201cone to ten\u201d). Reporting to the VP of New Verticals, you will set strategic direction, guide high-impact initiatives, and drive alignment across the organization. This role requires strategic thinking, strong leadership, deep market expertise, and proven success launching and scaling new products or businesses. You will play a pivotal role in shaping new product direction and go-to-market strategies.\n Key Responsibilities \n Product and Market Strategy:\n Lead market research, feasibility analyses, and competitive assessments to identify and prioritize opportunities\n Develop and own go-to-market strategies, including segmentation, positioning, pricing, and launch execution\n Lead cross-functional teams across Product, Engineering, Go-To-Market (GTM), and Customer Success to ensure alignment and successful execution of product launches and expansions\n Continuously monitor market trends, customer feedback, and competitive dynamics to iterate and optimize product strategies and offerings\n Strategic Project Leadership:\n Develop and manage detailed project plans across the New Verticals team with clear timelines, milestones, resource allocation, and success metrics\n Manage the New Verticals team and own accountability for outcomes, ensuring project milestones are met and strategic objectives are achieved\n Cross-Functional Collaboration:\n Partner closely with internal stakeholders, including senior leadership, product managers, engineers, marketing, sales, and customer success teams, to ensure cohesive execution of strategic initiatives\n Provide strategic insights and recommendations to senior leadership based on thorough analysis and market intelligence\n Foster cross-functional communication and collaboration to enable seamless execution of strategic initiatives\n Requirements \n 9-10+ years of experience in product strategy, corporate strategy, consulting, product management, or similar roles in technology or high-growth startups.\n Proven track record launching and scaling new products or business lines, with clear strategic vision and measurable results.\n Strong analytical and problem-solving skills, leveraging data and market insights for decision-making.\n Excellent interpersonal and communication skills, effectively influencing diverse stakeholders.\n Autonomous, proactive, and comfortable navigating ambiguity in fast-paced environments.\n Relentless execution focus, delivering tangible outcomes.\n Willingness to work in person at our office 5 days a week\n Why Join \n Growth and impact. It\u2019s not often that you can get in on the ground floor of a funded startup that\u2019s scaling. That means that instead of following a playbook, you\u2019ll be writing it. Every single day you will be challenged to identify how we can scale and execute on it. You\u2019ll learn what works when you succeed and what doesn\u2019t when you fail. Either way, the rest of the team will be here to support you.\n Benefits \n In addition to the growth and impact you\u2019ll have at EliseAI, we offer competitive salaries along with the following benefits:\n Equity in the company in the form of stock options\n Medical, Dental and Vision premiums covered at 100%\n Fully paid parental leave\n Commuter benefits\n 401k benefits\n Monthly fitness stipend\n A collaborative in-office environment with an open floor plan, fully stocked kitchen, and company-paid lunch\n Fun company social events through our Elise and the City program\n Unlimited vacation and paid holidays\n We'll cover relocation packages and make the move exciting, not painful!\n Job Compensation Range \n The salary range for this role is $250,000 - $300,000 USD/CAD. EliseAI offers a competitive total rewards package which includes base salary, equity, and a comprehensive benefits & perks package. Exact compensation is determined based on a number of factors including experience, skill level, location and qualifications which are assessed during the interview process. Additional details about total compensation and benefits will be provided by our Recruiting Team during the hiring process.\n EliseAI provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any kind without regard to race, color, religion, age, sex, national origin, disability status, genetic information, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by applicable federal, state, or local law.\nEmployment with EliseAI is on an \u201cat-will\u201d basis, meaning that either the employee or the company may terminate the employment relationship at any time, with or without cause or notice, subject to applicable law.\nPursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records. We will also consider qualified applicants in accordance with the Austin Fair Chance Hiring Ordinance.\nIf you need assistance or a reasonable accommodation during the application or recruiting process due to a disability, please contact us at interview.accommodations@meetelise.com .\n Explore what\u2019s next at EliseAI .\n Apply for this role",
+   "salary": "",
+   "apply_url": "https://jobs.ashbyhq.com/EliseAI/802cb467-799d-4977-97d9-5727eea39643/application",
+   "company_meta": {
+    "investors": "Andreessen Horowitz (a16z)",
+    "stage": "Series E",
+    "funding_stage": "Growth",
+    "size": "201-500",
+    "department": "Strategy and Operations",
+    "workplace": "OnSite",
+    "employment_type": "FullTime"
+   },
+   "sources": [
+    "a16z Jobs"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 46.2,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (New York City / New York, NY, United Sta), JD silent on visa"
+   ],
+   "family": "BizOps",
+   "extra_links": {},
+   "key": "dd226466e2064aed"
+  }
+ ],
+ "backlog": [
+  {
+   "source": "Wellfound",
+   "title": "Chief of Staff",
+   "company": "Monyz",
+   "url": "https://wellfound.com/jobs/5464602-chief-of-staff",
+   "location": "New York City | Remote",
+   "remote": true,
+   "posted_at": "2027-01-01T00:44:00+00:00",
+   "description": "",
+   "salary": "$70k \u2013 $100k",
+   "apply_url": "",
+   "company_meta": {
+    "size": "1-10 employees",
+    "tagline": "Fintech media & advisory firm",
+    "remote_kind": "REMOTE",
+    "badges": [
+     "Actively Hiring",
+     "Top 1% of responders",
+     "Responds within a day"
+    ],
+    "company_url": "https://wellfound.com/company/monyz"
+   },
+   "sources": [
+    "Wellfound"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 43.2,
+   "reasons": [
+    "pay $70k \u2013 $100k",
+    "tiny company",
+    "abroad, visa unknown",
+    "abroad (New York City | Remote), JD silent on visa"
+   ],
+   "family": "Chief of Staff",
+   "extra_links": {},
+   "key": "f55b08cca205b2e2"
+  },
+  {
+   "source": "Naukri",
+   "title": "Operations Manager",
+   "company": "Coffee Day Global",
+   "url": "https://www.naukri.com/job-listings-operations-manager-coffee-day-global-guwahati-kolkata-mumbai-all-areas-8-to-13-years-301226021422",
+   "location": "Guwahati, Kolkata, Mumbai (All Areas)",
+   "remote": false,
+   "posted_at": "2026-12-30T11:39:57.971000+00:00",
+   "description": "Experience: 8-13 Yrs\nThe role will focus on driving operational efficiency,ensuring adherence to company standards,improving business performance and delivering an excellent customer experience\nExperience & Eligibility\n 8-13 years of relevant experience in QSR,F&B or hospitality\nExperience in managing multiple outlets or locations will\n8-13 years experience in QSR, F&B or hospitality with multi-outlet management and operational team leadership\nManage day-to-day operations, drive business performance, ensure SOP compliance, optimize costs, lead teams, and handle customer issues\nSkills: Operations Management, QSR, cafe operations, Food and Beverage, PNL Management, Retail Operations, Revenue Expansion, Business Growth",
+   "salary": "",
+   "apply_url": "",
+   "company_meta": {
+    "industry": "Beverage",
+    "rating": "3.7",
+    "reviews": "21"
+   },
+   "sources": [
+    "Naukri"
+   ],
+   "loc_tag": "India",
+   "score": 41.8,
+   "reasons": [
+    "manager-level title"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "2de10c0a694eab02"
+  },
+  {
+   "source": "a16z Jobs",
+   "title": "VP of Growth",
+   "company": "EliseAI",
+   "url": "https://jobs.a16z.com/jobs/eliseai/a3ca22db-b0fa-447b-abbd-968f8750be43--vp-of-growth",
+   "location": "New York City / New York, NY, United States",
+   "remote": false,
+   "posted_at": "2027-01-01T19:38:36.057000+00:00",
+   "description": "About EliseAI \n At EliseAI, we're improving the industries that matter most: housing and healthcare. Everyone needs a place to live and access to quality healthcare, yet both are often harder to secure than they should be. \nBy integrating AI agents deeply into existing workflows, we make them more efficient, reduce costs, and improve the experience for everyone.\n Housing : We simplify how renters tour apartments, sign leases, submit maintenance requests, and stay connected with their property team\u2014bringing everything they need for their home into one place.\n Healthcare : We make it easy to schedule appointments, complete intake forms, and we help patients communicate with providers, so everyone can focus on health instead of paperwork.\n With EliseAI, organizations reduce manual work, improve accessibility, and deliver a seamless experience across essential services. We recently raised a $350 million funding round at a $4 billion valuation led by Andreessen Horowitz (a16z) and Bessemer Venture Partners to accelerate this mission.\nLearn more about our Engineering, Product, and Research teams and how we build at EliseAI here .\n About The Role \n As the VP of Growth, you will own the end to end development and execution of a comprehensive growth strategy that drives new business acquisition and fuels growth in existing accounts. You will be a key leader in building out the next growth engine as we continue to scale the business.\n Key Responsibilities \n Develop and execute a growth strategy focused on acquiring new business and driving growth in existing accounts\n Establish and maintain reporting mechanisms to track all marketing activities, ensuring data-driven insights are available for strategic adjustments and performance improvements\n Set and track goals for MQLs generated, pipeline generated, conversion rates, market penetration, product mix, budget allocation, and ROI\n Lead integrated marketing campaigns across channels such as email, social media, conferences, and digital platforms\n Collaborate closely with the sales team to provide the collateral and tools necessary for effective prospecting and closing deals\n Work with external partners, including PR agencies and think tanks, to boost brand visibility and thought leadership within the industry\n Partner with sales operations and engineering teams to build out and optimize our tech stack (analytics, marketing automation, etc.).\n Recruit and manage a world-class marketing team\n Attract top-tier talent to join our driven team\n Requirements \n 6+ years of B2B software experience in a senior leadership position, with a proven track record in demand-gen, content, and event marketing\n Proven track record of building GTM marketing functions from the ground up while driving significant growth, ideally helping a hyper-growth startup scale to $500M+ ARR\n Experience in enterprise or vertical SaaS markets (e.g., real estate, healthcare, construction) strongly preferred\n Strong analytical mindset with expertise in marketing automation, attribution, and analytics frameworks\n Experience leading complex, multi-stakeholder marketing programs with long sales cycle\n Willingness to work in person at our office 5 days a week\n Why Join \n Growth and impact. It\u2019s not often that you can get in on the ground floor of a funded startup that\u2019s scaling. That means that instead of following a playbook, you\u2019ll be writing it. Every single day you will be challenged to identify how we can scale and execute on it. You\u2019ll learn what works when you succeed and what doesn\u2019t when you fail. Either way, the rest of the team will be here to support you.\n Benefits \n In addition to the growth and impact you\u2019ll have at EliseAI, we offer competitive salaries along with the following benefits:\n Equity in the company\n Medical, Dental and Vision premiums covered at 100%\n Fully paid parental leave\n Commuter benefits\n 401k benefits\n Fitness & home services stipend to cover part of your expenses so you can focus on what matters\n A collaborative in-office environment with an open floor plan, fully stocked kitchen, and all meals covered in the office\n Unlimited vacation and paid holidays\n We'll cover relocation packages and make the move exciting, not painful!\n Job Compensation Range: \n The salary range for this role is $275,000 - $350,000. EliseAI offers a competitive total rewards package which includes base salary, equity, and a comprehensive benefits & perks package. Exact compensation is determined based on a number of factors including experience, skill level, location and qualifications which are assessed during the interview process. Additional details about total compensation and benefits will be provided by our Recruiting Team during the hiring process.\n EliseAI provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any kind without regard to race, color, religion, age, sex, national origin, disability status, genetic information, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by applicable federal, state, or local law.\nEmployment with EliseAI is on an \u201cat-will\u201d basis, meaning that either the employee or the company may terminate the employment relationship at any time, with or without cause or notice, subject to applicable law.\nPursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records. We will also consider qualified applicants in accordance with the Austin Fair Chance Hiring Ordinance.\nIf you need assistance or a reasonable accommodation during the application or recruiting process due to a disability, please contact us at interview.accommodations@meetelise.com .\n Explore what\u2019s next at EliseAI .\n Apply for this role",
+   "salary": "",
+   "apply_url": "https://jobs.ashbyhq.com/EliseAI/a3ca22db-b0fa-447b-abbd-968f8750be43/application",
+   "company_meta": {
+    "investors": "Andreessen Horowitz (a16z)",
+    "stage": "Series E",
+    "funding_stage": "Growth",
+    "size": "201-500",
+    "department": "Marketing",
+    "workplace": "OnSite",
+    "employment_type": "FullTime"
+   },
+   "sources": [
+    "a16z Jobs"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 41.4,
+   "reasons": [
+    "abroad, visa unknown",
+    "abroad (New York City / New York, NY, United Sta), JD silent on visa"
+   ],
+   "family": "Growth",
+   "extra_links": {},
+   "key": "5b5d22830b129c1c"
+  },
+  {
+   "source": "a16z Jobs",
+   "title": "Product Strategy and Operations, Senior Manager - New Verticals | Housing",
+   "company": "EliseAI",
+   "url": "https://jobs.a16z.com/jobs/eliseai/e20b96bc-b131-476b-8df5-0dd030835b7c--product-strategy-and-operations-senior-manager-new-verticals-housing",
+   "location": "New York City / New York, NY, United States / San Francisco / San Francisco, California, United States",
+   "remote": false,
+   "posted_at": "2027-01-02T00:38:19.973000+00:00",
+   "description": "About EliseAI \n At EliseAI, we're improving the industries that matter most: housing and healthcare. Everyone needs a place to live and access to quality healthcare, yet both are often harder to secure than they should be. \nBy integrating AI agents deeply into existing workflows, we make them more efficient, reduce costs, and improve the experience for everyone.\n Housing : We simplify how renters tour apartments, sign leases, submit maintenance requests, and stay connected with their property team\u2014bringing everything they need for their home into one place.\n Healthcare : We make it easy to schedule appointments, complete intake forms, and we help patients communicate with providers, so everyone can focus on health instead of paperwork.\n With EliseAI, organizations reduce manual work, improve accessibility, and deliver a seamless experience across essential services. We recently raised a $350 million funding round at a $4 billion valuation led by Andreessen Horowitz (a16z) and Bessemer Venture Partners to accelerate this mission.\nLearn more about our Engineering, Product, and Research teams and how we build at EliseAI here .\n About The Role \n As New Verticals, Senior Manager, you will lead the charge in exploring, developing, and launching new products and market opportunities from zero to one, driving significant impact on our growth and market positioning. This role demands strategic thinking, deep market insight, cross-functional collaboration, and a track record of successfully launching new products or entering new markets. You will play a pivotal role in shaping product direction and go-to-market strategies.\n Key Responsibilities \n Product and Market Strategy:\n Spearhead initiatives to identify, evaluate, and launch new product opportunities, conducting thorough feasibility analyses, market research, and competitive assessments\n Develop and own comprehensive go-to-market strategies, including market segmentation, positioning, pricing, and launch execution\n Lead cross-functional teams across Product, Engineering, Go-To-Market (GTM), and Customer Success to ensure alignment and successful execution of product launches and expansions\n Continuously monitor market trends, customer feedback, and competitive dynamics to iterate and optimize product strategies and offerings\n Strategic Project Leadership:\n Develop and manage detailed project plans with clear timelines, milestones, resource allocation, and success metrics\n Own accountability for product strategy outcomes, ensuring project milestones are met and strategic objectives are achieved\n Cross-Functional Collaboration:\n Partner closely with internal stakeholders, including senior leadership, product managers, engineers, marketing, sales, and customer success teams, to ensure cohesive execution of strategic initiatives\n Provide strategic insights and recommendations to senior leadership based on thorough analysis and market intelligence\n Attract top-tier talent to join our driven team\n Requirements \n 7+ years of experience in product strategy, product management, management consulting, corporate strategy, or similar roles within high-growth tech startups or established technology companies\n Proven success in leading new product launches or entering new markets, demonstrating clear strategic vision and executional rigor\n Exceptional analytical and problem-solving skills, with a data-driven mindset\n Strong interpersonal, communication, and influencing skills, able to align diverse teams and stakeholders toward shared goals\n Autonomous and ownership-oriented, comfortable navigating ambiguity and driving clarity in fast-paced environments\n Relentless focus on execution and delivering tangible business outcomes\n Willingness to work in person at our office 5 days a week\n Why Join \n Growth and impact. It\u2019s not often that you can get in on the ground floor of a funded startup that\u2019s scaling so fast. That means that instead of following a playbook, you\u2019ll be writing it. Every single day you will be challenged to identify how we can scale and execute on it. You\u2019ll learn what works when you succeed and what doesn\u2019t when you fail. Either way, the rest of the team will be here to support you.\n Benefits \n In addition to the growth and impact you\u2019ll have at EliseAI, we offer competitive salaries along with the following benefits:\n Equity in the company\n Medical, Dental and Vision premiums covered at 100%\n Fully paid parental leave\n Commuter benefits\n 401k benefits\n Fitness & home services stipend to cover part of your expenses so you can focus on what matters\n A collaborative in-office environment with an open floor plan, fully stocked kitchen, and all meals covered in the office\n Unlimited vacation and paid holidays\n We'll cover relocation packages and make the move exciting, not painful!\n Job Compensation Range \n The salary range for this role is $200,000 - $250,000 USD. EliseAI offers a competitive total rewards package which includes base salary, equity, and a comprehensive benefits & perks package. Exact compensation is determined based on a number of factors including experience, skill level, location and qualifications which are assessed during the interview process. Additional details about total compensation and benefits will be provided by our Recruiting Team during the hiring process.\n EliseAI provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any kind without regard to race, color, religion, age, sex, national origin, disability status, genetic information, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by applicable federal, state, or local law.\nEmployment with EliseAI is on an \u201cat-will\u201d basis, meaning that either the employee or the company may terminate the employment relationship at any time, with or without cause or notice, subject to applicable law.\nPursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records. We will also consider qualified applicants in accordance with the Austin Fair Chance Hiring Ordinance.\nIf you need assistance or a reasonable accommodation during the application or recruiting process due to a disability, please contact us at interview.accommodations@meetelise.com .\n Explore what\u2019s next at EliseAI .\n Apply for this role",
+   "salary": "",
+   "apply_url": "https://jobs.ashbyhq.com/EliseAI/e20b96bc-b131-476b-8df5-0dd030835b7c/application",
+   "company_meta": {
+    "investors": "Andreessen Horowitz (a16z)",
+    "stage": "Series E",
+    "funding_stage": "Growth",
+    "size": "201-500",
+    "department": "Strategy and Operations",
+    "workplace": "OnSite",
+    "employment_type": "FullTime"
+   },
+   "sources": [
+    "a16z Jobs"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 33.8,
+   "reasons": [
+    "manager-level title",
+    "abroad, visa unknown",
+    "abroad (New York City / New York, NY, United Sta), JD silent on visa"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {
+    "a16z Jobs": "https://jobs.a16z.com/jobs/eliseai/1b09d67e-f573-422b-bcca-80c2f50d67a5--product-strategy-and-operations-senior-manager-new-verticals-housing"
+   },
+   "key": "f5e5f84c851ac49b"
+  },
+  {
+   "source": "a16z Jobs",
+   "title": "Product Strategy and Operations, Manager - New Verticals | Housing",
+   "company": "EliseAI",
+   "url": "https://jobs.a16z.com/jobs/eliseai/161c96b1-c49d-446a-a15e-880ee942e4cf--product-strategy-and-operations-manager-new-verticals-housing",
+   "location": "New York City / New York, NY, United States / Toronto / Toronto, Ontario, Canada",
+   "remote": false,
+   "posted_at": "2027-01-01T17:42:23.163000+00:00",
+   "description": "About EliseAI \n At EliseAI, we're improving the industries that matter most: housing and healthcare. Everyone needs a place to live and access to quality healthcare, yet both are often harder to secure than they should be. \nBy integrating AI agents deeply into existing workflows, we make them more efficient, reduce costs, and improve the experience for everyone.\n Housing : We simplify how renters tour apartments, sign leases, submit maintenance requests, and stay connected with their property team\u2014bringing everything they need for their home into one place.\n Healthcare : We make it easy to schedule appointments, complete intake forms, and we help patients communicate with providers, so everyone can focus on health instead of paperwork.\n With EliseAI, organizations reduce manual work, improve accessibility, and deliver a seamless experience across essential services. We recently raised a $350 million funding round at a $4 billion valuation led by Andreessen Horowitz (a16z) and Bessemer Venture Partners to accelerate this mission.\nLearn more about our Engineering, Product, and Research teams and how we build at EliseAI here .\n About The Role \n As New Verticals Manager, you will lead the charge in exploring, developing, and launching new products and market opportunities from zero to one, driving significant impact on our growth and market positioning. This role demands strategic thinking, deep market insight, cross-functional collaboration, and a track record of successfully launching new products or entering new markets. You will play a pivotal role in shaping product direction and go-to-market strategies.\n Key Responsibilities \n Product and Market Strategy:\n Spearhead initiatives to identify, evaluate, and launch new product opportunities, conducting thorough feasibility analyses, market research, and competitive assessments\n Develop and own comprehensive go-to-market strategies, including market segmentation, positioning, pricing, and launch execution\n Lead cross-functional teams across Product, Engineering, Go-To-Market (GTM), and Customer Success to ensure alignment and successful execution of product launches and expansions\n Continuously monitor market trends, customer feedback, and competitive dynamics to iterate and optimize product strategies and offerings\n Strategic Project Leadership:\n Develop and manage detailed project plans with clear timelines, milestones, resource allocation, and success metrics\n Own accountability for product strategy outcomes, ensuring project milestones are met and strategic objectives are achieved\n Cross-Functional Collaboration:\n Partner closely with internal stakeholders, including senior leadership, product managers, engineers, marketing, sales, and customer success teams, to ensure cohesive execution of strategic initiatives\n Provide strategic insights and recommendations to senior leadership based on thorough analysis and market intelligence\n Attract top-tier talent to join our driven team\n Requirements \n 8+ years of experience in product strategy, product management, management consulting, corporate strategy, or similar roles within high-growth tech startups or established technology companies\n Proven success in leading new product launches or entering new markets, demonstrating clear strategic vision and executional rigor\n Exceptional analytical and problem-solving skills, with a data-driven mindset\n Strong interpersonal, communication, and influencing skills, able to align diverse teams and stakeholders toward shared goals\n Autonomous and ownership-oriented, comfortable navigating ambiguity and driving clarity in fast-paced environments\n Relentless focus on execution and delivering tangible business outcomes\n Willingness to work in person at our office 5 days a week\n Why Join \n Growth and impact. It\u2019s not often that you can get in on the ground floor of a funded startup that\u2019s scaling so fast. That means that instead of following a playbook, you\u2019ll be writing it. Every single day you will be challenged to identify how we can scale and execute on it. You\u2019ll learn what works when you succeed and what doesn\u2019t when you fail. Either way, the rest of the team will be here to support you.\n Benefits \n In addition to the growth and impact you\u2019ll have at EliseAI, we offer competitive salaries along with the following benefits:\n Equity in the company\n Medical, Dental and Vision premiums covered at 100%\n Fully paid parental leave\n Commuter benefits\n 401k benefits\n Fitness & home services stipend to cover part of your expenses so you can focus on what matters\n A collaborative in-office environment with an open floor plan, fully stocked kitchen, and all meals covered in the office\n Unlimited vacation and paid holidays\n We'll cover relocation packages and make the move exciting, not painful!\n Job Compensation Range \n The salary range for Senior Manager is $160,000 - $200,000 USD. EliseAI offers a competitive total rewards package which includes base salary, equity, and a comprehensive benefits & perks package. Exact compensation is determined based on a number of factors including experience, skill level, location and qualifications which are assessed during the interview process. Additional details about total compensation and benefits will be provided by our Recruiting Team during the hiring process.\n EliseAI provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any kind without regard to race, color, religion, age, sex, national origin, disability status, genetic information, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by applicable federal, state, or local law.\nEmployment with EliseAI is on an \u201cat-will\u201d basis, meaning that either the employee or the company may terminate the employment relationship at any time, with or without cause or notice, subject to applicable law.\nPursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records. We will also consider qualified applicants in accordance with the Austin Fair Chance Hiring Ordinance.\nIf you need assistance or a reasonable accommodation during the application or recruiting process due to a disability, please contact us at interview.accommodations@meetelise.com .\n Explore what\u2019s next at EliseAI .\n Apply for this role",
+   "salary": "",
+   "apply_url": "https://jobs.ashbyhq.com/EliseAI/161c96b1-c49d-446a-a15e-880ee942e4cf/application",
+   "company_meta": {
+    "investors": "Andreessen Horowitz (a16z)",
+    "stage": "Series E",
+    "funding_stage": "Growth",
+    "size": "201-500",
+    "department": "Strategy and Operations",
+    "workplace": "OnSite",
+    "employment_type": "FullTime"
+   },
+   "sources": [
+    "a16z Jobs"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 33.8,
+   "reasons": [
+    "manager-level title",
+    "abroad, visa unknown",
+    "abroad (New York City / New York, NY, United Sta), JD silent on visa"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "3a666c2a122539d9"
+  },
+  {
+   "source": "a16z Jobs",
+   "title": "Product Operations Manager | Housing",
+   "company": "EliseAI",
+   "url": "https://jobs.a16z.com/jobs/eliseai/f18f27d9-440a-4e34-90d8-34f384306d6c--product-operations-manager-housing",
+   "location": "New York City / New York, NY, United States",
+   "remote": false,
+   "posted_at": "2027-01-01T22:32:18.781000+00:00",
+   "description": "About EliseAI \n At EliseAI, we're improving the industries that matter most: housing and healthcare. Everyone needs a place to live and access to quality healthcare, yet both are often harder to secure than they should be. \nBy integrating AI agents deeply into existing workflows, we make them more efficient, reduce costs, and improve the experience for everyone.\n Housing : We simplify how renters tour apartments, sign leases, submit maintenance requests, and stay connected with their property team\u2014bringing everything they need for their home into one place.\n Healthcare : We make it easy to schedule appointments, complete intake forms, and we help patients communicate with providers, so everyone can focus on health instead of paperwork.\n With EliseAI, organizations reduce manual work, improve accessibility, and deliver a seamless experience across essential services. We recently raised a $350 million funding round at a $4 billion valuation led by Andreessen Horowitz (a16z) and Bessemer Venture Partners to accelerate this mission.\nLearn more about our Engineering, Product, and Research teams and how we build at EliseAI here .\n About The Role \n EliseAI is rapidly expanding into new product lines serving large, sophisticated customers, and we are investing heavily in how those products are built, launched, and scaled.\n The Product Operations Manager plays a central role in shaping this next phase of growth. You will work at the heart of product development, partnering closely with Product and Engineering to turn ambitious ideas into reliable, enterprise-ready solutions. This role offers meaningful ownership over execution, launch quality, and iteration speed as we scale a fast-growing business line.\n You will operate close to both the product surface area and the underlying data, using technical and analytical skills to improve quality, adoption, and speed.\n Key Responsibilities \n Translate product requirements into clear, buildable workflows through specs, diagrams, and edge-case definition\n Conduct thorough discovery sessions with new clients to understand their needs and requirements\n Drive launch readiness and coordinate cross-functional stakeholders through release\n Own enterprise implementation readiness, including migrations, permissions, templates, and configurations\n Lead post-launch follow-through to ensure issues are identified, resolved, and learned from\n Use SQL and internal tools to analyze product usage, adoption, and workflow health\n Own feedback loop conversations, synthesizing data across multiple channels such as call snippets, Datadog, support tickets, surveys, and more\u2014acting as the Voice of the Customer to drive short- and long-term improvements\n Build and scale product operations processes, including monitoring, issue resolution, and ongoing support operations\n Manage product compliance requirements and collaborate with Legal on regulatory or policy-related initiatives\n Attract top-tier talent to join our driven team\n Requirements \n Experience in product operations, management consulting, or related operational roles in high-growth tech companies\n Working proficiency in SQL and comfort driving independent analysis\n Proven ability to manage complex, cross-functional initiatives in ambiguous environments\n Strong written communication skills, including specs and process documentation\n High attention to detail with strong ownership and follow-through\n Willingness to work in person at our office 5 days a week\n Why Join \n Growth and impact. It\u2019s not often that you can get in on the ground floor of a funded startup that\u2019s scaling so fast. That means that instead of following a playbook, you\u2019ll be writing it. Every single day you will be challenged to identify how we can scale and execute on it. You\u2019ll learn what works when you succeed and what doesn\u2019t when you fail. Either way, the rest of the team will be here to support you.\n Benefits \n In addition to the growth and impact you\u2019ll have at EliseAI, we offer competitive salaries along with the following benefits:\n Equity in the company\n Medical, Dental and Vision premiums covered at 100%\n Fully paid parental leave\n Commuter benefits\n 401k benefits\n Fitness & home services stipend to cover part of your expenses so you can focus on what matters\n A collaborative in-office environment with an open floor plan, fully stocked kitchen, and all meals covered in the office\n Unlimited vacation and paid holidays\n We'll cover relocation packages and make the move exciting, not painful!\n Job Compensation Range \n The salary range for this role is $150,000 - $220,000. EliseAI offers a competitive total rewards package which includes base salary, equity, and a comprehensive benefits & perks package. Exact compensation is determined based on a number of factors including experience, skill level, location and qualifications which are assessed during the interview process. Additional details about total compensation and benefits will be provided by our Recruiting Team during the hiring process.\n EliseAI provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any kind without regard to race, color, religion, age, sex, national origin, disability status, genetic information, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by applicable federal, state, or local law.\nEmployment with EliseAI is on an \u201cat-will\u201d basis, meaning that either the employee or the company may terminate the employment relationship at any time, with or without cause or notice, subject to applicable law.\nPursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records. We will also consider qualified applicants in accordance with the Austin Fair Chance Hiring Ordinance.\nIf you need assistance or a reasonable accommodation during the application or recruiting process due to a disability, please contact us at interview.accommodations@meetelise.com .\n Explore what\u2019s next at EliseAI .\n Apply for this role",
+   "salary": "",
+   "apply_url": "https://jobs.ashbyhq.com/EliseAI/f18f27d9-440a-4e34-90d8-34f384306d6c/application",
+   "company_meta": {
+    "investors": "Andreessen Horowitz (a16z)",
+    "stage": "Series E",
+    "funding_stage": "Growth",
+    "size": "201-500",
+    "department": "Product",
+    "workplace": "OnSite",
+    "employment_type": "FullTime"
+   },
+   "sources": [
+    "a16z Jobs"
+   ],
+   "loc_tag": "Abroad-unclear",
+   "score": 33.8,
+   "reasons": [
+    "manager-level title",
+    "abroad, visa unknown",
+    "abroad (New York City / New York, NY, United Sta), JD silent on visa"
+   ],
+   "family": "Ops/Strategy (mid)",
+   "extra_links": {},
+   "key": "d081fde027a0629d"
+  }
+ ],
+ "rejects": {
+  "wrong_role": [
+   "Branch:Branch Head @ Axis Bank",
+   "Branch:Branch Operations Head @ Axis Bank",
+   "CBG:Centre Head @ Axis Bank",
+   "RB - Branch Banking:Head-East 2 @ Axis Bank",
+   "Mobility Co-Founder / Head of Sales (100 % remote) (m/f/d) @ EWOR GmbH",
+   "Renewable Energy Co-Founder / Head of Sales (100 % remote) (m/f/d) @ EWOR GmbH",
+   "AI Research Lab Co-Founder / Head of Engineering (100 % remote) (m/f/d) @ EWOR GmbH",
+   "B2B Co-Founder / Head of Product (100 % remote) (m/f/d) @ EWOR GmbH",
+   "AI Infrastructure Co-Founder / Head of Product (100 % remote) (m/f/d) @ EWOR GmbH",
+   "Artificial Intelligence Co-Founder / Head of Sales (100 % remote) (m/f/d) @ EWOR GmbH",
+   "Clean Energy Co-Founder / Head of Sales (100 % remote) (m/f/d) @ Ewor",
+   "DeepTech Co-Founder / Head of Sales (100 % remote) (m/f/d) @ Ewor",
+   "Space Tech Co-Founder / Head of Sales (100 % remote) (m/f/d) @ Ewor",
+   "MedTech Co-Founder / Head of Engineering (100 % remote) (m/f/d) @ Ewor",
+   "Renewable Energy Co-Founder / Head of Engineering (100 % remote) (m/f/d) @ Ewor",
+   "Logistics Co-Founder / Head of Engineering (100 % remote) (m/f/d) @ Ewor",
+   "AI Research Lab Co-Founder / Head of Product (100 % remote) (m/f/d) @ Ewor",
+   "Agentic AI Co-Founder / Head of Product (100 % remote) (m/f/d) @ Ewor",
+   "Fintech Co-Founder / Head of Product (100 % remote) (m/f/d) @ Ewor",
+   "RB-LS: Assistant Manager Sales - Corporate Salary Relationship @ Axis Bank",
+   "Bharat Banking:Sales Manager - Bharat Enterprises @ Axis Bank",
+   "CBG:Area Sales Manager - OM - Working Capital @ Axis Bank",
+   "RB-LS:Business Development Manager-SA @ Axis Bank",
+   "RB-LS:Sales Manager-CASA @ Axis Bank",
+   "RB-LS:Service RM - Corporate Salary @ Axis Bank",
+   "AVC:Virtual RM-Priority @ Axis Bank",
+   "CBG:Sales Manager - Branch - Business Loans @ Axis Bank",
+   "CBG:Sales Manager - DSA - Business Loans @ Axis Bank",
+   "RB-LS:Business Development Manager - Corporate Salary Relationship @ Axis Bank",
+   "RB-LS:Sales Manager-SA @ Axis Bank",
+   "Channel Sales Manager - Agency Motor (57155) @ TATA AIG",
+   "Lead - Horticulture @ Adani Airports Holding Limited",
+   "Associate Manager - C&I Maintenance @ Adani Power",
+   "Associate General Manager - Civil - Projects @ Adani Group",
+   "Deputy Manager @ G R Infraprojects Ltd.",
+   "Associate Relationship Manager - Affordable LAP @ IDFC FIRST Bank",
+   "Country Data Leader @ Decathlon India",
+   "Account Executive @ NICE",
+   "Vendor Marketing Executive @ NetCom Learning",
+   "General Manager - Sheraton Rishikesh Resort & Spa @ Marriott",
+   "Finance Support Specialist (US Finance Operations) @ Milliman",
+   "Executive - SBE_Small Business Enterprise_0412__1044183 @ Kotak Mahindra Bank",
+   "Artificial Intelligence Co-Founder / Head of Sales (100 % remote) (m/f/d) @ Ewor",
+   "RL - Consumers: Strategy and Business planning manager @ Axis Bank",
+   "Head of Marketing @ Intempt",
+   "QE Transformation Lead @ Gilead",
+   "2027 Graduate Talent Program \u2013 Group Operations \u2013 Pune/Hyderabad @ UBS",
+   "Mobility Co-Founder / Head of Sales (100 % remote) (m/f/d) @ EWOR GmbH",
+   "Industry 4.0 Co-Founder / Head of Sales (100 % remote) (m/f/d) @ EWOR GmbH",
+   "Clean Energy Co-Founder / Head of Sales (100 % remote) (m/f/d) @ EWOR GmbH",
+   "AI Research Lab Co-Founder / Head of Engineering (100 % remote) (m/f/d) @ EWOR GmbH",
+   "Clean Energy Co-Founder / Head of Engineering (100 % remote) (m/f/d) @ EWOR GmbH",
+   "DeepTech Co-Founder / Head of Engineering (100 % remote) (m/f/d) @ EWOR GmbH",
+   "Space Tech Co-Founder / Head of Engineering (100 % remote) (m/f/d) @ EWOR GmbH",
+   "Mobility Co-Founder / Head of Product (100 % remote) (m/f/d) @ EWOR GmbH",
+   "Clean Energy Co-Founder / Head of Product (100 % remote) (m/f/d) @ EWOR GmbH",
+   "Logistics Co-Founder / Head of Engineering (100 % remote) (m/f/d) @ EWOR GmbH",
+   "Renewable Energy Co-Founder / Head of Engineering (100 % remote) (m/f/d) @ EWOR GmbH",
+   "Space Tech Co-Founder / Head of Sales (100 % remote) (m/f/d) @ EWOR GmbH",
+   "DeepTech Co-Founder / Head of Sales (100 % remote) (m/f/d) @ EWOR GmbH",
+   "Cybersecurity Co-Founder / Head of Engineering (100 % remote) (m/f/d) @ EWOR GmbH",
+   "Artificial Intelligence Co-Founder / Head of Sales (100 % remote) (m/f/d) @ EWOR GmbH",
+   "Semiconductor Co-Founder / Head of Sales (100 % remote) (m/f/d) @ EWOR GmbH",
+   "DevTools Co-Founder / Head of Sales (100 % remote) (m/f/d) @ EWOR GmbH",
+   "Operations Coordinator @ Our House",
+   "Head of Product, Productivity @ ZAGG",
+   "Head of Strategic Accounts & Growth - Construction @ Vertical Insure",
+   "Executive Vice President, Head of Manager Solutions @ SMArtX Advisory Solutions",
+   "Regional Head of Enterprise Risk Mgmt (2069) @ Aramco Trading Americas",
+   "Head of Marketing, AI Market Unit @ Cognizant",
+   "Head of Performance @ Superpower",
+   "Vice President of Operations - Workplace Hospitality @ Aramark",
+   "Dock Master - Wahweap Marina - Lake Powell - Powell - Wahweap Marina @ Aramark",
+   "Groundskeeping Supervisor - Jacksonville University Facilities @ Aramark",
+   "Lead Seamstress Tailor Full Time @ David's Bridal",
+   "Lead Seamstress - Full Time @ David's Bridal",
+   "General Merchandise Manager @ Albertsons Companies",
+   "Demand Generation Senior Associate, Healthcare @ EliseAI",
+   "Sonic Assistant General Manager @ Sonic",
+   "Team/Crew Leader @ Sonic",
+   "Warehouse Shift Lead @ KBS",
+   "District Manager @ Popeyes",
+   "Abatement Supervisor @ Kustom",
+   "Co Manager @ Sonic Drive-In",
+   "Night Manager @ Firehouse Subs",
+   "Assistant General Manager @ Victra",
+   "Flagship General Dining Manager- JAX Airport @ Paradies Lagard\u00e8re",
+   "Assistant General Manager- Salt & Tide- JAX Airport @ Paradies Lagard\u00e8re",
+   "Flagship General Dining Manager- JAX Airport @ Paradies Lagard\u00e8re",
+   "Head of Marketing @ Variant",
+   "Assistant Live Production Supervisor - Central -Willmar, MN @ Hormel Foods Family of Companies",
+   "Overnight Sanitation Team Leader - Lloyd's BBQ @ Lloyd's Barbeque Company",
+   "Fontanini- Team Leader Sanitation 3rd Shift @ Hormel Foods",
+   "Dairy Farm Supervisor @ Shamrock Farms",
+   "Restaurant PM General Manager \u2013 Valdosta, GA @ Cook Out",
+   "Restaurant PM General Manager \u2013 Tuscaloosa, AL @ Cook Out",
+   "Restaurant PM General Manager \u2013 Monroe, NC @ Cook Out",
+   "Restaurant PM General Manager \u2013 Orangeburg, SC @ Cook Out",
+   "Assistant General Manager @ Sunday Hospitality",
+   "Restaurant General Manager @ Burger King",
+   "Restaurant General Manager @ Marco's Pizza",
+   "Restaurant General Manager-In-Training @ Marco's Pizza",
+   "Assistant General Manager - Corporate Sponsorship @ Hill City Howlers",
+   "Executive Team Leader GM and Food Sales (Assistant Manager General Merchandise & Grocery) - Ypsilanti @ Target",
+   "Executive Team Leader GM and Food Sales (Assistant Manager General Merchandise & Grocery) - Dearborn @ Target",
+   "General Merchandise Team Leader @ Target",
+   "Project Supervisor, Grounds @ The Arc of San Diego",
+   "Landscape, Crew Lead (Miramar) @ The Arc of San Diego",
+   "Construction Project Manager - Power Generation Self Perform (Multiple Locations) @ Burns & McDonnell",
+   "Project Manager General @ Burns & McDonnell",
+   "Project Manager - Gas & Heavy Industrial Generation Consulting (Kansas City) @ Burns & McDonnell",
+   "Project Manager General - Environmental Services @ Burns & McDonnell",
+   "Landscape Crew Driver/Technician @ Walmart",
+   "Assistant General Manager @ ES-O-EN Management LLC",
+   "Environmental Health and Safety Manager @ GTC",
+   "Foreman 1 @ BREC Recreation And Park Commission for the Parish of East Baton Rouge",
+   "Comm Park Coordinator @ BREC Recreation And Park Commission for the Parish of East Baton Rouge",
+   "District Manager @ BREC Recreation And Park Commission for the Parish of East Baton Rouge",
+   "Sports Turf Foreman @ BREC Recreation And Park Commission for the Parish of East Baton Rouge",
+   "Landscaping Supervisor @ The Ranch at Rock Creek",
+   "Parks Maintenance Manager @ City of Sunny Isles Beach",
+   "Beverage General Manager - Live! Casino \u00b7 Hotel Virginia @ Live! Casino & Hotel Virginia",
+   "General Manager Hotel - Live! Casino \u00b7 Hotel Virginia @ Live! Casino & Hotel Virginia",
+   "Chief Executive Officer (237889) - Executive Branch, Fort Defiance, Arizona @ Navajo Housing Authority",
+   "Freezer Operator @ Wells Enterprises",
+   "Assistant General Manager - Select Hotels Group @ Hyatt",
+   "Sous Chef @ Park Hyatt Beaver Creek Resort and Spa",
+   "Event Planning Manager @ Hyatt Regency Savannah",
+   "Executive Sous Chef @ Hotel Saint Augustine",
+   "Assistant Controller @ LPGA",
+   "Restaurant Shift Manager-Taco Bell_037586 @ Border Foods",
+   "Lead Seamstress Tailor Full Time @ David's Bridal",
+   "Lead Seamstress - Full Time @ David's Bridal",
+   "CDOC Laundry Supervisor CSTS I (Sterling) @ State of Colorado",
+   "CDOC Grounds Maintenance Supervisor CSTS I (Buena Vista) @ State of Colorado",
+   "Project Manger - Engineering, Procurement, and Construction @ Peregrine Energy Solutions LLC",
+   "Fire Sprinkler Construction Project Manager @ Impact Fire Services",
+   "Supervisor, Operations I - ABF Freight @ ABF Freight",
+   "Assistant General Manager @ Buffalo Wild Wings",
+   "Lab Manager II (AUSTIN, TX, US, 78756) @ Department of State Health Services",
+   "Assistant General Manager @ Wawa",
+   "Assistant General Manager @ Dave & Buster's",
+   "Restaurant Assistant General Manager @ Village Inn",
+   "J\u00f4nt Assistant General Manager @ Hive Hospitality",
+   "Assistant General Manager - Craftsteak - MGM Grand @ MGM Resorts International",
+   "Restaurant Assistant General Manager - Kitchen 44 - Newcastle Casino @ Traditions Hospitality Group",
+   "Senior Product Manager - Learning Technology & AI Solutions @ CVS Health",
+   "Assistant Manager OR @ Pacific Bells",
+   "Assistant Manager TN @ Pacific Bells",
+   "Assistant Manager OH @ Pacific Bells",
+   "Assistant Manager CA @ Anchor Point Management Group",
+   "Assistant Manager MS @ Anchor Point Management Group",
+   "Overnight Stock Assistant Manager @ Hy-Vee",
+   "Evening General Cleaner Lead  $18 / Hr - Commercial Services - Santa Fe Springs, CA @ Mastercorp",
+   "Clinical Nurse Manager - IR & General Radiology - Columbia University Irving Medical Center @ NewYork-Presbyterian Hospital",
+   "Executive Team Leader GM and Food Sales (Assistant Manager General Merchandise & Grocery) - Ypsilanti @ Target",
+   "Executive Team Leader GM and Food Sales (Assistant Manager General Merchandise & Grocery) - Dearborn @ Target",
+   "ASSISTANT O/M SUPERINTENDENT FIELD PLANNER/SCHEDULER @ Albuquerque Bernalillo County Water Utility Authority",
+   "Pit Foreman @ Little River Materials",
+   "Site Superintendent @ Little River Materials",
+   "Plant Foreman @ Little River Materials",
+   "Receptionist @ Sibelco",
+   "Supply Chain Coordinator (Full-Time/Day) Abington @ Jefferson Health",
+   "Sous Chef @ Park Hyatt",
+   "FT Maintenance Lead @ Hannaford",
+   "Seasonal Park Worker III @ Nebraska Game and Parks Commission",
+   "Cobb - Lead PR04 Lay @ Tyson Foods",
+   "Cobb - Growout Lead PR04L @ Tyson Foods",
+   "BUILDING & GROUNDS OFFICER @ State of Rhode Island",
+   "(USA) Overnight Stocking Coach, Non-Complex, Management @ Walmart",
+   "Front End Coach @ Walmart",
+   "(USA) Fashion Coach @ Walmart",
+   "(USA) Front End Coach @ Walmart",
+   "Management Specialist @ Minneapolis Public Housing Authority",
+   "Supervisor Hauling @ Capstone Copper",
+   "Roll Clamp Truck Operator @ Freedom",
+   "Maintenance Operations Supervisor (Martinsville, IN, US, 46151) @ Indiana Department of Transportation",
+   "Highway Maintenance Crew Leader (Medaryville, IN, US, 47957) @ Indiana Department of Transportation",
+   "Highway Maintenance Crew Leader (Plymouth, IN, US, 46563) @ Indiana Department of Transportation",
+   "Onsite Shift Supervisor @ Envita Solutions",
+   "Terrace Assistant General Manager @ The Maybourne Beverly Hills",
+   "Cooler / Loadout Supervisor @ Prairie Farms Dairy",
+   "General Counsel I - Exempt (Berlin, VT, US) @ State of Vermont",
+   "Hotel General Manager @ NCG Hospitality",
+   "Assistant General Manager @ Bojangles",
+   "Human Resources (HR) Intern @ Microbiologics",
+   "Maintenance Supervisor - Vermillion @ Dominium",
+   "Maintenance Supervisor - Timbers at Hickory Tree @ Dominium",
+   "Lead Maintenance Technician - Stoneridge @ Dominium",
+   "Lead Maintenance Technician - Capitol Crossing @ Dominium",
+   "Assistant General Manager @ Buffalo Wild Wings",
+   "Highway Maintenance Worker III - Specialty Crew Leader (61035011) @ State of South Carolina",
+   "Highway Maintenance Worker IV-Specialty Crew Foreman 61033578 @ South Carolina Department of Transportation",
+   "Parks Supervisor @ City of Klamath Falls",
+   "Senior Field Marketing Manager @ Recorded Future",
+   "Facility Maintenance Supervisor @ Laura Auto Group",
+   "General Manager \u2013 Extended Stay Hotel @ The Neiders Company",
+   "Office Support Supervisor 2 with In-training | General Services Division | Tumwater @ State of Washington",
+   "Maintenance Supervisor @ FirstService Residential",
+   "Building Maintenance Supervisor @ FirstService Residential"
+  ],
+  "location_blocked": [
+   "Arcade Head Coach (General Manager) @ FACE Amusement Group [North Myrtle Beach, South Carolina, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Industry 4.0 Co-Founder / Head of Growth (100 % remote) (m/f/d) @ EWOR GmbH [Europe or North America or South America (Remote)] -> JD blocks: portal flag: no visa sponsorship",
+   "Industrial Tech Co-Founder / Head of Growth (100 % remote) (m/f/d) @ EWOR GmbH [Europe or North America or South America (Remote)] -> JD blocks: portal flag: no visa sponsorship",
+   "Clean Energy Co-Founder / Head of Growth (100 % remote) (m/f/d) @ EWOR GmbH [Europe or North America or South America (Remote)] -> JD blocks: portal flag: no visa sponsorship",
+   "Artificial Intelligence Co-Founder / Head of Growth (100 % remote) (m/f/d) @ EWOR GmbH [Europe or North America or South America (Remote)] -> JD blocks: portal flag: no visa sponsorship",
+   "Circular Economy Co-Founder / Head of Growth (100 % remote) (m/f/d) @ EWOR GmbH [Europe or North America or South America (Remote)] -> JD blocks: portal flag: no visa sponsorship",
+   "DeepTech Co-Founder / Head of Growth (100 % remote) (m/f/d) @ EWOR GmbH [New Orleans, Louisiana, United States (Remote)] -> JD blocks: portal flag: no visa sponsorship",
+   "Space Tech Co-Founder / Head of Growth (100 % remote) (m/f/d) @ EWOR GmbH [Houston, Texas, United States (Remote)] -> JD blocks: portal flag: no visa sponsorship",
+   "Semiconductor Co-Founder / Head of Growth (100 % remote) (m/f/d) @ EWOR GmbH [Boise, Idaho, United States (Remote)] -> JD blocks: portal flag: no visa sponsorship",
+   "DevTools Co-Founder / Head of Growth (100 % remote) (m/f/d) @ EWOR GmbH [Seattle, Washington, United States (Remote)] -> JD blocks: portal flag: no visa sponsorship",
+   "Head of AI & Cloud Business Operations @ Nokia [Sunnyvale, California, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Head of Creative Strategy @ Superpower [San Francisco, California, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Aramark [Kingsville, Texas, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Wingstop General Manager @ Wingstop [Lockport, Illinois, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager 39493 @ Dhanani Group [Alamo, Texas, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager in Training(08072) @ Domino's [San Antonio, Texas, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager in Training(09383) @ Domino's [Cibolo, Texas, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager(05311) - 933 W Center St, Ste 1 @ Domino's [Greenwood, Arkansas, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager in Training(08064) @ Domino's [San Antonio, Texas, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Mater Dei Restaurant Group [Clovis, California, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Sonic [Rocky Mount, North Carolina, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager/ Operating Partner @ Sonic [Frederick, Maryland, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "GM @ Arby's [Fairborn, Ohio, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager in Training @ Pizza Ranch Boone [Boone, Iowa, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Little Caesars [Leland, North Carolina, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Seva Hospitality [Sidney, Ohio, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Donatos Pizza [Cincinnati, Ohio, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Opening General Manager @ Jimmy John's [Rosemount, Minnesota, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Closing General Manager @ Jimmy John's [Falcon Heights, Minnesota, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Bodycote North America [Camas, Washington, United States] -> JD blocks: herefore candidates must be U.S. Citizens or Permanent Reside",
+   "General Manager @ EMBR [Somerville, Massachusetts, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Victra [Staten Island, New York, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Ace Hardware [Fruita, Colorado, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Clubhouse General Manager - Food & Beverage @ Bluejack National [Montgomery, Texas, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager- Starbucks  | Dulles International Airport @ Paradies Lagard\u00e8re [Dulles, Virginia, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Papa John's - MLM Ventures [Commerce, Georgia, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Papa Johns [Odenton, Maryland, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Flagship General Manager, Gateway Center North @ Lane Bryant [Brooklyn, New York, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Retail General Manager - Hamburg NY @ Best Buy [Buffalo, New York, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Jersey Mike's - Kruwis Management [Ogden, Utah, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Abby's Legendary Pizza [Happy Valley, Oregon, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Prudential Overall Supply [Sandston, Virginia, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Puttery [Charlotte, North Carolina, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Buffalo Wild Wings [Fort Wayne, Indiana, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Culver's [Jefferson, Georgia, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Chipotle Mexican Grill [Madison, Mississippi, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Denny's [Lansing, Michigan, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Papa Johns [Springfield, Illinois, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager - Franchise @ Denny's [Wyoming, Michigan, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Wawa [Scottsburg, Indiana, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager In Training @ Pizza Ranch - Fort Dodge [Fort Dodge, Iowa, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager/ Operating Partner @ Sonic [Frederick, Maryland, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "2131 General Manager Salaried @ 2nd & Charles [Highland, Indiana, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Flagship General Manager, Gateway Center North @ Lane Bryant [Brooklyn, New York, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager in Training - Retail @ Love's Travel Stops & Country Stores [West Memphis, Arkansas, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "GM @ Arby's [Fairborn, Ohio, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Sandpiper Hospitality [Orlando, Florida, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Dickey's Capital Group [Fairfax, Virginia, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager, Studio & Story of America @ Amira Learning [United States (Remote)] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Bojangles [Shallotte, North Carolina, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "District Manager/General Manager @ Culver's [Fort Wayne, Indiana, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Lit Pizza [Baton Rouge or Zachary] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Jersey Mike's Subs - San Tan [Gilbert, Arizona, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Planet Fitness [Richmond, Virginia, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Temporary General Manager @ FirstService Residential [Pittsburgh, Pennsylvania, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Operations Manager @ Intertek [Lexington, Kentucky, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager in Training - Retail @ Love's Travel Stops & Country Stores [West Memphis, Arkansas, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Wendy's [Baltimore, Maryland, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Ugly Dumpling [Tampa, Florida, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager | Maryland @ Blank Street [Maryland, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Vice President & General Manager, Space Solar Power @ Redwire Space [Goleta, California, United States] -> JD blocks: ability to obtain a security clearance due to requirements",
+   "General Manager-203100 @ ESA Management, LLC [Landover, Maryland, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Retail General Manager @ Story Cannabis [Bullhead City, Arizona, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager - Automotive Experience Preferred @ Tire Discounters [Cincinnati, Ohio, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ MobilityWorks [Santa Clara, California, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Qdoba - Kimbrough, Springfield - General Manager @ Qdoba Mexican Eats [Springfield, Missouri, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Pizza Hut [Overland Park, Kansas, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Taco Bell [Rockford, Illinois, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Pizza Patron General Manager - Apply Today! @ Pizza Patr\u00f3n [Phoenix, Arizona, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Pizza Patron General Manager - Actively Interviewing @ Pizza Patr\u00f3n [Phoenix, Arizona, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Retail General Manager @ Love's Travel Stops & Country Stores [Sadieville, Kentucky, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Tricoci Salon | Spa [Arlington Heights, Illinois, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager in Training @ Lakeshore Recycling Systems LLC [Indianapolis, Indiana, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager - 4th St @ Dunkin' | ZJ Group [Albuquerque, New Mexico, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Big City Optical LLC [Chicago, Illinois, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ HCW Hospitality [Branson, Missouri, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ National Seating & Mobility [Wilmington, Massachusetts, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Snooze Stafford [Stafford, Texas, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Southern Foodservice Management Inc [Birmingham, Alabama, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "Temporary Fitness Center General Manager @ Plus One [St. Louis, Missouri, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Adaptive Innovations [Texas or Houston or Las Vegas or Phoenix (Remote)] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Cooper's Hawk [Prosper, Texas, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager - East Phoenix @ Super Star Car Wash [Scottsdale, Arizona, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager - 1983 @ 1983 [Tampa, Florida, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager 1 - Food @ Sodexo [Barbourville, Kentucky, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager - WoodSpring Suites Hermitage @ Common Oaks Lodging [Hermitage, Tennessee, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Golden Corral [Raleigh, North Carolina, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Inspira Education [New York City, New York, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Maman [Washington, District of Columbia, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager - St. Paul @ JETSET Pilates [Saint Paul or Minneapolis] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Peachtree Group [Prattville, Alabama, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Concord Hospitality [Hermitage, Tennessee, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ MobilityWorks [Santa Clara, California, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager @ Captain D's [Harrisonville, Missouri, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager I @ HMSHost [Denver, Colorado, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "General Manager | RP Funding Center @ Oak View Group [Lakeland, Florida, United States] -> JD blocks: portal flag: no visa sponsorship",
+   "U-Haul Moving Center General Manager @ U-Haul [Charlotte, North Carolina, United States] -> JD blocks: portal flag: no visa sponsorship"
+  ],
+  "too_junior": [
+   "Landscape / Enhancement Operations Manager @ Terra Green Landscapes Inc (2+ yrs)",
+   "Remote Retail Operations Manager @ Turing (4+ yrs)",
+   "Operations Manager (Co-Working Space Domain Only) @ Captum It (3+ yrs)",
+   "Operations Manager @ Tata Consultancy Services (3+ yrs)",
+   "Founder's Office - CTO @ Innefu (3+ yrs)",
+   "Operations Manager @ DocuPro (2+ yrs)",
+   "SaaS Co-Founder / COO @ EWOR (4+ yrs)",
+   "Strategy and Operations, Manager / Senior Manager - Future Platforms | Housing @ EliseAI (3+ yrs)",
+   "Solutions Operations Manager, North America @ Mistral (3+ yrs)"
+  ],
+  "comp_below_floor": [
+   "Business Head @ Eleqtrova India Pvt. Ltd. [\u20b96-8 LPA]",
+   "Business Head -  Industrial Belting & New Projects @ Dharam Trans Belts [\u20b915-20 LPA]",
+   "Head Business Development @ NK Realtors [\u20b911-13 LPA]",
+   "General Manager Sales @ Samooha Project [\u20b915-18 LPA]",
+   "General Manager - Business & Sales @ Tapco Buildware [\u20b912-15 LPA]",
+   "General Manager Account @ Adecco India [\u20b910-20 LPA]",
+   "General Manager- Pediatric Cancer Research Institute (PCRI) @ Cankids Kidscan [\u20b96-13 LPA]",
+   "General Manager - Service @ Seven Consultancy [\u20b98-18 LPA]",
+   "Operations Manager @ SRS Infoway [\u20b912-18 LPA]",
+   "Operations Manager @ Seating World [\u20b96-12 LPA]",
+   "Operations Manager @ Bean Hr Consulting [\u20b98-18 LPA]",
+   "Head Operations @ Idd Research Solutions [\u20b910-11 LPA]",
+   "Operations Manager @ Aavishkar Group [\u20b94-6 LPA]",
+   "Area Sales Head Sales & Operations @ Indivillage Tech Solutions [\u20b910-15 LPA]",
+   "Operations Manager @ Travel Designer Group [\u20b910-12 LPA]",
+   "Operations Manager @ Sahrudaya Health Care [\u20b910-20 LPA]"
+  ]
+ }
+}
